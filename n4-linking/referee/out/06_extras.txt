@@ -1,0 +1,19 @@
+(a) uncertified Gauss runs of 02_theorem_random, redone with finer subdivision
+    V = 12, family M, deg = 0, exact lk = 0: Gauss = [1.1e-06, -2.4e-06], m = [1024, 1024], certified = [True, True]
+(b) only facet minors nonzero: C_6 := a C_0 + b C_2 + c C_4 (so the non-facet minor {0,2,4,6} vanishes)
+    V = 10: n_0 values [1]; exact lk (cones from 2 random apexes) [2, 2]; fan from C_0: 2; Gauss [2.0, 2.0]
+    V = 10: n_0 values [0]; exact lk (cones from 2 random apexes) [0, 0]; fan from C_0: 0; Gauss [-0.0, -0.0]
+    V = 11: n_0 values [1]; exact lk (cones from 2 random apexes) [2, 2]; fan from C_0: 2; Gauss [2.0, 2.0]
+    V = 10: n_0 values [0]; exact lk (cones from 2 random apexes) [0, 0]; fan from C_0: 0; Gauss [-0.0, -0.0]
+    V = 9: n_0 values [0]; exact lk (cones from 2 random apexes) [0, 0]; fan from C_0: 0; Gauss [-0.0, 0.0]
+    V = 11: n_0 values [0]; exact lk (cones from 2 random apexes) [0, 0]; fan from C_0: 0; Gauss [0.0, 0.0]
+    V = 8: n_0 values [0]; exact lk (cones from 2 random apexes) [0, 0]; fan from C_0: 0; Gauss [0.0, -0.0]
+    V = 11: n_0 values [0]; exact lk (cones from 2 random apexes) [0, 0]; fan from C_0: 0; Gauss [0.0, 0.0]
+    V = 10: n_0 values [0]; exact lk (cones from 2 random apexes) [0, 0]; fan from C_0: 0; Gauss [0.0, 0.0]
+    V = 9: n_0 values [-1]; exact lk (cones from 2 random apexes) [-2, -2]; fan from C_0: -2; Gauss [-2.0, -2.0]
+    V = 8: n_0 values [0]; exact lk (cones from 2 random apexes) [0, 0]; fan from C_0: 0; Gauss [0.0, 0.0]
+    V = 11: n_0 values [1]; exact lk (cones from 2 random apexes) [2, 2]; fan from C_0: 2; Gauss [2.0, 2.0]
+(c) V = 5, 20 random maps
+    (deg, relation): count -> {(0, '0'): 17, (-1, '+'): 2, (1, '+'): 1}
+(d) all cases of 02: |deg| <= #facets/2 = V(V-3)/4 and #points of the fan chain is even
+    max |deg| / (V(V-3)/4): 0.46153846153846156 ; fan-chain point counts all even: True ; fan-chain point count != 2*covering facets in 77 cases (allowed: different chain)

@@ -1,0 +1,20 @@
+their chart: det(B1,B2,B3,N) by seed: {0: -1, 1: -1, 2: -1, 3: -1, 4: 1, 5: 1, 6: -1, 7: -1, 8: 1, 9: 1, 10: 1, 11: -1}
+
+published systems (natural labelling = a cyclic order, see 03_published.txt); referee: lk = +2*deg
+ N  deg   their lk_numeric for seed = 0..11   (seed 0 is their default)
+ 7    3   [-6.0, -6.0, -6.0, -6.0, 6.0, 6.0, -6.0, -6.0, 6.0, 6.0, 6.0, -6.0]
+ 9    6   [-12.0, -12.0, -12.0, -12.0, 12.0, 12.0, -12.0, -12.0, 12.0, 12.0, 12.0, -12.0]
+11   10   [-20.0, -20.0, -20.0, -20.0, 20.0, 20.0, -20.0, -20.0, 20.0, 20.0, 20.0, -20.0]
+13   15   [-30.0, -30.0, -30.0, -30.0, 30.0, 30.0, -30.0, -30.0, 30.0, 30.0, 30.0, -30.0]
+=> in every case  their value = det(B1,B2,B3,N) * 2 * deg : the sign is the handedness of the random chart.
+
+their recovery of the cyclic order ('pairs lying in the maximal number of facets'):
+  V =  6: max count 4; pairs attaining it: 9 (cycle has 6); works: False
+  V =  7: max count 5; pairs attaining it: 7 (cycle has 7); works: True
+  V =  8: max count 6; pairs attaining it: 8 (cycle has 8); works: True
+  V =  9: max count 7; pairs attaining it: 9 (cycle has 9); works: True
+  V = 10: max count 8; pairs attaining it: 10 (cycle has 10); works: True
+  V = 11: max count 9; pairs attaining it: 11 (cycle has 11); works: True
+  V = 12: max count 10; pairs attaining it: 12 (cycle has 12); works: True
+  V = 13: max count 11; pairs attaining it: 13 (cycle has 13); works: True
+  V = 14: max count 12; pairs attaining it: 14 (cycle has 14); works: True

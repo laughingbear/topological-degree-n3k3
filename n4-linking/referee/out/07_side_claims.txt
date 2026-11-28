@@ -1,0 +1,5 @@
+cyclic orders with p0 = 0:  V=6: 12 (= 2 * 6 classes)   V=7: 2
+N = 7: angle steps -3, -2 (units of 2 pi/V), consistent for all vertices: True;  (V-1)/2, (V-3)/2 = 3, 2;  product = 6
+N = 9: angle steps -4, -3 (units of 2 pi/V), consistent for all vertices: True;  (V-1)/2, (V-3)/2 = 4, 3;  product = 12
+N = 11: angle steps -5, -4 (units of 2 pi/V), consistent for all vertices: True;  (V-1)/2, (V-3)/2 = 5, 4;  product = 20
+N = 13: angle steps -6, -5 (units of 2 pi/V), consistent for all vertices: True;  (V-1)/2, (V-3)/2 = 6, 5;  product = 30

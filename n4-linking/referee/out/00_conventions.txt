@@ -1,0 +1,13 @@
+(1) stereographic projection from e4: sign of det d(phi)(t1,t2,t3) for positive tangent bases, exact
+    200 random rational points / positive tangent bases: image basis right-handed in every case
+    gauss.frame(e4): det(f1,f2,f3,p) = 1.0  (general pole = e4 composed with a rotation of determinant +1)
+(2) R^3 link with Sigma.B = +1 by inspection:
+    closed form  : 0.9999999999999991
+    midpoint rule: 1.0000028085118942
+    reversed B   : -0.9999999999999991   swapped: 0.9999999999999991
+(3) Hopf link on S^3, hand value by section 2: +1
+    exact, cone from apex [3, -2, 5, 7] -> (1, 1)
+    exact, cone from apex [-1, 4, 2, -3] -> (1, 1)
+    exact, cone from apex [2, 3, 1, 1] -> (1, 1)
+    numerical (value, m, margin) for two poles: [(1.0000000000000095, 16, np.float64(0.748957845150004)), (1.0000000000000464, 16, np.float64(0.7488410126049547))]
+    numerical with B reversed: [-1.0, -1.0]

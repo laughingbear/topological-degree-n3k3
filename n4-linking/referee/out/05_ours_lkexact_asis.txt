@@ -1,0 +1,14 @@
+V=6: facets 9; (a) holds: True; (b) checked on maps with degrees [0]
+V=7: facets 14; (a) holds: True; (b) checked on maps with degrees [0]
+V=8: facets 20; (a) holds: True; (b) checked on maps with degrees [-1, 0]
+V=9: facets 27; (a) holds: True; (b) checked on maps with degrees [0, 1]
+V=10: facets 35; (a) holds: True; (b) checked on maps with degrees [-1, 0]
+V=11: facets 44; (a) holds: True; (b) checked on maps with degrees [-1, 0, 1]
+V=12: facets 54; (a) holds: True; (b) checked on maps with degrees [0, 1]
+V=13: facets 65; (a) holds: True; (b) checked on maps with degrees [0]
+V=14: facets 77; (a) holds: True; (b) checked on maps with degrees [-1, 0]
+maps: 44 failures of (b): 0
+
+real	0m0.786s
+user	0m0.777s
+sys	0m0.004s

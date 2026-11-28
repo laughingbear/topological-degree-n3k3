@@ -1,0 +1,28 @@
+V  #facets  V(V-3)/2  hull==pairs-of-disjoint-edges  simplicial  all-vertices  [parameter sets tried]
+ 5       5         5  True   True   True   [integers 0..V-1; random integers; random rationals]
+ 6       9         9  True   True   True   [integers 0..V-1; random integers; random rationals]
+ 7      14        14  True   True   True   [integers 0..V-1; random integers; random rationals]
+ 8      20        20  True   True   True   [integers 0..V-1; random integers; random rationals]
+ 9      27        27  True   True   True   [integers 0..V-1; random integers; random rationals]
+10      35        35  True   True   True   [integers 0..V-1; random integers; random rationals]
+11      44        44  True   True   True   [integers 0..V-1; random integers; random rationals]
+12      54        54  True   True   True   [integers 0..V-1; random integers; random rationals]
+13      65        65  True   True   True   [integers 0..V-1; random integers; random rationals]
+14      77        77  True   True   True   [integers 0..V-1; random integers; random rationals]
+15      90        90  True   True   True   [integers 0..V-1; random integers; random rationals]
+16     104       104  True   True   True   [integers 0..V-1; random integers; random rationals]
+
+Lemma B, purely combinatorial part: orientation from the README rule (o=+1 on first facet, all
+adjacencies checked) versus sign of the permutation sorting (i,i+1,j,j+1):
+V= 5: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, -1): 5, (0, 2): 5, (1, -2): 5, (1, 1): 5, (2, -1): 5, (2, 2): 5, (3, -2): 5, (3, 1): 5}
+V= 6: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, -2): 6, (0, 2): 12, (1, -2): 12, (1, 2): 6, (2, -2): 6, (2, 2): 12, (3, -2): 12, (3, 2): 6}
+V= 7: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, -3): 7, (0, 2): 21, (1, -2): 21, (1, 3): 7, (2, -3): 7, (2, 2): 21, (3, -2): 21, (3, 3): 7}
+V= 8: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 32, (0, 4): 8, (1, -2): 32, (1, 4): 8, (2, 2): 32, (2, 4): 8, (3, -2): 32, (3, 4): 8}
+V= 9: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 45, (0, 4): 9, (1, -4): 9, (1, -2): 45, (2, 2): 45, (2, 4): 9, (3, -4): 9, (3, -2): 45}
+V=10: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 60, (0, 4): 10, (1, -4): 10, (1, -2): 60, (2, 2): 60, (2, 4): 10, (3, -4): 10, (3, -2): 60}
+V=11: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 77, (0, 4): 11, (1, -4): 11, (1, -2): 77, (2, 2): 77, (2, 4): 11, (3, -4): 11, (3, -2): 77}
+V=12: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 96, (0, 4): 12, (1, -4): 12, (1, -2): 96, (2, 2): 96, (2, 4): 12, (3, -4): 12, (3, -2): 96}
+V=13: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 117, (0, 4): 13, (1, -4): 13, (1, -2): 117, (2, 2): 117, (2, 4): 13, (3, -4): 13, (3, -2): 117}
+V=14: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 140, (0, 4): 14, (1, -4): 14, (1, -2): 140, (2, 2): 140, (2, 4): 14, (3, -4): 14, (3, -2): 140}
+V=15: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 165, (0, 4): 15, (1, -4): 15, (1, -2): 165, (2, 2): 165, (2, 4): 15, (3, -4): 15, (3, -2): 165}
+V=16: mismatches 0;  (slot of removed vertex, new - old mod V): count -> {(0, 2): 192, (0, 4): 16, (1, -4): 16, (1, -2): 192, (2, 2): 192, (2, 4): 16, (3, -4): 16, (3, -2): 192}

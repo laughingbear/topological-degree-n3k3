@@ -1,0 +1,42 @@
+N = 5: published deg = 1;  conv(A): 5 facets, simplicial = True, non-vertices = []
+    cyclic orders p with p[0] = 0 for which the facets are the pairs of disjoint edges: 24   first: [0, 1, 2, 3, 4]   natural labelling 0..N-1 is one of them: True
+    deg, original labelling, o = +1 on first facet (0, 1, 2, 3): [1]
+    order [0, 1, 2, 3, 4]: deg (o = +1 on {p0,p1,p2,p3} = [0, 1, 2, 3]) = 1;  exact lk: fan0 2, fan V/2 2, cone(random apex) 2, lk(-G,G) 2, cone(-u) 2 [2 pts, 1 covering facets];  Gauss [1.999999979, 1.999999968] (m = [16, 16], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    order [0, 1, 2, 4, 3]: deg (o = +1 on {p0,p1,p2,p3} = [0, 1, 2, 4]) = -1;  exact lk: fan0 -2, fan V/2 -2, cone(random apex) -2, lk(-G,G) -2, cone(-u) -2 [2 pts, 1 covering facets];  Gauss [-1.99999993, -1.999999975] (m = [16, 16], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    order [0, 1, 3, 2, 4]: deg (o = +1 on {p0,p1,p2,p3} = [0, 1, 2, 3]) = -1;  exact lk: fan0 -2, fan V/2 -2, cone(random apex) -2, lk(-G,G) -2, cone(-u) -2 [2 pts, 1 covering facets];  Gauss [-1.999999967, -1.999999995] (m = [16, 16], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    order [0, 1, 3, 4, 2]: deg (o = +1 on {p0,p1,p2,p3} = [0, 1, 3, 4]) = 1;  exact lk: fan0 2, fan V/2 2, cone(random apex) 2, lk(-G,G) 2, cone(-u) 2 [2 pts, 1 covering facets];  Gauss [2.000000014, 2.000000035] (m = [16, 16], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    (V-1)(V-3)/4 = 2.0,  (V-1)(V-3)/8 = 1.0
+N = 6: published deg = 1;  conv(A): 5 facets, simplicial = True, non-vertices = [5]
+    (one point is not a vertex: not a cyclic polytope on N vertices; skipped, as in the note)
+N = 7: published deg = 3;  conv(A): 14 facets, simplicial = True, non-vertices = []
+    cyclic orders p with p[0] = 0 for which the facets are the pairs of disjoint edges: 2   first: [0, 1, 2, 3, 4, 5, 6]   natural labelling 0..N-1 is one of them: True
+    deg, original labelling, o = +1 on first facet (0, 1, 2, 3): [3]
+    order [0, 1, 2, 3, 4, 5, 6]: deg (o = +1 on {p0,p1,p2,p3} = [0, 1, 2, 3]) = 3;  exact lk: fan0 6, fan V/2 6, cone(random apex) 6, lk(-G,G) 6, cone(-u) 6 [6 pts, 3 covering facets];  Gauss [5.999999992, 5.999999964] (m = [16, 16], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    order [0, 6, 5, 4, 3, 2, 1]: deg (o = +1 on {p0,p1,p2,p3} = [0, 4, 5, 6]) = 3;  exact lk: fan0 6, fan V/2 6, cone(random apex) 6, lk(-G,G) 6, cone(-u) 6 [6 pts, 3 covering facets];  Gauss [5.99999997, 6.000000069] (m = [16, 16], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    (V-1)(V-3)/4 = 6.0,  (V-1)(V-3)/8 = 3.0
+N = 8: published deg = 3;  conv(A): 14 facets, simplicial = True, non-vertices = [7]
+    (one point is not a vertex: not a cyclic polytope on N vertices; skipped, as in the note)
+N = 9: published deg = 6;  conv(A): 27 facets, simplicial = True, non-vertices = []
+    cyclic orders p with p[0] = 0 for which the facets are the pairs of disjoint edges: 2   first: [0, 1, 2, 3, 4, 5, 6, 7, 8]   natural labelling 0..N-1 is one of them: True
+    deg, original labelling, o = +1 on first facet (0, 1, 2, 3): [6]
+    order [0, 1, 2, 3, 4, 5, 6, 7, 8]: deg (o = +1 on {p0,p1,p2,p3} = [0, 1, 2, 3]) = 6;  exact lk: fan0 12, fan V/2 12, cone(random apex) 12, lk(-G,G) 12, cone(-u) 12 [12 pts, 6 covering facets];  Gauss [11.999999977, 12.000000052] (m = [32, 32], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    order [0, 8, 7, 6, 5, 4, 3, 2, 1]: deg (o = +1 on {p0,p1,p2,p3} = [0, 6, 7, 8]) = 6;  exact lk: fan0 12, fan V/2 12, cone(random apex) 12, lk(-G,G) 12, cone(-u) 12 [12 pts, 6 covering facets];  Gauss [11.999999944, 11.999999846] (m = [32, 32], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    (V-1)(V-3)/4 = 12.0,  (V-1)(V-3)/8 = 6.0
+N = 10: published deg = 6;  conv(A): 27 facets, simplicial = True, non-vertices = [9]
+    (one point is not a vertex: not a cyclic polytope on N vertices; skipped, as in the note)
+N = 11: published deg = 10;  conv(A): 44 facets, simplicial = True, non-vertices = []
+    cyclic orders p with p[0] = 0 for which the facets are the pairs of disjoint edges: 2   first: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]   natural labelling 0..N-1 is one of them: True
+    deg, original labelling, o = +1 on first facet (0, 1, 2, 3): [10]
+    order [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]: deg (o = +1 on {p0,p1,p2,p3} = [0, 1, 2, 3]) = 10;  exact lk: fan0 20, fan V/2 20, cone(random apex) 20, lk(-G,G) 20, cone(-u) 20 [20 pts, 10 covering facets];  Gauss [20.000000013, 20.000000042] (m = [32, 32], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    order [0, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]: deg (o = +1 on {p0,p1,p2,p3} = [0, 8, 9, 10]) = 10;  exact lk: fan0 20, fan V/2 20, cone(random apex) 20, lk(-G,G) 20, cone(-u) 20 [20 pts, 10 covering facets];  Gauss [19.999999821, 20.00000007] (m = [32, 32], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    (V-1)(V-3)/4 = 20.0,  (V-1)(V-3)/8 = 10.0
+N = 12: published deg = 10;  conv(A): 44 facets, simplicial = True, non-vertices = [11]
+    (one point is not a vertex: not a cyclic polytope on N vertices; skipped, as in the note)
+N = 13: published deg = 15;  conv(A): 65 facets, simplicial = True, non-vertices = []
+    cyclic orders p with p[0] = 0 for which the facets are the pairs of disjoint edges: 2   first: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]   natural labelling 0..N-1 is one of them: True
+    deg, original labelling, o = +1 on first facet (0, 1, 2, 3): [15]
+    order [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]: deg (o = +1 on {p0,p1,p2,p3} = [0, 1, 2, 3]) = 15;  exact lk: fan0 30, fan V/2 30, cone(random apex) 30, lk(-G,G) 30, cone(-u) 30 [30 pts, 15 covering facets];  Gauss [29.999999988, 29.999999879] (m = [64, 64], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    order [0, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]: deg (o = +1 on {p0,p1,p2,p3} = [0, 10, 11, 12]) = 15;  exact lk: fan0 30, fan V/2 30, cone(random apex) 30, lk(-G,G) 30, cone(-u) 30 [30 pts, 15 covering facets];  Gauss [29.999999961, 30.000000462] (m = [64, 64], certified [True, True]);  Lemma A violations 0, Lemma B violations 0, self-crossings 0;  relation: +
+    (V-1)(V-3)/4 = 30.0,  (V-1)(V-3)/8 = 15.0
+N = 14: published deg = 15;  conv(A): 65 facets, simplicial = True, non-vertices = [13]
+    (one point is not a vertex: not a cyclic polytope on N vertices; skipped, as in the note)
