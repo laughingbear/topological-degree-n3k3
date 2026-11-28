@@ -1,5 +1,7 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-11-28, third addendum): n = 4, neighbourly spheres.** On every neighbourly triangulated 3-sphere with at most 10 vertices the degree of a vertex map is at most ⌊V(V−3)/8⌋. For 10 vertices the maximum is exactly 8, attained on three of the 3,540 spheres (explicit integer maps). Our record polytopes with 10, 12, 14 vertices and the cyclic polytopes with 9, 11, 13 vertices cannot carry a larger degree than the known one. A natural stronger inequality is false (explicit counterexamples). The exact test per polytope type, three lemmas with proofs and an independent review are in [n4-neighbourly/](n4-neighbourly/README.md).
+>
 > **New (2026-11-27, second addendum): n = 4, N = 14.** An explicit system with 14 monomials has topological degree 16, one more than our cyclic construction gives; the referee also certified its 30 positive solutions (signed count -16). See section 3 of [n4-records/](n4-records/README.md).
 >
 > **New (2026-11-27, addendum): n = 4, N = 12, and spheres that are not polytopes.** An explicit system with 12 monomials has topological degree 11, one more than the cyclic construction gives. On triangulated 3-spheres with 12, 13, 14, 16, 18, 20 vertices there are vertex maps of degree 13, 16, 17, 25, 35, 41, above the best polytopal values known, and none of these spheres is the boundary of a polytope (short checked proofs). Certificates and an independent review are in [n4-records/](n4-records/README.md).

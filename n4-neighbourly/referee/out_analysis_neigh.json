@@ -1,0 +1,80 @@
+{
+ "neigh6": {
+  "n": 1,
+  "max_link": {
+   "1": 1
+  },
+  "max_nolink": {
+   "1": 1
+  },
+  "interval": true,
+  "unknown": 0,
+  "symmetric": true
+ },
+ "neigh7": {
+  "n": 1,
+  "max_link": {
+   "3": 1
+  },
+  "max_nolink": {
+   "3": 1
+  },
+  "interval": true,
+  "unknown": 0,
+  "symmetric": true
+ },
+ "neigh8": {
+  "n": 4,
+  "max_link": {
+   "3": 4
+  },
+  "max_nolink": {
+   "3": 4
+  },
+  "interval": true,
+  "unknown": 0,
+  "symmetric": true
+ },
+ "neigh9": {
+  "n": 50,
+  "max_link": {
+   "6": 12,
+   "5": 38
+  },
+  "max_nolink": {
+   "6": 12,
+   "5": 38
+  },
+  "interval": true,
+  "unknown": 0,
+  "symmetric": true
+ },
+ "neigh10": {
+  "n": 3540,
+  "max_link": {
+   "6": 2896,
+   "7": 641,
+   "8": 3
+  },
+  "max_nolink": {
+   "6": 2896,
+   "7": 641,
+   "8": 3
+  },
+  "interval": true,
+  "unknown": 0,
+  "symmetric": true,
+  "deg8_idx": [
+   73,
+   74,
+   943
+  ],
+  "deg8_idx_nolink": [
+   73,
+   74,
+   943
+  ],
+  "deg>=9": [],
+  "diff_vs_ours": 0
+ }
+}

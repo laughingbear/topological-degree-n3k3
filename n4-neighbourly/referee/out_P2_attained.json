@@ -1,0 +1,107 @@
+{
+ "9": {
+  "N_points": 9,
+  "f": [
+   9,
+   36,
+   54,
+   27
+  ],
+  "boundary_is_C(V,4)_same_labels": true,
+  "minors_nonzero": true,
+  "nk": [
+   [
+    6,
+    3,
+    9,
+    3,
+    6
+   ]
+  ],
+  "deg_in_file": 6
+ },
+ "10": {
+  "N_points": 10,
+  "f": [
+   9,
+   36,
+   54,
+   27
+  ],
+  "boundary_is_C(V,4)_same_labels": false,
+  "minors_nonzero": true,
+  "nk": [
+   [
+    6,
+    3,
+    9,
+    3,
+    6
+   ]
+  ],
+  "deg_in_file": 6
+ },
+ "11": {
+  "N_points": 11,
+  "f": [
+   11,
+   55,
+   88,
+   44
+  ],
+  "boundary_is_C(V,4)_same_labels": true,
+  "minors_nonzero": true,
+  "nk": [
+   [
+    10,
+    4,
+    16,
+    4,
+    10
+   ]
+  ],
+  "deg_in_file": 10
+ },
+ "12": {
+  "N_points": 12,
+  "f": [
+   11,
+   55,
+   88,
+   44
+  ],
+  "boundary_is_C(V,4)_same_labels": false,
+  "minors_nonzero": true,
+  "nk": [
+   [
+    10,
+    4,
+    16,
+    4,
+    10
+   ]
+  ],
+  "deg_in_file": 10
+ },
+ "13": {
+  "N_points": 13,
+  "f": [
+   13,
+   78,
+   130,
+   65
+  ],
+  "boundary_is_C(V,4)_same_labels": true,
+  "minors_nonzero": true,
+  "nk": [
+   [
+    15,
+    5,
+    25,
+    5,
+    15
+   ]
+  ],
+  "deg_in_file": 15
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "per_file": {
+  "out_sweep_a3_cadical153.jsonl": {
+   "spheres": 154,
+   "answers": {
+    "unsat(trivial)": 462,
+    "unsat": 1578,
+    "sat": 2012
+   }
+  },
+  "out_sweep_e32_35_cadical153_dlo7.jsonl": {
+   "spheres": 7819,
+   "answers": {
+    "unsat(trivial)": 15638,
+    "unsat": 69466,
+    "sat": 2
+   }
+  },
+  "out_sweep_neigh10_cadical153.jsonl": {
+   "spheres": 3540,
+   "answers": {
+    "unsat(trivial)": 10620,
+    "unsat": 157359,
+    "sat": 72741
+   }
+  },
+  "out_sweep_neigh10_glucose4_dlo7.jsonl": {
+   "spheres": 3540,
+   "answers": {
+    "unsat(trivial)": 7080,
+    "unsat": 104906,
+    "sat": 1294
+   }
+  },
+  "out_sweep_neigh6_cadical153.jsonl": {
+   "spheres": 1,
+   "answers": {
+    "unsat(trivial)": 3,
+    "unsat": 6,
+    "sat": 5
+   }
+  },
+  "out_sweep_neigh7_cadical153.jsonl": {
+   "spheres": 1,
+   "answers": {
+    "unsat(trivial)": 3,
+    "unsat": 9,
+    "sat": 11
+   }
+  },
+  "out_sweep_neigh8_cadical153.jsonl": {
+   "spheres": 4,
+   "answers": {
+    "unsat(trivial)": 12,
+    "unsat": 84,
+    "sat": 44
+   }
+  },
+  "out_sweep_neigh9_cadical153.jsonl": {
+   "spheres": 50,
+   "answers": {
+    "unsat(trivial)": 150,
+    "unsat": 1464,
+    "sat": 886
+   }
+  },
+  "out_sweep_sample10_cadical153_dlo6.jsonl": {
+   "spheres": 6000,
+   "answers": {
+    "unsat(trivial)": 12000,
+    "unsat": 126106,
+    "sat": 10168
+   }
+  },
+  "out_sweep_sat8_cadical153.jsonl": {
+   "spheres": 39,
+   "answers": {
+    "unsat(trivial)": 117,
+    "unsat": 1185,
+    "sat": 1017
+   }
+  },
+  "out_sweep_upto9_cadical153.jsonl": {
+   "spheres": 1343,
+   "answers": {
+    "unsat(trivial)": 4029,
+    "sat": 20251,
+    "unsat": 26733
+   }
+  }
+ },
+ "total": {
+  "unsat(trivial)": 50114,
+  "unsat": 488896,
+  "sat": 108431
+ },
+ "link_vs_nolink_differences": 0,
+ "sign_asymmetries": 0,
+ "rup": {
+  "out_rup_a3_tight.json": {
+   "n": 154,
+   "unsat_proof_ok": 154,
+   "trivial": 0,
+   "not_proved": 0,
+   "lemmas_min_med_max": [
+    2,
+    4,
+    14
+   ],
+   "degrees": {
+    "4": 51,
+    "5": 100,
+    "6": 3
+   }
+  },
+  "out_rup_neigh10.json": {
+   "n": 3540,
+   "unsat_proof_ok": 3540,
+   "trivial": 0,
+   "not_proved": 0,
+   "lemmas_min_med_max": [
+    23,
+    62,
+    172
+   ],
+   "degrees": {
+    "9": 3540
+   }
+  },
+  "out_rup_neigh10_tightsample.json": {
+   "n": 150,
+   "unsat_proof_ok": 150,
+   "trivial": 0,
+   "not_proved": 0,
+   "lemmas_min_med_max": [
+    82,
+    914,
+    2089
+   ],
+   "degrees": {
+    "7": 123,
+    "8": 27
+   }
+  },
+  "out_rup_special.json": {
+   "n": 21,
+   "unsat_proof_ok": 21,
+   "trivial": 0,
+   "not_proved": 0,
+   "lemmas_min_med_max": [
+    27,
+    136,
+    721
+   ],
+   "degrees": {
+    "9": 3,
+    "10": 4,
+    "8": 12,
+    "14": 1,
+    "18": 1
+   }
+  },
+  "out_rup_upto9_tight.json": {
+   "n": 1343,
+   "unsat_proof_ok": 1343,
+   "trivial": 1,
+   "not_proved": 0,
+   "lemmas_min_med_max": [
+    0,
+    16,
+    141
+   ],
+   "degrees": {
+    "2": 3,
+    "4": 109,
+    "3": 10,
+    "5": 624,
+    "6": 573,
+    "7": 24
+   }
+  }
+ }
+}

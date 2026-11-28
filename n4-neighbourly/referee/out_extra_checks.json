@@ -1,0 +1,26 @@
+{
+ "neighbourly members of sat8_idx": [
+  21415,
+  32923,
+  48632
+ ],
+ "they are isomorphic to neighbourly_10 indices": [
+  74,
+  73,
+  943
+ ],
+ "C(10,4) is neighbourly_10 index": [
+  0
+ ],
+ "len(sat8_idx)": 39,
+ "sat8 distinct": 39,
+ "101272 in sat8": true,
+ "ours_results/beta10.json rows": 193,
+ "beta10 max beta row": [
+  101272,
+  40,
+  9,
+  0.3333333333333333
+ ],
+ "beta10 rows = 154 (E<=31) + 39": true
+}

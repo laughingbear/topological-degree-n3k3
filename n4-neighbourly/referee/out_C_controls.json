@@ -1,0 +1,925 @@
+[
+ {
+  "label": "certificate sphere73_deg8_X4",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "certificate sphere73_deg8_X4",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "glucose4"
+ },
+ {
+  "label": "certificate sphere73_deg8_X4",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "minisat22"
+ },
+ {
+  "label": "certificate sphere73_deg8_X4 reflected",
+  "V": 10,
+  "deg_exact": -8,
+  "sat_degrees_link": [
+   -8
+  ],
+  "sat_degrees_nolink": [
+   -8
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "certificate sphere943_deg8_X4",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "certificate sphere943_deg8_X4",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "glucose4"
+ },
+ {
+  "label": "certificate sphere943_deg8_X4",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "minisat22"
+ },
+ {
+  "label": "certificate sphere943_deg8_X4 reflected",
+  "V": 10,
+  "deg_exact": -8,
+  "sat_degrees_link": [
+   -8
+  ],
+  "sat_degrees_nolink": [
+   -8
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "certificate sphere74_deg8_X3",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "certificate sphere74_deg8_X3",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "glucose4"
+ },
+ {
+  "label": "certificate sphere74_deg8_X3",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "minisat22"
+ },
+ {
+  "label": "certificate sphere74_deg8_X3 reflected",
+  "V": 10,
+  "deg_exact": -8,
+  "sat_degrees_link": [
+   -8
+  ],
+  "sat_degrees_nolink": [
+   -8
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "polytope polytope_N10_deg8",
+  "V": 10,
+  "deg_exact": 8,
+  "sat_degrees_link": [
+   8
+  ],
+  "sat_degrees_nolink": [
+   8
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "polytope polytope_N12_deg11",
+  "V": 12,
+  "deg_exact": 11,
+  "sat_degrees_link": [
+   11
+  ],
+  "sat_degrees_nolink": [
+   11
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "polytope polytope_N14_deg16",
+  "V": 14,
+  "deg_exact": 16,
+  "sat_degrees_link": [
+   16
+  ],
+  "sat_degrees_nolink": [
+   16
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=5 E=10",
+  "V": 5,
+  "deg_exact": 1,
+  "sat_degrees_link": [
+   1
+  ],
+  "sat_degrees_nolink": [
+   1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=5 E=10",
+  "V": 5,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=5 E=10",
+  "V": 5,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=5 E=10",
+  "V": 5,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=6 E=15",
+  "V": 6,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=6 E=15",
+  "V": 6,
+  "deg_exact": -1,
+  "sat_degrees_link": [
+   -1
+  ],
+  "sat_degrees_nolink": [
+   -1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=6 E=15",
+  "V": 6,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=6 E=15",
+  "V": 6,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=6 E=14",
+  "V": 6,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=6 E=14",
+  "V": 6,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=6 E=14",
+  "V": 6,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=6 E=14",
+  "V": 6,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=7 E=20",
+  "V": 7,
+  "deg_exact": 1,
+  "sat_degrees_link": [
+   1
+  ],
+  "sat_degrees_nolink": [
+   1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=7 E=20",
+  "V": 7,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=7 E=20",
+  "V": 7,
+  "deg_exact": 1,
+  "sat_degrees_link": [
+   1
+  ],
+  "sat_degrees_nolink": [
+   1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=7 E=20",
+  "V": 7,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=8 E=26",
+  "V": 8,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=8 E=26",
+  "V": 8,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=8 E=26",
+  "V": 8,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=8 E=26",
+  "V": 8,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=8 E=26",
+  "V": 8,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=8 E=26",
+  "V": 8,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=8 E=26",
+  "V": 8,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=8 E=26",
+  "V": 8,
+  "deg_exact": -1,
+  "sat_degrees_link": [
+   -1
+  ],
+  "sat_degrees_nolink": [
+   -1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=33",
+  "V": 9,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=33",
+  "V": 9,
+  "deg_exact": -1,
+  "sat_degrees_link": [
+   -1
+  ],
+  "sat_degrees_nolink": [
+   -1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=33",
+  "V": 9,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=33",
+  "V": 9,
+  "deg_exact": -1,
+  "sat_degrees_link": [
+   -1
+  ],
+  "sat_degrees_nolink": [
+   -1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=32",
+  "V": 9,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=32",
+  "V": 9,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=32",
+  "V": 9,
+  "deg_exact": 1,
+  "sat_degrees_link": [
+   1
+  ],
+  "sat_degrees_nolink": [
+   1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=32",
+  "V": 9,
+  "deg_exact": 1,
+  "sat_degrees_link": [
+   1
+  ],
+  "sat_degrees_nolink": [
+   1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=30",
+  "V": 9,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=30",
+  "V": 9,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=30",
+  "V": 9,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=9 E=30",
+  "V": 9,
+  "deg_exact": -1,
+  "sat_degrees_link": [
+   -1
+  ],
+  "sat_degrees_nolink": [
+   -1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 1,
+  "sat_degrees_link": [
+   1
+  ],
+  "sat_degrees_nolink": [
+   1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": -2,
+  "sat_degrees_link": [
+   -2
+  ],
+  "sat_degrees_nolink": [
+   -2
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=45",
+  "V": 10,
+  "deg_exact": -1,
+  "sat_degrees_link": [
+   -1
+  ],
+  "sat_degrees_nolink": [
+   -1
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=40",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=40",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=40",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ },
+ {
+  "label": "random map V=10 E=40",
+  "V": 10,
+  "deg_exact": 0,
+  "sat_degrees_link": [
+   0
+  ],
+  "sat_degrees_nolink": [
+   0
+  ],
+  "ok": true,
+  "solver": "cadical153"
+ }
+]

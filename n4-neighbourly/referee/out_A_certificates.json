@@ -1,0 +1,856 @@
+{
+ "sphere73_deg8_X4": {
+  "facets_given_sorted": true,
+  "same_facet_set_as_neighbourly_10[idx]": true,
+  "fvector": [
+   10,
+   45,
+   70,
+   35
+  ],
+  "neighbourly": true,
+  "closed_pm_sphere_links_chi0": true,
+  "shelling_found": true,
+  "shelling_verified_from_definition": true,
+  "shelling": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    0,
+    1,
+    2,
+    8
+   ],
+   [
+    0,
+    2,
+    7,
+    8
+   ],
+   [
+    1,
+    2,
+    7,
+    8
+   ],
+   [
+    0,
+    2,
+    3,
+    9
+   ],
+   [
+    0,
+    2,
+    5,
+    9
+   ],
+   [
+    0,
+    1,
+    3,
+    9
+   ],
+   [
+    2,
+    3,
+    5,
+    9
+   ],
+   [
+    0,
+    6,
+    7,
+    8
+   ],
+   [
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    1,
+    2,
+    3,
+    7
+   ],
+   [
+    0,
+    2,
+    5,
+    7
+   ],
+   [
+    2,
+    4,
+    5,
+    7
+   ],
+   [
+    0,
+    5,
+    7,
+    9
+   ],
+   [
+    0,
+    6,
+    7,
+    9
+   ],
+   [
+    1,
+    3,
+    7,
+    8
+   ],
+   [
+    5,
+    6,
+    7,
+    9
+   ],
+   [
+    0,
+    1,
+    6,
+    9
+   ],
+   [
+    1,
+    3,
+    8,
+    9
+   ],
+   [
+    3,
+    5,
+    8,
+    9
+   ],
+   [
+    3,
+    4,
+    5,
+    8
+   ],
+   [
+    1,
+    5,
+    8,
+    9
+   ],
+   [
+    3,
+    6,
+    7,
+    8
+   ],
+   [
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ],
+   [
+    1,
+    4,
+    5,
+    8
+   ],
+   [
+    4,
+    5,
+    6,
+    9
+   ],
+   [
+    0,
+    1,
+    4,
+    8
+   ],
+   [
+    1,
+    4,
+    5,
+    9
+   ],
+   [
+    2,
+    4,
+    6,
+    7
+   ],
+   [
+    1,
+    4,
+    6,
+    9
+   ],
+   [
+    2,
+    3,
+    4,
+    6
+   ],
+   [
+    0,
+    1,
+    4,
+    6
+   ],
+   [
+    3,
+    4,
+    6,
+    8
+   ],
+   [
+    0,
+    4,
+    6,
+    8
+   ]
+  ],
+  "homology_H0..H3 (betti, torsion)": [
+   [
+    1,
+    []
+   ],
+   [
+    0,
+    []
+   ],
+   [
+    0,
+    []
+   ],
+   [
+    1,
+    []
+   ]
+  ],
+  "orientation_matches_eps": true,
+  "orientation_matches_minus_eps": false,
+  "n_minors": 210,
+  "minors_zero": 0,
+  "det4_equals_cofactor_det": true,
+  "min_abs_minor": 10,
+  "integer_entries": true,
+  "facet_signs s_G (+,-)": [
+   32,
+   3
+  ],
+  "generic_u_tested": 1873,
+  "nk_values_seen": {
+   "(8, 4, 5, 4, 8)": 1873
+  },
+  "nk": [
+   8,
+   4,
+   5,
+   4,
+   8
+  ],
+  "nk_claimed": [
+   8,
+   4,
+   5,
+   4,
+   8
+  ],
+  "nk_equals_claim_up_to_global_sign": true,
+  "deg": 8,
+  "X": 4,
+  "W=4deg+X": 36,
+  "F": 35,
+  "sum_nk": 29,
+  "sum_sG": 29
+ },
+ "sphere943_deg8_X4": {
+  "facets_given_sorted": true,
+  "same_facet_set_as_neighbourly_10[idx]": true,
+  "fvector": [
+   10,
+   45,
+   70,
+   35
+  ],
+  "neighbourly": true,
+  "closed_pm_sphere_links_chi0": true,
+  "shelling_found": true,
+  "shelling_verified_from_definition": true,
+  "shelling": [
+   [
+    0,
+    1,
+    3,
+    8
+   ],
+   [
+    0,
+    1,
+    3,
+    9
+   ],
+   [
+    0,
+    3,
+    5,
+    9
+   ],
+   [
+    0,
+    1,
+    7,
+    8
+   ],
+   [
+    0,
+    3,
+    7,
+    8
+   ],
+   [
+    0,
+    1,
+    4,
+    9
+   ],
+   [
+    0,
+    1,
+    4,
+    6
+   ],
+   [
+    0,
+    1,
+    6,
+    7
+   ],
+   [
+    1,
+    6,
+    7,
+    8
+   ],
+   [
+    0,
+    2,
+    4,
+    9
+   ],
+   [
+    1,
+    2,
+    4,
+    9
+   ],
+   [
+    0,
+    4,
+    6,
+    7
+   ],
+   [
+    0,
+    2,
+    4,
+    7
+   ],
+   [
+    2,
+    4,
+    6,
+    7
+   ],
+   [
+    1,
+    3,
+    8,
+    9
+   ],
+   [
+    0,
+    2,
+    7,
+    9
+   ],
+   [
+    0,
+    5,
+    7,
+    9
+   ],
+   [
+    0,
+    3,
+    5,
+    7
+   ],
+   [
+    1,
+    2,
+    8,
+    9
+   ],
+   [
+    2,
+    6,
+    7,
+    9
+   ],
+   [
+    1,
+    2,
+    4,
+    8
+   ],
+   [
+    3,
+    5,
+    7,
+    8
+   ],
+   [
+    5,
+    6,
+    7,
+    9
+   ],
+   [
+    5,
+    6,
+    7,
+    8
+   ],
+   [
+    2,
+    3,
+    8,
+    9
+   ],
+   [
+    2,
+    3,
+    5,
+    8
+   ],
+   [
+    2,
+    3,
+    6,
+    9
+   ],
+   [
+    1,
+    5,
+    6,
+    8
+   ],
+   [
+    2,
+    4,
+    5,
+    8
+   ],
+   [
+    3,
+    5,
+    6,
+    9
+   ],
+   [
+    2,
+    3,
+    4,
+    6
+   ],
+   [
+    1,
+    4,
+    5,
+    8
+   ],
+   [
+    1,
+    4,
+    5,
+    6
+   ],
+   [
+    3,
+    4,
+    5,
+    6
+   ],
+   [
+    2,
+    3,
+    4,
+    5
+   ]
+  ],
+  "homology_H0..H3 (betti, torsion)": [
+   [
+    1,
+    []
+   ],
+   [
+    0,
+    []
+   ],
+   [
+    0,
+    []
+   ],
+   [
+    1,
+    []
+   ]
+  ],
+  "orientation_matches_eps": true,
+  "orientation_matches_minus_eps": false,
+  "n_minors": 210,
+  "minors_zero": 0,
+  "det4_equals_cofactor_det": true,
+  "min_abs_minor": 1752,
+  "integer_entries": true,
+  "facet_signs s_G (+,-)": [
+   33,
+   2
+  ],
+  "generic_u_tested": 1997,
+  "nk_values_seen": {
+   "(8, 4, 7, 4, 8)": 1997
+  },
+  "nk": [
+   8,
+   4,
+   7,
+   4,
+   8
+  ],
+  "nk_claimed": [
+   8,
+   4,
+   7,
+   4,
+   8
+  ],
+  "nk_equals_claim_up_to_global_sign": true,
+  "deg": 8,
+  "X": 4,
+  "W=4deg+X": 36,
+  "F": 35,
+  "sum_nk": 31,
+  "sum_sG": 31,
+  "nk_in_file": [
+   8,
+   4,
+   7,
+   4,
+   8
+  ]
+ },
+ "sphere74_deg8_X3": {
+  "facets_given_sorted": true,
+  "same_facet_set_as_neighbourly_10[idx]": true,
+  "fvector": [
+   10,
+   45,
+   70,
+   35
+  ],
+  "neighbourly": true,
+  "closed_pm_sphere_links_chi0": true,
+  "shelling_found": true,
+  "shelling_verified_from_definition": true,
+  "shelling": [
+   [
+    0,
+    1,
+    2,
+    8
+   ],
+   [
+    0,
+    1,
+    2,
+    9
+   ],
+   [
+    0,
+    2,
+    3,
+    9
+   ],
+   [
+    0,
+    1,
+    4,
+    8
+   ],
+   [
+    0,
+    2,
+    7,
+    8
+   ],
+   [
+    0,
+    1,
+    6,
+    9
+   ],
+   [
+    1,
+    4,
+    5,
+    8
+   ],
+   [
+    1,
+    2,
+    3,
+    9
+   ],
+   [
+    1,
+    2,
+    7,
+    8
+   ],
+   [
+    1,
+    2,
+    3,
+    7
+   ],
+   [
+    1,
+    3,
+    7,
+    8
+   ],
+   [
+    0,
+    1,
+    4,
+    6
+   ],
+   [
+    1,
+    3,
+    8,
+    9
+   ],
+   [
+    1,
+    5,
+    8,
+    9
+   ],
+   [
+    0,
+    4,
+    6,
+    8
+   ],
+   [
+    3,
+    5,
+    8,
+    9
+   ],
+   [
+    0,
+    6,
+    7,
+    8
+   ],
+   [
+    0,
+    3,
+    5,
+    9
+   ],
+   [
+    0,
+    6,
+    7,
+    9
+   ],
+   [
+    0,
+    2,
+    3,
+    5
+   ],
+   [
+    3,
+    4,
+    5,
+    8
+   ],
+   [
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    1,
+    4,
+    6,
+    9
+   ],
+   [
+    3,
+    4,
+    6,
+    8
+   ],
+   [
+    0,
+    2,
+    5,
+    7
+   ],
+   [
+    1,
+    4,
+    5,
+    9
+   ],
+   [
+    2,
+    4,
+    5,
+    7
+   ],
+   [
+    2,
+    3,
+    4,
+    6
+   ],
+   [
+    3,
+    6,
+    7,
+    8
+   ],
+   [
+    0,
+    5,
+    7,
+    9
+   ],
+   [
+    2,
+    3,
+    6,
+    7
+   ],
+   [
+    5,
+    6,
+    7,
+    9
+   ],
+   [
+    4,
+    5,
+    6,
+    9
+   ],
+   [
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    2,
+    4,
+    6,
+    7
+   ]
+  ],
+  "homology_H0..H3 (betti, torsion)": [
+   [
+    1,
+    []
+   ],
+   [
+    0,
+    []
+   ],
+   [
+    0,
+    []
+   ],
+   [
+    1,
+    []
+   ]
+  ],
+  "orientation_matches_eps": true,
+  "orientation_matches_minus_eps": false,
+  "n_minors": 210,
+  "minors_zero": 0,
+  "det4_equals_cofactor_det": true,
+  "min_abs_minor": 61,
+  "integer_entries": true,
+  "facet_signs s_G (+,-)": [
+   31,
+   4
+  ],
+  "generic_u_tested": 1993,
+  "nk_values_seen": {
+   "(8, 3, 5, 3, 8)": 1993
+  },
+  "nk": [
+   8,
+   3,
+   5,
+   3,
+   8
+  ],
+  "nk_claimed": [
+   8,
+   3,
+   5,
+   3,
+   8
+  ],
+  "nk_equals_claim_up_to_global_sign": true,
+  "deg": 8,
+  "X": 3,
+  "W=4deg+X": 35,
+  "F": 35,
+  "sum_nk": 27,
+  "sum_sG": 27,
+  "nk_in_file": [
+   8,
+   3,
+   5,
+   3,
+   8
+  ]
+ }
+}
