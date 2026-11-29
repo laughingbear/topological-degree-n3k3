@@ -1,0 +1,14 @@
+V= 7 b=2 cyclic optimum: deg=3 (D(V)=3)  max c_j=2  min a_j=2 max a_j=2  min over all pairs=2
+V= 8 b=2 cyclic optimum of V+1 minus last vertex: deg=3 (D(V)=3)  max c_j=2  min a_j=2 max a_j=2  min over all pairs=2
+V= 9 b=3 cyclic optimum: deg=6 (D(V)=6)  max c_j=3  min a_j=3 max a_j=3  min over all pairs=3
+V=10 b=3 cyclic optimum of V+1 minus last vertex: deg=6 (D(V)=6)  max c_j=3  min a_j=3 max a_j=3  min over all pairs=3
+V=11 b=4 cyclic optimum: deg=10 (D(V)=10)  max c_j=4  min a_j=4 max a_j=4  min over all pairs=4
+V=12 b=4 cyclic optimum of V+1 minus last vertex: deg=10 (D(V)=10)  max c_j=4  min a_j=4 max a_j=4  min over all pairs=4
+V=13 b=5 cyclic optimum: deg=15 (D(V)=15)  max c_j=5  min a_j=5 max a_j=5  min over all pairs=5
+V=14 b=5 cyclic optimum of V+1 minus last vertex: deg=15 (D(V)=15)  max c_j=5  min a_j=5 max a_j=5  min over all pairs=5
+V=15 b=6 cyclic optimum: deg=21 (D(V)=21)  max c_j=6  min a_j=6 max a_j=6  min over all pairs=6
+V=16 b=6 cyclic optimum of V+1 minus last vertex: deg=21 (D(V)=21)  max c_j=6  min a_j=6 max a_j=6  min over all pairs=6
+V=17 b=7 cyclic optimum: deg=28 (D(V)=28)  max c_j=7  min a_j=7 max a_j=7  min over all pairs=not computed
+V=18 b=7 cyclic optimum of V+1 minus last vertex: deg=28 (D(V)=28)  max c_j=7  min a_j=7 max a_j=7  min over all pairs=not computed
+V=19 b=8 cyclic optimum: deg=36 (D(V)=36)  max c_j=8  min a_j=8 max a_j=8  min over all pairs=not computed
+V=20 b=8 cyclic optimum of V+1 minus last vertex: deg=36 (D(V)=36)  max c_j=8  min a_j=8 max a_j=8  min over all pairs=not computed

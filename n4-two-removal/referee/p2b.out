@@ -1,0 +1,7 @@
+REF V=13 mode=adj B=b+0=5 d=16 solver=g4: UNSAT  (vars 57941, clauses 1081535, solve 8.1s, total 17.6s)
+REF V=13 mode=adj B=b+0=5 d=15 solver=g4: UNSAT  (vars 57941, clauses 1081535, solve 19.5s, total 27.1s)
+REF V=13 mode=adj B=b+0=5 d=14 solver=g4: UNSAT  (vars 57941, clauses 1081535, solve 77.7s, total 84.6s)
+REF V=13 mode=adj B=b+0=5 d=13 solver=g4: UNSAT  (vars 57941, clauses 1081535, solve 343.4s, total 350.7s)
+REF V=13 mode=adj B=b+0=5 d=10 solver=g4: UNSAT  (vars 57941, clauses 1081535, solve 437.5s, total 444.3s)
+REF V=13 mode=adj B=b+0=5 d=12 solver=g4: UNSAT  (vars 57941, clauses 1081535, solve 667.3s, total 674.7s)
+REF V=13 mode=adj B=b+0=5 d=11 solver=g4: UNSAT  (vars 57941, clauses 1081535, solve 375.5s, total 379.0s)

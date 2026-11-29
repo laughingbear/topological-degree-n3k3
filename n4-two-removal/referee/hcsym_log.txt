@@ -1,0 +1,17 @@
+V=14 b=5 symmetric k=1: 210 maps evaluated, none generic (all have a vanishing or tiny minor)
+V=15 b=6 symmetric k=1: 240 maps evaluated (16 generic); best exact: min a_j - b = 0, deg 21, a = [6], {'p': 6, 'q': 7, 'twist': 0}
+V=16 b=6 symmetric k=1: 272 maps evaluated, none generic (all have a vanishing or tiny minor)
+V=17 b=7 symmetric k=1: 306 maps evaluated (112 generic); best exact: min a_j - b = 0, deg 24, a = [7], {'p': 6, 'q': 8, 'twist': 0}
+V=18 b=7 symmetric k=1: 342 maps evaluated, none generic (all have a vanishing or tiny minor)
+V=19 b=8 symmetric k=1: 380 maps evaluated (144 generic); best exact: min a_j - b = 0, deg 27, a = [8], {'p': 6, 'q': 9, 'twist': 0}
+V=20 b=8 symmetric k=1: 420 maps evaluated, none generic (all have a vanishing or tiny minor)
+V=15 b=6 symmetric k=3: 99101 maps evaluated (66 generic); best exact: min a_j - b = -1, deg 11, a = [5, 5, 6], {'p': 1, 'q': 3}
+V=15 b=6 symmetric k=5: 102991 maps evaluated (69 generic); best exact: min a_j - b = -2, deg 9, a = [4, 4, 4, 4, 4], {'p': 0, 'q': 2}
+AssertionError
+AssertionError
+V=18 b=7 symmetric k=2: 48967 maps evaluated (33 generic); best exact: min a_j - b = -1, deg 21, a = [6, 6], {'p': 3, 'q': 7}
+AssertionError
+V=18 b=7 symmetric k=6: 50974 maps evaluated (34 generic); best exact: min a_j - b = -2, deg 18, a = [5, 6, 6, 6, 6, 5], {'p': 0, 'q': 1}
+V=20 b=8 symmetric k=2: 36332 maps evaluated (25 generic); best exact: min a_j - b = 0, deg 36, a = [8, 8], {'p': 1, 'q': 2}
+AssertionError
+AssertionError

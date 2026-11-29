@@ -1,0 +1,6 @@
+V=11 deg=-1 ok
+encoder validated on 34 real maps, 5046 cardinality checks, all consistent with exact degrees
+
+real	0m36.576s
+user	0m36.200s
+sys	0m0.236s

@@ -1,0 +1,9 @@
+float evaluator agrees with exact costs on 85 random integer maps
+cyclic optimum (rounded x1e9, exact eval) V=7: deg=3 D(V)=3 c=[2] a-b=[0]
+cyclic optimum (rounded x1e9, exact eval) V=9: deg=6 D(V)=6 c=[3] a-b=[0]
+cyclic optimum (rounded x1e9, exact eval) V=11: deg=10 D(V)=10 c=[4] a-b=[0]
+cyclic optimum (rounded x1e9, exact eval) V=13: deg=15 D(V)=15 c=[5] a-b=[0]
+cyclic optimum (rounded x1e9, exact eval) V=15: deg=21 D(V)=21 c=[6] a-b=[0]
+cyclic optimum (rounded x1e9, exact eval) V=17: deg=28 D(V)=28 c=[7] a-b=[0]
+cyclic optimum (rounded x1e9, exact eval) V=19: deg=36 D(V)=36 c=[8] a-b=[0]
+cyclic optimum (rounded x1e9, exact eval) V=21: deg=45 D(V)=45 c=[9] a-b=[0]

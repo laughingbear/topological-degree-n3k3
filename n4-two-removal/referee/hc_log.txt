@@ -1,0 +1,49 @@
+V=14 b=5 start=cyc seed=99 iters=181012: exact best min a_j - b = 0 (deg 15, a=[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]); best-score map: 2 of 14 pairs > b, min-b=0
+V=14 b=5 start=cycins seed=99 iters=170346: exact best min a_j - b = 0 (deg 15, a=[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]); best-score map: 2 of 14 pairs > b, min-b=0
+V=14 b=5 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_average_V11_d8.json seed=99 iters=140760: exact best min a_j - b = -1 (deg 11, a=[4, 5, 5, 5, 6, 6, 6, 4, 5, 4, 4, 5, 6, 6]); best-score map: 6 of 14 pairs > b, min-b=-1
+V=14 b=5 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_window4_V12_d8.json seed=99 iters=154175: exact best min a_j - b = 0 (deg 11, a=[5, 5, 5, 6, 6, 5, 5, 5, 5, 5, 5, 6, 5, 5]); best-score map: 3 of 14 pairs > b, min-b=0
+V=14 b=5 start=rand seed=99 iters=134805: exact best min a_j - b = -2 (deg 8, a=[3, 3, 3, 3, 3, 4, 3, 3, 3, 4, 6, 5, 4, 4]); best-score map: 2 of 14 pairs > b, min-b=-2
+V=15 b=6 start=cyc seed=106 iters=97973: exact best min a_j - b = 0 (deg 21, a=[6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]); best-score map: 0 of 15 pairs > b, min-b=0
+V=15 b=6 start=cycins seed=106 iters=82770: exact best min a_j - b = -2 (deg 13, a=[5, 6, 4, 4, 5, 5, 4, 4, 5, 5, 5, 5, 4, 4, 5]); best-score map: 1 of 15 pairs > b, min-b=-2
+V=15 b=6 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_average_V11_d8.json seed=106 iters=71070: exact best min a_j - b = -2 (deg 11, a=[4, 4, 6, 5, 4, 5, 4, 4, 4, 5, 6, 4, 5, 4, 4]); best-score map: 1 of 15 pairs > b, min-b=-2
+V=15 b=6 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_window4_V12_d8.json seed=106 iters=72174: exact best min a_j - b = -1 (deg 13, a=[7, 5, 6, 7, 7, 5, 5, 5, 5, 6, 5, 5, 5, 5, 7]); best-score map: 4 of 15 pairs > b, min-b=-1
+V=15 b=6 start=rand seed=106 iters=82505: exact best min a_j - b = -3 (deg 9, a=[3, 4, 4, 4, 3, 3, 4, 4, 5, 4, 4, 5, 5, 5, 3]); best-score map: 0 of 15 pairs > b, min-b=-3
+V=16 b=6 start=cyc seed=113 iters=61054: exact best min a_j - b = 0 (deg 21, a=[6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]); best-score map: 2 of 16 pairs > b, min-b=0
+V=16 b=6 start=cycins seed=113 iters=58302: exact best min a_j - b = -1 (deg 20, a=[6, 6, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]); best-score map: 0 of 16 pairs > b, min-b=-1
+V=16 b=6 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_average_V11_d8.json seed=113 iters=56149: exact best min a_j - b = -1 (deg 13, a=[5, 5, 5, 6, 7, 6, 6, 5, 5, 6, 6, 6, 5, 6, 6, 7]); best-score map: 2 of 16 pairs > b, min-b=-1
+V=16 b=6 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_window4_V12_d8.json seed=113 iters=55554: exact best min a_j - b = -1 (deg 14, a=[6, 7, 6, 6, 7, 6, 6, 5, 5, 5, 6, 6, 5, 7, 5, 8]); best-score map: 4 of 16 pairs > b, min-b=-1
+V=16 b=6 start=rand seed=113 iters=51490: exact best min a_j - b = -2 (deg 11, a=[4, 5, 5, 5, 4, 5, 4, 6, 6, 7, 4, 5, 4, 4, 4, 4]); best-score map: 1 of 16 pairs > b, min-b=-2
+V=17 b=7 start=cyc seed=120 iters=38035: exact best min a_j - b = 0 (deg 28, a=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]); best-score map: 0 of 17 pairs > b, min-b=0
+V=17 b=7 start=cycins seed=120 iters=37062: exact best min a_j - b = -2 (deg 18, a=[6, 6, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 5, 5, 5, 6, 6]); best-score map: 1 of 17 pairs > b, min-b=-2
+V=17 b=7 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_average_V11_d8.json seed=120 iters=36358: exact best min a_j - b = -2 (deg 15, a=[5, 5, 5, 7, 6, 8, 6, 5, 5, 5, 6, 6, 5, 7, 5, 5, 5]); best-score map: 1 of 17 pairs > b, min-b=-2
+V=17 b=7 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_window4_V12_d8.json seed=120 iters=37090: exact best min a_j - b = -3 (deg 11, a=[5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 5, 5, 5, 4, 5, 5, 4]); best-score map: 0 of 17 pairs > b, min-b=-3
+V=17 b=7 start=rand seed=120 iters=37384: exact best min a_j - b = -2 (deg 14, a=[5, 5, 6, 6, 6, 6, 5, 6, 6, 7, 5, 6, 6, 6, 6, 6, 5]); best-score map: 0 of 17 pairs > b, min-b=-2
+V=18 b=7 start=cyc seed=127 iters=29990: exact best min a_j - b = 0 (deg 28, a=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]); best-score map: 1 of 18 pairs > b, min-b=0
+V=18 b=7 start=cycins seed=127 iters=29635: exact best min a_j - b = 0 (deg 28, a=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]); best-score map: 2 of 18 pairs > b, min-b=0
+V=18 b=7 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_average_V11_d8.json seed=127 iters=29213: exact best min a_j - b = -3 (deg 12, a=[5, 5, 4, 4, 4, 4, 5, 4, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4]); best-score map: 0 of 18 pairs > b, min-b=-3
+V=18 b=7 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_window4_V12_d8.json seed=127 iters=29327: exact best min a_j - b = -2 (deg 15, a=[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5, 5]); best-score map: 0 of 18 pairs > b, min-b=-2
+V=18 b=7 start=rand seed=127 iters=28478: exact best min a_j - b = -3 (deg 11, a=[5, 5, 4, 4, 4, 4, 4, 5, 5, 5, 5, 4, 4, 4, 4, 4, 5, 5]); best-score map: 0 of 18 pairs > b, min-b=-4
+V=19 b=8 start=cyc seed=134 iters=29894: exact best min a_j - b = 0 (deg 36, a=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]); best-score map: 0 of 19 pairs > b, min-b=0
+V=19 b=8 start=cycins seed=134 iters=31311: exact best min a_j - b = -1 (deg 28, a=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]); best-score map: 0 of 19 pairs > b, min-b=-1
+V=19 b=8 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_average_V11_d8.json seed=134 iters=29821: exact best min a_j - b = -3 (deg 15, a=[5, 6, 6, 6, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 5, 5, 5, 5, 6]); best-score map: 0 of 19 pairs > b, min-b=-3
+V=19 b=8 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_window4_V12_d8.json seed=134 iters=30778: exact best min a_j - b = -4 (deg 12, a=[4, 4, 4, 5, 5, 5, 4, 4, 4, 4, 5, 6, 5, 5, 4, 4, 4, 4, 4]); best-score map: 0 of 19 pairs > b, min-b=-4
+V=19 b=8 start=rand seed=134 iters=29939: exact best min a_j - b = -3 (deg 15, a=[5, 6, 6, 6, 5, 5, 5, 5, 5, 6, 5, 5, 6, 6, 5, 6, 5, 5, 6]); best-score map: 0 of 19 pairs > b, min-b=-4
+V=20 b=8 start=cyc seed=141 iters=24457: exact best min a_j - b = 0 (deg 36, a=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]); best-score map: 1 of 20 pairs > b, min-b=0
+V=20 b=8 start=cycins seed=141 iters=26061: exact best min a_j - b = 0 (deg 36, a=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]); best-score map: 2 of 20 pairs > b, min-b=0
+V=20 b=8 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_average_V11_d8.json seed=141 iters=23722: exact best min a_j - b = -3 (deg 15, a=[6, 5, 6, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 6, 5, 5, 5, 5]); best-score map: 0 of 20 pairs > b, min-b=-4
+V=20 b=8 start=data:/home/claude/arch/review-t2-2026-11-28/data/map_window4_V12_d8.json seed=141 iters=23892: exact best min a_j - b = -3 (deg 15, a=[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]); best-score map: 0 of 20 pairs > b, min-b=-3
+V=20 b=8 start=rand seed=141 iters=25611: exact best min a_j - b = -4 (deg 13, a=[5, 5, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]); best-score map: 0 of 20 pairs > b, min-b=-4
+HC_DONE
+V=15 b=6 start=cyc seed=200 iters=244746: exact best min a_j - b = 0 (deg 21, a=[6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]); best-score map: 0 of 15 pairs > b, min-b=0
+V=15 b=6 start=cycdel seed=258 iters=113168: exact best min a_j - b = -1 (deg 15, a=[5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]); best-score map: 0 of 15 pairs > b, min-b=-1
+V=16 b=6 start=cyc seed=213 iters=205669: exact best min a_j - b = 0 (deg 21, a=[6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]); best-score map: 2 of 16 pairs > b, min-b=0
+V=16 b=6 start=cycdel seed=275 iters=104385: exact best min a_j - b = 0 (deg 21, a=[6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]); best-score map: 2 of 16 pairs > b, min-b=0
+V=17 b=7 start=cyc seed=226 iters=173739: exact best min a_j - b = 0 (deg 28, a=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]); best-score map: 0 of 17 pairs > b, min-b=0
+V=17 b=7 start=cycdel seed=292 iters=81900: exact best min a_j - b = -1 (deg 21, a=[6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]); best-score map: 0 of 17 pairs > b, min-b=-1
+V=18 b=7 start=cyc seed=239 iters=138595: exact best min a_j - b = 0 (deg 28, a=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]); best-score map: 2 of 18 pairs > b, min-b=0
+V=18 b=7 start=cycdel seed=309 iters=70693: exact best min a_j - b = 0 (deg 28, a=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]); best-score map: 2 of 18 pairs > b, min-b=0
+V=19 b=8 start=cyc seed=252 iters=120150: exact best min a_j - b = 0 (deg 36, a=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]); best-score map: 0 of 19 pairs > b, min-b=0
+V=19 b=8 start=cycdel seed=326 iters=57446: exact best min a_j - b = -1 (deg 28, a=[7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]); best-score map: 0 of 19 pairs > b, min-b=-1
+V=20 b=8 start=cyc seed=265 iters=98410: exact best min a_j - b = 0 (deg 36, a=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]); best-score map: 2 of 20 pairs > b, min-b=0
+V=20 b=8 start=cycdel seed=343 iters=46833: exact best min a_j - b = 0 (deg 36, a=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]); best-score map: 2 of 20 pairs > b, min-b=0
+HC2_DONE

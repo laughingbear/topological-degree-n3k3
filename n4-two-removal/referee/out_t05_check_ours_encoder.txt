@@ -1,0 +1,7 @@
+(a) numbering: 42262 cardinality calls checked, no collision, top always threaded and non-decreasing
+(b) eps: 17388 facet orientations (V=7..14, zero/one/two vertices removed) compared with exact rationals, mismatches: 0
+(c) semantics: 273 queries on 19 real maps with chi fixed: their encoder agrees with the exact degrees/costs
+
+real	1m34.544s
+user	1m28.946s
+sys	0m2.059s

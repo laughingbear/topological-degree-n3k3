@@ -1,0 +1,9 @@
+{'flux evaluations': 4170, 'claim-7 path identities': 3294, 'sum-formula checks': 438, 'maps': 438, 'jsonl maps': 116, 'jsonl tables agree with exact (deg, c, all pair costs)': 116}
+claim 1: max |c_j| seen, keyed by (V, b): {(7, 2): 1, (8, 2): 1, (9, 3): 3, (10, 3): 3, (11, 4): 4, (12, 4): 4, (13, 5): 2}
+claim 1: c_j = sigma * I(A Gamma', Delta_j), sigma values seen: {1}
+claim 1: number of (map, j) with exactly V-4 arcs crossing S / fewer: {7: (49, 371), 8: (32, 448), 9: (145, 710), 10: (75, 1065), 11: (191, 447), 12: (4, 308), 13: (0, 325)}
+claim 6: a_j = sigma6 * sign det(C_j-1..C_j+2) * flux_j, sigma6 values seen over ALL maps: {1}
+
+real	0m5.661s
+user	0m5.578s
+sys	0m0.016s

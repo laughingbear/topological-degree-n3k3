@@ -1,0 +1,1 @@
+REF V=14 mode=view B=b+0=5 d=9 solver=g4: UNSAT  (vars 7383, clauses 807848, solve 604.0s, total 608.5s)

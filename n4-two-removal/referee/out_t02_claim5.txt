@@ -1,0 +1,63 @@
+== map_average_V11_d8.json
+  V=11 b=4 minors_nonzero=True deg=8 (lk/2=8.0)
+  c = [4, 3, 3, 2, 2, 3, 3, 4, 3, 3, 3]  max|c|= 4
+  a = [4, 5, 4, 5, 4, 5, 4, 5, 4, 4, 5]  sum=49  V(V-3)/2=44  max a - b = 1  min a - b = 0
+  min over ALL pairs cost - b = 0  max over all pairs cost = 7
+  min-cost vertices: [3, 4]  (a_{j-1}, a_j) for them: [(4, 5), (5, 4)]
+  windows of 2 consecutive pairs all > b start at: []
+  windows of 3 consecutive pairs all > b start at: []
+  windows of 4 consecutive pairs all > b start at: []
+== map_greedy_V10_d5.json
+  V=10 b=3 minors_nonzero=True deg=5 (lk/2=5.0)
+  c = [2, 3, 2, 2, 2, 2, 2, 2, 3, 2]  max|c|= 3
+  a = [4, 3, 2, 2, 3, 3, 3, 3, 3, 4]  sum=30  V(V-3)/2=35  max a - b = 1  min a - b = -1
+  min over ALL pairs cost - b = -1  max over all pairs cost = 5
+  min-cost vertices: [0, 2, 3, 4, 5, 6, 7, 9]  (a_{j-1}, a_j) for them: [(4, 4), (3, 2), (2, 2), (2, 3), (3, 3), (3, 3), (3, 3), (3, 4)]
+  windows of 2 consecutive pairs all > b start at: [9]
+  windows of 3 consecutive pairs all > b start at: []
+  windows of 4 consecutive pairs all > b start at: []
+== map_pairbound_V11_d8.json
+  V=11 b=4 minors_nonzero=True deg=8 (lk/2=8.0)
+  c = [3, 3, 4, 4, 3, 4, 3, 3, 3, 2, 3]  max|c|= 4
+  a = [5, 4, 4, 4, 4, 3, 4, 3, 3, 3, 3]  sum=40  V(V-3)/2=44  max a - b = 1  min a - b = -1
+  min over ALL pairs cost - b = -1  max over all pairs cost = 7
+  min-cost vertices: [9]  (a_{j-1}, a_j) for them: [(3, 3)]
+  windows of 2 consecutive pairs all > b start at: []
+  windows of 3 consecutive pairs all > b start at: []
+  windows of 4 consecutive pairs all > b start at: []
+== map_pairbound_V9_d3.json
+  V=9 b=3 minors_nonzero=True deg=3 (lk/2=3.0)
+  c = [2, 2, 2, 0, 1, 2, 2, 0, 1]  max|c|= 2
+  a = [4, 2, 1, 1, 1, 3, 1, 2, 2]  sum=17  V(V-3)/2=27  max a - b = 1  min a - b = -2
+  min over ALL pairs cost - b = -2  max over all pairs cost = 4
+  min-cost vertices: [3, 7]  (a_{j-1}, a_j) for them: [(1, 1), (1, 2)]
+  windows of 2 consecutive pairs all > b start at: []
+  windows of 3 consecutive pairs all > b start at: []
+  windows of 4 consecutive pairs all > b start at: []
+== map_window2_V10_d4.json
+  V=10 b=3 minors_nonzero=True deg=4 (lk/2=4.0)
+  c = [2, 3, 2, 1, 1, 2, 2, 1, 1, 1]  max|c|= 3
+  a = [4, 4, 2, 2, 2, 2, 1, 2, 1, 3]  sum=23  V(V-3)/2=35  max a - b = 1  min a - b = -2
+  min over ALL pairs cost - b = -2  max over all pairs cost = 4
+  min-cost vertices: [3, 4, 7, 8, 9]  (a_{j-1}, a_j) for them: [(2, 2), (2, 2), (1, 2), (2, 1), (1, 3)]
+  windows of 2 consecutive pairs all > b start at: [0]
+  windows of 3 consecutive pairs all > b start at: []
+  windows of 4 consecutive pairs all > b start at: []
+== map_window3_V10_d5.json
+  V=10 b=3 minors_nonzero=True deg=5 (lk/2=5.0)
+  c = [2, 3, 3, 2, 1, 2, 2, 2, 2, 1]  max|c|= 3
+  a = [4, 5, 4, 3, 2, 3, 2, 3, 2, 3]  sum=31  V(V-3)/2=35  max a - b = 2  min a - b = -1
+  min over ALL pairs cost - b = -1  max over all pairs cost = 5
+  min-cost vertices: [4, 9]  (a_{j-1}, a_j) for them: [(3, 2), (2, 3)]
+  windows of 2 consecutive pairs all > b start at: [0, 1]
+  windows of 3 consecutive pairs all > b start at: [0]
+  windows of 4 consecutive pairs all > b start at: []
+== map_window4_V12_d8.json
+  V=12 b=4 minors_nonzero=True deg=8 (lk/2=8.0)
+  c = [2, 4, 4, 3, 2, 1, 2, 3, 3, 2, 3, 3]  max|c|= 4
+  a = [5, 5, 6, 5, 4, 2, 3, 3, 3, 4, 4, 4]  sum=48  V(V-3)/2=54  max a - b = 2  min a - b = -2
+  min over ALL pairs cost - b = -2  max over all pairs cost = 6
+  min-cost vertices: [5]  (a_{j-1}, a_j) for them: [(4, 2)]
+  windows of 2 consecutive pairs all > b start at: [0, 1, 2]
+  windows of 3 consecutive pairs all > b start at: [0, 1]
+  windows of 4 consecutive pairs all > b start at: [0]

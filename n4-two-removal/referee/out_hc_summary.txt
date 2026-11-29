@@ -1,0 +1,17 @@
+Annealing (hc.py), exact re-evaluation of every record; all float evaluations agreed with exact: True
+V=14 b=5: 5 runs, 781098 accepted-or-rejected moves in total; largest min_j a_j - b = 0; with min = b the most pairs above b in one map: 3 of 14 (deg 11)
+V=15 b=6: 7 runs, 764406 accepted-or-rejected moves in total; largest min_j a_j - b = 0; with min = b the most pairs above b in one map: 0 of 15 (deg 21)
+V=16 b=6: 7 runs, 592603 accepted-or-rejected moves in total; largest min_j a_j - b = 0; with min = b the most pairs above b in one map: 2 of 16 (deg 21)
+V=17 b=7: 7 runs, 441568 accepted-or-rejected moves in total; largest min_j a_j - b = 0; with min = b the most pairs above b in one map: 0 of 17 (deg 28)
+V=18 b=7: 7 runs, 355931 accepted-or-rejected moves in total; largest min_j a_j - b = 0; with min = b the most pairs above b in one map: 2 of 18 (deg 28)
+V=19 b=8: 7 runs, 329339 accepted-or-rejected moves in total; largest min_j a_j - b = 0; with min = b the most pairs above b in one map: 0 of 19 (deg 36)
+V=20 b=8: 7 runs, 268986 accepted-or-rejected moves in total; largest min_j a_j - b = 0; with min = b the most pairs above b in one map: 2 of 20 (deg 36)
+
+symmetric V=15 k=1: evaluations 240, generic starts/maps 16, best min a_j - b = 0 (deg 21)
+symmetric V=17 k=1: evaluations 306, generic starts/maps 112, best min a_j - b = 0 (deg 24)
+symmetric V=19 k=1: evaluations 380, generic starts/maps 144, best min a_j - b = 0 (deg 27)
+symmetric V=15 k=3: evaluations 99101, generic starts/maps 66, best min a_j - b = -1 (deg 11)
+symmetric V=15 k=5: evaluations 102991, generic starts/maps 69, best min a_j - b = -2 (deg 9)
+symmetric V=18 k=2: evaluations 48967, generic starts/maps 33, best min a_j - b = -1 (deg 21)
+symmetric V=18 k=6: evaluations 50974, generic starts/maps 34, best min a_j - b = -2 (deg 18)
+symmetric V=20 k=2: evaluations 36332, generic starts/maps 25, best min a_j - b = 0 (deg 36)

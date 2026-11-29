@@ -1,0 +1,8 @@
+V = 10  sum of neighbouring-pair costs <= 35?  degree 6: unsat (holds)  (20.2 s)
+V = 10  sum of neighbouring-pair costs <= 35?  degree 5: unsat (holds)  (123.1 s)
+V = 10  sum of neighbouring-pair costs <= 35?  degree 4: unsat (holds)  (339.5 s)
+V = 10  sum of neighbouring-pair costs <= 35?  degree 3: unsat (holds)  (143.5 s)
+V = 10  sum of neighbouring-pair costs <= 35?  degree 2: unsat (holds)  (41.4 s)
+V = 10  sum of neighbouring-pair costs <= 35?  degree 1: unsat (holds)  (11.3 s)
+V = 10  sum of neighbouring-pair costs <= 35?  degree 0: unsat (holds)  (1.3 s)
+V = 10  sum of neighbouring-pair costs <= 35?  degree 7: unsat (holds)  (0.7 s)

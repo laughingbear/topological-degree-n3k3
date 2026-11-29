@@ -1,0 +1,3 @@
+maps tested: 190
+sign(deg)/sign(lk(A Gamma,Gamma)) values seen (polytope kind, sign): [('full', 1), ('minus1', 1), ('minus2', 1)]
+s_G / sign det(C_i,C_i+1,C_k,C_k+1) values seen: [1]
