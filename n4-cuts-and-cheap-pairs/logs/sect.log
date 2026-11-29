@@ -1,0 +1,6 @@
+cyclic 9 numbers of edges cut by a hyperplane: [6, 8]
+cyclic 11 numbers of edges cut by a hyperplane: [8, 10]
+cyclic 13 numbers of edges cut by a hyperplane: [10, 12]
+cyclic 15 numbers of edges cut by a hyperplane: [12, 14]
+V11d8 [4, 6, 8, 10]
+V12d9 [4, 6, 8, 10, 12]

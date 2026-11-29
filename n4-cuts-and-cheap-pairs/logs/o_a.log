@@ -1,0 +1,5 @@
+V = 10  cuts <= 6  degree >= 5: unsat (0.3 s)
+V = 11  cuts <= 6  degree >= 4: sat (0.7 s)
+V = 11  cuts <= 6  degree >= 5: unsat (2.3 s)
+V = 11  cuts <= 6  degree >= 6: unsat (1.8 s)
+V = 11  cuts <= 4  degree >= 2: unsat (0.4 s)

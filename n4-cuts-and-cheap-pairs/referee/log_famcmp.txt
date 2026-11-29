@@ -1,0 +1,2 @@
+O2 vs trig family V=13: identical chirotope under (mirror, reversal, shift): [(-1, 1, 0), (-1, 1, 1), (-1, 1, 2)] ... | matches: 26
+referee's V=15 map vs trig family V=15: [(-1, 1, 0), (-1, 1, 1), (-1, 1, 2)] | matches: 30

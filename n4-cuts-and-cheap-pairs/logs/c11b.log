@@ -1,0 +1,5 @@
+V = 11 degree 7: at most 5 cheap pairs: unsat (70.0 s)
+V = 11 degree 7: at most 6 cheap pairs: unsat (97.0 s)
+V = 11 degree 7: at most 7 cheap pairs: sat (16.2 s)
+RESULT V = 11 degree 7: at least 7 cheap pairs, and a candidate with exactly 7
+V = 11 degree 6: at most 5 cheap pairs: unsat (184.4 s)

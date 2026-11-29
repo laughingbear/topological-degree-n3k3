@@ -1,0 +1,2 @@
+V = 15 cuts <= 6 degree >= 6: sat [g4, 621.8 s, 195785 vars, 2317000 clauses]
+STOPPED undecided after 25 min wall (about 15 min CPU): cheap 14 15 5   [V = 14 degree 15 at most 5 cheap pairs]

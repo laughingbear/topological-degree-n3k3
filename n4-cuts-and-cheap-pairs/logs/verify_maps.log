@@ -1,0 +1,9 @@
+O1_V10_cuts6_deg4: V = 10, b = 3, degree 4, costs [2, 3, 2, 3, 2, 3, 2, 3, 2, 3], sum 25 (S' limit 39), cheap pairs 10, max edges cut 6
+O2_V13_cuts6_deg5: V = 13, b = 5, degree 5, costs [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], sum 26 (S' limit 77), cheap pairs 13, max edges cut 6
+O3_V12_cuts8_deg7: V = 12, b = 4, degree 7, costs [4, 3, 4, 3, 4, 3, 4, 3, 3, 3, 4, 2], sum 40 (S' limit 59), cheap pairs 12, max edges cut 8
+S1_V14_deg15_sum84: V = 14, b = 5, degree 15, costs [5, 7, 5, 8, 5, 6, 6, 5, 7, 5, 8, 5, 6, 6], sum 84 (S' limit 83), cheap pairs 6, max edges cut 14
+S2_V14_deg15_sum86: V = 14, b = 5, degree 15, costs [5, 8, 5, 8, 5, 6, 6, 5, 8, 5, 8, 5, 6, 6], sum 86 (S' limit 83), cheap pairs 6, max edges cut 14
+S3_V12_deg10_sum57: V = 12, b = 4, degree 10, costs [6, 4, 4, 5, 4, 5, 4, 4, 6, 4, 7, 4], sum 57 (S' limit 59), cheap pairs 7, max edges cut 12
+C1_V12_deg9_cheap5: V = 12, b = 4, degree 9, costs [5, 5, 5, 4, 4, 5, 5, 5, 4, 5, 4, 4], sum 55 (S' limit 59), cheap pairs 5, max edges cut 12
+C2_V12_deg9_cheap5: V = 12, b = 4, degree 9, costs [5, 5, 5, 4, 4, 5, 5, 5, 4, 5, 4, 4], sum 55 (S' limit 59), cheap pairs 5, max edges cut 12
+K1_V11_deg8_known_sum49: V = 11, b = 4, degree 8, costs [4, 5, 4, 5, 4, 5, 4, 5, 4, 4, 5], sum 49 (S' limit 54), cheap pairs 6, max edges cut 10

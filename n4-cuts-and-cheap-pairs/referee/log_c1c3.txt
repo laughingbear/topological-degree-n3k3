@@ -1,0 +1,33 @@
+== C1: C_i = (-1)^i gamma(pi i/V), gamma=(cos t, sin t, cos 3t, sin 3t); cut numbers over ALL cells (triples x 8 fills)
+V=5: cut numbers {2: 50, 4: 30}  min|minor|=2.7951 (60 digits)  expected only {2,4}: True
+V=7: cut numbers {4: 210, 6: 70}  min|minor|=0.77882 (60 digits)  expected only {4,6}: True
+V=9: cut numbers {6: 546, 8: 126}  min|minor|=0.22906 (60 digits)  expected only {6,8}: True
+V=11: cut numbers {8: 1122, 10: 198}  min|minor|=0.079036 (60 digits)  expected only {8,10}: True
+V=13: cut numbers {10: 2002, 12: 286}  min|minor|=0.031406 (60 digits)  expected only {10,12}: True
+V=15: cut numbers {12: 3250, 14: 390}  min|minor|=0.013983 (60 digits)  expected only {12,14}: True
+V=17: cut numbers {14: 4930, 16: 510}  min|minor|=0.0068193 (60 digits)  expected only {14,16}: True
+V=19: cut numbers {16: 7106, 18: 646}  min|minor|=0.00358 (60 digits)  expected only {16,18}: True
+V=21: cut numbers {18: 9842, 20: 798}  min|minor|=0.0019968 (60 digits)  expected only {18,20}: True
+== C3
+random V=6: max |deg|+|deg alt| = 2 at (deg,deg alt)=(-1, -1); bound V(V-3)/4 = 4.5
+random V=8: max |deg|+|deg alt| = 3 at (deg,deg alt)=(-1, -2); bound V(V-3)/4 = 10.0
+random V=10: max |deg|+|deg alt| = 4 at (deg,deg alt)=(-2, -2); bound V(V-3)/4 = 17.5
+random V=12: max |deg|+|deg alt| = 5 at (deg,deg alt)=(-2, -3); bound V(V-3)/4 = 27.0
+random V=14: max |deg|+|deg alt| = 5 at (deg,deg alt)=(3, 2); bound V(V-3)/4 = 38.5
+random V=16: max |deg|+|deg alt| = 7 at (deg,deg alt)=(4, 3); bound V(V-3)/4 = 52.0
+random maps tested: 11698, violations: 0
+structured trigonometric family: 228 maps, no violation; best per V (sum, deg, deg alt, k, step):
+   V=8: (4, -3, -1, 2, 5)  bound 10.0
+   V=10: (6, 0, 6, 2, 1)  bound 17.5
+   V=12: (10, 0, 10, 2, 1)  bound 27.0
+   V=14: (16, -15, -1, 4, 11)  bound 38.5
+   V=16: (21, 0, 21, 2, 1)  bound 52.0
+   V=18: (28, 0, 28, 2, 1)  bound 67.5
+   V=20: (36, 0, 36, 2, 1)  bound 85.0
+   O1_V10_cuts6_deg4: deg 4, deg alt 4, sum 8 <= 17.5: True
+   O3_V12_cuts8_deg7: deg 7, deg alt 4, sum 11 <= 27.0: True
+   S1_V14_deg15_sum84: deg 15, deg alt 0, sum 15 <= 38.5: True
+   S2_V14_deg15_sum86: deg 15, deg alt 0, sum 15 <= 38.5: True
+   S3_V12_deg10_sum57: deg 10, deg alt 0, sum 10 <= 27.0: True
+   C1_V12_deg9_cheap5: deg 9, deg alt 0, sum 9 <= 27.0: True
+   C2_V12_deg9_cheap5: deg 9, deg alt 0, sum 9 <= 27.0: True

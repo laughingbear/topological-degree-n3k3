@@ -1,0 +1,4 @@
+V = 12  cuts <= 8  degree >= 7: sat (6.1 s)
+V = 12  cuts <= 8  degree >= 8: unsat (64.1 s)
+V = 12  cuts <= 8  degree >= 9: unsat (18.5 s)
+V = 12  cuts <= 4  degree >= 2: unsat (1.1 s)

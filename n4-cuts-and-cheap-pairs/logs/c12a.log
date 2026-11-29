@@ -1,0 +1,4 @@
+V = 12 degree 10: at most 5 cheap pairs: unsat (61.0 s)
+V = 12 degree 10: at most 6 cheap pairs: sat (2.8 s)
+RESULT V = 12 degree 10: at least 6 cheap pairs, and a candidate with exactly 6
+V = 12 degree 9: at most 5 cheap pairs: sat (7.1 s)

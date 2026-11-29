@@ -1,0 +1,25 @@
+V = 9 cuts <= 4 degree >= 2: unsat [g4, 0.1 s, 16761 vars, 93795 clauses] | proof 112K | drat-trim: s VERIFIED
+V = 10 cuts <= 4 degree >= 2: unsat [g4, 0.1 s, 28070 vars, 177750 clauses] | proof 208K | drat-trim: s VERIFIED
+V = 11 cuts <= 4 degree >= 2: unsat [g4, 0.6 s, 42988 vars, 315172 clauses] | proof 372K | drat-trim: s VERIFIED
+V = 12 cuts <= 4 degree >= 2: unsat [g4, 1.1 s, 63815 vars, 536128 clauses] | proof 660K | drat-trim: s VERIFIED
+V = 9 cuts <= 6 degree >= 4: unsat [g4, 0.2 s, 18621 vars, 104967 clauses] | proof 108K | drat-trim: s VERIFIED
+V = 10 cuts <= 6 degree >= 5: unsat [g4, 0.4 s, 31850 vars, 200380 clauses] | proof 340K | drat-trim: s VERIFIED
+V = 11 cuts <= 6 degree >= 5: unsat [g4, 3.6 s, 48356 vars, 352275 clauses] | proof 2.1M | drat-trim: s VERIFIED
+V = 12 cuts <= 6 degree >= 5: unsat [g4, 26.3 s, 70975 vars, 593036 clauses] | proof 14M | drat-trim: s VERIFIED
+V = 11 cuts <= 8 degree >= 7: unsat [g4, 22.5 s, 52712 vars, 376167 clauses] | proof 9.6M | drat-trim: s VERIFIED
+V = 12 cuts <= 8 degree >= 8: unsat [g4, 207.2 s, 76783 vars, 632944 clauses] | proof 79M | drat-trim: s VERIFIED
+V = 14 cuts <= 6 degree >= 6: unsat [g4, 218.5 s, 143829 vars, 1518482 clauses] | proof 109M | drat-trim: s VERIFIED
+V = 8 degree 3 sum >= 19: unsat [g4, 0.1 s, 552 vars, 10590 clauses] | proof 56K | drat-trim: s VERIFIED
+V = 10 degree 6 sum >= 36: unsat [g4, 6.8 s, 2290 vars, 92539 clauses] | proof 5.0M | drat-trim: s VERIFIED
+V = 10 degree 5 sum >= 34: unsat [g4, 83.1 s, 2270 vars, 91197 clauses] | proof 75M | drat-trim: s VERIFIED
+V = 12 degree 10 sum >= 58: unsat [g4, 200.8 s, 5963 vars, 460933 clauses] | proof 112M | drat-trim: s VERIFIED
+V = 11 degree 8 at most 5 cheap pairs (views 0,5): unsat [g4, 12.5 s, 2700 vars, 130433 clauses] | proof 9.6M | drat-trim: s VERIFIED
+V = 11 degree 9 at most 10 cheap pairs (views 0,5): unsat [g4, 1.4 s, 2690 vars, 130617 clauses] | proof 1.4M | drat-trim: s VERIFIED
+V = 11 degree 10 at most 10 cheap pairs (views 0,5): unsat [g4, 0.3 s, 2703 vars, 130896 clauses] | proof 72K | drat-trim: s VERIFIED
+V = 11 degree 7 at most 6 cheap pairs (views 0,5): unsat [g4, 209.7 s, 2685 vars, 130087 clauses] | proof 153M | drat-trim: s VERIFIED
+V = 12 degree 10 at most 5 cheap pairs (views 0,6): unsat [g4, 73.3 s, 4313 vars, 257872 clauses] | proof 67M | drat-trim: s VERIFIED
+V = 13 degree 13 at most 4 cheap pairs (views 0,6): unsat [g4, 117.5 s, 6239 vars, 473851 clauses] | proof 84M | drat-trim: s VERIFIED
+V = 9 cuts <= None degree >= 7: unsat [g4, 0.0 s, 1665 vars, 31716 clauses] | proof 16K | drat-trim: s VERIFIED
+V = 10 cuts <= None degree >= 7: unsat [g4, 0.1 s, 2850 vars, 72900 clauses] | proof 80K | drat-trim: s VERIFIED
+V = 11 cuts <= None degree >= 11: unsat [g4, 0.1 s, 4378 vars, 152515 clauses] | proof 48K | drat-trim: s VERIFIED
+V = 13 cuts <= 6 degree >= 6: unsat [g4, 36.5 s, 102908 vars, 966407 clauses] | proof 26M | drat-trim: s VERIFIED

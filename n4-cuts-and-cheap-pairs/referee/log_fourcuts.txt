@@ -1,0 +1,6 @@
+Q11: (cos t, sin t, cos 2t, sin 2t) at t = 2 pi i/11: V=11 minors_nonzero=True (min|minor|=132977574459873225499822) deg=1 (|u|s tried=10, u-independent) b=4
+   pair costs a=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] sum=0 cheap=11 min=0
+   cuts exact=4 at (0, 1, 2, 1, 1, -1); sampled lower bound=4
+Q13: (cos t, sin t, cos 2t, sin 2t) at t = 2 pi i/13: V=13 minors_nonzero=True (min|minor|=122703367572280508707475) deg=1 (|u|s tried=10, u-independent) b=5
+   pair costs a=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] sum=0 cheap=13 min=0
+   cuts exact=4 at (0, 1, 2, 1, 1, -1); sampled lower bound=4

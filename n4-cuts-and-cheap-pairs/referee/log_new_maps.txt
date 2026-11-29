@@ -1,0 +1,36 @@
+T11_inscribed_cuts6_deg4: V=11 minors_nonzero=True (min|minor|=79035710840097090766120) deg=4 (|u|s tried=10, u-independent) b=4
+   pair costs a=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] sum=22 cheap=11 min=2
+   single costs c=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 4)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6
+T13_inscribed_cuts6_deg5: V=13 minors_nonzero=True (min|minor|=31405879407815363593188) deg=5 (|u|s tried=10, u-independent) b=5
+   pair costs a=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] sum=26 cheap=13 min=2
+   single costs c=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 5)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6
+T15_inscribed_cuts6_deg6: V=15 minors_nonzero=True (min|minor|=13982839072037375895950) deg=6 (|u|s tried=10, u-independent) b=6
+   pair costs a=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] sum=30 cheap=15 min=2
+   single costs c=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 6)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6
+T17_inscribed_cuts6_deg7: V=17 minors_nonzero=True (min|minor|=6819064833728009303388) deg=7 (|u|s tried=10, u-independent) b=7
+   pair costs a=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] sum=34 cheap=17 min=2
+   single costs c=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 7)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6
+T21_inscribed_cuts6_deg9: V=21 minors_nonzero=True (min|minor|=1996753052840003360700) deg=9 (|u|s tried=10, u-independent) b=9
+   pair costs a=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] sum=42 cheap=21 min=2
+   single costs c=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 9)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6
+T12_inscribed_minus_vertex0_cuts6_deg4: V=12 minors_nonzero=True (min|minor|=31405879407815363593188) deg=4 (|u|s tried=10, u-independent) b=4
+   pair costs a=[2, 2, 2, 2, 1, 1, 1, 2, 2, 2, 2, 2] sum=21 cheap=12 min=1
+   single costs c=[1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 4)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6
+T14_inscribed_minus_vertex0_cuts6_deg5: V=14 minors_nonzero=True (min|minor|=13982839072037375895950) deg=5 (|u|s tried=10, u-independent) b=5
+   pair costs a=[2, 2, 2, 2, 2, 1, 1, 1, 2, 2, 2, 2, 2, 2] sum=25 cheap=14 min=1
+   single costs c=[1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 5)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6
+T16_inscribed_minus_vertex0_cuts6_deg6: V=16 minors_nonzero=True (min|minor|=6819064833728009303388) deg=6 (|u|s tried=10, u-independent) b=6
+   pair costs a=[2, 2, 2, 2, 2, 2, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2] sum=29 cheap=16 min=1
+   single costs c=[1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 6)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6
+R15_realised_SAT_model_cuts6_deg6: V=15 minors_nonzero=True (min|minor|=3494020349416365950103) deg=6 (|u|s tried=10, u-independent) b=6
+   pair costs a=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] sum=30 cheap=15 min=2
+   single costs c=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] max|c|=1 (Lemma A bound 6)
+   cuts exact=6 at (0, 1, 2, 1, -1, 1); sampled lower bound=6

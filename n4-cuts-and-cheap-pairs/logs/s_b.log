@@ -1,0 +1,2 @@
+V = 12 sum >= 57 at degree 9: sat (114.9 s)
+V = 12 sum >= 58 at degree 10: unsat (161.0 s)

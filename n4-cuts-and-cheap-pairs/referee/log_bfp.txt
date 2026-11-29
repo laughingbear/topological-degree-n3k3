@@ -1,0 +1,4 @@
+data/model_cheap_V13_d12_k4.json : NOT REALISABLE: exact Farkas certificate, positive rational combination of 629 biquadratic inequalities sums to 0 > 0
+VERIFIED: 629 valid biquadratic inequalities, positive rational weights, exponent sum identically 0  =>  the sign pattern in model_cheap_V13_d12_k4.json has no realisation by real vectors
+data/model_tight_V12_d9_k5.json : LP feasible (no biquadratic final polynomial; says nothing about realisability)
+runs/model_cut_15_6_6.json : LP feasible (no biquadratic final polynomial; says nothing about realisability)

@@ -1,0 +1,159 @@
+V = 7 cuts <= None degree >= 4: unsat [g4, 0.0 s, 420 vars, 3710 clauses]
+V = 7 cuts <= None degree >= 3: sat [g4, 0.0 s, 413 vars, 3675 clauses]
+V = 8 cuts <= None degree >= 3: sat [g4, 0.0 s, 902 vars, 11784 clauses]
+V = 8 cuts <= None degree >= 4: unsat [g4, 0.0 s, 918 vars, 11904 clauses]
+V = 9 cuts <= None degree >= 6: sat [g4, 0.0 s, 1656 vars, 31563 clauses]
+V = 9 cuts <= None degree >= 7: unsat [g4, 0.0 s, 1665 vars, 31716 clauses]
+V = 10 cuts <= None degree >= 6: sat [g4, 0.0 s, 2830 vars, 72590 clauses]
+V = 10 cuts <= None degree >= 7: unsat [g4, 0.1 s, 2850 vars, 72900 clauses]
+V = 11 cuts <= None degree >= 10: sat [g4, 0.2 s, 4367 vars, 152130 clauses]
+V = 11 cuts <= None degree >= 11: unsat [g4, 0.1 s, 4378 vars, 152515 clauses]
+V = 9 degree 0 at most 0 cheap pairs (views 0,4): unsat [g4, 0.0 s, 785 vars, 23864 clauses]
+V = 9 degree 1 at most 0 cheap pairs (views 0,4): unsat [g4, 0.0 s, 805 vars, 24089 clauses]
+V = 9 degree 2 at most 0 cheap pairs (views 0,4): unsat [g4, 0.0 s, 825 vars, 24292 clauses]
+V = 9 degree 3 at most 0 cheap pairs (views 0,4): unsat [g4, 0.0 s, 845 vars, 24473 clauses]
+V = 9 degree 4 at most 0 cheap pairs (views 0,4): unsat [g4, 0.0 s, 865 vars, 24632 clauses]
+V = 9 degree 5 at most 0 cheap pairs (views 0,4): unsat [g4, 0.0 s, 876 vars, 24751 clauses]
+V = 9 degree 6 at most 0 cheap pairs (views 0,4): unsat [g4, 0.0 s, 887 vars, 24848 clauses]
+V = 9 degree 7 at most 0 cheap pairs (views 0,4): unsat [g4, 0.0 s, 898 vars, 24923 clauses]
+V = 10 degree 0 at most 0 cheap pairs (views 0,5): unsat [g4, 0.0 s, 1496 vars, 58602 clauses]
+V = 10 degree 1 at most 0 cheap pairs (views 0,5): unsat [g4, 0.0 s, 1520 vars, 58954 clauses]
+V = 10 degree 3 at most 0 cheap pairs (views 0,5): unsat [g4, 0.1 s, 1568 vars, 59586 clauses]
+V = 10 degree 2 at most 0 cheap pairs (views 0,5): unsat [g4, 0.1 s, 1544 vars, 59282 clauses]
+V = 10 degree 4 at most 0 cheap pairs (views 0,5): unsat [g4, 0.1 s, 1592 vars, 59866 clauses]
+V = 10 degree 5 at most 0 cheap pairs (views 0,5): unsat [g4, 0.1 s, 1616 vars, 60122 clauses]
+V = 10 degree 7 at most 0 cheap pairs (views 0,5): unsat [g4, 0.1 s, 1664 vars, 60562 clauses]
+V = 7 cuts <= 4 degree >= 1: sat [g4, 0.0 s, 4571 vars, 20111 clauses]
+V = 7 cuts <= 4 degree >= 2: unsat [g4, 0.0 s, 4578 vars, 20174 clauses]
+V = 8 cuts <= 4 degree >= 1: sat [g4, 0.0 s, 9078 vars, 45416 clauses]
+V = 8 cuts <= 4 degree >= 2: unsat [g4, 0.0 s, 9094 vars, 45568 clauses]
+V = 10 degree 6 at most 0 cheap pairs (views 0,5): unsat [g4, 0.7 s, 1640 vars, 60354 clauses]
+V = 9 cuts <= 4 degree >= 1: sat [g4, 0.0 s, 16752 vars, 93552 clauses]
+V = 9 cuts <= 4 degree >= 2: unsat [g4, 0.1 s, 16761 vars, 93795 clauses]
+V = 10 cuts <= 4 degree >= 1: sat [g4, 0.1 s, 28050 vars, 177340 clauses]
+V = 10 cuts <= 4 degree >= 2: unsat [g4, 0.1 s, 28070 vars, 177750 clauses]
+V = 11 cuts <= 4 degree >= 1: sat [g4, 0.2 s, 42966 vars, 314567 clauses]
+V = 11 cuts <= 4 degree >= 2: unsat [g4, 0.3 s, 42988 vars, 315172 clauses]
+V = 12 cuts <= 4 degree >= 1: sat [g4, 0.3 s, 63791 vars, 535276 clauses]
+V = 7 cuts <= 6 degree >= 3: sat [g4, 0.0 s, 3129 vars, 14553 clauses]
+V = 7 cuts <= 6 degree >= 4: unsat [g4, 0.0 s, 3136 vars, 14588 clauses]
+V = 8 cuts <= 6 degree >= 3: sat [g4, 0.0 s, 9750 vars, 49320 clauses]
+V = 8 cuts <= 6 degree >= 4: unsat [g4, 0.0 s, 9766 vars, 49440 clauses]
+V = 9 cuts <= 6 degree >= 3: sat [g4, 0.0 s, 18612 vars, 104760 clauses]
+V = 12 cuts <= 4 degree >= 2: unsat [g4, 0.8 s, 63815 vars, 536128 clauses]
+V = 9 cuts <= 6 degree >= 4: unsat [g4, 0.1 s, 18621 vars, 104967 clauses]
+V = 10 cuts <= 8 degree >= 6: sat [g4, 0.1 s, 34410 vars, 211070 clauses]
+V = 10 cuts <= 8 degree >= 7: unsat [g4, 0.2 s, 34430 vars, 211380 clauses]
+V = 10 cuts <= 6 degree >= 4: sat [g4, 0.4 s, 31830 vars, 200030 clauses]
+V = 10 cuts <= 6 degree >= 5: unsat [g4, 0.3 s, 31850 vars, 200380 clauses]
+V = 11 cuts <= 6 degree >= 4: sat [g4, 0.8 s, 48345 vars, 351758 clauses]
+V = 11 cuts <= 8 degree >= 6: sat [g4, 0.2 s, 52701 vars, 375694 clauses]
+V = 11 cuts <= 6 degree >= 5: unsat [g4, 2.3 s, 48356 vars, 352275 clauses]
+V = 8 degree 3 sum >= 18: sat [g4, 0.0 s, 554 vars, 10627 clauses]
+V = 8 degree 3 sum >= 19: unsat [g4, 0.0 s, 552 vars, 10590 clauses]
+V = 10 degree 6 sum >= 35: sat [g4, 0.1 s, 2292 vars, 92690 clauses]
+V = 10 degree 6 sum >= 36: unsat [g4, 3.3 s, 2290 vars, 92539 clauses]
+Traceback (most recent call last):
+  File "/home/claude/ref/work/q.py", line 43, in <module>
+    F,sel=build(kind,V,*args)
+          ~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/ref/work/q.py", line 27, in build
+    out=F.totalizer(sel,V-k); F.add(out[V-k-1])
+                                    ~~~^^^^^^^
+IndexError: list index out of range
+TIMEOUT/ERR: cheap 9 0 9
+V = 9 degree 0 at most 8 cheap pairs (views 0,4): unsat [g4, 0.0 s, 793 vars, 23880 clauses]
+Traceback (most recent call last):
+  File "/home/claude/ref/work/q.py", line 43, in <module>
+    F,sel=build(kind,V,*args)
+          ~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/ref/work/q.py", line 27, in build
+    out=F.totalizer(sel,V-k); F.add(out[V-k-1])
+                                    ~~~^^^^^^^
+IndexError: list index out of range
+TIMEOUT/ERR: cheap 9 1 9
+V = 9 degree 1 at most 8 cheap pairs (views 0,4): unsat [g4, 0.1 s, 813 vars, 24105 clauses]
+V = 9 degree 2 at most 8 cheap pairs (views 0,4): sat [g4, 0.0 s, 833 vars, 24308 clauses]
+V = 9 degree 2 at most 7 cheap pairs (views 0,4): unsat [g4, 0.3 s, 841 vars, 24339 clauses]
+V = 9 degree 3 at most 8 cheap pairs (views 0,4): sat [g4, 0.0 s, 853 vars, 24489 clauses]
+V = 9 degree 3 at most 7 cheap pairs (views 0,4): unsat [g4, 1.5 s, 861 vars, 24520 clauses]
+V = 9 degree 4 at most 7 cheap pairs (views 0,4): sat [g4, 0.0 s, 881 vars, 24679 clauses]
+V = 9 degree 4 at most 6 cheap pairs (views 0,4): unsat [g4, 0.7 s, 885 vars, 24700 clauses]
+Traceback (most recent call last):
+  File "/home/claude/ref/work/q.py", line 43, in <module>
+    F,sel=build(kind,V,*args)
+          ~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/ref/work/q.py", line 27, in build
+    out=F.totalizer(sel,V-k); F.add(out[V-k-1])
+                                    ~~~^^^^^^^
+IndexError: list index out of range
+TIMEOUT/ERR: cheap 9 5 9
+V = 9 degree 5 at most 8 cheap pairs (views 0,4): unsat [g4, 0.1 s, 884 vars, 24767 clauses]
+Traceback (most recent call last):
+  File "/home/claude/ref/work/q.py", line 43, in <module>
+    F,sel=build(kind,V,*args)
+          ~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/ref/work/q.py", line 27, in build
+    out=F.totalizer(sel,V-k); F.add(out[V-k-1])
+                                    ~~~^^^^^^^
+IndexError: list index out of range
+TIMEOUT/ERR: cheap 9 6 9
+V = 9 degree 6 at most 8 cheap pairs (views 0,4): unsat [g4, 0.0 s, 895 vars, 24864 clauses]
+Traceback (most recent call last):
+  File "/home/claude/ref/work/q.py", line 43, in <module>
+    F,sel=build(kind,V,*args)
+          ~~~~~^^^^^^^^^^^^^^
+  File "/home/claude/ref/work/q.py", line 27, in build
+    out=F.totalizer(sel,V-k); F.add(out[V-k-1])
+                                    ~~~^^^^^^^
+IndexError: list index out of range
+TIMEOUT/ERR: cheap 10 0 10
+V = 10 degree 0 at most 9 cheap pairs (views 0,5): unsat [g4, 0.1 s, 1505 vars, 58620 clauses]
+V = 10 degree 1 at most 9 cheap pairs (views 0,5): sat [g4, 0.1 s, 1529 vars, 58972 clauses]
+V = 11 cuts <= 8 degree >= 7: unsat [g4, 15.4 s, 52712 vars, 376167 clauses]
+V = 10 degree 1 at most 8 cheap pairs (views 0,5): unsat [g4, 10.8 s, 1538 vars, 59007 clauses]
+V = 10 degree 2 at most 8 cheap pairs (views 0,5): sat [g4, 5.5 s, 1562 vars, 59335 clauses]
+V = 10 degree 3 at most 8 cheap pairs (views 0,5): sat [g4, 1.4 s, 1586 vars, 59639 clauses]
+V = 10 degree 2 at most 7 cheap pairs (views 0,5): unsat [g4, 90.3 s, 1566 vars, 59358 clauses]
+V = 10 degree 4 at most 7 cheap pairs (views 0,5): sat [g4, 1.2 s, 1614 vars, 59942 clauses]
+V = 10 degree 4 at most 6 cheap pairs (views 0,5): unsat [g4, 83.1 s, 1618 vars, 59963 clauses]
+V = 10 degree 5 at most 6 cheap pairs (views 0,5): sat [g4, 0.4 s, 1642 vars, 60219 clauses]
+V = 10 degree 5 at most 5 cheap pairs (views 0,5): unsat [g4, 17.7 s, 1644 vars, 60234 clauses]
+V = 10 degree 6 at most 6 cheap pairs (views 0,5): sat [g4, 0.0 s, 1666 vars, 60451 clauses]
+V = 10 degree 6 at most 5 cheap pairs (views 0,5): unsat [g4, 2.2 s, 1668 vars, 60466 clauses]
+V = 11 degree 10 at most 11 cheap pairs (views 0,5): sat [g4, 0.1 s, 2693 vars, 130865 clauses]
+V = 11 degree 10 at most 10 cheap pairs (views 0,5): unsat [g4, 0.1 s, 2703 vars, 130896 clauses]
+V = 11 degree 9 at most 11 cheap pairs (views 0,5): sat [g4, 0.1 s, 2680 vars, 130586 clauses]
+V = 11 degree 9 at most 10 cheap pairs (views 0,5): unsat [g4, 0.8 s, 2690 vars, 130617 clauses]
+V = 11 degree 8 at most 6 cheap pairs (views 0,5): sat [g4, 0.5 s, 2698 vars, 130418 clauses]
+V = 11 degree 8 at most 5 cheap pairs (views 0,5): unsat [g4, 7.7 s, 2700 vars, 130433 clauses]
+V = 12 cuts <= 6 degree >= 4: sat [g4, 1.8 s, 70951 vars, 592256 clauses]
+V = 12 cuts <= 6 degree >= 5: unsat [g4, 15.4 s, 70975 vars, 593036 clauses]
+V = 12 cuts <= 8 degree >= 7: sat [g4, 5.6 s, 76759 vars, 632236 clauses]
+V = 10 degree 3 at most 7 cheap pairs (views 0,5): unsat [g4, 237.3 s, 1590 vars, 59662 clauses]
+V = 13 cuts <= 6 degree >= 5: sat [g4, 67.0 s, 102882 vars, 965354 clauses]
+V = 12 cuts <= 8 degree >= 8: unsat [g4, 119.5 s, 76783 vars, 632944 clauses]
+V = 12 degree 10 at most 6 cheap pairs (views 0,6): sat [g4, 2.9 s, 4311 vars, 257857 clauses]
+V = 10 degree 5 sum >= 34: unsat [g4, 45.2 s, 2270 vars, 91197 clauses]
+V = 12 degree 10 sum >= 57: sat [g4, 3.7 s, 5964 vars, 461310 clauses]
+V = 11 degree 7 at most 7 cheap pairs (views 0,5): sat [g4, 4.9 s, 2683 vars, 130070 clauses]
+V = 12 degree 10 at most 5 cheap pairs (views 0,6): unsat [g4, 59.6 s, 4313 vars, 257872 clauses]
+V = 11 degree 7 at most 6 cheap pairs (views 0,5): unsat [g4, 128.5 s, 2685 vars, 130087 clauses]
+V = 14 cuts <= 6 degree >= 6: unsat [g4, 145.6 s, 143829 vars, 1518482 clauses]
+V = 12 degree 10 sum >= 58: unsat [g4, 121.2 s, 5963 vars, 460933 clauses]
+V = 13 degree 13 at most 4 cheap pairs (views 0,6): unsat [g4, 198.4 s, 6239 vars, 473851 clauses]
+V = 13 cuts <= 6 degree >= 6: unsat [g4, 60.0 s, 102908 vars, 966407 clauses]
+V = 12 degree 9 at most 5 cheap pairs (views 0,6): sat [g4, 106.7 s, 4285 vars, 257370 clauses]
+V = 13 degree 12 at most 4 cheap pairs (views 0,6): sat [g4, 93.6 s, 6222 vars, 473188 clauses]
+V = 12 cuts <= None degree >= 11: unsat [g4, 9.2 s, 6639 vars, 291948 clauses]
+V = 12 cuts <= None degree >= 10: sat [g4, 0.2 s, 6615 vars, 291312 clauses]
+V = 11 degree 6 at most 6 cheap pairs (views 0,5): unsat [g4, 1304.0 s, 2672 vars, 129730 clauses]
+V = 9 degree 0 at most 9 cheap pairs (views 0,4): sat [g4, 0.0 s, 785 vars, 23855 clauses]
+V = 9 degree 1 at most 9 cheap pairs (views 0,4): sat [g4, 0.0 s, 805 vars, 24080 clauses]
+V = 9 degree 5 at most 9 cheap pairs (views 0,4): sat [g4, 0.0 s, 876 vars, 24742 clauses]
+V = 9 degree 6 at most 9 cheap pairs (views 0,4): sat [g4, 0.0 s, 887 vars, 24839 clauses]
+V = 10 degree 0 at most 10 cheap pairs (views 0,5): sat [g4, 0.1 s, 1496 vars, 58592 clauses]
+V = 13 degree 13 at most 13 cheap pairs (views 0,6): sat [g4, 3.5 s, 6193 vars, 473618 clauses]
+V = 12 degree 11 at most 12 cheap pairs (views 0,6): unsat [g4, 8.8 s, 4303 vars, 258162 clauses]
+V = 13 degree 16 at most 13 cheap pairs (views 0,6): unsat [g4, 2.2 s, 6244 vars, 475427 clauses]
+STOPPED undecided after about 8 min: cheap 12 9 4   [V = 12 degree 9 at most 4 cheap pairs]

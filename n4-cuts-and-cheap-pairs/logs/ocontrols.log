@@ -1,0 +1,27 @@
+PASS V=9 no cut d=6 sat
+PASS V=9 no cut d=7 unsat
+PASS V=10 no cut d=6 sat
+PASS V=10 no cut d=7 unsat
+PASS cyclic9: degree 6 read back ('sat', 'unsat')
+PASS cyclic9: cuts 8 ('sat', 'unsat')
+PASS cyclic11: degree 10 read back ('sat', 'unsat')
+PASS cyclic11: cuts 10 ('sat', 'unsat')
+PASS random V=8 #0: degree 0 read back ('sat', 'unsat')
+PASS random V=8 #0: cuts 6 ('sat', 'unsat')
+PASS random V=8 #1: degree 0 read back ('sat', 'unsat')
+PASS random V=8 #1: cuts 6 ('sat', 'unsat')
+PASS random V=8 #2: degree 0 read back ('sat', 'unsat')
+PASS random V=8 #2: cuts 6 ('sat', 'unsat')
+PASS random V=9 #0: degree 1 read back ('sat', 'unsat')
+PASS random V=9 #0: cuts 8 ('sat', 'unsat')
+PASS random V=9 #1: degree -1 read back ('sat', 'unsat')
+PASS random V=9 #1: cuts 8 ('sat', 'unsat')
+PASS random V=9 #2: degree 0 read back ('sat', 'unsat')
+PASS random V=9 #2: cuts 8 ('sat', 'unsat')
+PASS random V=10 #0: degree 0 read back ('sat', 'unsat')
+PASS random V=10 #0: cuts 10 ('sat', 'unsat')
+PASS random V=10 #1: degree 0 read back ('sat', 'unsat')
+PASS random V=10 #1: cuts 8 ('sat', 'unsat')
+PASS random V=10 #2: degree 0 read back ('sat', 'unsat')
+PASS random V=10 #2: cuts 8 ('sat', 'unsat')
+ALL CONTROLS PASS

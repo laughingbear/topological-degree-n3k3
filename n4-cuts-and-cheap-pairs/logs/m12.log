@@ -1,0 +1,8 @@
+V=12 b=4: cheap pairs 9  S=47 deg 9 a=[4, 5, 3, 3, 4, 4, 5, 4, 4, 3, 3, 5]
+V=12 b=4: cheap pairs 8  S=52 deg 10 a=[4, 5, 4, 4, 5, 4, 5, 4, 4, 4, 4, 5]
+V=12 b=4: cheap pairs 7  S=53 deg 10 a=[4, 5, 5, 4, 5, 4, 5, 4, 4, 4, 4, 5]
+V=12 b=4: cheap pairs 7  S=56 deg 10 a=[4, 6, 4, 4, 4, 4, 6, 4, 5, 5, 4, 6]
+V=12 b=4: cheap pairs 6  S=54 deg 9 a=[5, 4, 4, 5, 4, 5, 4, 4, 5, 5, 5, 4]
+V=12 b=4: cheap pairs 6  S=57 deg 10 a=[4, 6, 4, 5, 5, 4, 6, 4, 5, 4, 4, 6]
+V=12 b=4: cheap pairs 5  S=55 deg 9 a=[5, 4, 4, 5, 5, 5, 4, 4, 5, 5, 5, 4]
+done 12 fewest cheap pairs: 5
