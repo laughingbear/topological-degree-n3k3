@@ -1,0 +1,3 @@
+11-vertex sphere 93: non-degenerate degree 6, minority facets 1
+  after Wang move: V=12 non-degenerate=True links ok=True degree per target [7, 7, 7, 7, 7]
+  facets [(0, 2, 8, 9), (0, 2, 8, 10), (0, 2, 9, 10), (0, 8, 9, 10), (1, 4, 7, 8), (1, 4, 7, 9), (1, 4, 8, 9), (1, 5, 7, 9), (1, 5, 7, 10), (1, 5, 9, 10), (1, 6, 7, 8), (1, 6, 7, 10), (1, 6, 8, 10), (2, 3, 4, 8), (2, 3, 4, 9), (2, 3, 5, 9), (2,

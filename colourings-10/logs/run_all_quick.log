@@ -1,0 +1,189 @@
+spheres 247882 | distinct labelled lists, closed orientable pseudomanifolds, chi = 0, vertex links 2-spheres
+facet counts: [(20, 30), (21, 124), (22, 385), (23, 952), (24, 2142), (25, 4340), (26, 8106), (27, 13853), (28, 21702), (29, 30526), (30, 38553), (31, 42498), (32, 39299), (33, 28087), (34, 13745), (35, 3540)]
+5 1
+6 2
+7 5
+8 39
+9 1296
+V=5 max |deg| all/non-degenerate: 1 1  (spheres attaining 3: 0)
+V=6 max |deg| all/non-degenerate: 1 0  (spheres attaining 3: 0)
+V=7 max |deg| all/non-degenerate: 1 1  (spheres attaining 3: 0)
+V=8 max |deg| all/non-degenerate: 2 2  (spheres attaining 3: 0)
+V=9 max |deg| all/non-degenerate: 3 3  (spheres attaining 3: 37)
+first 3000 spheres identical to shipped output
+spheres processed: 247882 | complete 0..247881: True
+max |deg| over all colourings, by sphere: [(2, 84184), (3, 162540), (4, 1153), (5, 4), (6, 1)]
+max |deg| over non-degenerate colourings: [(0, 247351), (1, 324), (2, 158), (3, 37), (4, 10), (5, 1), (6, 1)]
+attained |deg| (all): [0, 1, 2, 3, 4, 5, 6] | (non-degenerate): [0, 1, 2, 3, 4, 5, 6]
+degree 4 attained on 1153 spheres; first: #198
+degree 5 attained on 4 spheres; first: #15321
+degree 6 attained on 1 spheres; first: #128691
+spheres with max >= 5: [(15321, 29, 5, 0, '0123312044'), (57765, 29, 5, 5, '0123442310'), (75443, 30, 5, 0, '0123012344'), (76249, 31, 5, 0, '0121023434'), (128691, 30, 6, 6, '0012341234')]
+non-degenerate degree by facet count (deg, facets, count): [((1, 21), 31), ((1, 23), 60), ((1, 25), 92), ((1, 27), 94), ((1, 29), 47), ((2, 20), 8), ((2, 22), 17), ((2, 24), 23), ((2, 26), 59), ((2, 28), 37), ((2, 30), 14), ((3, 21), 3), ((3, 23), 3), ((3, 25), 9), ((3, 27), 15), ((3, 29), 7), ((4, 20), 1), ((4, 26), 1), ((4, 28), 6), ((4, 30), 2), ((5, 29), 1), ((6, 30), 1)]
+polytopal: 162004 spheres; max all: [(2, 60368), (3, 100678), (4, 953), (5, 4), (6, 1)]; non-degenerate: [(0, 161476), (1, 324), (2, 156), (3, 37), (4, 9), (5, 1), (6, 1)]
+non-polytopal: 85878 spheres; max all: [(2, 23816), (3, 61862), (4, 200)]; non-degenerate: [(0, 85875), (2, 2), (4, 1)]
+non-polytopal with a non-degenerate map of nonzero degree: [(101272, 4, '0012343421'), (107236, 2, '0012344321'), (107427, 2, '0012344231')]
+sphere 0: max |deg| over all 5^10 colourings = 3; attained: [0, 1, 2, 3]
+sphere 198: max |deg| over all 5^10 colourings = 4; attained: [0, 1, 2, 3, 4]
+sphere 15321: max |deg| over all 5^10 colourings = 5; attained: [0, 1, 2, 3, 5]
+sphere 57765: max |deg| over all 5^10 colourings = 5; attained: [0, 1, 2, 3, 5]
+sphere 101272: max |deg| over all 5^10 colourings = 4; attained: [0, 1, 2, 4]
+sphere 128691: max |deg| over all 5^10 colourings = 6; attained: [0, 1, 2, 3, 6]
+realizations 162004 | distinct combinatorial types 162004 | hulls with a non-vertex point 0
+census spheres that are polytopal: 162004 | not: 85878
+  #101272: NOT polytopal
+  #107236: NOT polytopal
+  #107427: NOT polytopal
+  #128691: polytopal
+  #57765: polytopal
+  #15321: polytopal
+  #75443: polytopal
+  #76249: polytopal
+polytopal index list identical to shipped
+  polysat UNSAT (certified non-polytopal): sphere 107236, colouring 0012344321, degree 2
+  polysat UNSAT (certified non-polytopal): sphere 107427, colouring 0012344231, degree 2
+candidates 531 | polysat UNSAT: 2
+8-vertex census #4
+   V= 8 facets=20 degree 2 on all 5 targets polysat UNSAT
+   V=11 facets=29 degree 3 on all 5 targets polysat UNSAT
+   V=12 facets=32 degree 4 on all 5 targets
+   V=13 facets=35 degree 5 on all 5 targets
+   V=16 facets=44 degree 6 on all 5 targets
+   V=17 facets=47 degree 7 on all 5 targets
+   V=18 facets=50 degree 8 on all 5 targets
+   V=21 facets=59 degree 9 on all 5 targets
+   V=22 facets=62 degree 10 on all 5 targets
+   V=23 facets=65 degree 11 on all 5 targets
+   V=26 facets=74 degree 12 on all 5 targets
+   V=27 facets=77 degree 13 on all 5 targets
+   V=28 facets=80 degree 14 on all 5 targets
+   V=31 facets=89 degree 15 on all 5 targets
+   V=32 facets=92 degree 16 on all 5 targets
+   V=33 facets=95 degree 17 on all 5 targets
+   V=36 facets=104 degree 18 on all 5 targets
+8-vertex census #15
+   V= 8 facets=19 degree 2 on all 5 targets polysat UNSAT
+   V=11 facets=28 degree 3 on all 5 targets polysat UNSAT
+   V=12 facets=31 degree 4 on all 5 targets
+   V=13 facets=34 degree 5 on all 5 targets
+   V=16 facets=43 degree 6 on all 5 targets
+   V=17 facets=46 degree 7 on all 5 targets
+   V=18 facets=49 degree 8 on all 5 targets
+   V=21 facets=58 degree 9 on all 5 targets
+   V=22 facets=61 degree 10 on all 5 targets
+   V=23 facets=64 degree 11 on all 5 targets
+   V=26 facets=73 degree 12 on all 5 targets
+   V=27 facets=76 degree 13 on all 5 targets
+   V=28 facets=79 degree 14 on all 5 targets
+   V=31 facets=88 degree 15 on all 5 targets
+   V=32 facets=91 degree 16 on all 5 targets
+   V=33 facets=94 degree 17 on all 5 targets
+   V=36 facets=103 degree 18 on all 5 targets
+10-vertex census #107236
+   (majority subdivision) V=11 degree 1 polysat UNSAT
+   V=10 facets=30 degree 2 on all 5 targets non-degenerate polysat UNSAT
+   V=11 facets=33 degree 3 on all 5 targets non-degenerate polysat UNSAT
+   V=12 facets=36 degree 4 on all 5 targets non-degenerate
+   V=13 facets=39 degree 5 on all 5 targets non-degenerate
+   V=14 facets=42 degree 6 on all 5 targets non-degenerate
+   V=15 facets=45 degree 7 on all 5 targets non-degenerate
+   V=16 facets=48 degree 8 on all 5 targets non-degenerate
+   V=17 facets=51 degree 9 on all 5 targets non-degenerate
+   V=18 facets=54 degree 10 on all 5 targets non-degenerate
+   V=19 facets=57 degree 11 on all 5 targets non-degenerate
+   V=20 facets=60 degree 12 on all 5 targets non-degenerate
+   V=23 facets=69 degree 13 on all 5 targets non-degenerate
+   V=24 facets=72 degree 14 on all 5 targets non-degenerate
+   V=25 facets=75 degree 15 on all 5 targets non-degenerate
+   V=28 facets=84 degree 16 on all 5 targets non-degenerate
+   V=29 facets=87 degree 17 on all 5 targets non-degenerate
+   V=30 facets=90 degree 18 on all 5 targets non-degenerate
+10-vertex census #107427
+   (majority subdivision) V=11 degree 1 polysat UNSAT
+   V=10 facets=30 degree 2 on all 5 targets non-degenerate polysat UNSAT
+   V=11 facets=33 degree 3 on all 5 targets non-degenerate polysat UNSAT
+   V=12 facets=36 degree 4 on all 5 targets non-degenerate
+   V=13 facets=39 degree 5 on all 5 targets non-degenerate
+   V=14 facets=42 degree 6 on all 5 targets non-degenerate
+   V=15 facets=45 degree 7 on all 5 targets non-degenerate
+   V=16 facets=48 degree 8 on all 5 targets non-degenerate
+   V=17 facets=51 degree 9 on all 5 targets non-degenerate
+   V=18 facets=54 degree 10 on all 5 targets non-degenerate
+   V=19 facets=57 degree 11 on all 5 targets non-degenerate
+   V=20 facets=60 degree 12 on all 5 targets non-degenerate
+   V=23 facets=69 degree 13 on all 5 targets non-degenerate
+   V=24 facets=72 degree 14 on all 5 targets non-degenerate
+   V=25 facets=75 degree 15 on all 5 targets non-degenerate
+   V=28 facets=84 degree 16 on all 5 targets non-degenerate
+   V=29 facets=87 degree 17 on all 5 targets non-degenerate
+   V=30 facets=90 degree 18 on all 5 targets non-degenerate
+10-vertex census #101272
+   (majority subdivision) V=11 degree 3 polysat SAT
+   V=10 facets=30 degree 4 on all 5 targets non-degenerate polysat SAT
+   V=11 facets=33 degree 5 on all 5 targets non-degenerate polysat SAT
+   V=12 facets=36 degree 6 on all 5 targets non-degenerate
+   V=13 facets=39 degree 7 on all 5 targets non-degenerate
+   V=14 facets=42 degree 8 on all 5 targets non-degenerate
+   V=15 facets=45 degree 9 on all 5 targets non-degenerate
+   V=18 facets=54 degree 10 on all 5 targets non-degenerate
+   V=19 facets=57 degree 11 on all 5 targets non-degenerate
+   V=20 facets=60 degree 12 on all 5 targets non-degenerate
+   V=23 facets=69 degree 13 on all 5 targets non-degenerate
+   V=24 facets=72 degree 14 on all 5 targets non-degenerate
+   V=25 facets=75 degree 15 on all 5 targets non-degenerate
+   V=28 facets=84 degree 16 on all 5 targets non-degenerate
+   V=29 facets=87 degree 17 on all 5 targets non-degenerate
+   V=30 facets=90 degree 18 on all 5 targets non-degenerate
+census10_128691                  V=10 F= 30 manifold/links ok=True non-degenerate=True combinatorial deg per target=[6, 6, 6, 6, 6] geometric deg=[6, 6, 6]
+census10_57765                   V=10 F= 29 manifold/links ok=True non-degenerate=True combinatorial deg per target=[5, 5, 5, 5, 5] geometric deg=[5, 5, 5]
+census10_15321                   V=10 F= 29 manifold/links ok=True non-degenerate=False combinatorial deg per target=[-5, -5, -5, -5, -5] geometric deg=[-5, -5, -5]
+census10_75443                   V=10 F= 30 manifold/links ok=True non-degenerate=False combinatorial deg per target=[5, 5, 5, 5, 5] geometric deg=[5, 5, 5]
+census10_76249                   V=10 F= 31 manifold/links ok=True non-degenerate=False combinatorial deg per target=[-5, -5, -5, -5, -5] geometric deg=[-5, -5, -5]
+census10_101272                  V=10 F= 30 manifold/links ok=True non-degenerate=True combinatorial deg per target=[-4, -4, -4, -4, -4] geometric deg=[-4, -4, -4]
+ext11_93                         V=11 F= 32 manifold/links ok=True non-degenerate=True combinatorial deg per target=[6, 6, 6, 6, 6] geometric deg=[6, 6, 6]
+v12_degree7                      V=12 F= 35 manifold/links ok=True non-degenerate=True combinatorial deg per target=[7, 7, 7, 7, 7] geometric deg=[7, 7, 7]
+nonpolytopal_nd_seed107236_V10   V=10 F= 30 manifold/links ok=True non-degenerate=True combinatorial deg per target=[-2, -2, -2, -2, -2] geometric deg=[-2, -2, -2]
+nonpolytopal_nd_seed107236_V11   V=11 F= 33 manifold/links ok=True non-degenerate=True combinatorial deg per target=[-3, -3, -3, -3, -3] geometric deg=[-3, -3, -3]
+nonpolytopal_nd_seed107236_V13   V=13 F= 39 manifold/links ok=True non-degenerate=True combinatorial deg per target=[-5, -5, -5, -5, -5] geometric deg=[-5, -5, -5]
+nonpolytopal_nd_seed107427_V10   V=10 F= 30 manifold/links ok=True non-degenerate=True combinatorial deg per target=[-2, -2, -2, -2, -2] geometric deg=[-2, -2, -2]
+nonpolytopal_nd_seed107427_V11   V=11 F= 33 manifold/links ok=True non-degenerate=True combinatorial deg per target=[3, 3, 3, 3, 3] geometric deg=[3, 3, 3]
+nonpolytopal_nd_seed107427_V13   V=13 F= 39 manifold/links ok=True non-degenerate=True combinatorial deg per target=[5, 5, 5, 5, 5] geometric deg=[5, 5, 5]
+nonpolytopal_nd_seed101272_V10   V=10 F= 30 manifold/links ok=True non-degenerate=True combinatorial deg per target=[-4, -4, -4, -4, -4] geometric deg=[-4, -4, -4]
+nonpolytopal_seed4_V8            V= 8 F= 20 manifold/links ok=True non-degenerate=False combinatorial deg per target=[2, 2, 2, 2, 2] geometric deg=[2, 2, 2]
+nonpolytopal_seed4_V11           V=11 F= 29 manifold/links ok=True non-degenerate=False combinatorial deg per target=[3, 3, 3, 3, 3] geometric deg=[3, 3, 3]
+nonpolytopal_seed4_V13           V=13 F= 35 manifold/links ok=True non-degenerate=False combinatorial deg per target=[5, 5, 5, 5, 5] geometric deg=[5, 5, 5]
+nonpolytopal_seed15_V8           V= 8 F= 19 manifold/links ok=True non-degenerate=False combinatorial deg per target=[2, 2, 2, 2, 2] geometric deg=[2, 2, 2]
+nonpolytopal_seed15_V11          V=11 F= 28 manifold/links ok=True non-degenerate=False combinatorial deg per target=[-3, -3, -3, -3, -3] geometric deg=[-3, -3, -3]
+nonpolytopal_seed15_V13          V=13 F= 34 manifold/links ok=True non-degenerate=False combinatorial deg per target=[-5, -5, -5, -5, -5] geometric deg=[-5, -5, -5]
+distinct 11-vertex spheres: 6045
+   5731 4
+    308 5
+      6 6
+11-vertex sphere 93: non-degenerate degree 6, minority facets 1
+  after Wang move: V=12 non-degenerate=True links ok=True degree per target [7, 7, 7, 7, 7]
+  facets [(0, 2, 8, 9), (0, 2, 8, 10), (0, 2, 9, 10), (0, 8, 9, 10), (1, 4, 7, 8), (1, 4, 7, 9), (1, 4, 8, 9), (1, 5, 7, 9), (1, 5, 7, 10), (1, 5, 9, 10), (1, 6, 7, 8), (1, 6, 7, 10), (1, 6, 8, 10), (2, 3, 4, 8), (2, 3, 4, 9), (2, 3, 5, 9), (2,
+k= 6: periodic |deg| = 1, Wang formula 1, best found by annealing over colourings of C(k,4): 1
+k= 7: periodic |deg| = 1, Wang formula 1, best found by annealing over colourings of C(k,4): 1
+k= 8: periodic |deg| = 2, Wang formula 2, best found by annealing over colourings of C(k,4): 2
+k= 9: periodic |deg| = 2, Wang formula 2, best found by annealing over colourings of C(k,4): 2
+k=10: periodic |deg| = 4, Wang formula 4, best found by annealing over colourings of C(k,4): 4
+k=11: periodic |deg| = 4, Wang formula 4, best found by annealing over colourings of C(k,4): 4
+k=12: periodic |deg| = 4, Wang formula 4, best found by annealing over colourings of C(k,4): 4
+k=13: periodic |deg| = 6, Wang formula 6, best found by annealing over colourings of C(k,4): 6
+k=14: periodic |deg| = 6, Wang formula 6, best found by annealing over colourings of C(k,4): 6
+k=15: periodic |deg| = 9, Wang formula 9, best found by annealing over colourings of C(k,4): 9
+k=16: periodic |deg| = 9, Wang formula 9, best found by annealing over colourings of C(k,4): 9
+Lutz numbers (manifold_3_10_k): {'128691': 248808, '57765': 248804, '15321': 243169, '75443': 211267, '76249': 204297, '101272': 249002, '107236': 248369, '107427': 248619, '49158': 100431, '0': 201593, '198': 202515}
+#128691 (Thm B, degree 6): V=10 facets=30 |deg|=6 on all 5 targets, non-degenerate=True, shellable=True
+#57765 (degree 5, non-degenerate): V=10 facets=29 |deg|=5 on all 5 targets, non-degenerate=True, shellable=True
+#107236 (seed): V=10 facets=30 |deg|=2 on all 5 targets, non-degenerate=True, shellable=True
+#107427 (seed): V=10 facets=30 |deg|=2 on all 5 targets, non-degenerate=True, shellable=True
+#101272 (seed): V=10 facets=30 |deg|=4 on all 5 targets, non-degenerate=True, shellable=True
+v12_degree7: V=12 facets=35 |deg|=7 on all 5 targets, non-degenerate=True, shellable=True
+ext11 (degree 6, 11 vertices): V=11 facets=32 |deg|=6 on all 5 targets, non-degenerate=True, shellable=True
+Firsching realizations, exact hull (label -> census index, facets, points in general position): {'i7020': (57765, 29, True), 'i7024': (128691, 30, True)}
+family from #107236: d=1:V=11 d=2:V=10(min 10) d=3:V=11(min 9) d=4:V=12(min 8) d=5:V=13(min 7) d=6:V=14(min 6) d=7:V=15(min 5) d=8:V=16(min 4) d=9:V=17(min 3) d=10:V=18(min 2) d=11:V=19(min 1) d=12:V=20(min 0) d=13:V=23(min 2) d=14:V=24(min 1) d=15:V=25(min 0) d=16:V=28(min 2) d=17:V=29(min 1) d=18:V=30(min 0)
+family from #107427: d=1:V=11 d=2:V=10(min 10) d=3:V=11(min 9) d=4:V=12(min 8) d=5:V=13(min 7) d=6:V=14(min 6) d=7:V=15(min 5) d=8:V=16(min 4) d=9:V=17(min 3) d=10:V=18(min 2) d=11:V=19(min 1) d=12:V=20(min 0) d=13:V=23(min 2) d=14:V=24(min 1) d=15:V=25(min 0) d=16:V=28(min 2) d=17:V=29(min 1) d=18:V=30(min 0)
+10-vertex spheres with 35 facets: 3540 | max facets: 35
+Lutz entries 249015
+{128691: 248808, 57765: 248804, 15321: 243169, 75443: 211267, 76249: 204297, 101272: 249002, 107236: 248369, 107427: 248619, 49158: 100431, 0: 201593, 198: 202515}

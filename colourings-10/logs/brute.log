@@ -1,0 +1,6 @@
+sphere 0: max |deg| over all 5^10 colourings = 3; attained: [0, 1, 2, 3]
+sphere 198: max |deg| over all 5^10 colourings = 4; attained: [0, 1, 2, 3, 4]
+sphere 15321: max |deg| over all 5^10 colourings = 5; attained: [0, 1, 2, 3, 5]
+sphere 57765: max |deg| over all 5^10 colourings = 5; attained: [0, 1, 2, 3, 5]
+sphere 101272: max |deg| over all 5^10 colourings = 4; attained: [0, 1, 2, 4]
+sphere 128691: max |deg| over all 5^10 colourings = 6; attained: [0, 1, 2, 3, 6]

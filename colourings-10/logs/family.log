@@ -1,0 +1,91 @@
+8-vertex census #4
+   V= 8 facets=20 degree 2 on all 5 targets polysat UNSAT
+   V=11 facets=29 degree 3 on all 5 targets polysat UNSAT
+   V=12 facets=32 degree 4 on all 5 targets
+   V=13 facets=35 degree 5 on all 5 targets
+   V=16 facets=44 degree 6 on all 5 targets
+   V=17 facets=47 degree 7 on all 5 targets
+   V=18 facets=50 degree 8 on all 5 targets
+   V=21 facets=59 degree 9 on all 5 targets
+   V=22 facets=62 degree 10 on all 5 targets
+   V=23 facets=65 degree 11 on all 5 targets
+   V=26 facets=74 degree 12 on all 5 targets
+   V=27 facets=77 degree 13 on all 5 targets
+   V=28 facets=80 degree 14 on all 5 targets
+   V=31 facets=89 degree 15 on all 5 targets
+   V=32 facets=92 degree 16 on all 5 targets
+   V=33 facets=95 degree 17 on all 5 targets
+   V=36 facets=104 degree 18 on all 5 targets
+8-vertex census #15
+   V= 8 facets=19 degree 2 on all 5 targets polysat UNSAT
+   V=11 facets=28 degree 3 on all 5 targets polysat UNSAT
+   V=12 facets=31 degree 4 on all 5 targets
+   V=13 facets=34 degree 5 on all 5 targets
+   V=16 facets=43 degree 6 on all 5 targets
+   V=17 facets=46 degree 7 on all 5 targets
+   V=18 facets=49 degree 8 on all 5 targets
+   V=21 facets=58 degree 9 on all 5 targets
+   V=22 facets=61 degree 10 on all 5 targets
+   V=23 facets=64 degree 11 on all 5 targets
+   V=26 facets=73 degree 12 on all 5 targets
+   V=27 facets=76 degree 13 on all 5 targets
+   V=28 facets=79 degree 14 on all 5 targets
+   V=31 facets=88 degree 15 on all 5 targets
+   V=32 facets=91 degree 16 on all 5 targets
+   V=33 facets=94 degree 17 on all 5 targets
+   V=36 facets=103 degree 18 on all 5 targets
+10-vertex census #107236
+   (majority subdivision) V=11 degree 1 polysat UNSAT
+   V=10 facets=30 degree 2 on all 5 targets non-degenerate polysat UNSAT
+   V=11 facets=33 degree 3 on all 5 targets non-degenerate polysat UNSAT
+   V=12 facets=36 degree 4 on all 5 targets non-degenerate
+   V=13 facets=39 degree 5 on all 5 targets non-degenerate
+   V=14 facets=42 degree 6 on all 5 targets non-degenerate
+   V=15 facets=45 degree 7 on all 5 targets non-degenerate
+   V=16 facets=48 degree 8 on all 5 targets non-degenerate
+   V=17 facets=51 degree 9 on all 5 targets non-degenerate
+   V=18 facets=54 degree 10 on all 5 targets non-degenerate
+   V=19 facets=57 degree 11 on all 5 targets non-degenerate
+   V=20 facets=60 degree 12 on all 5 targets non-degenerate
+   V=23 facets=69 degree 13 on all 5 targets non-degenerate
+   V=24 facets=72 degree 14 on all 5 targets non-degenerate
+   V=25 facets=75 degree 15 on all 5 targets non-degenerate
+   V=28 facets=84 degree 16 on all 5 targets non-degenerate
+   V=29 facets=87 degree 17 on all 5 targets non-degenerate
+   V=30 facets=90 degree 18 on all 5 targets non-degenerate
+10-vertex census #107427
+   (majority subdivision) V=11 degree 1 polysat UNSAT
+   V=10 facets=30 degree 2 on all 5 targets non-degenerate polysat UNSAT
+   V=11 facets=33 degree 3 on all 5 targets non-degenerate polysat UNSAT
+   V=12 facets=36 degree 4 on all 5 targets non-degenerate
+   V=13 facets=39 degree 5 on all 5 targets non-degenerate
+   V=14 facets=42 degree 6 on all 5 targets non-degenerate
+   V=15 facets=45 degree 7 on all 5 targets non-degenerate
+   V=16 facets=48 degree 8 on all 5 targets non-degenerate
+   V=17 facets=51 degree 9 on all 5 targets non-degenerate
+   V=18 facets=54 degree 10 on all 5 targets non-degenerate
+   V=19 facets=57 degree 11 on all 5 targets non-degenerate
+   V=20 facets=60 degree 12 on all 5 targets non-degenerate
+   V=23 facets=69 degree 13 on all 5 targets non-degenerate
+   V=24 facets=72 degree 14 on all 5 targets non-degenerate
+   V=25 facets=75 degree 15 on all 5 targets non-degenerate
+   V=28 facets=84 degree 16 on all 5 targets non-degenerate
+   V=29 facets=87 degree 17 on all 5 targets non-degenerate
+   V=30 facets=90 degree 18 on all 5 targets non-degenerate
+10-vertex census #101272
+   (majority subdivision) V=11 degree 3 polysat SAT
+   V=10 facets=30 degree 4 on all 5 targets non-degenerate polysat SAT
+   V=11 facets=33 degree 5 on all 5 targets non-degenerate polysat SAT
+   V=12 facets=36 degree 6 on all 5 targets non-degenerate
+   V=13 facets=39 degree 7 on all 5 targets non-degenerate
+   V=14 facets=42 degree 8 on all 5 targets non-degenerate
+   V=15 facets=45 degree 9 on all 5 targets non-degenerate
+   V=18 facets=54 degree 10 on all 5 targets non-degenerate
+   V=19 facets=57 degree 11 on all 5 targets non-degenerate
+   V=20 facets=60 degree 12 on all 5 targets non-degenerate
+   V=23 facets=69 degree 13 on all 5 targets non-degenerate
+   V=24 facets=72 degree 14 on all 5 targets non-degenerate
+   V=25 facets=75 degree 15 on all 5 targets non-degenerate
+   V=28 facets=84 degree 16 on all 5 targets non-degenerate
+   V=29 facets=87 degree 17 on all 5 targets non-degenerate
+   V=30 facets=90 degree 18 on all 5 targets non-degenerate

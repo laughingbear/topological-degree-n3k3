@@ -1,0 +1,5 @@
+V=5 max |deg| all/non-degenerate: 1 1  (spheres attaining 3: 0)
+V=6 max |deg| all/non-degenerate: 1 0  (spheres attaining 3: 0)
+V=7 max |deg| all/non-degenerate: 1 1  (spheres attaining 3: 0)
+V=8 max |deg| all/non-degenerate: 2 2  (spheres attaining 3: 0)
+V=9 max |deg| all/non-degenerate: 3 3  (spheres attaining 3: 37)

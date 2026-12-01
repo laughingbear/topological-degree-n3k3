@@ -1,0 +1,12 @@
+Lutz numbers (manifold_3_10_k): {'128691': 248808, '57765': 248804, '15321': 243169, '75443': 211267, '76249': 204297, '101272': 249002, '107236': 248369, '107427': 248619, '49158': 100431, '0': 201593, '198': 202515}
+#128691 (Thm B, degree 6): V=10 facets=30 |deg|=6 on all 5 targets, non-degenerate=True, shellable=True
+#57765 (degree 5, non-degenerate): V=10 facets=29 |deg|=5 on all 5 targets, non-degenerate=True, shellable=True
+#107236 (seed): V=10 facets=30 |deg|=2 on all 5 targets, non-degenerate=True, shellable=True
+#107427 (seed): V=10 facets=30 |deg|=2 on all 5 targets, non-degenerate=True, shellable=True
+#101272 (seed): V=10 facets=30 |deg|=4 on all 5 targets, non-degenerate=True, shellable=True
+v12_degree7: V=12 facets=35 |deg|=7 on all 5 targets, non-degenerate=True, shellable=True
+ext11 (degree 6, 11 vertices): V=11 facets=32 |deg|=6 on all 5 targets, non-degenerate=True, shellable=True
+Firsching realizations, exact hull (label -> census index, facets, points in general position): {'i7020': (57765, 29, True), 'i7024': (128691, 30, True)}
+family from #107236: d=1:V=11 d=2:V=10(min 10) d=3:V=11(min 9) d=4:V=12(min 8) d=5:V=13(min 7) d=6:V=14(min 6) d=7:V=15(min 5) d=8:V=16(min 4) d=9:V=17(min 3) d=10:V=18(min 2) d=11:V=19(min 1) d=12:V=20(min 0) d=13:V=23(min 2) d=14:V=24(min 1) d=15:V=25(min 0) d=16:V=28(min 2) d=17:V=29(min 1) d=18:V=30(min 0)
+family from #107427: d=1:V=11 d=2:V=10(min 10) d=3:V=11(min 9) d=4:V=12(min 8) d=5:V=13(min 7) d=6:V=14(min 6) d=7:V=15(min 5) d=8:V=16(min 4) d=9:V=17(min 3) d=10:V=18(min 2) d=11:V=19(min 1) d=12:V=20(min 0) d=13:V=23(min 2) d=14:V=24(min 1) d=15:V=25(min 0) d=16:V=28(min 2) d=17:V=29(min 1) d=18:V=30(min 0)
+10-vertex spheres with 35 facets: 3540 | max facets: 35

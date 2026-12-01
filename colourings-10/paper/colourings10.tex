@@ -1,0 +1,196 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amssymb,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+\newtheorem*{qbgt}{Question~42 {\normalfont\cite{BGT}}}
+\newcommand{\bd}{\partial\Delta}
+\newcommand{\Z}{\mathbb{Z}}
+
+\title[Non-polytopal spheres of every degree; the ten-vertex census]{Non-polytopal spheres with simplicial maps of every degree, and the ten-vertex census of maps from $3$-spheres to the boundary of the $4$-simplex}
+\author{Laughing Bear}
+\address{Independent researcher}
+\email{bearsemail@gmail.com}
+\date{December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Basak, Gupta and Trivedi asked whether a triangulated $n$-sphere that admits a simplicial map of degree $d$ to the boundary of the $(n+1)$-simplex must be polytopal. It need not be. For every $d\ge 1$ there is a non-polytopal triangulated $3$-sphere with a non-degenerate simplicial map of degree $d$ to $\bd^4$, and for all $n\ge 3$ and $d\ge 1$ there is a non-polytopal triangulated $n$-sphere with a simplicial map of degree $d$ to $\bd^{n+1}$. The examples grow from three ten-vertex $3$-spheres found by an exhaustive computation: for each of the $247{,}882$ triangulated $3$-spheres with ten vertices we determine the absolute degrees of all its simplicial maps to $\bd^4$. The largest is $6$, attained on exactly one sphere; degree $5$ occurs on exactly four. Combined with recent results of Q.~Wang, the census shows that the least number of vertices of a triangulated $n$-sphere with a simplicial map of degree $d$ to $\bd^{n+1}$ is $n+8$ for $7\le d\le 10$ and $n\ge 4$, for arbitrary and for non-degenerate maps alike. In dimension three this minimum is $11$ or $12$ for $d=7$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+A colouring $c\colon V(K)\to\{0,1,\dots,n+1\}$ of the vertices of a triangulated $n$-sphere $K$ is the same thing as a simplicial map $f_c\colon K\to\bd^{n+1}$. Its degree counts, with signs, the facets of $K$ that receive a fixed set of $n+1$ colours. The map is \emph{non-degenerate} if every facet of $K$ receives $n+1$ distinct colours (and the map is onto, which is automatic when the degree is nonzero). How small can $K$ be if $f_c$ is to have degree $d$? Following Apolonskaya and Musin~\cite{AM}, Basak, Gupta and Trivedi~\cite{BGT}, and Musin~\cite{Mu}, write $\lambda(n,d)$, $\Lambda(n,d)$ and $\lambda^*(n,n,d)$ for the least number of vertices of a triangulated $n$-sphere carrying a simplicial map of degree $d$ to $\bd^{n+1}$, a non-degenerate such map, or such a map from the boundary complex of a simplicial convex polytope, respectively. Madahar and Sarkaria~\cite{MS} determined $\lambda(2,d)$; Apolonskaya and Musin~\cite{AM} proved $\lambda(n,d)=n+d+3$ for $d=2,3,4$ and $n\ge d-1$; Ryabichev~\cite{R} found the order of growth in $d$; and Wang~\cite{W} compared vertex and facet minima, classified the nine-vertex case, and obtained, among much else, logarithmic upper bounds in all large dimensions. Musin~\cite[\S3.1]{Mu} remarks that exact values beyond the known cases remain open.
+
+Basak, Gupta and Trivedi observed that all constructions of simplicial degree maps in their paper and in the works it cites yield polytopal spheres~\cite[\S6]{BGT}; so do those of~\cite[Remark~2]{R} and~\cite{W}. This led them to ask:
+
+\begin{qbgt}
+Fix $n\ge3$ and $d\ge1$. Let $K$ be a triangulated $n$-sphere, and let $f\colon K\to\mathbb S^n_{n+2}$ be a simplicial map of degree $d$. Must $K$ be a polytopal sphere?
+\end{qbgt}
+
+Here $\mathbb S^n_{n+2}=\bd^{n+1}$. If degenerate maps are allowed, degree $1$ is trivial: colour one facet of any non-polytopal sphere with $n+1$ colours and all other vertices with the last colour. The substantive reading is the one for non-degenerate maps, which are the subject of~\cite{BGT}.
+
+\begin{theorem}\label{thm:q42}
+\begin{enumerate}
+\item For every $d\ge1$ there is a non-polytopal triangulated $3$-sphere with a non-degenerate simplicial map of degree $d$ to $\bd^4$. For $2\le d\le 12$ it can be chosen with $d+8$ vertices, and for $d\ge 12$ with $d+8+2\lceil (d-12)/3\rceil$ vertices.
+\item For all $n\ge 3$ and $d\ge 1$ there is a non-polytopal triangulated $n$-sphere with a simplicial map of degree $d$ to $\bd^{n+1}$.
+\end{enumerate}
+So the answer to Question~42 is negative for every $n\ge3$ and every $d\ge1$, and for $n=3$ also for non-degenerate maps.
+\end{theorem}
+
+The seeds of the construction were found by a complete census of ten-vertex $3$-spheres.
+
+\begin{theorem}\label{thm:census}
+For each of the $247{,}882$ triangulated $3$-spheres with ten vertices, the set of absolute degrees of simplicial maps to $\bd^4$ was determined by exhaustive computation (Section~\ref{sec:comp}). In particular:
+\begin{enumerate}
+\item The maximum absolute degree is $6$. The number of spheres with maximum $2,3,4,5,6$ is $84{,}184$, $162{,}540$, $1{,}153$, $4$, $1$ (Table~\ref{tab:census}).
+\item Degree $6$ occurs on exactly one sphere, $K_6$ (Lutz's \texttt{manifold\_3\_10\_248808}). It is polytopal and has $30=5\cdot6$ facets, so every map of degree $6$ on it is non-degenerate with all facets of the same sign.
+\item Degree $5$ occurs on exactly four spheres, all polytopal; a non-degenerate map of degree $5$ occurs on exactly one of them, $K_5$ (\texttt{manifold\_3\_10\_248804}, $29$ facets).
+\item On the $85{,}878$ non-polytopal spheres the maximum is $4$. Exactly three of them carry a non-degenerate map of nonzero degree: $S_1$, $S_2$ and $S_3$ (\texttt{manifold\_3\_10\_248369}, \texttt{\_248619}, \texttt{\_249002}), with degrees $2$, $2$ and $4$.
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[ht]
+\caption{Ten-vertex triangulated $3$-spheres by the largest absolute degree of a simplicial map to $\bd^4$, over all maps and over non-degenerate maps.}\label{tab:census}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+maximum $|\deg|$ & 0 & 1 & 2 & 3 & 4 & 5 & 6\\
+\midrule
+all maps, all spheres & -- & -- & 84{,}184 & 162{,}540 & 1{,}153 & 4 & 1\\
+\quad polytopal & -- & -- & 60{,}368 & 100{,}678 & 953 & 4 & 1\\
+\quad non-polytopal & -- & -- & 23{,}816 & 61{,}862 & 200 & -- & --\\
+non-degenerate maps, all spheres & 247{,}351 & 324 & 158 & 37 & 10 & 1 & 1\\
+\quad polytopal & 161{,}476 & 324 & 156 & 37 & 9 & 1 & 1\\
+\quad non-polytopal & 85{,}875 & -- & 2 & -- & 1 & -- & --\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Wang~\cite[Theorem~1.1]{W} shows that every degree $0\le d\le 6$ occurs for a non-degenerate map from a rational-polytopal $3$-sphere with exactly ten vertices. By Theorem~\ref{thm:census}(2),(3), his examples of degrees $6$ and $5$ are necessarily $K_6$ and $K_5$; the census thus confirms that part of~\cite{W} independently, and shows that the two maps are unique. Combining the census with~\cite{W} gives new exact values:
+
+\begin{corollary}\label{cor:values}
+Let $n\ge 3$.
+\begin{enumerate}
+\item The absolute degrees of simplicial maps to $\bd^{n+1}$ from triangulated $n$-spheres with $n+7$ vertices are exactly $0,1,\dots,6$. The same holds for polytopal spheres, for PL spheres and for integral homology-manifold spheres.
+\item $\lambda(n,d)=\Lambda(n,d)=\lambda^*(n,n,d)=n+7$ for $d=5,6$.
+\item If $n\ge4$, then $\lambda(n,d)=\Lambda(n,d)=\lambda^*(n,n,d)=n+8$ for $7\le d\le 10$.
+\item $11\le\lambda(3,7)\le\Lambda(3,7)\le 12$.
+\end{enumerate}
+\end{corollary}
+
+Part~(2) is already a consequence of~\cite[Theorem~1.1 and Corollary~6.2]{W} (for $n=4$, $d=5$ it is stated there); we include it because the census confirms it independently in the base dimension. Part~(3) is new: Wang reduces the general case to one base dimension~\cite[Theorems~1.2 and~6.1]{W} and notes that the values in that dimension remain unknown in general~\cite[Remark~3.2]{W}; for $7\le d\le 10$ the ten-vertex census supplies the missing lower bound. In part~(4) the best upper bound available before was $\Lambda(3,7)\le\Lambda(3,6)+3=13$, from~\cite[Proposition~20]{BGT} together with $\Lambda(3,6)=10$ from~\cite{W}; the explicit general bounds give $15$~\cite[Corollary~19]{BGT} and $19$~\cite[Theorem~1]{AM}.
+
+\subsection*{How this work was done}
+The census, the searches and all checks are computer calculations; the code and data are public (Section~\ref{sec:comp}). The work was done with extensive use of an AI system; see the disclosure at the end. All results were re-derived by an independent check with separately written code, described in Section~\ref{sec:comp}.
+
+\section{Preliminaries}
+
+\subsection{Degree}
+Orient $\bd^{n+1}$ as $\partial[0\,1\cdots n{+}1]=\sum_j(-1)^j[0\cdots\hat\jmath\cdots n{+}1]$. If $z_K$ is a fundamental cycle of the oriented sphere $K$, then $c_\#(z_K)=\deg(c)\,\partial[0\,1\cdots n{+}1]$; equivalently, for every facet $T$ of $\bd^{n+1}$, $\deg(c)$ is the number of facets of $K$ mapped onto $T$, counted with $+1$ or $-1$ according to whether $c$ preserves or reverses orientation~\cite[\S2.1]{BGT}, \cite[(3.1)]{Mu}, \cite[\S1.1]{W}. For a map of nonzero degree $d$, a non-degenerate facet is a \emph{majority} facet if its sign is that of $d$ and a \emph{minority} facet otherwise.
+
+\subsection{Facet subdivisions}
+Let $\sigma$ be a facet of $K$ on which $c$ is injective, and let $K'$ be the stellar subdivision of $K$ at $\sigma$: a new vertex $w$ replaces $\sigma$ by the cone $w*\partial\sigma$. Give $w$ the colour missing from $c(\sigma)$. The $n+1$ new facets are non-degenerate, and they carry the sign opposite to that of $\sigma$~\cite[Lemma~4.3]{W}, \cite[Proposition~3]{R}. Hence subdividing a minority facet raises $|\deg|$ by one (and uses up that minority facet), and subdividing a majority facet lowers $|\deg|$ by one and creates $n+1$ minority facets. Ryabichev's operation $A(K)$~\cite[Proposition~3]{R} subdivides a majority facet and then two of the new minority facets. It raises $|\deg|$ by one with three new vertices and, when $n=3$, leaves two new minority facets. Non-degenerate maps stay non-degenerate under all these moves.
+
+\subsection{Polytopality}
+A triangulated sphere is \emph{polytopal} if it is combinatorially equivalent to the boundary complex of a simplicial convex polytope. The vertex link of a polytopal sphere is polytopal (it is the boundary complex of a vertex figure).
+
+\section{Proof of Theorem~\ref{thm:q42}}
+
+\begin{lemma}\label{lem:subdiv}
+Let $K$ be a triangulated $n$-sphere, $n\ge2$, let $\sigma$ be a facet of $K$, and let $K'$ be the stellar subdivision of $K$ at $\sigma$. If $K'$ is polytopal, then so is $K$.
+\end{lemma}
+
+\begin{proof}
+Let $K'=\partial P'$ for a simplicial convex $(n+1)$-polytope $P'\subset\mathbb R^{n+1}$, let $v$ be the new vertex, and put $P=\operatorname{conv}(V(P')\setminus\{v\})$. Every vertex of $P'$ other than $v$ is a vertex of $P$, so $V(P)=V(K)$.
+
+Let $F$ be a facet of $P'$ with $v\notin F$, and $H_F$ its supporting hyperplane. Then $P\subseteq P'$ lies on one side of $H_F$ and $F\subseteq P$, so $P\cap H_F=F$, and $F$ is a facet of $P$. These $F$ are exactly the facets of $K$ other than $\sigma$; call this set $B$. The facets in $B$ do not all lie in one hyperplane, so $P$ is $(n+1)$-dimensional and $\partial P$ is homeomorphic to $S^n$.
+
+The sphere $K'$ is PL, and $K'$ is a subdivision of $K$, so $K$ is a PL sphere and every vertex link of $K$ is a PL $(n-1)$-sphere. Let $u$ be a vertex of $K$ not in $\sigma$. Every facet of $K$ containing $u$ lies in $B$, so the open star $O_u$ of $u$ in $K$ is a subset of $\partial P$. It is homeomorphic to the open cone over $\operatorname{lk}_K(u)$, that is, to $\mathbb R^n$. By invariance of domain, $O_u$ is open in the $n$-manifold $\partial P$.
+
+Now let $G$ be a facet of $P$ that contains a vertex $u\notin\sigma$. Points of the relative interior of $G$ close to $u$ lie in $O_u$, hence in some facet $F\in B$ containing $u$. Distinct facets of a convex polytope meet only in their relative boundaries, so $G=F\in B$. Every other facet of $P$ has all its vertices among the $n+1$ vertices of $\sigma$, so it equals $\sigma$. Finally, $\sigma$ is a facet of $P$. Indeed, take an $(n-1)$-face $\rho$ of $\sigma$ and the facet $F\in B$ containing it. Then $\rho$ is a ridge of $P$, so it lies in exactly two facets of $P$. Only one of them is in $B$, so the other is $\sigma$. Hence the facets of $P$ are exactly the facets of $K$; they are simplices, so $P$ is simplicial and $\partial P=K$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:q42}]
+(1) The spheres $S_1,S_2$ of Theorem~\ref{thm:census}(4) carry non-degenerate maps of degree $2$ with ten minority facets each (Appendix~\ref{app:ex}). They are not polytopal: they are not among Firsching's $162{,}004$ polytopal ten-vertex spheres, which form a complete and certified classification~\cite{F}, and Section~\ref{sec:comp} gives an independent check. Starting from $S_1$, subdividing one majority facet gives degree $1$ on eleven vertices. Subdividing minority facets one at a time gives degrees $3,4,\dots,12$ on $11,12,\dots,20$ vertices. After that, each operation $A(K)$ followed by two subdivisions of minority facets raises the degree by three with five new vertices. By Lemma~\ref{lem:subdiv}, applied once per subdivision, every sphere in this family is non-polytopal. The maps are non-degenerate by Section~2.2. Every member up to degree~$18$ was also checked by computer (degree on all five target facets, vertex links, non-degeneracy).
+
+(2) Let $K$ be one of the $3$-spheres from~(1), with a map of degree $d$, and let $u$ be a vertex. The one-point suspension $\Sigma_u K$ is a triangulated $4$-sphere with one more vertex. It carries a simplicial map to $\bd^5$ of the same absolute degree~\cite[Lemma~2.3]{W}, possibly degenerate. Its new vertex has link isomorphic to $K$~\cite[proof of Lemma~2.3]{W}, which is not polytopal, so $\Sigma_uK$ is not polytopal. Iterate.
+\end{proof}
+
+\begin{remark}
+The two non-polytopal $3$-spheres with eight vertices are Barnette's sphere~\cite{Ba}, with $f$-vector $(8,27,38,19)$, and Br\"uckner's neighbourly sphere~\cite{GS}, with $f$-vector $(8,28,40,20)$. Both carry (degenerate) maps of degree $2$, the largest possible on eight vertices~\cite[Theorem~6.3]{W}.
+\end{remark}
+
+\begin{question}
+For $n\ge4$, is there a non-polytopal triangulated $n$-sphere with a \emph{non-degenerate} simplicial map of degree $d$ to $\bd^{n+1}$, for every $d\ge1$? (The suspension in~(2) is non-degenerate when $u$ is the only vertex of its colour~\cite[proof of Theorem~1.2]{W}, but our three-dimensional examples have no such vertex.)
+\end{question}
+
+\section{Proof of Corollary~\ref{cor:values}}
+
+We use three facts from~\cite{W}, stated there for integral simplicial homology-manifold spheres (the class $H$, which contains all triangulated spheres). First, a degree realized on $k$ vertices is also realized on $k+t$ vertices for every $t\ge0$~\cite[Lemma~2.1]{W}. Second, the spectra stabilize along the diagonal: $A^H_n(n+a)=A^H_{a-4}(2a-4)$ for $a\ge5$ and $n\ge a-3$, where $A^H_n(k)$ is the set of absolute degrees on $k$-vertex $n$-spheres in $H$~\cite[Theorem~6.1]{W}. Third, Wang's upper bounds: for $7\le d\le10$ and $n\ge4$, and for $d\in\{5,6\}$ and $n\ge3$, all the minima are at most $n+8$, respectively $n+7$, with non-degenerate maps from polytopal spheres~\cite[Theorem~1.1]{W}. (Here $b(d)=6$ for $7\le d\le10$ and $b(d)=5$ for $d=5,6$.)
+
+\begin{proof}[Proof of Corollary~\ref{cor:values}]
+In dimension three, a homology-manifold sphere in the class $H$ is a combinatorial $3$-manifold, because its vertex links are homology $2$-spheres and hence $2$-spheres. Lutz's enumeration of combinatorial $3$-manifolds with ten vertices~\cite{Lu} contains, besides the $247{,}882$ spheres of our census, only triangulations of $S^2\times S^1$ and of the twisted product, and these have $H_1\ne0$. Hence $A^H_3(10)$ is the census set $\{0,\dots,6\}$.
+
+(1) For $n=3$ this is the census. For $n\ge4$, \cite[Theorem~6.1]{W} with $a=7$ gives $A^H_n(n+7)=A^H_3(10)=\{0,\dots,6\}$, and the other classes are contained in $H$. Conversely, every $d\le 6$ is attained on a polytopal ten-vertex $3$-sphere (Table~\ref{tab:census} and the census data). Iterated one-point suspension keeps such a map polytopal with the same degree and one more vertex per dimension~\cite[Lemma~3.1]{Mu}, \cite{JL}.
+
+(2) and (3). By~(1) and vertex inflation~\cite[Lemma~2.1]{W}, no $n$-sphere with at most $n+7$ vertices has a map of degree $\ge7$. The same argument with~\cite[Theorem~6.1]{W} for $a=6$ (or~\cite[Corollary~6.2]{W}) shows that none with at most $n+6$ vertices has degree $\ge 4$. This gives the lower bounds $n+7$ for $d=5,6$ and $n+8$ for $7\le d\le 10$. The matching upper bounds, by non-degenerate maps from polytopal spheres, are~\cite[Theorem~1.1]{W}.
+
+(4) The lower bound follows from the census. Here is a direct proof. A map of degree $7$ needs at least $5\cdot7=35$ non-degenerate facets. A $3$-sphere with $k$ vertices has $f_3=f_1-f_0\le\binom k2-k=k(k-3)/2$ facets (Euler and $f_2=2f_3$), with equality only if it is neighbourly. For $k\le9$ this is less than $35$. For $k=10$ equality forces a neighbourly sphere, in which two of the ten vertices have the same colour and are joined by an edge, so some facets are degenerate. For the upper bound, $K_7$ in Appendix~\ref{app:ex} is a triangulated $3$-sphere with twelve vertices and a non-degenerate map of degree $7$, all $35$ of its facets having the same sign. It is shellable, hence a PL sphere~\cite{DK}. It arose from an eleven-vertex sphere with a non-degenerate degree-$6$ map and one minority facet, by subdividing that facet.
+\end{proof}
+
+\begin{remark}
+(a) $K_7$ is facet-minimal ($35=5\cdot7$) on twelve vertices; the facet-minimal construction of~\cite[Theorem~18]{BGT} for $d=7$ uses fifteen. Similarly $K_6$ minimizes vertices and facets at once for $(n,d)=(3,6)$, since $F_{\mathrm{nd}}(3,6)=30$~\cite[Theorem~1.3]{W}; this case lies outside the range $5\le d\le n+1$ of~\cite[Corollary~4.4]{W}, where no map minimizes both. (b) A search over $6{,}045$ eleven-vertex spheres near the best ten-vertex ones (facet subdivisions and bistellar flips) found no map of degree~$7$; this is evidence only, and we leave open whether $\lambda(3,7)=11$. (c) For Ryabichev's question on the periodic colouring $\varphi_k$ of the cyclic polytope~\cite[Question~3]{R}: $\deg\varphi_{10}=4$~\cite[Theorem~5.1]{W}, while the maximum on ten vertices is $6$. Wang showed the first failure at $k=9$.
+\end{remark}
+
+\section{Computations and checks}\label{sec:comp}
+
+\emph{Spheres.} The $247{,}882$ ten-vertex $3$-spheres were generated by bistellar flips from the boundary of the cyclic polytope and reduced to canonical form with \texttt{nauty}. Their number equals Lutz's count~\cite{Lu}, and the independent check showed them pairwise non-isomorphic with a separately written canonical form, so the list is complete. Comparing with the convex hulls of Firsching's rational realizations~\cite{F} identifies exactly $162{,}004$ of them as polytopal. For $K_5$ and $K_6$ we recomputed the hulls in exact rational arithmetic (Firsching's labels \texttt{i7020}, \texttt{i7024}): the points are in general position and the hull facets give exactly $K_5$ and $K_6$.
+
+\emph{Census.} For each sphere the program enumerates all colourings that use all five colours, one per orbit of the colour permutations ($S(10,5)=42{,}525$ restricted growth strings), and records the absolute degree. It records the largest value over all colourings and over non-degenerate ones, and the set of attained values. It took $33$ CPU-minutes. As controls, the same program reproduces the maxima $1,1,1,2,3$ for $5$ to $9$ vertices and the count $37$ at nine vertices~\cite[Theorem~7.1]{W}. A brute-force program, which enumerates all $5^{10}$ colourings without symmetry reduction, agrees on six spheres. Every example in this note was re-checked for the degree on all five target facets, vertex links and non-degeneracy, and for the geometric degree of a perturbed vector map in exact arithmetic.
+
+\emph{Non-polytopality of $S_1,S_2,S_3$.} Besides their absence from Firsching's classification, we checked that $S_1$ and $S_2$ admit no uniform rank-$5$ chirotope compatible with their facets (a SAT computation with all three-term Grassmann--Pl\"ucker relations), so they are not even matroid polytopes~\cite{BS}. $S_3$ admits exactly four such chirotopes, each excluded by a biquadratic final polynomial~\cite{BS,F} with an exact Farkas certificate.
+
+\emph{Independent check.} The whole computation was re-derived in a separate session with separately written code. That check covered sphere validation with an explicit $\partial z=0$ certificate, a canonical form without \texttt{nauty}, the flip enumeration for $5$ to $9$ vertices, and the full census with the degree checked on all five target facets. It also covered the comparison with Firsching's list, its own chirotope encoding, and exact final-polynomial certificates for $S_3$. It agreed with our census on every one of the $247{,}882$ spheres and confirmed all examples. The Lutz numbers, the exact hulls of $K_5$ and $K_6$ and the shellability of $K_7$ were computed afterwards, and their logs are included with the data.
+
+\emph{Data availability.} Code, the sphere list, the per-sphere census output, the examples, the certificates and the logs of the independent check are available at \url{https://github.com/laughingbear/topological-degree-n3k3} (folder \texttt{colourings-10}). Firsching's realizations are available from \url{https://github.com/mo271/polytope-data}, and Lutz's lists from~\cite{LuP}.
+
+\section*{Tool and computational resource disclosure}
+This work was carried out with Claude (Anthropic), using the models Claude Opus~5.5 and Claude Fable~5.2. The AI system proposed the computations and wrote the code. It ran the computations on a cloud machine and on the author's PC, searched the literature and drafted this text. The independent check of Section~\ref{sec:comp} was run by the author in a separate AI session that received the data and the original code but wrote and used its own code. The author directed the work and checked the results. He takes responsibility for the content.
+
+\begin{thebibliography}{99}
+\bibitem{AM} K.~Apolonskaya and O.~R.~Musin, Minimal simplicial spherical mappings with a given degree, Mat.\ Zametki \textbf{119} (2026), no.~6, 807--811; English transl., Math.\ Notes \textbf{119} (2026), 1021--1024. arXiv:2511.10870.
+\bibitem{Ba} D.~Barnette, The triangulations of the $3$-sphere with up to $8$ vertices, J.\ Combin.\ Theory Ser.~A \textbf{14} (1973), 37--52.
+\bibitem{BGT} B.~Basak, R.~K.~Gupta and A.~Trivedi, Simplicial degree $d$ self-maps on $n$-spheres, arXiv:2409.00907v2 (2026).
+\bibitem{BS} J.~Bokowski and B.~Sturmfels, \emph{Computational Synthetic Geometry}, Lecture Notes in Math.\ \textbf{1355}, Springer, Berlin, 1989.
+\bibitem{DK} G.~Danaraj and V.~Klee, Shellings of spheres and polytopes, Duke Math.\ J.\ \textbf{41} (1974), 443--451.
+\bibitem{F} M.~Firsching, Realizability and inscribability for simplicial polytopes via nonlinear optimization, Math.\ Program.\ \textbf{166} (2017), 273--295. arXiv:1508.02531.
+\bibitem{GS} B.~Gr\"unbaum and V.~P.~Sreedharan, An enumeration of simplicial $4$-polytopes with $8$ vertices, J.\ Combin.\ Theory \textbf{2} (1967), 437--465.
+\bibitem{JL} M.~Joswig and F.~H.~Lutz, One-point suspensions and wreath products of polytopes and spheres, J.\ Combin.\ Theory Ser.~A \textbf{110} (2005), 193--216.
+\bibitem{Lu} F.~H.~Lutz, Combinatorial $3$-manifolds with $10$ vertices, Beitr.\ Algebra Geom.\ \textbf{49} (2008), 97--106.
+\bibitem{LuP} F.~H.~Lutz, The Manifold Page, \url{https://www3.math.tu-berlin.de/IfM/Nachrufe/Frank_Lutz/stellar/}.
+\bibitem{MS} K.~V.~Madahar and K.~S.~Sarkaria, Minimal simplicial self-maps of the $2$-sphere, Geom.\ Dedicata \textbf{84} (2001), 25--33.
+\bibitem{Mu} O.~R.~Musin, Homotopy groups and quantitative Sperner-type lemma, arXiv:2007.08715v7 (2026).
+\bibitem{R} A.~Ryabichev, On vertex-minimal simplicial maps to the sphere, arXiv:2512.01137v3 (2026).
+\bibitem{W} Q.~Wang, Vertex--facet extremality of simplicial sphere maps, preprint, Zenodo, version~2.0 (17 October 2026), \url{https://doi.org/10.5281/zenodo.23430458}.
+\end{thebibliography}
+
+\appendix
+\section{The examples}\label{app:ex}
+Vertices are labelled $0,\dots,9$ (and $a,b$ for $10,11$), and a facet $\{i,j,k,l\}$ is written $ijkl$. Lutz numbers identify the ten-vertex spheres in~\cite{LuP}. The sign of each facet can be recomputed from the facet list and the colouring.
+
+{\sloppy
+\input{appendix_examples}
+\par}
+
+\end{document}
