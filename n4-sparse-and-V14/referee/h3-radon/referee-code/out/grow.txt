@@ -1,0 +1,13 @@
+h=2: V=10 -> 12: target f=7: REACHED with U=(7, 11)
+h=2: V=10 -> 12: target f=7: REACHED with U=(1, 7)
+h=2: V=12 -> 14: target f=9: REACHED with U=(9, 13)
+h=2: V=12 -> 14: target f=9: REACHED with U=(1, 9)
+h=2: V=14 -> 16: target f=11: REACHED with U=(9, 15)
+h=2: V=14 -> 16: target f=11: best 10
+h=3: V=10 -> 12: target f=9: best 8
+h=3: no seed at V=12
+h=4: V=12 -> 14: target f=14: best 13
+h=3: V=10 -> 12: target f=9: REACHED with U=(0, 2, 5)
+h=3: V=12 -> 14: target f=12: best 11
+h=3: V=12 -> 14: target f=12: REACHED with U=(0, 2, 5)
+h=4: V=12 -> 14: target f=14: REACHED with U=(0, 2, 7, 9)

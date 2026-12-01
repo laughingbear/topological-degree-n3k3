@@ -1,0 +1,235 @@
+ok   cyc7 (deg 3) half-space set: V=7 b=2 h=2 U=(3, 5) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc7 (deg 3) half-space set: V=7 b=2 h=2 U=(0, 2) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc7 (deg 3) half-space set: V=7 b=2 h=2 U=(3, 6) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc7 (deg 3) half-space set: V=7 b=2 h=3 U=(0, 2, 5) D=-deg=3 f_b(h)=3 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc7 (deg 3) half-space set: V=7 b=2 h=3 U=(1, 2, 6) D=-deg=3 f_b(h)=3 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc7 (deg 3) half-space set: V=7 b=2 h=3 U=(1, 2, 5) D=-deg=3 f_b(h)=3 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+cyc7: V=7 deg=3: 6 half-space sets used as controls
+ok   ins8 (deg 3) half-space set: V=8 b=2 h=2 U=(0, 2) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins8 (deg 3) half-space set: V=8 b=2 h=2 U=(1, 7) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins8 (deg 3) half-space set: V=8 b=2 h=2 U=(1, 6) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins8 (deg 3) half-space set: V=8 b=2 h=3 U=(0, 5, 6) D=-deg=3 f_b(h)=3 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins8 (deg 3) half-space set: V=8 b=2 h=3 U=(0, 2, 4) D=-deg=3 f_b(h)=3 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins8 (deg 3) half-space set: V=8 b=2 h=3 U=(0, 3, 4) D=-deg=3 f_b(h)=3 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ins8: V=8 deg=3: 6 half-space sets used as controls
+ok   cyc9 (deg 6) half-space set: V=9 b=3 h=3 U=(0, 2, 7) D=-deg=6 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc9 (deg 6) half-space set: V=9 b=3 h=3 U=(4, 6, 8) D=-deg=6 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc9 (deg 6) half-space set: V=9 b=3 h=3 U=(2, 5, 8) D=-deg=6 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc9 (deg 6) half-space set: V=9 b=3 h=4 U=(2, 4, 6, 8) D=-deg=6 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc9 (deg 6) half-space set: V=9 b=3 h=4 U=(0, 1, 3, 5) D=-deg=6 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc9 (deg 6) half-space set: V=9 b=3 h=4 U=(0, 3, 4, 7) D=-deg=6 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+cyc9: V=9 deg=6: 6 half-space sets used as controls
+ok   ins10 (deg 6) half-space set: V=10 b=3 h=3 U=(1, 7, 9) D=-deg=6 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins10 (deg 6) half-space set: V=10 b=3 h=3 U=(0, 6, 8) D=-deg=6 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins10 (deg 6) half-space set: V=10 b=3 h=3 U=(2, 5, 8) D=-deg=6 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins10 (deg 6) half-space set: V=10 b=3 h=4 U=(0, 2, 7, 8) D=-deg=6 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins10 (deg 6) half-space set: V=10 b=3 h=4 U=(1, 3, 4, 6) D=-deg=6 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins10 (deg 6) half-space set: V=10 b=3 h=4 U=(1, 2, 5, 8) D=-deg=6 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ins10: V=10 deg=6: 6 half-space sets used as controls
+ok   cyc11 (deg 10) half-space set: V=11 b=4 h=4 U=(2, 4, 6, 8) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc11 (deg 10) half-space set: V=11 b=4 h=4 U=(1, 3, 5, 10) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc11 (deg 10) half-space set: V=11 b=4 h=4 U=(2, 4, 7, 10) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc11 (deg 10) half-space set: V=11 b=4 h=5 U=(1, 3, 5, 7, 10) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc11 (deg 10) half-space set: V=11 b=4 h=5 U=(1, 3, 7, 9, 10) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc11 (deg 10) half-space set: V=11 b=4 h=5 U=(1, 2, 5, 7, 10) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+cyc11: V=11 deg=10: 6 half-space sets used as controls
+ok   ins12 (deg 10) half-space set: V=12 b=4 h=4 U=(0, 2, 8, 10) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins12 (deg 10) half-space set: V=12 b=4 h=4 U=(1, 7, 9, 11) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins12 (deg 10) half-space set: V=12 b=4 h=4 U=(2, 5, 8, 11) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins12 (deg 10) half-space set: V=12 b=4 h=5 U=(1, 3, 4, 6, 8) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins12 (deg 10) half-space set: V=12 b=4 h=5 U=(0, 2, 4, 8, 10) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins12 (deg 10) half-space set: V=12 b=4 h=5 U=(0, 3, 4, 7, 9) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ins12: V=12 deg=10: 6 half-space sets used as controls
+ok   cyc13 (deg 15) half-space set: V=13 b=5 h=5 U=(1, 3, 5, 10, 12) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc13 (deg 15) half-space set: V=13 b=5 h=5 U=(1, 6, 8, 10, 12) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc13 (deg 15) half-space set: V=13 b=5 h=5 U=(1, 4, 7, 9, 11) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc13 (deg 15) half-space set: V=13 b=5 h=6 U=(1, 3, 4, 6, 8, 10) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc13 (deg 15) half-space set: V=13 b=5 h=6 U=(0, 2, 4, 8, 10, 12) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   cyc13 (deg 15) half-space set: V=13 b=5 h=6 U=(0, 3, 5, 6, 8, 11) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+cyc13: V=13 deg=15: 6 half-space sets used as controls
+ok   ins14 (deg 15) half-space set: V=14 b=5 h=5 U=(1, 7, 9, 11, 13) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins14 (deg 15) half-space set: V=14 b=5 h=5 U=(0, 2, 8, 10, 12) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins14 (deg 15) half-space set: V=14 b=5 h=5 U=(0, 2, 5, 8, 11) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins14 (deg 15) half-space set: V=14 b=5 h=6 U=(0, 2, 4, 8, 10, 12) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins14 (deg 15) half-space set: V=14 b=5 h=6 U=(1, 6, 8, 10, 12, 13) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   ins14 (deg 15) half-space set: V=14 b=5 h=6 U=(2, 5, 7, 8, 11, 13) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ins14: V=14 deg=15: 6 half-space sets used as controls
+ok   hill-climbed (reached 3 of f=3): V=8 b=2 h=2 U=(0, 1) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=8 h=2 U=(0, 1): reached |deg| = 3 (bound f = 3)
+ok   hill-climbed (reached 3 of f=3): V=8 b=2 h=2 U=(0, 2) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=8 h=2 U=(0, 2): reached |deg| = 3 (bound f = 3)
+ok   hill-climbed (reached 3 of f=3): V=8 b=2 h=2 U=(0, 4) D=-deg=3 f_b(h)=3 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=8 h=2 U=(0, 4): reached |deg| = 3 (bound f = 3)
+ok   hill-climbed (reached 4 of f=5): V=10 b=3 h=2 U=(0, 1) D=-deg=4 f_b(h)=5 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=10 h=2 U=(0, 1): reached |deg| = 4 (bound f = 5)
+ok   hill-climbed (reached 4 of f=5): V=10 b=3 h=2 U=(0, 2) D=-deg=4 f_b(h)=5 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=10 h=2 U=(0, 2): reached |deg| = 4 (bound f = 5)
+ok   hill-climbed (reached 5 of f=5): V=10 b=3 h=2 U=(0, 4) D=-deg=5 f_b(h)=5 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=10 h=2 U=(0, 4): reached |deg| = 5 (bound f = 5)
+ok   hill-climbed (reached 4 of f=7): V=12 b=4 h=2 U=(0, 1) D=-deg=4 f_b(h)=7 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=2 U=(0, 1): reached |deg| = 4 (bound f = 7)
+ok   hill-climbed (reached 6 of f=7): V=12 b=4 h=2 U=(0, 2) D=-deg=6 f_b(h)=7 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=2 U=(0, 2): reached |deg| = 6 (bound f = 7)
+ok   hill-climbed (reached 5 of f=7): V=12 b=4 h=2 U=(0, 4) D=-deg=5 f_b(h)=7 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=2 U=(0, 4): reached |deg| = 5 (bound f = 7)
+ok   hill-climbed (reached 5 of f=9): V=14 b=5 h=2 U=(0, 1) D=-deg=5 f_b(h)=9 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=14 h=2 U=(0, 1): reached |deg| = 5 (bound f = 9)
+ok   hill-climbed (reached 6 of f=9): V=14 b=5 h=2 U=(0, 2) D=-deg=6 f_b(h)=9 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=14 h=2 U=(0, 2): reached |deg| = 6 (bound f = 9)
+ok   hill-climbed (reached 7 of f=9): V=14 b=5 h=2 U=(0, 4) D=-deg=7 f_b(h)=9 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=14 h=2 U=(0, 4): reached |deg| = 7 (bound f = 9)
+ok   hill-climbed (reached 4 of f=6): V=9 b=3 h=3 U=(0, 1, 3) D=-deg=4 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=9 h=3 U=(0, 1, 3): reached |deg| = 4 (bound f = 6)
+ok   hill-climbed (reached 4 of f=6): V=9 b=3 h=3 U=(0, 2, 4) D=-deg=4 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=9 h=3 U=(0, 2, 4): reached |deg| = 4 (bound f = 6)
+ok   hill-climbed (reached 4 of f=6): V=9 b=3 h=3 U=(0, 1, 2) D=-deg=4 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=9 h=3 U=(0, 1, 2): reached |deg| = 4 (bound f = 6)
+ok   hill-climbed (reached 4 of f=6): V=9 b=3 h=3 U=(0, 2, 5) D=-deg=4 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=9 h=3 U=(0, 2, 5): reached |deg| = 4 (bound f = 6)
+ok   hill-climbed (reached 5 of f=6): V=10 b=3 h=3 U=(0, 1, 3) D=-deg=5 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=10 h=3 U=(0, 1, 3): reached |deg| = 5 (bound f = 6)
+ok   hill-climbed (reached 5 of f=6): V=10 b=3 h=3 U=(0, 2, 4) D=-deg=5 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=10 h=3 U=(0, 2, 4): reached |deg| = 5 (bound f = 6)
+ok   hill-climbed (reached 4 of f=6): V=10 b=3 h=3 U=(0, 1, 2) D=-deg=4 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=10 h=3 U=(0, 1, 2): reached |deg| = 4 (bound f = 6)
+ok   hill-climbed (reached 5 of f=6): V=10 b=3 h=3 U=(0, 2, 5) D=-deg=5 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=10 h=3 U=(0, 2, 5): reached |deg| = 5 (bound f = 6)
+ok   hill-climbed (reached 6 of f=9): V=12 b=4 h=3 U=(0, 1, 3) D=-deg=6 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=3 U=(0, 1, 3): reached |deg| = 6 (bound f = 9)
+ok   hill-climbed (reached 7 of f=9): V=12 b=4 h=3 U=(0, 2, 4) D=-deg=7 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=3 U=(0, 2, 4): reached |deg| = 7 (bound f = 9)
+ok   hill-climbed (reached 6 of f=9): V=12 b=4 h=3 U=(0, 1, 2) D=-deg=6 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=3 U=(0, 1, 2): reached |deg| = 6 (bound f = 9)
+ok   hill-climbed (reached 7 of f=9): V=12 b=4 h=3 U=(0, 2, 5) D=-deg=7 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=3 U=(0, 2, 5): reached |deg| = 7 (bound f = 9)
+ok   hill-climbed (reached 5 of f=10): V=11 b=4 h=4 U=(0, 1, 3, 4) D=-deg=5 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=11 h=4 U=(0, 1, 3, 4): reached |deg| = 5 (bound f = 10)
+ok   hill-climbed (reached 7 of f=10): V=11 b=4 h=4 U=(0, 2, 4, 6) D=-deg=7 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=11 h=4 U=(0, 2, 4, 6): reached |deg| = 7 (bound f = 10)
+ok   hill-climbed (reached 5 of f=10): V=11 b=4 h=4 U=(0, 1, 2, 3) D=-deg=5 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=11 h=4 U=(0, 1, 2, 3): reached |deg| = 5 (bound f = 10)
+ok   hill-climbed (reached 6 of f=10): V=11 b=4 h=4 U=(0, 1, 3, 5) D=-deg=6 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=11 h=4 U=(0, 1, 3, 5): reached |deg| = 6 (bound f = 10)
+ok   hill-climbed (reached 6 of f=10): V=12 b=4 h=4 U=(0, 1, 3, 4) D=-deg=6 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=4 U=(0, 1, 3, 4): reached |deg| = 6 (bound f = 10)
+ok   hill-climbed (reached 8 of f=10): V=12 b=4 h=4 U=(0, 2, 4, 6) D=-deg=8 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=4 U=(0, 2, 4, 6): reached |deg| = 8 (bound f = 10)
+ok   hill-climbed (reached 6 of f=10): V=12 b=4 h=4 U=(0, 1, 2, 3) D=-deg=6 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=4 U=(0, 1, 2, 3): reached |deg| = 6 (bound f = 10)
+ok   hill-climbed (reached 7 of f=10): V=12 b=4 h=4 U=(0, 1, 3, 5) D=-deg=7 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=12 h=4 U=(0, 1, 3, 5): reached |deg| = 7 (bound f = 10)
+ok   hill-climbed (reached 7 of f=14): V=13 b=5 h=4 U=(0, 1, 3, 4) D=-deg=7 f_b(h)=14 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=13 h=4 U=(0, 1, 3, 4): reached |deg| = 7 (bound f = 14)
+ok   hill-climbed (reached 8 of f=14): V=13 b=5 h=4 U=(0, 2, 4, 6) D=-deg=8 f_b(h)=14 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=13 h=4 U=(0, 2, 4, 6): reached |deg| = 8 (bound f = 14)
+ok   hill-climbed (reached 6 of f=14): V=13 b=5 h=4 U=(0, 1, 2, 3) D=-deg=6 f_b(h)=14 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=13 h=4 U=(0, 1, 2, 3): reached |deg| = 6 (bound f = 14)
+ok   hill-climbed (reached 8 of f=14): V=13 b=5 h=4 U=(0, 1, 3, 5) D=-deg=8 f_b(h)=14 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=13 h=4 U=(0, 1, 3, 5): reached |deg| = 8 (bound f = 14)
+ok   hill-climbed (reached 7 of f=12): V=14 b=5 h=3 U=(0, 1, 3) D=-deg=7 f_b(h)=12 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=14 h=3 U=(0, 1, 3): reached |deg| = 7 (bound f = 12)
+ok   hill-climbed (reached 8 of f=12): V=14 b=5 h=3 U=(0, 2, 4) D=-deg=8 f_b(h)=12 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=14 h=3 U=(0, 2, 4): reached |deg| = 8 (bound f = 12)
+ok   hill-climbed (reached 7 of f=12): V=14 b=5 h=3 U=(0, 1, 2) D=-deg=7 f_b(h)=12 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=14 h=3 U=(0, 1, 2): reached |deg| = 7 (bound f = 12)
+ok   hill-climbed (reached 9 of f=12): V=14 b=5 h=3 U=(0, 2, 5) D=-deg=9 f_b(h)=12 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+hill climb V=14 h=3 U=(0, 2, 5): reached |deg| = 9 (bound f = 12)
+ok   V10_d4_6cuts (deg 4) half-space set: V=10 b=3 h=2 U=(4, 7) D=-deg=4 f_b(h)=5 | fans 8 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V10_d4_6cuts (deg 4) half-space set: V=10 b=3 h=3 U=(0, 7, 9) D=-deg=4 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V10_d4_6cuts (deg 4) half-space set: V=10 b=3 h=3 U=(0, 7, 8) D=-deg=4 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V10_d4_6cuts (deg 4) half-space set: V=10 b=3 h=3 U=(2, 5, 8) D=-deg=4 f_b(h)=6 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V10_d4_6cuts (deg 4) half-space set: V=10 b=3 h=4 U=(0, 7, 8, 9) D=-deg=4 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V10_d4_6cuts (deg 4) half-space set: V=10 b=3 h=4 U=(3, 4, 5, 6) D=-deg=4 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V10_d4_6cuts (deg 4) half-space set: V=10 b=3 h=4 U=(0, 3, 4, 7) D=-deg=4 f_b(h)=6 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V10_d4_6cuts: V=10 deg=4: 7 half-space sets used as controls
+ok   V13_d5 (deg 5) half-space set: V=13 b=5 h=5 U=(2, 3, 4, 5, 6) D=-deg=5 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V13_d5 (deg 5) half-space set: V=13 b=5 h=5 U=(0, 1, 2, 3, 4) D=-deg=5 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V13_d5 (deg 5) half-space set: V=13 b=5 h=5 U=(0, 4, 5, 8, 9) D=-deg=5 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V13_d5 (deg 5) half-space set: V=13 b=5 h=6 U=(2, 3, 4, 5, 6, 7) D=-deg=5 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V13_d5 (deg 5) half-space set: V=13 b=5 h=6 U=(0, 1, 2, 10, 11, 12) D=-deg=5 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V13_d5 (deg 5) half-space set: V=13 b=5 h=6 U=(2, 3, 6, 7, 10, 11) D=-deg=5 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V13_d5: V=13 deg=5: 6 half-space sets used as controls
+ok   V12_d7 (deg 7) half-space set: V=12 b=4 h=3 U=(0, 7, 10) D=-deg=7 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d7 (deg 7) half-space set: V=12 b=4 h=4 U=(4, 5, 7, 9) D=-deg=7 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d7 (deg 7) half-space set: V=12 b=4 h=4 U=(6, 7, 9, 11) D=-deg=7 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d7 (deg 7) half-space set: V=12 b=4 h=4 U=(1, 4, 7, 10) D=-deg=7 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d7 (deg 7) half-space set: V=12 b=4 h=5 U=(0, 1, 8, 10, 11) D=-deg=7 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d7 (deg 7) half-space set: V=12 b=4 h=5 U=(4, 5, 6, 7, 9) D=-deg=7 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d7 (deg 7) half-space set: V=12 b=4 h=5 U=(2, 5, 6, 8, 11) D=-deg=7 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V12_d7: V=12 deg=7: 7 half-space sets used as controls
+ok   V12_d9_5cheap (deg 9) half-space set: V=12 b=4 h=3 U=(0, 2, 9) D=-deg=9 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_5cheap (deg 9) half-space set: V=12 b=4 h=4 U=(0, 2, 4, 6) D=-deg=9 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_5cheap (deg 9) half-space set: V=12 b=4 h=4 U=(2, 4, 6, 8) D=-deg=9 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_5cheap (deg 9) half-space set: V=12 b=4 h=4 U=(2, 5, 9, 11) D=-deg=9 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_5cheap (deg 9) half-space set: V=12 b=4 h=5 U=(0, 1, 3, 10, 11) D=-deg=9 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_5cheap (deg 9) half-space set: V=12 b=4 h=5 U=(0, 1, 2, 3, 10) D=-deg=9 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_5cheap (deg 9) half-space set: V=12 b=4 h=5 U=(2, 5, 6, 9, 11) D=-deg=9 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V12_d9_5cheap: V=12 deg=9: 7 half-space sets used as controls
+ok   V11_d8 (deg 8) half-space set: V=11 b=4 h=3 U=(0, 7, 9) D=-deg=8 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V11_d8 (deg 8) half-space set: V=11 b=4 h=3 U=(1, 7, 10) D=-deg=8 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V11_d8 (deg 8) half-space set: V=11 b=4 h=4 U=(3, 4, 6, 8) D=-deg=8 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V11_d8 (deg 8) half-space set: V=11 b=4 h=4 U=(0, 2, 4, 10) D=-deg=8 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V11_d8 (deg 8) half-space set: V=11 b=4 h=4 U=(2, 5, 8, 10) D=-deg=8 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V11_d8 (deg 8) half-space set: V=11 b=4 h=5 U=(1, 2, 3, 4, 6) D=-deg=8 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V11_d8 (deg 8) half-space set: V=11 b=4 h=5 U=(0, 1, 2, 4, 10) D=-deg=8 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V11_d8 (deg 8) half-space set: V=11 b=4 h=5 U=(0, 1, 4, 7, 9) D=-deg=8 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V11_d8: V=11 deg=8: 8 half-space sets used as controls
+ok   V12_d8_w4 (deg 8) half-space set: V=12 b=4 h=3 U=(2, 3, 11) D=-deg=8 f_b(h)=9 | fans 24 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d8_w4 (deg 8) half-space set: V=12 b=4 h=4 U=(0, 6, 8, 10) D=-deg=8 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d8_w4 (deg 8) half-space set: V=12 b=4 h=4 U=(1, 3, 5, 7) D=-deg=8 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d8_w4 (deg 8) half-space set: V=12 b=4 h=4 U=(2, 5, 8, 10) D=-deg=8 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d8_w4 (deg 8) half-space set: V=12 b=4 h=5 U=(2, 3, 4, 5, 11) D=-deg=8 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d8_w4 (deg 8) half-space set: V=12 b=4 h=5 U=(0, 2, 4, 5, 6) D=-deg=8 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d8_w4 (deg 8) half-space set: V=12 b=4 h=5 U=(0, 1, 4, 5, 9) D=-deg=8 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V12_d8_w4: V=12 deg=8: 7 half-space sets used as controls
+ok   V12_d9_S (deg 9) half-space set: V=12 b=4 h=4 U=(1, 3, 5, 7) D=-deg=9 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_S (deg 9) half-space set: V=12 b=4 h=4 U=(0, 7, 8, 10) D=-deg=9 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_S (deg 9) half-space set: V=12 b=4 h=4 U=(0, 4, 7, 10) D=-deg=9 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_S (deg 9) half-space set: V=12 b=4 h=5 U=(0, 7, 9, 10, 11) D=-deg=9 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_S (deg 9) half-space set: V=12 b=4 h=5 U=(0, 7, 8, 9, 10) D=-deg=9 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d9_S (deg 9) half-space set: V=12 b=4 h=5 U=(0, 1, 4, 7, 9) D=-deg=9 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V12_d9_S: V=12 deg=9: 6 half-space sets used as controls
+ok   V14_d15_86 (deg 15) half-space set: V=14 b=5 h=5 U=(1, 3, 5, 7, 9) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_86 (deg 15) half-space set: V=14 b=5 h=5 U=(0, 2, 8, 10, 12) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_86 (deg 15) half-space set: V=14 b=5 h=5 U=(1, 2, 4, 7, 12) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_86 (deg 15) half-space set: V=14 b=5 h=6 U=(0, 1, 2, 4, 6, 13) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_86 (deg 15) half-space set: V=14 b=5 h=6 U=(6, 8, 10, 11, 12, 13) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_86 (deg 15) half-space set: V=14 b=5 h=6 U=(0, 2, 5, 8, 9, 11) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V14_d15_86: V=14 deg=15: 6 half-space sets used as controls
+ok   V14_d15_84 (deg 15) half-space set: V=14 b=5 h=5 U=(6, 8, 9, 11, 13) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_84 (deg 15) half-space set: V=14 b=5 h=5 U=(3, 5, 7, 9, 11) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_84 (deg 15) half-space set: V=14 b=5 h=5 U=(1, 3, 4, 7, 12) D=-deg=15 f_b(h)=15 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_84 (deg 15) half-space set: V=14 b=5 h=6 U=(6, 8, 9, 10, 11, 13) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_84 (deg 15) half-space set: V=14 b=5 h=6 U=(6, 8, 10, 11, 12, 13) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V14_d15_84 (deg 15) half-space set: V=14 b=5 h=6 U=(1, 3, 4, 7, 9, 12) D=-deg=15 f_b(h)=15 | fans 384 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V14_d15_84: V=14 deg=15: 6 half-space sets used as controls
+ok   V12_d10_57 (deg 10) half-space set: V=12 b=4 h=4 U=(0, 2, 4, 10) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d10_57 (deg 10) half-space set: V=12 b=4 h=4 U=(1, 7, 9, 11) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d10_57 (deg 10) half-space set: V=12 b=4 h=4 U=(2, 4, 7, 11) D=-deg=10 f_b(h)=10 | fans 64 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d10_57 (deg 10) half-space set: V=12 b=4 h=5 U=(0, 1, 7, 9, 11) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d10_57 (deg 10) half-space set: V=12 b=4 h=5 U=(5, 6, 7, 9, 11) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+ok   V12_d10_57 (deg 10) half-space set: V=12 b=4 h=5 U=(0, 1, 5, 8, 9) D=-deg=10 f_b(h)=10 | fans 160 mismatches 0 | rad.py SAT@D,D+1: [True, False] | mine: [True, False]
+V12_d10_57: V=12 deg=10: 6 half-space sets used as controls
+
+154 controls
+1 controls AT the bound f_b(h): (V=10, h=2)
+3 controls AT the bound f_b(h): (V=10, h=3)
+3 controls AT the bound f_b(h): (V=10, h=4)
+3 controls AT the bound f_b(h): (V=11, h=4)
+3 controls AT the bound f_b(h): (V=11, h=5)
+1 controls AT the bound f_b(h): (V=12, h=3)
+6 controls AT the bound f_b(h): (V=12, h=4)
+6 controls AT the bound f_b(h): (V=12, h=5)
+3 controls AT the bound f_b(h): (V=13, h=5)
+3 controls AT the bound f_b(h): (V=13, h=6)
+9 controls AT the bound f_b(h): (V=14, h=5)
+9 controls AT the bound f_b(h): (V=14, h=6)
+3 controls AT the bound f_b(h): (V=7, h=2)
+3 controls AT the bound f_b(h): (V=7, h=3)
+6 controls AT the bound f_b(h): (V=8, h=2)
+3 controls AT the bound f_b(h): (V=8, h=3)
+3 controls AT the bound f_b(h): (V=9, h=3)
+3 controls AT the bound f_b(h): (V=9, h=4)
+154 controls passed
+0 fan mismatches
+15896 fans compared

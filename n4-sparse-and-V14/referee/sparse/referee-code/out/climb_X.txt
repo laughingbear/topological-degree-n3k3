@@ -1,0 +1,34 @@
+X V=6 |X|=1: best max|w+w^X| = 2  bound = 2  attained
+X V=6 |X|=2: best max|w+w^X| = 1  bound = 1  attained
+X V=7 |X|=1: best max|w+w^X| = 3  bound = 3  attained
+X V=7 |X|=2: best max|w+w^X| = 2  bound = 2  attained
+X V=8 |X|=1: best max|w+w^X| = 4  bound = 4  attained
+X V=8 |X|=2: best max|w+w^X| = 3  bound = 3  attained
+X V=8 |X|=3: best max|w+w^X| = 2  bound = 2  attained
+X V=9 |X|=1: best max|w+w^X| = 5  bound = 5  attained
+X V=9 |X|=2: best max|w+w^X| = 4  bound = 4  attained
+X V=9 |X|=3: best max|w+w^X| = 3  bound = 3  attained
+X V=10 |X|=1: best max|w+w^X| = 6  bound = 6  attained
+X V=10 |X|=2: best max|w+w^X| = 5  bound = 5  attained
+X V=10 |X|=3: best max|w+w^X| = 4  bound = 4  attained
+X V=10 |X|=4: best max|w+w^X| = 3  bound = 3  attained
+X V=11 |X|=1: best max|w+w^X| = 6  bound = 7  not attained
+X V=11 |X|=2: best max|w+w^X| = 6  bound = 6  attained
+X V=11 |X|=3: best max|w+w^X| = 5  bound = 5  attained
+X V=11 |X|=4: best max|w+w^X| = 4  bound = 4  attained
+X V=12 |X|=1: best max|w+w^X| = 8  bound = 8  attained
+X V=12 |X|=2: best max|w+w^X| = 7  bound = 7  attained
+X V=12 |X|=3: best max|w+w^X| = 6  bound = 6  attained
+X V=12 |X|=4: best max|w+w^X| = 5  bound = 5  attained
+X V=12 |X|=5: best max|w+w^X| = 4  bound = 4  attained
+X V=13 |X|=1: best max|w+w^X| = 8  bound = 9  not attained
+X V=13 |X|=2: best max|w+w^X| = 8  bound = 8  attained
+X V=13 |X|=3: best max|w+w^X| = 7  bound = 7  attained
+X V=13 |X|=4: best max|w+w^X| = 6  bound = 6  attained
+X V=13 |X|=5: best max|w+w^X| = 5  bound = 5  attained
+X V=14 |X|=1: best max|w+w^X| = 10  bound = 10  attained
+X V=14 |X|=2: best max|w+w^X| = 8  bound = 9  not attained
+X V=14 |X|=3: best max|w+w^X| = 7  bound = 8  not attained
+X V=14 |X|=4: best max|w+w^X| = 6  bound = 7  not attained
+X V=14 |X|=5: best max|w+w^X| = 6  bound = 6  attained
+X V=14 |X|=6: best max|w+w^X| = 5  bound = 5  attained

@@ -1,0 +1,2 @@
+  V=10 h=1 U=(0,): max sum = h*b - 0 = 3  (0.0 s)
+V=10 b=3 h=1: types 1; pattern-only max = 3 (= hb - 0); depth law f = 3; deficits by count: {0: 1}; 0 s

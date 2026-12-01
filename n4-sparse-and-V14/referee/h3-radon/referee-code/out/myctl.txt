@@ -1,0 +1,1 @@
+my encoder: 60 random real configurations (any sign of deg), SAT at K=-deg and UNSAT at K=-deg+1 in 60

@@ -1,0 +1,7 @@
+  U=(0, 1): UNSAT (0.5 s)
+  U=(0, 2): UNSAT (0.4 s)
+  U=(0, 3): UNSAT (0.5 s)
+  U=(0, 4): UNSAT (0.4 s)
+  U=(0, 5): UNSAT (0.4 s)
+  U=(0, 6): UNSAT (0.3 s)
+V=12 b=4 h=2 solver=cd19 mode=full: "sum >= 8" (f_b(h) = 7) over 6 classes: {'SAT': 0, 'UNSAT': 6}; total 8 s

@@ -1,0 +1,50 @@
+Lemma W (h = 1), K = b + 1:
+  V=7: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=9: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+pairs, K = 2b (the calibration R3):
+  V=7 distance=1: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'UNSAT'}
+  V=7 distance=2: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=7 distance=3: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8 distance=1: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8 distance=2: {'glued+(R)': 'SAT', 'glued, no (R)': 'SAT', 'unglued+(R)': 'SAT'}
+  V=8 distance=3: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8 distance=4: {'glued+(R)': 'SAT', 'glued, no (R)': 'SAT', 'unglued+(R)': 'SAT'}
+  V=9 distance=1: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'UNSAT'}
+  V=9 distance=2: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=9 distance=3: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=9 distance=4: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 distance=1: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 distance=2: {'glued+(R)': 'SAT', 'glued, no (R)': 'SAT', 'unglued+(R)': 'SAT'}
+  V=10 distance=3: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 distance=4: {'glued+(R)': 'SAT', 'glued, no (R)': 'SAT', 'unglued+(R)': 'SAT'}
+  V=10 distance=5: {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+triples, K = 3b - 1 (R4 / Proposition T1):
+  V=8 U=(0, 1, 2): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'UNSAT'}
+  V=8 U=(0, 1, 3): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8 U=(0, 1, 4): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8 U=(0, 2, 4): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8 U=(0, 2, 5): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 1, 2): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'UNSAT'}
+  V=10 U=(0, 1, 3): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 1, 4): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 1, 5): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 2, 4): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 2, 5): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 2, 6): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 3, 6): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+triples, K = 3b (trivial bound from Lemma W is 3b):
+  V=8 U=(0, 1, 2): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'UNSAT'}
+  V=8 U=(0, 1, 3): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8 U=(0, 1, 4): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'UNSAT'}
+  V=8 U=(0, 2, 4): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=8 U=(0, 2, 5): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 1, 2): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'UNSAT'}
+  V=10 U=(0, 1, 3): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 1, 4): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 1, 5): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 2, 4): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 2, 5): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 2, 6): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}
+  V=10 U=(0, 3, 6): {'glued+(R)': 'UNSAT', 'glued, no (R)': 'UNSAT', 'unglued+(R)': 'SAT'}

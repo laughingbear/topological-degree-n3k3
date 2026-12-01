@@ -1,0 +1,13 @@
+  U=(0, 1, 2): UNSAT (0.5 s)
+  U=(0, 1, 3): UNSAT (0.5 s)
+  U=(0, 1, 4): UNSAT (0.5 s)
+  U=(0, 1, 5): UNSAT (0.4 s)
+  U=(0, 1, 6): UNSAT (0.4 s)
+  U=(0, 2, 4): UNSAT (0.7 s)
+  U=(0, 2, 5): UNSAT (0.5 s)
+  U=(0, 2, 6): UNSAT (0.6 s)
+  U=(0, 2, 7): UNSAT (0.4 s)
+  U=(0, 3, 6): UNSAT (0.6 s)
+  U=(0, 3, 7): UNSAT (0.5 s)
+  U=(0, 4, 8): UNSAT (0.8 s)
+V=12 b=4 h=3 solver=cd19 mode=full: "sum >= 10" (f_b(h) = 9) over 12 classes: {'SAT': 0, 'UNSAT': 12}; total 18 s

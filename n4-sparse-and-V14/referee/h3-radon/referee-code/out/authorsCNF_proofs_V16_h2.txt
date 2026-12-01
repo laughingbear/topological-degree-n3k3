@@ -1,0 +1,9 @@
+  U=(0, 1): UNSAT (Glucose4 1.6 s), proof VERIFIED (8 kB)
+  U=(0, 2): UNSAT (Glucose4 1.9 s), proof VERIFIED (8 kB)
+  U=(0, 3): UNSAT (Glucose4 1.8 s), proof VERIFIED (8 kB)
+  U=(0, 4): UNSAT (Glucose4 1.9 s), proof VERIFIED (8 kB)
+  U=(0, 5): UNSAT (Glucose4 1.8 s), proof VERIFIED (8 kB)
+  U=(0, 6): UNSAT (Glucose4 1.9 s), proof VERIFIED (27 kB)
+  U=(0, 7): UNSAT (Glucose4 1.8 s), proof VERIFIED (8 kB)
+  U=(0, 8): UNSAT (Glucose4 2.0 s), proof VERIFIED (11 kB)
+authors' CNF, V=16 h=2 K=12, 8 of 8 classes: {'UNSAT, proof VERIFIED': 8, 'UNSAT, proof NOT verified': 0, 'SAT': 0}

@@ -1,0 +1,4 @@
+bundle's pat.py best() re-run by the referee with dmax=9 (the bundle logs stop at dmax = h(h-1)/2+2 = 5 and print "None"):
+V=13 U=(0,1,2): deficit 6, max sum 9
+V=15 U=(0,1,2): deficit 7, max sum 11
+V=16 U=(0,1,2): deficit 6, max sum 12

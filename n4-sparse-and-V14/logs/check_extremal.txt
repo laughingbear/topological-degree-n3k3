@@ -1,0 +1,14 @@
+V=10 b=3 h=2 U=[5, 9]: minors nonzero True; deg -5 (second u: -5); f_b(h) = 5; at the bound
+V=10 b=3 h=2 U=[0, 6]: minors nonzero True; deg 5 (second u: 5); f_b(h) = 5; at the bound
+V=10 b=3 h=3 U=[0, 2, 5]: minors nonzero True; deg 6 (second u: 6); f_b(h) = 6; at the bound
+V=12 b=4 h=4 U=[0, 2, 5, 7]: minors nonzero True; deg 10 (second u: 10); f_b(h) = 10; at the bound
+V=12 b=4 h=2 U=[7, 11]: minors nonzero True; deg -7 (second u: -7); f_b(h) = 7; at the bound
+V=12 b=4 h=2 U=[1, 7]: minors nonzero True; deg 7 (second u: 7); f_b(h) = 7; at the bound
+V=14 b=5 h=2 U=[9, 13]: minors nonzero True; deg -9 (second u: -9); f_b(h) = 9; at the bound
+V=14 b=5 h=2 U=[1, 9]: minors nonzero True; deg 9 (second u: 9); f_b(h) = 9; at the bound
+V=16 b=6 h=2 U=[9, 15]: minors nonzero True; deg -11 (second u: -11); f_b(h) = 11; at the bound
+V=12 b=4 h=3 U=[0, 2, 9]: minors nonzero True; deg 9 (second u: 9); f_b(h) = 9; at the bound
+V=12 b=4 h=3 U=[0, 2, 5]: minors nonzero True; deg 9 (second u: 9); f_b(h) = 9; at the bound
+V=14 b=5 h=3 U=[0, 2, 5]: minors nonzero True; deg 12 (second u: 12); f_b(h) = 12; at the bound
+V=14 b=5 h=4 U=[0, 2, 7, 9]: minors nonzero True; deg 14 (second u: 14); f_b(h) = 14; at the bound
+13 configurations, 13 exactly at the bound of (H)

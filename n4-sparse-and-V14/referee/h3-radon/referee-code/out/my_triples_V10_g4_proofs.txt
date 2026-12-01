@@ -1,0 +1,8 @@
+V=10 b=3 gaps=(1, 1, 8) U=(0, 1, 2):  [3b-1] (R) only: UNSAT proof VERIFIED (19 kB)  [3b-2] (R) only: UNSAT proof VERIFIED (20 kB)
+V=10 b=3 gaps=(1, 2, 7) U=(0, 1, 3):  [3b-1] (R) only: UNSAT proof VERIFIED (18 kB)  [3b-2] (R) only: SAT; +GP dist<=1 (6 pts): SAT; +GP dist<=2 (8 pts): SAT; +all GP: UNSAT proof VERIFIED (22 kB)
+V=10 b=3 gaps=(1, 3, 6) U=(0, 1, 4):  [3b-1] (R) only: UNSAT proof VERIFIED (19 kB)  [3b-2] (R) only: SAT; +GP dist<=1 (7 pts): SAT; +GP dist<=2 (9 pts): UNSAT proof VERIFIED (22 kB)
+V=10 b=3 gaps=(1, 4, 5) U=(0, 1, 5):  [3b-1] (R) only: UNSAT proof VERIFIED (18 kB)  [3b-2] (R) only: UNSAT proof VERIFIED (166 kB)
+V=10 b=3 gaps=(2, 2, 6) U=(0, 2, 4):  [3b-1] (R) only: UNSAT proof VERIFIED (20 kB)  [3b-2] (R) only: SAT; +GP dist<=1 (7 pts): SAT; +GP dist<=2 (9 pts): SAT; +all GP: UNSAT proof VERIFIED (38 kB)
+V=10 b=3 gaps=(2, 3, 5) U=(0, 2, 5):  [3b-1] (R) only: UNSAT proof VERIFIED (19 kB)  [3b-2] (R) only: SAT; +GP dist<=1 (8 pts): SAT; +GP dist<=2 (10 pts): UNSAT proof VERIFIED (21 kB)
+V=10 b=3 gaps=(2, 4, 4) U=(0, 2, 6):  [3b-1] (R) only: UNSAT proof VERIFIED (19 kB)  [3b-2] (R) only: SAT; +GP dist<=1 (8 pts): SAT; +GP dist<=2 (10 pts): UNSAT proof VERIFIED (39 kB)
+V=10 b=3 gaps=(3, 3, 4) U=(0, 3, 6):  [3b-1] (R) only: UNSAT proof VERIFIED (18 kB)  [3b-2] (R) only: SAT; +GP dist<=1 (9 pts): SAT; +GP dist<=2 (10 pts): UNSAT proof VERIFIED (24 kB)

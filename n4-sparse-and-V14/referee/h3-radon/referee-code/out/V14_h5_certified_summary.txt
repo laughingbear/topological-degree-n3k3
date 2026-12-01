@@ -1,0 +1,1 @@
+(V, h) = (14, 5), K = 16, mode lean, referee encoder + Glucose 4 + rupcheck: classes 79; with UNSAT and proof VERIFIED: 79; missing: []

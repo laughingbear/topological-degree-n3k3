@@ -1,0 +1,7 @@
+V=7: sparse X not adjacent to y: 7 sets; "w + w^X + |X| >= V-2" satisfiable (either fan): 0; "= V-3" attainable: 7 | control, X with an adjacent pair (|X|<=3): 7 sets, bound broken in 7
+V=8: sparse X not adjacent to y: 12 sets; "w + w^X + |X| >= V-2" satisfiable (either fan): 0; "= V-3" attainable: 12 | control, X with an adjacent pair (|X|<=3): 13 sets, bound broken in 13
+V=9: sparse X not adjacent to y: 20 sets; "w + w^X + |X| >= V-2" satisfiable (either fan): 0; "= V-3" attainable: 20 | control, X with an adjacent pair (|X|<=3): 21 sets, bound broken in 21
+V=10: sparse X not adjacent to y: 33 sets; "w + w^X + |X| >= V-2" satisfiable (either fan): 0; "= V-3" attainable: 33 | control, X with an adjacent pair (|X|<=3): 31 sets, bound broken in 31
+V=11: sparse X not adjacent to y: 54 sets; "w + w^X + |X| >= V-2" satisfiable (either fan): 0; "= V-3" attainable: 54 | control, X with an adjacent pair (|X|<=3): 43 sets, bound broken in 43
+V=12: sparse X not adjacent to y: 88 sets; "w + w^X + |X| >= V-2" satisfiable (either fan): 0; "= V-3" attainable: 88 | control, X with an adjacent pair (|X|<=3): 57 sets, bound broken in 57
+V=13: sparse X not adjacent to y: 143 sets; "w + w^X + |X| >= V-2" satisfiable (either fan): 0; "= V-3" attainable: 143 | control, X with an adjacent pair (|X|<=3): 73 sets, bound broken in 73

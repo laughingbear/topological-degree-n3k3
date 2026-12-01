@@ -1,0 +1,92 @@
+X1. pairs, K = 2b, ALL GP relations, with and without (R)  [without (R) = no half-space hypothesis: background README sec. 5 says maps with S = 2b exist exactly at even V, even distance]
+  V=7 distance=1: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=7 distance=2: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=7 distance=3: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=8 distance=1: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=8 distance=2: all GP + (R): UNSAT | all GP, no (R): SAT
+  V=8 distance=3: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=8 distance=4: all GP + (R): UNSAT | all GP, no (R): SAT
+  V=9 distance=1: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=9 distance=2: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=9 distance=3: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=9 distance=4: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=10 distance=1: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=10 distance=2: all GP + (R): UNSAT | all GP, no (R): SAT
+  V=10 distance=3: all GP + (R): UNSAT | all GP, no (R): UNSAT
+  V=10 distance=4: all GP + (R): UNSAT | all GP, no (R): SAT
+  V=10 distance=5: all GP + (R): UNSAT | all GP, no (R): UNSAT
+X2. triples, K = 3b - 1, NO GP: with (R) / without (R), V = 12, 14  (R4 states this only for V = 8, 10)
+  V=12 U=(0, 1, 2): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 1, 3): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 1, 4): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 1, 5): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 1, 6): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 2, 4): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 2, 5): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 2, 6): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 2, 7): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 3, 6): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 3, 7): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=12 U=(0, 4, 8): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 1, 2): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 1, 3): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 1, 4): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 1, 5): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 1, 6): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 1, 7): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 2, 4): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 2, 5): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 2, 6): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 2, 7): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 2, 8): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 3, 6): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 3, 7): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 3, 8): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 4, 8): (R) only: UNSAT | nothing at all (signs only): UNSAT
+  V=14 U=(0, 4, 9): (R) only: UNSAT | nothing at all (signs only): UNSAT
+X3. pairs, K = 2b at V = 12, 14, 16 (R3 states the pattern for V = 7..10): (R) only; + GP inside pair+-2; + all GP
+  V=11 distance=1: (R) only: UNSAT
+  V=11 distance=2: (R) only: UNSAT
+  V=11 distance=3: (R) only: UNSAT
+  V=11 distance=4: (R) only: UNSAT
+  V=11 distance=5: (R) only: UNSAT
+  V=12 distance=1: (R) only: UNSAT
+  V=12 distance=2: (R) only: SAT | +GP inside pair+-2 (7 of 12 pts): SAT | +all GP: UNSAT
+  V=12 distance=3: (R) only: UNSAT
+  V=12 distance=4: (R) only: SAT | +GP inside pair+-2 (9 of 12 pts): UNSAT
+  V=12 distance=5: (R) only: UNSAT
+  V=12 distance=6: (R) only: SAT | +GP inside pair+-2 (10 of 12 pts): SAT | +all GP: UNSAT
+  V=13 distance=1: (R) only: UNSAT
+  V=13 distance=2: (R) only: UNSAT
+  V=13 distance=3: (R) only: UNSAT
+  V=13 distance=4: (R) only: UNSAT
+  V=13 distance=5: (R) only: UNSAT
+  V=13 distance=6: (R) only: UNSAT
+  V=14 distance=1: (R) only: UNSAT
+  V=14 distance=2: (R) only: SAT | +GP inside pair+-2 (7 of 14 pts): SAT | +all GP: UNSAT
+  V=14 distance=3: (R) only: UNSAT
+  V=14 distance=4: (R) only: SAT | +GP inside pair+-2 (9 of 14 pts): UNSAT
+  V=14 distance=5: (R) only: UNSAT
+  V=14 distance=6: (R) only: SAT | +GP inside pair+-2 (10 of 14 pts): SAT | +all GP: UNSAT
+  V=14 distance=7: (R) only: UNSAT
+  V=16 distance=1: (R) only: UNSAT
+  V=16 distance=2: (R) only: SAT | +GP inside pair+-2 (7 of 16 pts): SAT | +all GP: UNSAT
+  V=16 distance=3: (R) only: UNSAT
+  V=16 distance=4: (R) only: SAT | +GP inside pair+-2 (9 of 16 pts): UNSAT
+  V=16 distance=5: (R) only: UNSAT
+  V=16 distance=6: (R) only: SAT | +GP inside pair+-2 (10 of 16 pts): SAT | +all GP: UNSAT
+  V=16 distance=7: (R) only: UNSAT
+  V=16 distance=8: (R) only: SAT | +GP inside pair+-2 (10 of 16 pts): SAT | +all GP: UNSAT
+X4. triples at V = 12, K = 3b - 2 = 10 (one above the bound 3b - 3 = 9): the ladder of R4
+  V=12 U=(0, 1, 2): (R) only: UNSAT
+  V=12 U=(0, 1, 3): (R) only: SAT; +GP dist<=1 (6 of 12 pts): SAT; +GP dist<=2 (8 of 12 pts): SAT; +all GP: UNSAT
+  V=12 U=(0, 1, 4): (R) only: SAT; +GP dist<=1 (7 of 12 pts): SAT; +GP dist<=2 (9 of 12 pts): UNSAT
+  V=12 U=(0, 1, 5): (R) only: UNSAT
+  V=12 U=(0, 1, 6): (R) only: UNSAT
+  V=12 U=(0, 2, 4): (R) only: SAT; +GP dist<=1 (7 of 12 pts): SAT; +GP dist<=2 (9 of 12 pts): SAT; +all GP: UNSAT
+  V=12 U=(0, 2, 5): (R) only: SAT; +GP dist<=1 (8 of 12 pts): SAT; +GP dist<=2 (10 of 12 pts): SAT; +all GP: UNSAT
+  V=12 U=(0, 2, 6): (R) only: SAT; +GP dist<=1 (8 of 12 pts): SAT; +GP dist<=2 (11 of 12 pts): SAT; +all GP: UNSAT
+  V=12 U=(0, 2, 7): (R) only: SAT; +GP dist<=1 (8 of 12 pts): SAT; +GP dist<=2 (12 of 12 pts): UNSAT
+  V=12 U=(0, 3, 6): (R) only: SAT; +GP dist<=1 (9 of 12 pts): SAT; +GP dist<=2 (11 of 12 pts): UNSAT
+  V=12 U=(0, 3, 7): (R) only: SAT; +GP dist<=1 (9 of 12 pts): SAT; +GP dist<=2 (12 of 12 pts): UNSAT
+  V=12 U=(0, 4, 8): (R) only: SAT; +GP dist<=1 (9 of 12 pts): SAT; +GP dist<=2 (12 of 12 pts): UNSAT

@@ -1,0 +1,11 @@
+  U=(0, 2, 4, 6, 8): UNSAT (30.5 s) proof VERIFIED (13480 kB)
+  U=(0, 2, 4, 6, 9): UNSAT (17.2 s) proof VERIFIED (7662 kB)
+  U=(0, 2, 4, 6, 10): UNSAT (24.6 s) proof VERIFIED (9630 kB)
+  U=(0, 2, 4, 7, 9): UNSAT (11.3 s) proof VERIFIED (6156 kB)
+  U=(0, 2, 4, 7, 10): UNSAT (9.7 s) proof VERIFIED (6519 kB)
+  U=(0, 2, 4, 7, 11): UNSAT (6.7 s) proof VERIFIED (5007 kB)
+  U=(0, 2, 4, 8, 10): UNSAT (16.2 s) proof VERIFIED (9682 kB)
+  U=(0, 2, 5, 7, 10): UNSAT (8.4 s) proof VERIFIED (3634 kB)
+  U=(0, 2, 5, 8, 10): UNSAT (7.8 s) proof VERIFIED (5267 kB)
+  U=(0, 2, 5, 8, 11): UNSAT (6.9 s) proof VERIFIED (3944 kB)
+V=14 b=5 h=5 solver=g4 mode=lean: "sum >= 16" (f_b(h) = 15) over 10 classes: {'SAT': 0, 'UNSAT': 10}; total 569 s

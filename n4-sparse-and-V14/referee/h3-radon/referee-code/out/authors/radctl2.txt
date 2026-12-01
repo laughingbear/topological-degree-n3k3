@@ -1,0 +1,4 @@
+V=9 h=3: "sum >= f = 6" satisfiable for U = (0, 2, 4)
+V=10 h=3: "sum >= f = 6" satisfiable for U = (0, 1, 3)
+V=12 h=2: "sum >= f = 7" satisfiable for U = (0, 1)
+V=12 h=3: "sum >= f = 9" satisfiable for U = (0, 1, 3)

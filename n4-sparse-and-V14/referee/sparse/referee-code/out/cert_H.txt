@@ -1,0 +1,17 @@
+V=8 b=2: all 70 minors nonzero; deg C = 3 (5 test vectors, two implementations)
+   half-space set of size 2: l = [1, 7, -5, 7], U = (1, 4); f_b(h) = 3; (H) says |deg| <= 3: ok
+   half-space set of size 3: l = [-2, 3, 8, -6], U = (3, 4, 6); f_b(h) = 3; (H) says |deg| <= 3: ok
+   half-space set of size 4: l = [-4, -6, 2, 6], U = (2, 3, 5, 7); f_b(h) = 2; (H) says |deg| <= 2: VIOLATED
+   half-space set of size 5: l = [-4, -7, -5, 5], U = (0, 1, 2, 5, 7); f_b(h) = 0; (H) says |deg| <= 0: VIOLATED
+   half-space set of size 6: l = [-6, 0, 4, 1], U = (1, 3, 4, 5, 6, 7); f_b(h) = -3; (H) says |deg| <= -3: VIOLATED
+V=10 b=3: all 210 minors nonzero; deg C = -6 (5 test vectors, two implementations)
+   half-space set of size 3: l = [-4, -8, -6, 3], U = (1, 4, 8); f_b(h) = 6; (H) says |deg| <= 6: ok
+   half-space set of size 4: l = [0, -1, -5, 9], U = (1, 2, 5, 8); f_b(h) = 6; (H) says |deg| <= 6: ok
+   half-space set of size 5: l = [5, -5, 3, -7], U = (0, 4, 6, 7, 9); f_b(h) = 5; (H) says |deg| <= 5: VIOLATED
+   half-space set of size 6: l = [8, -7, -6, 8], U = (1, 2, 4, 5, 7, 8); f_b(h) = 3; (H) says |deg| <= 3: VIOLATED
+   half-space set of size 7: l = [3, 8, 6, -3], U = (0, 2, 3, 5, 6, 7, 9); f_b(h) = 0; (H) says |deg| <= 0: VIOLATED
+V=7 b=2: all 35 minors nonzero; deg C = 3 (5 test vectors, two implementations)
+   half-space set of size 2: l = [-8, 8, 3, 3], U = (3, 6); f_b(h) = 3; (H) says |deg| <= 3: ok
+   half-space set of size 3: l = [-6, -6, -9, 5], U = (1, 4, 6); f_b(h) = 3; (H) says |deg| <= 3: ok
+   half-space set of size 4: l = [9, -6, -7, -2], U = (0, 1, 4, 5); f_b(h) = 2; (H) says |deg| <= 2: VIOLATED
+   half-space set of size 5: l = [-1, 2, 8, 3], U = (0, 2, 3, 5, 6); f_b(h) = 0; (H) says |deg| <= 0: VIOLATED

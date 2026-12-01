@@ -1,0 +1,5 @@
+V=10 U=(0, 1, 2) K=3b-2=7: no (R), no GP: UNSAT
+V=10 U=(0, 1, 5) K=3b-2=7: no (R), no GP: UNSAT
+V=12 U=(0, 1, 2) K=3b-2=10: no (R), no GP: UNSAT
+V=12 U=(0, 1, 5) K=3b-2=10: no (R), no GP: UNSAT
+V=12 U=(0, 1, 6) K=3b-2=10: no (R), no GP: UNSAT

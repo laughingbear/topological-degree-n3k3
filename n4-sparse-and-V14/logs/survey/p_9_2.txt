@@ -1,0 +1,5 @@
+  V=9 h=2 U=(0, 1): max sum = h*b - 2 = 4  (0.0 s)
+  V=9 h=2 U=(0, 2): max sum = h*b - 1 = 5  (0.0 s)
+  V=9 h=2 U=(0, 3): max sum = h*b - 1 = 5  (0.0 s)
+  V=9 h=2 U=(0, 4): max sum = h*b - 1 = 5  (0.0 s)
+V=9 b=3 h=2: types 4; pattern-only max = 5 (= hb - 1); depth law f = 5; deficits by count: {1: 3, 2: 1}; 0 s

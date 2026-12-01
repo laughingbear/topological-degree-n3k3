@@ -1,0 +1,9 @@
+XB V=6: best max(|w+w^X| + blocks) over non-sparse X = 3  bound = 3  attained
+XB V=7: best max(|w+w^X| + blocks) over non-sparse X = 4  bound = 4  attained
+XB V=8: best max(|w+w^X| + blocks) over non-sparse X = 5  bound = 5  attained
+XB V=9: best max(|w+w^X| + blocks) over non-sparse X = 6  bound = 6  attained
+XB V=10: best max(|w+w^X| + blocks) over non-sparse X = 7  bound = 7  attained
+XB V=11: best max(|w+w^X| + blocks) over non-sparse X = 8  bound = 8  attained
+XB V=12: best max(|w+w^X| + blocks) over non-sparse X = 9  bound = 9  attained
+XB V=13: best max(|w+w^X| + blocks) over non-sparse X = 10  bound = 10  attained
+XB V=14: best max(|w+w^X| + blocks) over non-sparse X = 11  bound = 11  attained

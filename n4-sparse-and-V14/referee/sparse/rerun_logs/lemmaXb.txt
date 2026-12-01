@@ -1,0 +1,4 @@
+V=8: all X disjoint from y, y+-1: 31 sets; "w + w^X >= V-2-blocks" satisfiable: 0; "= V-3-blocks" attainable: 31
+V=9: all X disjoint from y, y+-1: 63 sets; "w + w^X >= V-2-blocks" satisfiable: 0; "= V-3-blocks" attainable: 63
+V=10: all X disjoint from y, y+-1: 127 sets; "w + w^X >= V-2-blocks" satisfiable: 0; "= V-3-blocks" attainable: 127
+V=11: all X disjoint from y, y+-1: 255 sets; "w + w^X >= V-2-blocks" satisfiable: 0; "= V-3-blocks" attainable: 255

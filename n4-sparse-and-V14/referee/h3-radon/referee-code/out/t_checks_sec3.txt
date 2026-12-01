@@ -1,0 +1,6 @@
+4 ('section 3, V=10: B at z: Z in (M,R,X,Y): one-sided examples (w = +-b in the three maps, exact): corner inside the tetrahedron', True)
+9 ('section 3, V=8: A at x: X in (Y,B,Z,A): one-sided examples (w = +-b in the three maps, exact): corner inside the tetrahedron', True)
+6 ('section 3, V=8: A at z: Z in (Y,A,X,B): one-sided examples (w = +-b in the three maps, exact): corner inside the tetrahedron', True)
+10 ('section 3, V=8: B at x: X in (Y,M,R,Z): one-sided examples (w = +-b in the three maps, exact): corner inside the tetrahedron', True)
+13 ('section 3, V=8: B at z: Z in (M,R,X,Y): one-sided examples (w = +-b in the three maps, exact): corner inside the tetrahedron', True)
+1 ('step "negating the neighbour y: patterns are k=0 and k=b": V=10', True)

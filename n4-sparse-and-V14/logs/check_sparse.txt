@@ -1,0 +1,12 @@
+V=6 done: cumulative {'maps': 150, 'F': 253, 'X': 3600, 'P': 2550, 'Xeq': 502, 'Peq': 322}
+V=7 done: cumulative {'maps': 300, 'F': 670, 'X': 10950, 'P': 6750, 'Xeq': 788, 'Peq': 341}
+V=8 done: cumulative {'maps': 450, 'F': 1380, 'X': 25350, 'P': 13650, 'Xeq': 1121, 'Peq': 382}
+V=9 done: cumulative {'maps': 600, 'F': 2289, 'X': 52350, 'P': 24900, 'Xeq': 1473, 'Peq': 385}
+V=10 done: cumulative {'maps': 750, 'F': 3455, 'X': 101850, 'P': 43200, 'Xeq': 1767, 'Peq': 394}
+V=11 done: cumulative {'maps': 900, 'F': 4933, 'X': 190950, 'P': 72900, 'Xeq': 2158, 'Peq': 397}
+V=12 done: cumulative {'maps': 1050, 'F': 6737, 'X': 349350, 'P': 121050, 'Xeq': 2671, 'Peq': 400}
+maps 1050 (V = 6..12); Lemma F: 6737 covering slots; Lemma X: 349350 (y, X) pairs, equality in 2671; Theorem P: 121050 sparse sets, equality (|S| = floor(h(V-2-h)/2)) in 400; failures: 0
+
+real	3m6.780s
+user	3m4.322s
+sys	0m0.025s

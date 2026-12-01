@@ -1,0 +1,57 @@
+summary lines: 55 | p-logs: 55 | summary lines that are a prefix of the matching log last line: 55
+table entries not supported by the logs: 0
+unresolved types (deficit > dmax, value only bounded above by h*b - dmax - 1): 13
+   V=13 h=3 U=(0, 1, 2): log proves only max sum <= 9
+   V=13 h=4 U=(0, 1, 2, 3): log proves only max sum <= 11
+   V=13 h=5 U=(0, 1, 2, 3, 4): log proves only max sum <= 12
+   V=15 h=3 U=(0, 1, 2): log proves only max sum <= 12
+   V=15 h=4 U=(0, 1, 2, 3): log proves only max sum <= 15
+   V=15 h=4 U=(0, 1, 2, 4): log proves only max sum <= 15
+   V=15 h=4 U=(0, 1, 2, 5): log proves only max sum <= 15
+   V=15 h=4 U=(0, 1, 2, 6): log proves only max sum <= 15
+   V=15 h=4 U=(0, 1, 2, 7): log proves only max sum <= 15
+   V=15 h=4 U=(0, 1, 2, 8): log proves only max sum <= 15
+   V=15 h=5 U=(0, 1, 2, 3, 4): log proves only max sum <= 17
+   V=16 h=3 U=(0, 1, 2): log proves only max sum <= 12
+   V=16 h=5 U=(0, 1, 2, 3, 4): log proves only max sum <= 17
+sparse types: 281, above bound: 0, equal: 270, lower: 11
+   lower: [(8, 2, (0, 3), 3, 4), (10, 2, (0, 3), 5, 6), (10, 2, (0, 5), 5, 6), (12, 2, (0, 3), 7, 8), (12, 2, (0, 5), 7, 8), (14, 2, (0, 3), 9, 10), (14, 2, (0, 5), 9, 10), (14, 2, (0, 7), 9, 10), (16, 2, (0, 3), 11, 12), (16, 2, (0, 5), 11, 12), (16, 2, (0, 7), 11, 12)]
+odd V: types above f_b(h), with/without an adjacent pair
+   V=7 h=1: max-f = 0; types above f: 0 of 1; of these sparse: 0; max excess 0
+   V=7 h=2: max-f = 0; types above f: 0 of 3; of these sparse: 0; max excess 0
+   V=7 h=3: max-f = 0; types above f: 0 of 4; of these sparse: 0; max excess 0
+   V=7 h=4 (h>V/2): max-f = 1; types above f: 4 of 4; of these sparse: 0; max excess 1
+   V=9 h=1: max-f = 0; types above f: 0 of 1; of these sparse: 0; max excess 0
+   V=9 h=2: max-f = 0; types above f: 0 of 4; of these sparse: 0; max excess 0
+   V=9 h=3: max-f = 0; types above f: 0 of 7; of these sparse: 0; max excess 0
+   V=9 h=4: max-f = 1; types above f: 1 of 10; of these sparse: 0; max excess 1; types: [(0, 1, 3, 7)]
+   V=9 h=5 (h>V/2): max-f = 2; types above f: 10 of 10; of these sparse: 0; max excess 2
+   V=9 h=6 (h>V/2): max-f = 4; types above f: 7 of 7; of these sparse: 0; max excess 4
+   V=11 h=1: max-f = 0; types above f: 0 of 1; of these sparse: 0; max excess 0
+   V=11 h=2: max-f = 0; types above f: 0 of 5; of these sparse: 0; max excess 0
+   V=11 h=3: max-f = 0; types above f: 0 of 10; of these sparse: 0; max excess 0
+   V=11 h=4: max-f = 1; types above f: 1 of 20; of these sparse: 0; max excess 1; types: [(0, 1, 3, 9)]
+   V=11 h=5: max-f = 1; types above f: 10 of 26; of these sparse: 0; max excess 1
+   V=11 h=6 (h>V/2): max-f = 3; types above f: 25 of 26; of these sparse: 0; max excess 3
+   V=13 h=1: max-f = 0; types above f: 0 of 1; of these sparse: 0; max excess 0
+   V=13 h=2: max-f = 0; types above f: 0 of 6; of these sparse: 0; max excess 0
+   V=13 h=3: max-f = 0; types above f: 0 of 14; of these sparse: 0; max excess 0
+   V=13 h=4: max-f = 1; types above f: 1 of 35; of these sparse: 0; max excess 1; types: [(0, 1, 3, 11)]
+   V=13 h=5: max-f = 1; types above f: 6 of 57; of these sparse: 0; max excess 1
+   V=13 h=6: max-f = 2; types above f: 46 of 76; of these sparse: 0; max excess 2
+   V=15 h=1: max-f = 0; types above f: 0 of 1; of these sparse: 0; max excess 0
+   V=15 h=2: max-f = 0; types above f: 0 of 7; of these sparse: 0; max excess 0
+   V=15 h=3: max-f = 0; types above f: 0 of 19; of these sparse: 0; max excess 0
+   V=15 h=4: max-f = 1; types above f: 1 of 56; of these sparse: 0; max excess 1; types: [(0, 1, 3, 13)]
+   V=15 h=5: max-f = 1; types above f: 7 of 111; of these sparse: 0; max excess 1
+side results:
+   V=7: adjacent pair: 2 (claimed 2b-2 = 2 at odd V); three consecutive: 3 (claimed 3)
+   V=8: adjacent pair: 3 (claimed 2b-2 = 2 at odd V); three consecutive: 4 (claimed 4)
+   V=9: adjacent pair: 4 (claimed 2b-2 = 4 at odd V); three consecutive: 5 (claimed 5)
+   V=10: adjacent pair: 5 (claimed 2b-2 = 4 at odd V); three consecutive: 6 (claimed 6)
+   V=11: adjacent pair: 6 (claimed 2b-2 = 6 at odd V); three consecutive: 7 (claimed 7)
+   V=12: adjacent pair: 7 (claimed 2b-2 = 6 at odd V); three consecutive: 8 (claimed 8)
+   V=13: adjacent pair: 8 (claimed 2b-2 = 8 at odd V); three consecutive: unresolved (<= 9) (claimed 9)
+   V=14: adjacent pair: 9 (claimed 2b-2 = 8 at odd V); three consecutive: 10 (claimed 10)
+   V=15: adjacent pair: 10 (claimed 2b-2 = 10 at odd V); three consecutive: unresolved (<= 12) (claimed 11)
+   V=16: adjacent pair: 11 (claimed 2b-2 = 10 at odd V); three consecutive: unresolved (<= 12) (claimed 12)

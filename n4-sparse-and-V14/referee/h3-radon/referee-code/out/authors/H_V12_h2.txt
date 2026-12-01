@@ -1,0 +1,7 @@
+  U=(0, 1): UNSAT (0.1 s)
+  U=(0, 2): UNSAT (0.1 s)
+  U=(0, 3): UNSAT (0.1 s)
+  U=(0, 4): UNSAT (0.1 s)
+  U=(0, 5): UNSAT (0.1 s)
+  U=(0, 6): UNSAT (0.1 s)
+V=12 b=4 h=2: bound f=7; "sum >= 8" over 6 types of U (up to rotation and reflection): {'UNSAT': 6, 'SAT': 0}; SAT types: []; total 1 s

@@ -1,0 +1,2 @@
+  V=8 h=1 U=(0,): max sum = h*b - 0 = 2  (0.0 s)
+V=8 b=2 h=1: types 1; pattern-only max = 2 (= hb - 0); depth law f = 2; deficits by count: {0: 1}; 0 s

@@ -1,0 +1,5 @@
+V=8 b=2 gaps=(1, 1, 6) U=(0, 6, 7):  [3b-1] (R) only: UNSAT  [3b-2] (R) only: SAT; +GP within distance 1 of U (5 pts): SAT; +GP within distance 2 of U (7 pts): UNSAT
+V=8 b=2 gaps=(1, 2, 5) U=(0, 5, 7):  [3b-1] (R) only: UNSAT  [3b-2] (R) only: SAT; +GP within distance 1 of U (6 pts): SAT; +GP within distance 2 of U (8 pts): UNSAT
+V=8 b=2 gaps=(1, 3, 4) U=(0, 4, 7):  [3b-1] (R) only: UNSAT  [3b-2] (R) only: SAT; +GP within distance 1 of U (7 pts): SAT; +GP within distance 2 of U (8 pts): UNSAT
+V=8 b=2 gaps=(2, 2, 4) U=(0, 4, 6):  [3b-1] (R) only: UNSAT  [3b-2] (R) only: SAT; +GP within distance 1 of U (7 pts): SAT; +GP within distance 2 of U (8 pts): UNSAT
+V=8 b=2 gaps=(2, 3, 3) U=(0, 3, 6):  [3b-1] (R) only: UNSAT  [3b-2] (R) only: SAT; +GP within distance 1 of U (8 pts): UNSAT

@@ -1,0 +1,5 @@
+V=8 b=2: triples, K = 3b-1 = 5, no (R), no GP: {'UNSAT+proof VERIFIED': 5} over 5 classes
+V=10 b=3: triples, K = 3b-1 = 8, no (R), no GP: {'UNSAT+proof VERIFIED': 8} over 8 classes
+V=12 b=4: triples, K = 3b-1 = 11, no (R), no GP: {'UNSAT+proof VERIFIED': 12} over 12 classes
+V=14 b=5: triples, K = 3b-1 = 14, no (R), no GP: {'UNSAT+proof VERIFIED': 16} over 16 classes
+V=16 b=6: triples, K = 3b-1 = 17, no (R), no GP: {'UNSAT+proof VERIFIED': 21} over 21 classes

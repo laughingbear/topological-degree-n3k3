@@ -1,0 +1,1 @@
+{True: 8640, ('sum over ordering = deg L - deg L^(U)', True): 540}

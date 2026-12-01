@@ -1,0 +1,9 @@
+  V=8 h=4 U=(0, 1, 2, 3): max sum = h*b - 4 = 4  (0.0 s)
+  V=8 h=4 U=(0, 1, 2, 4): max sum = h*b - 3 = 5  (0.0 s)
+  V=8 h=4 U=(0, 1, 2, 5): max sum = h*b - 4 = 4  (0.0 s)
+  V=8 h=4 U=(0, 1, 3, 4): max sum = h*b - 4 = 4  (0.0 s)
+  V=8 h=4 U=(0, 1, 3, 5): max sum = h*b - 4 = 4  (0.0 s)
+  V=8 h=4 U=(0, 1, 3, 6): max sum = h*b - 3 = 5  (0.0 s)
+  V=8 h=4 U=(0, 1, 4, 5): max sum = h*b - 3 = 5  (0.0 s)
+  V=8 h=4 U=(0, 2, 4, 6): max sum = h*b - 4 = 4  (0.0 s)
+V=8 b=2 h=4: types 8; pattern-only max = 5 (= hb - 3); depth law f = 2; deficits by count: {3: 3, 4: 5}; 0 s

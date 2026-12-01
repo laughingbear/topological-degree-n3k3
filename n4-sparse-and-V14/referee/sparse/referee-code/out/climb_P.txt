@@ -1,0 +1,47 @@
+P V=6 h=1: best max|S(U)| = 1  bound = 1  attained
+P V=6 h=2: best max|S(U)| = 2  bound = 2  attained
+P V=6 h=3: best max|S(U)| = 1  bound = 1  attained
+   map: [[-63256, -98947, -210338, -205911], [69860, -158712, 662630, 259740], [13063, 9987, 23143, 15849], [29, -41, 55, -23], [139764, -357021, 1325313, 781665], [-13352, -5584, -13852, 7473]]
+P V=7 h=1: best max|S(U)| = 2  bound = 2  attained
+P V=7 h=2: best max|S(U)| = 3  bound = 3  attained
+P V=7 h=3: best max|S(U)| = 3  bound = 3  attained
+   map: [[1, -15, 535, -3072], [-3, 33, -965, 4730], [1, -2, 3, -2], [-1, -1, 2, -2], [335, 773, -416, 993], [-1, -7, -21, -395], [3, 76, -44, 12535]]
+P V=8 h=1: best max|S(U)| = 2  bound = 2  attained
+P V=8 h=2: best max|S(U)| = 4  bound = 4  attained
+P V=8 h=3: best max|S(U)| = 4  bound = 4  attained
+P V=8 h=4: best max|S(U)| = 4  bound = 4  attained
+   map: [[1852, 746, 1544, 620], [667, 687, -332, 678], [-123, 939, -629, -1134], [-1629, 3708, 6491, 1945], [-998, 14, -771, 93], [-1164, -1928, 2193, -915], [657, -3427, -448, 3520], [2704, -7007, -12295, -3108]]
+P V=9 h=1: best max|S(U)| = 3  bound = 3  attained
+P V=9 h=2: best max|S(U)| = 5  bound = 5  attained
+P V=9 h=3: best max|S(U)| = 6  bound = 6  attained
+P V=9 h=4: best max|S(U)| = 5  bound = 6  not attained
+P V=10 h=1: best max|S(U)| = 3  bound = 3  attained
+P V=10 h=2: best max|S(U)| = 6  bound = 6  attained
+P V=10 h=3: best max|S(U)| = 7  bound = 7  attained
+P V=10 h=4: best max|S(U)| = 6  bound = 8  not attained
+P V=10 h=5: best max|S(U)| = 6  bound = 7  not attained
+P V=11 h=1: best max|S(U)| = 4  bound = 4  attained
+P V=11 h=2: best max|S(U)| = 6  bound = 7  not attained
+P V=11 h=3: best max|S(U)| = 8  bound = 9  not attained
+P V=11 h=4: best max|S(U)| = 8  bound = 10  not attained
+P V=11 h=5: best max|S(U)| = 8  bound = 10  not attained
+P V=12 h=1: best max|S(U)| = 4  bound = 4  attained
+P V=12 h=2: best max|S(U)| = 7  bound = 8  not attained
+P V=12 h=3: best max|S(U)| = 8  bound = 10  not attained
+P V=12 h=4: best max|S(U)| = 9  bound = 12  not attained
+P V=12 h=5: best max|S(U)| = 9  bound = 12  not attained
+P V=12 h=6: best max|S(U)| = 12  bound = 12  attained
+   map: [[997, -22, 998, -61], [852, 518, -66, 999], [477, 767, -1158, -52], [-19, 999, 116, -1099], [-477, 883, 996, -86], [-739, 532, 174, 888], [-997, 35, -996, 106], [-877, -483, -52, -1001], [-392, -955, 1059, 424], [-34, -952, 100, 994], [463, -889, -997, 151], [906, -458, 141, -903]]
+P V=13 h=1: best max|S(U)| = 4  bound = 5  not attained
+P V=13 h=2: best max|S(U)| = 9  bound = 9  attained
+P V=13 h=3: best max|S(U)| = 12  bound = 12  attained
+P V=13 h=4: best max|S(U)| = 11  bound = 14  not attained
+P V=13 h=5: best max|S(U)| = 12  bound = 15  not attained
+P V=13 h=6: best max|S(U)| = 13  bound = 15  not attained
+P V=14 h=1: best max|S(U)| = 5  bound = 5  attained
+P V=14 h=2: best max|S(U)| = 8  bound = 10  not attained
+P V=14 h=3: best max|S(U)| = 10  bound = 13  not attained
+P V=14 h=4: best max|S(U)| = 10  bound = 16  not attained
+P V=14 h=5: best max|S(U)| = 14  bound = 17  not attained
+P V=14 h=6: best max|S(U)| = 12  bound = 18  not attained
+P V=14 h=7: best max|S(U)| = 12  bound = 17  not attained

@@ -1,0 +1,9 @@
+  U=(0, 1): UNSAT (0.8 s) proof VERIFIED (4 kB)
+  U=(0, 2): UNSAT (0.9 s) proof VERIFIED (4 kB)
+  U=(0, 3): UNSAT (1.2 s) proof VERIFIED (4 kB)
+  U=(0, 4): UNSAT (1.2 s) proof VERIFIED (6 kB)
+  U=(0, 5): UNSAT (1.1 s) proof VERIFIED (4 kB)
+  U=(0, 6): UNSAT (1.1 s) proof VERIFIED (5 kB)
+  U=(0, 7): UNSAT (1.3 s) proof VERIFIED (5 kB)
+  U=(0, 8): UNSAT (1.3 s) proof VERIFIED (7 kB)
+V=16 b=6 h=2 solver=g4 mode=full: "sum >= 12" (f_b(h) = 11) over 8 classes: {'SAT': 0, 'UNSAT': 8}; total 109 s

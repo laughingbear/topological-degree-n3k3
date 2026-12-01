@@ -1,0 +1,16 @@
+V=7 b=2 distance=1: sum >= 2b with (R) only: UNSAT
+V=7 b=2 distance=2: sum >= 2b with (R) only: UNSAT
+V=7 b=2 distance=3: sum >= 2b with (R) only: UNSAT
+V=8 b=2 distance=1: sum >= 2b with (R) only: UNSAT
+V=8 b=2 distance=2: sum >= 2b with (R) only: SAT | + GP on the 6-sets inside pair+neighbours+second neighbours (7): SAT | + all GP: UNSAT
+V=8 b=2 distance=3: sum >= 2b with (R) only: UNSAT
+V=8 b=2 distance=4: sum >= 2b with (R) only: SAT | + GP on the 6-sets inside pair+neighbours+second neighbours (28): UNSAT
+V=9 b=3 distance=1: sum >= 2b with (R) only: UNSAT
+V=9 b=3 distance=2: sum >= 2b with (R) only: UNSAT
+V=9 b=3 distance=3: sum >= 2b with (R) only: UNSAT
+V=9 b=3 distance=4: sum >= 2b with (R) only: UNSAT
+V=10 b=3 distance=1: sum >= 2b with (R) only: UNSAT
+V=10 b=3 distance=2: sum >= 2b with (R) only: SAT | + GP on the 6-sets inside pair+neighbours+second neighbours (7): SAT | + all GP: UNSAT
+V=10 b=3 distance=3: sum >= 2b with (R) only: UNSAT
+V=10 b=3 distance=4: sum >= 2b with (R) only: SAT | + GP on the 6-sets inside pair+neighbours+second neighbours (84): UNSAT
+V=10 b=3 distance=5: sum >= 2b with (R) only: UNSAT
