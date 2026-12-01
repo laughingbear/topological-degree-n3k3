@@ -1,0 +1,8 @@
+Theorem A V=7: 211 restarts, 42371 steps; best excess 2|S|-bound2 = 0 (attained 32x) at U=(0, 1)
+Theorem A V=8: 111 restarts, 26206 steps; best excess 2|S|-bound2 = 0 (attained 16x) at U=(0, 1)
+Theorem A V=9: 53 restarts, 15373 steps; best excess 2|S|-bound2 = 0 (attained 16x) at U=(1, 2)
+Theorem A V=10: 25 restarts, 6830 steps; best excess 2|S|-bound2 = 0 (attained 4x) at U=(0, 1)
+Theorem A V=11: 20 restarts, 6264 steps; best excess 2|S|-bound2 = 0 (attained 4x) at U=(2, 3)
+Theorem A V=12: 14 restarts, 4128 steps; best excess 2|S|-bound2 = -2 (attained 4x) at U=(4, 5)
+Theorem A V=13: 7 restarts, 2359 steps; best excess 2|S|-bound2 = -2 (attained 4x) at U=(2, 3)
+Theorem A V=14: 3 restarts, 1042 steps; best excess 2|S|-bound2 = -4 (attained 8x) at U=(6, 7)

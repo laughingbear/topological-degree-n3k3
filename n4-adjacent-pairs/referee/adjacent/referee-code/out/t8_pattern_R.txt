@@ -1,0 +1,12 @@
+# Conjecture R shapes (all gaps 1 or >= 3) not in the survey or worth re-running
+V=14 b=5 h=5 U=(0, 1, 4, 5, 8): deficit D=7 pattern max=18  f=15  h(V-2-h)/2=17.5  ABOVE Conj R bound; ABOVE depth-law f  (1s)
+V=17 b=7 h=5 U=(0, 1, 4, 5, 8): deficit D=10 pattern max=25  f=25  h(V-2-h)/2=25.0    (1s)
+V=17 b=7 h=5 U=(0, 1, 4, 5, 9): deficit D=10 pattern max=25  f=25  h(V-2-h)/2=25.0    (3s)
+V=18 b=7 h=5 U=(0, 1, 4, 5, 8): deficit D=7 pattern max=28  f=25  h(V-2-h)/2=27.5  ABOVE Conj R bound; ABOVE depth-law f  (3s)
+V=15 b=6 h=6 U=(0, 1, 4, 5, 8, 9): deficit D=14 pattern max=22  f=21  h(V-2-h)/2=21.0  ABOVE Conj R bound; ABOVE depth-law f  (10s)
+V=15 b=6 h=6 U=(0, 1, 4, 5, 8, 11): deficit D=15 pattern max=21  f=21  h(V-2-h)/2=21.0    (55s)
+V=15 b=6 h=6 U=(0, 1, 4, 5, 9, 10): deficit D=15 pattern max=21  f=21  h(V-2-h)/2=21.0    (11s)
+V=15 b=6 h=6 U=(0, 1, 2, 5, 6, 9): deficit D=15 pattern max=21  f=21  h(V-2-h)/2=21.0    (25s)
+V=15 b=6 h=6 U=(0, 1, 4, 5, 8, 12): deficit D=14 pattern max=22  f=21  h(V-2-h)/2=21.0  ABOVE Conj R bound; ABOVE depth-law f  (10s)
+V=16 b=6 h=6 U=(0, 1, 4, 5, 8, 9): deficit D=10 pattern max=26  f=21  h(V-2-h)/2=24.0  ABOVE Conj R bound; ABOVE depth-law f  (10s)
+V=17 b=7 h=6 U=(0, 1, 4, 5, 8, 9): deficit D=14 pattern max=28  f=27  h(V-2-h)/2=27.0  ABOVE Conj R bound; ABOVE depth-law f  (31s)

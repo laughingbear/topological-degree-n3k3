@@ -1,0 +1,5 @@
+# meaning of "None" in the survey: rerun with a larger deficit cap
+V=15 b=6 h=4 U=(0, 1, 2, 5): deficit D=9 pattern max=15  f=18  h(V-2-h)/2=18.0   [survey: None, cap 8] (1s)
+V=15 b=6 h=4 U=(0, 1, 2, 3): deficit D=10 pattern max=14  f=18  h(V-2-h)/2=18.0   [survey: None, cap 8] (1s)
+V=13 b=5 h=4 U=(0, 1, 2, 3): deficit D=9 pattern max=11  f=14  h(V-2-h)/2=14.0   [survey: None] (0s)
+V=13 b=5 h=5 U=(0, 1, 2, 3, 4): deficit D=13 pattern max=12  f=15  h(V-2-h)/2=15.0   [survey: None] (2s)

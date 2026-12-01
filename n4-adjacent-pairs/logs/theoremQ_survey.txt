@@ -1,0 +1,1 @@
+survey (pattern level), classes meeting the hypothesis of Theorem Q, V = 8..16: 169; above floor(h(V-2-h)/2): 0; equal: 50

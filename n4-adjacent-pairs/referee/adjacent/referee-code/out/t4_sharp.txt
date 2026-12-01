@@ -1,0 +1,25 @@
+(a) Z has a vertex at distance 2 from the pair
+   hill-climb V=7: 76 restarts, 16310 steps; best excess 2|S|-bound2 = 2 (attained 28x) at U=(0, 1, 3, 5)
+   V=7 (b=2): 2 classes; best excess per class over Theorem Q bound: max 2; classes exceeding the bound: {(0, 1, 3, 5): 2}
+     witness map for (0, 1, 3, 5) : [[6, 9, 114, 848], [1, 12, 121, 1294], [-9, -22, -316, -3170], [202, -146, 487, 192], [-3, 13, -85, 644], [2, -6, 33, -296], [-3, 2, -14, 157]]
+   hill-climb V=8: 41 restarts, 11111 steps; best excess 2|S|-bound2 = 0 (attained 40x) at U=(1, 3, 4, 7)
+   V=8 (b=2): 3 classes; best excess per class over Theorem Q bound: max 0; classes exceeding the bound: {}
+   hill-climb V=9: 21 restarts, 5802 steps; best excess 2|S|-bound2 = 0 (attained 36x) at U=(0, 1, 3, 5, 7)
+   V=9 (b=3): 5 classes; best excess per class over Theorem Q bound: max 2; classes exceeding the bound: {(0, 1, 3, 5, 7): 2}
+   hill-climb V=10: 15 restarts, 3406 steps; best excess 2|S|-bound2 = -1 (attained 72x) at U=(1, 3, 4, 7, 9)
+   V=10 (b=3): 7 classes; best excess per class over Theorem Q bound: max 0; classes exceeding the bound: {}
+   hill-climb V=11: 8 restarts, 2105 steps; best excess 2|S|-bound2 = -2 (attained 4x) at U=(0, 6, 8, 9)
+   V=11 (b=4): 11 classes; best excess per class over Theorem Q bound: max -2; classes exceeding the bound: {}
+   hill-climb V=12: 5 restarts, 1316 steps; best excess 2|S|-bound2 = -2 (attained 8x) at U=(3, 4, 6, 8)
+   V=12 (b=4): 15 classes; best excess per class over Theorem Q bound: max -2; classes exceeding the bound: {}
+(b) two vertices of Z adjacent
+   hill-climb V=8: 55 restarts, 12737 steps; best excess 2|S|-bound2 = 0 (attained 8x) at U=(0, 3, 4, 7)
+   V=8 (b=2): 1 classes; best excess per class over Theorem Q bound: max 0; classes exceeding the bound: {}
+   hill-climb V=9: 23 restarts, 6202 steps; best excess 2|S|-bound2 = -2 (attained 4x) at U=(2, 3, 7, 8)
+   V=9 (b=3): 1 classes; best excess per class over Theorem Q bound: max -2; classes exceeding the bound: {}
+   hill-climb V=10: 15 restarts, 3764 steps; best excess 2|S|-bound2 = -1 (attained 8x) at U=(1, 2, 5, 6, 9)
+   V=10 (b=3): 3 classes; best excess per class over Theorem Q bound: max -1; classes exceeding the bound: {}
+   hill-climb V=11: 7 restarts, 2203 steps; best excess 2|S|-bound2 = -2 (attained 8x) at U=(0, 2, 3, 6, 7)
+   V=11 (b=4): 5 classes; best excess per class over Theorem Q bound: max -2; classes exceeding the bound: {}
+   hill-climb V=12: 4 restarts, 1561 steps; best excess 2|S|-bound2 = -5 (attained 4x) at U=(0, 3, 4, 9, 11)
+   V=12 (b=4): 8 classes; best excess per class over Theorem Q bound: max -3; classes exceeding the bound: {}

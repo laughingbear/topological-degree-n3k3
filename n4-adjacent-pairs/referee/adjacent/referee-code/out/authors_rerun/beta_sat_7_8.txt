@@ -1,0 +1,2 @@
+V=7: 64 sets X (all subsets of the other vertices); DP value = exact pattern maximum for both fans in all but 0
+V=8: 128 sets X (all subsets of the other vertices); DP value = exact pattern maximum for both fans in all but 0

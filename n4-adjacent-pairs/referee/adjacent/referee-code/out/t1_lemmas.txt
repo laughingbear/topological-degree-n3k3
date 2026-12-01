@@ -1,0 +1,7 @@
+Lemma M: {'slots': 14520, 'ident': 3667, 'crit_bad': 0, 'twist_bad': 0, 'ident_bad': 0, 'closing': 3960}
+closed form fails 6 () 2
+closed form fails 8 () 4
+closed form fails 10 () 6
+closed form fails 12 () 8
+beta: 8160 (V,X), V=6..13; my DP != brute force (V<=8): 0; != authors model.beta: 0; != V-3-blocks when y+-1 not in X: 4
+real maps (each case = max over all 2^V base twists): {'maps': 8143, 'B_cases': 2471508, 'B_fail': 0, 'B_eq': 119965, 'beta_cases': 11806440, 'beta_fail': 0, 'beta_eq': 1780380, 'nb_cases': 9334932, 'nb_eq': 1660415, 'slot_cases': 1465530, 'slot_bad': 0}
