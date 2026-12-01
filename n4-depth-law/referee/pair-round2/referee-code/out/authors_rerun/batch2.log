@@ -1,0 +1,5 @@
+dist2: IDENTICAL
+dist2cases: IDENTICAL
+V=8 b=2 dist=2 mode=two target=8 restarts=491 best scores: {0: 145, 2: 207, 4: 134, 6: 5} reached target: 0
+V=10 b=3 dist=2 mode=two target=12 restarts=361 best scores: {2: 120, 4: 104, 6: 37, 8: 7} reached target: 0
+V=8 b=2 dist=2 mode=one target=4 restarts=927 best scores: {1: 321, 2: 172, 3: 126, 4: 36} reached target: 36

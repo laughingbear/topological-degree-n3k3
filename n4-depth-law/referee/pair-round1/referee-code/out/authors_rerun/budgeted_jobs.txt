@@ -1,0 +1,15 @@
+climbfix.py 8 3 1 45
+climbfix.py 8 4 1 45
+climbfix.py 10 3 1 45
+climbfix.py 10 5 1 45
+climbfix.py 10 4 1 45
+climbfix.py 8 2 1 45
+aff2.py 8 2 1 40 two
+aff2.py 8 3 2 40 two
+aff2.py 8 4 3 40 two
+aff2.py 10 4 8 40 two
+aff2.py 8 4 5 40 one
+aff2.py 8 3 9 40 one
+affclimb.py 8 1 40 same
+affclimb.py 8 1 40 opp
+climbpair.py 8 1 45

@@ -1,0 +1,15 @@
+V= 6 d=2 mode=Q sg=+1 cap= 1 (2b= 2) restarts=103818 hits=103818 bestval_hist: 1:103818 unstable_rejected=0
+V= 6 d=2 mode=Q sg=+1 cap= 2 (2b= 2) restarts=  395 hits=    0 bestval_hist: 1:395 unstable_rejected=0
+V= 6 d=2 mode=Q sg=-1 cap= 2 (2b= 2) restarts=  296 hits=    0 bestval_hist: 1:296 unstable_rejected=0
+V= 8 d=2 mode=Q sg=+1 cap= 3 (2b= 4) restarts=  628 hits=  628 bestval_hist: 3:628 unstable_rejected=0
+V= 8 d=2 mode=Q sg=+1 cap= 4 (2b= 4) restarts=  213 hits=    0 bestval_hist: 3:213 unstable_rejected=0
+V= 8 d=2 mode=Q sg=-1 cap= 4 (2b= 4) restarts=  160 hits=    0 bestval_hist: 3:160 unstable_rejected=0
+V=10 d=2 mode=Q sg=+1 cap= 5 (2b= 6) restarts=  154 hits=  154 bestval_hist: 5:154 unstable_rejected=0
+V=10 d=2 mode=Q sg=+1 cap= 6 (2b= 6) restarts=  131 hits=    0 bestval_hist: 5:131 unstable_rejected=0
+V=10 d=2 mode=Q sg=-1 cap= 6 (2b= 6) restarts=   97 hits=    0 bestval_hist: 5:97 unstable_rejected=0
+V=12 d=2 mode=Q sg=+1 cap= 7 (2b= 8) restarts=   47 hits=   45 bestval_hist: 6:2 7:45 unstable_rejected=0
+V=12 d=2 mode=Q sg=+1 cap= 8 (2b= 8) restarts=   91 hits=    0 bestval_hist: 6:4 7:87 unstable_rejected=0
+V=12 d=2 mode=Q sg=-1 cap= 8 (2b= 8) restarts=   66 hits=    0 bestval_hist: 6:4 7:62 unstable_rejected=0
+V=14 d=2 mode=Q sg=+1 cap= 9 (2b=10) restarts=   20 hits=   11 bestval_hist: 8:9 9:11 unstable_rejected=0
+V=14 d=2 mode=Q sg=+1 cap=10 (2b=10) restarts=   63 hits=    0 bestval_hist: 8:30 9:33 unstable_rejected=0
+V=14 d=2 mode=Q sg=-1 cap=10 (2b=10) restarts=   48 hits=    0 bestval_hist: 8:23 9:25 unstable_rejected=0

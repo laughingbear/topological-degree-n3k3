@@ -1,0 +1,9 @@
+V=5: 5 Gale facets (= V(V-3)/2); authors' ordering (i,i+1,j,j+1) vs my propagated coherent orientation: relative sign {1}; facets with ADJACENT pairs {i..i+3}: 5
+V=6: 9 Gale facets (= V(V-3)/2); authors' ordering (i,i+1,j,j+1) vs my propagated coherent orientation: relative sign {1}; facets with ADJACENT pairs {i..i+3}: 6
+V=7: 14 Gale facets (= V(V-3)/2); authors' ordering (i,i+1,j,j+1) vs my propagated coherent orientation: relative sign {1}; facets with ADJACENT pairs {i..i+3}: 7
+V=8: 20 Gale facets (= V(V-3)/2); authors' ordering (i,i+1,j,j+1) vs my propagated coherent orientation: relative sign {1}; facets with ADJACENT pairs {i..i+3}: 8
+V=9: 27 Gale facets (= V(V-3)/2); authors' ordering (i,i+1,j,j+1) vs my propagated coherent orientation: relative sign {1}; facets with ADJACENT pairs {i..i+3}: 9
+V=10: 35 Gale facets (= V(V-3)/2); authors' ordering (i,i+1,j,j+1) vs my propagated coherent orientation: relative sign {1}; facets with ADJACENT pairs {i..i+3}: 10
+V=11: 44 Gale facets (= V(V-3)/2); authors' ordering (i,i+1,j,j+1) vs my propagated coherent orientation: relative sign {1}; facets with ADJACENT pairs {i..i+3}: 11
+V=12: 54 Gale facets (= V(V-3)/2); authors' ordering (i,i+1,j,j+1) vs my propagated coherent orientation: relative sign {1}; facets with ADJACENT pairs {i..i+3}: 12
+random maps 2400 | u-dependence failures 0 | A1 (U={x},{x,y}, link form) ok | max |w_v| by V: {5: np.int64(1), 6: np.int64(1), 7: np.int64(2), 8: np.int64(2), 9: np.int64(2), 10: np.int64(3), 11: np.int64(3), 12: np.int64(3)} (b = {5: 1, 6: 1, 7: 2, 8: 2, 9: 3, 10: 3, 11: 4, 12: 4} )

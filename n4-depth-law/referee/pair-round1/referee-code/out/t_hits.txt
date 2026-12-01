@@ -1,0 +1,48 @@
+    5  V=10 dist=2: all four patterns extremal (b isolated '+'): True
+    5  V=10 dist=2: exact (w_x,w_y,w_xy)=(3, 3, 0)
+    5  V=10 dist=2: gap vertex at y (C, C^x) == x: True; at x (C, C^y) == y: True
+    5  V=10 dist=2: half-space pair: False
+    5  V=10 dist=2: sign(deg) = 1 (authors' climbs only score S*sign(deg))
+    1  V=10 dist=2: w_M = 2 (b=3), w_xM=2, w_yM=2
+    4  V=10 dist=2: w_M = 3 (b=3), w_xM=3, w_yM=3
+    5  V=10 dist=4: all four patterns extremal (b isolated '+'): True
+    5  V=10 dist=4: exact (w_x,w_y,w_xy)=(3, 3, 0)
+    5  V=10 dist=4: gap vertex at y (C, C^x) == x: True; at x (C, C^y) == y: True
+    5  V=10 dist=4: half-space pair: False
+    5  V=10 dist=4: sign(deg) = 1 (authors' climbs only score S*sign(deg))
+    4  V=12 dist=2: all four patterns extremal (b isolated '+'): True
+    4  V=12 dist=2: exact (w_x,w_y,w_xy)=(4, 4, 0)
+    4  V=12 dist=2: gap vertex at y (C, C^x) == x: True; at x (C, C^y) == y: True
+    4  V=12 dist=2: half-space pair: False
+    4  V=12 dist=2: sign(deg) = 1 (authors' climbs only score S*sign(deg))
+    1  V=12 dist=2: w_M = 3 (b=4), w_xM=3, w_yM=3
+    3  V=12 dist=2: w_M = 4 (b=4), w_xM=4, w_yM=4
+    2  V=12 dist=4: all four patterns extremal (b isolated '+'): True
+    2  V=12 dist=4: exact (w_x,w_y,w_xy)=(4, 4, 0)
+    2  V=12 dist=4: gap vertex at y (C, C^x) == x: True; at x (C, C^y) == y: True
+    2  V=12 dist=4: half-space pair: False
+    2  V=12 dist=4: sign(deg) = 1 (authors' climbs only score S*sign(deg))
+    2  V=12 dist=6: all four patterns extremal (b isolated '+'): True
+    2  V=12 dist=6: exact (w_x,w_y,w_xy)=(4, 4, 0)
+    2  V=12 dist=6: gap vertex at y (C, C^x) == x: True; at x (C, C^y) == y: True
+    2  V=12 dist=6: half-space pair: False
+    2  V=12 dist=6: sign(deg) = 1 (authors' climbs only score S*sign(deg))
+    5  V=6 dist=2: all four patterns extremal (b isolated '+'): True
+    5  V=6 dist=2: exact (w_x,w_y,w_xy)=(1, 1, 0)
+    5  V=6 dist=2: gap vertex at y (C, C^x) == x: True; at x (C, C^y) == y: True
+    5  V=6 dist=2: half-space pair: False
+    5  V=6 dist=2: sign(deg) = 1 (authors' climbs only score S*sign(deg))
+    2  V=6 dist=2: w_M = 0 (b=1), w_xM=0, w_yM=0
+    3  V=6 dist=2: w_M = 1 (b=1), w_xM=1, w_yM=1
+    5  V=8 dist=2: all four patterns extremal (b isolated '+'): True
+    5  V=8 dist=2: exact (w_x,w_y,w_xy)=(2, 2, 0)
+    5  V=8 dist=2: gap vertex at y (C, C^x) == x: True; at x (C, C^y) == y: True
+    5  V=8 dist=2: half-space pair: False
+    5  V=8 dist=2: sign(deg) = 1 (authors' climbs only score S*sign(deg))
+    1  V=8 dist=2: w_M = 1 (b=2), w_xM=1, w_yM=1
+    4  V=8 dist=2: w_M = 2 (b=2), w_xM=2, w_yM=2
+   10  V=8 dist=4: all four patterns extremal (b isolated '+'): True
+   10  V=8 dist=4: exact (w_x,w_y,w_xy)=(2, 2, 0)
+   10  V=8 dist=4: gap vertex at y (C, C^x) == x: True; at x (C, C^y) == y: True
+   10  V=8 dist=4: half-space pair: False
+   10  V=8 dist=4: sign(deg) = 1 (authors' climbs only score S*sign(deg))

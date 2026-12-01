@@ -1,0 +1,11 @@
+dist2 skipped                   827
+w_y=A-                          2187
+A-=A++wxy                       2187
+w_x=B-                          2187
+B-=B++wxy                       2187
+|wind|=|wxy|                    2187
+|tot|=|wxy| both                2187
+one global sign per vertex      2187
+halfspace pairs                 442
+deg=A-+B+ (hs)                  442
+pairs                           2187

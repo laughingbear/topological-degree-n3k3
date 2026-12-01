@@ -1,0 +1,4 @@
+referee_V8_pair_1_5: V = 8, pair (1, 5) (cyclic distance 4), (w_x, w_y, w_xy) = (2, 2, 0), |S| = 4 = 2b; deg C = 3, deg C^(x,y) = -1
+climb_V10_01: V = 10, pair (0, 8) (cyclic distance 2), (w_x, w_y, w_xy) = (3, 3, 0), |S| = 6 = 2b; deg C = 3, deg C^(x,y) = -3
+climb_V8_40: V = 8, pair (0, 4) (cyclic distance 4), (w_x, w_y, w_xy) = (-2, -2, 0), |S| = 4 = 2b; deg C = -2, deg C^(x,y) = 2
+all maps checked exactly; counts by (V, cyclic distance): {(8, 2): 30, (8, 4): 9, (10, 2): 3, (10, 4): 1}

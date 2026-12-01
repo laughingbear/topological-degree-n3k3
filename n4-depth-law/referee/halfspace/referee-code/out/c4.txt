@@ -1,0 +1,10 @@
+F_counter_V9: V 9 deg 3 need p*q >= 6 | random planes |wind| histogram {0: 1176182, 1: 820138, 2: 3680} | after transversal probes (248 transversals x 1440 probes) {0: 1352932, 1: 982628, 2: 21558} | plateau walk max 2 | max|wind|^2 = 4 < 2deg: C4 example stands
+F_counter_V10: V 10 deg 3 need p*q >= 6 | random planes |wind| histogram {0: 1000807, 1: 918572, 2: 80621} | after transversal probes (416 transversals x 1440 probes) {0: 1252649, 1: 1221502, 2: 124885} | plateau walk max 2 | max|wind|^2 = 4 < 2deg: C4 example stands
+F_counter_V11: V 11 deg 3 need p*q >= 6 | random planes |wind| histogram {0: 796287, 1: 1095455, 2: 108258} | after transversal probes (650 transversals x 1440 probes) {0: 1192270, 1: 1553176, 2: 190540} | plateau walk max 2 | max|wind|^2 = 4 < 2deg: C4 example stands
+F_counter_V12: V 12 deg 6 need p*q >= 12 | random planes |wind| histogram {0: 494919, 1: 1313072, 2: 183798, 3: 8211} | after transversal probes (972 transversals x 1440 probes) {0: 928938, 1: 2023402, 2: 410053, 3: 37270} | plateau walk max 3 | max|wind|^2 = 9 < 2deg: C4 example stands
+F_counter_V13: V 13 deg 7 need p*q >= 14 | random planes |wind| histogram {0: 798365, 1: 937565, 2: 246522, 3: 17548} | after transversal probes (1370 transversals x 1440 probes) {0: 1508421, 1: 1874320, 2: 543478, 3: 46517} | plateau walk max 3 | max|wind|^2 = 9 < 2deg: C4 example stands
+F_counter_V14: V 14 deg 6 need p*q >= 12 | random planes |wind| histogram {0: 859328, 1: 971467, 2: 164832, 3: 4373} | after transversal probes (1938 transversals x 1440 probes) {0: 1991255, 1: 2319004, 2: 460126, 3: 20317} | plateau walk max 3 | max|wind|^2 = 9 < 2deg: C4 example stands
+
+real	0m28.592s
+user	0m27.958s
+sys	0m0.112s

@@ -1,0 +1,33 @@
+    600  (b,b,0) maps in 4-space, d=2 (no half-space), V=10
+    140  (b,b,0) maps in 4-space, d=2 (no half-space), V=12
+     22  (b,b,0) maps in 4-space, d=2 (no half-space), V=14
+    600  (b,b,0) maps in 4-space, d=2 (no half-space), V=6
+    600  (b,b,0) maps in 4-space, d=2 (no half-space), V=8
+   4200  A1 link tests
+      0  A1 link: w_y(C^(x)) != w_y - w_xy  (d=1)
+      0  A1 link: w_y(C^(x)) != w_y - w_xy  (d=2)
+      0  A2: deg != S on half-space pair
+      0  D2: fan pattern of C^(x) computed from C^(x) != pattern of C at opposite direction
+      0  D2: fan(C^(x)) at +C_x != w_y(C^(x))
+      0  D2: mirrored fan at x at +C_y != w_x(C^(y))
+      0  D2: mirrored fan at x at -C_y != w_x(C)
+    205  PropA nonzero counts seen
+      0  PropA slotwise: fan pattern of C != crossing pattern of Z^X*
+      0  PropA slotwise: fan pattern of C^(x) != crossing pattern of Z
+      0  PropA: w_y(C) != omega_y(Z^X*)
+      0  PropA: w_y(C^(x)) != omega_y(Z)
+      0  W: |w_v|<=b violated
+      0  fan sum (apex y-1, dir -C_{y+1}) != w_y
+   1050  maps
+      0  mirrored fan sum (apex y+1, dir -C_{y-1}) != w_y
+    293  one-sided examples at x
+    260  one-sided examples at y
+   1200  point configs
+      0  sec.1 at x: 4-space fan patterns != predicted
+      0  sec.1 at x: pattern != predicted (k=b) in Z or Z*
+      0  sec.1 at x: sides of Q_i wrong
+      0  sec.1 at y: 4-space fan patterns != predicted
+      0  sec.1 at y: pattern != predicted (k=0) in Z or Z*
+      0  sec.1 at y: sides of Q_i wrong
+      0  sec.1 on (b,b,0) maps: some pattern != (k=0 at y, k=b at x)
+      0  w independent of u violated

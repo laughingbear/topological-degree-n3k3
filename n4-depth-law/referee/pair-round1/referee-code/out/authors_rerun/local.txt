@@ -1,0 +1,4 @@
+examples 42
+168 ('gap - other', 0, 'dist parity', 0)
+{('six local vectors: half-space inside?', True): 42}
+{('with second neighbours: half-space inside?', False): 42}

@@ -1,0 +1,35 @@
+V= 5 d=1 mode=A sg=+1 cap= 1 (2b= 2) restarts=254122 hits=254122 bestval_hist: 1:254122
+V= 5 d=1 mode=A sg=+1 cap= 2 (2b= 2) restarts= 1490 hits=    0 bestval_hist: 1:1490
+V= 5 d=1 mode=A sg=-1 cap= 2 (2b= 2) restarts=  999 hits=    0 bestval_hist: 1:999
+V= 6 d=1 mode=A sg=+1 cap= 1 (2b= 2) restarts=255557 hits=255557 bestval_hist: 1:255557
+V= 6 d=1 mode=A sg=+1 cap= 2 (2b= 2) restarts= 1038 hits=    0 bestval_hist: 1:1038
+V= 6 d=1 mode=A sg=-1 cap= 2 (2b= 2) restarts=  685 hits=    0 bestval_hist: 1:685
+V= 7 d=1 mode=A sg=+1 cap= 3 (2b= 4) restarts=  202 hits=    0 bestval_hist: 2:202
+V= 7 d=1 mode=A sg=+1 cap= 4 (2b= 4) restarts=  766 hits=    0 bestval_hist: 2:766
+V= 7 d=1 mode=A sg=-1 cap= 4 (2b= 4) restarts=  518 hits=    0 bestval_hist: 2:518
+V= 8 d=1 mode=A sg=+1 cap= 3 (2b= 4) restarts= 3095 hits= 3095 bestval_hist: 3:3095
+V= 8 d=1 mode=A sg=+1 cap= 4 (2b= 4) restarts=  591 hits=    0 bestval_hist: 3:591
+V= 8 d=1 mode=A sg=-1 cap= 4 (2b= 4) restarts=  394 hits=    0 bestval_hist: 3:394
+V= 9 d=1 mode=A sg=+1 cap= 5 (2b= 6) restarts=  122 hits=    0 bestval_hist: 4:122
+V= 9 d=1 mode=A sg=+1 cap= 6 (2b= 6) restarts=  462 hits=    0 bestval_hist: 4:462
+V= 9 d=1 mode=A sg=-1 cap= 6 (2b= 6) restarts=  309 hits=    0 bestval_hist: 4:309
+V=10 d=1 mode=A sg=+1 cap= 5 (2b= 6) restarts=  291 hits=  291 bestval_hist: 5:291
+V=10 d=1 mode=A sg=+1 cap= 6 (2b= 6) restarts=  148 hits=    0 bestval_hist: 5:148
+V=10 d=1 mode=A sg=-1 cap= 6 (2b= 6) restarts=  100 hits=    0 bestval_hist: 5:100
+V=11 d=1 mode=A sg=+1 cap= 7 (2b= 8) restarts=   32 hits=    0 bestval_hist: 6:32
+V=11 d=1 mode=A sg=+1 cap= 8 (2b= 8) restarts=  122 hits=    0 bestval_hist: 6:122
+V=11 d=1 mode=A sg=-1 cap= 8 (2b= 8) restarts=   82 hits=    0 bestval_hist: 6:82
+V=12 d=1 mode=A sg=+1 cap= 7 (2b= 8) restarts=   80 hits=   79 bestval_hist: 6:1 7:79
+V=12 d=1 mode=A sg=+1 cap= 8 (2b= 8) restarts=  103 hits=    0 bestval_hist: 6:1 7:102
+V=12 d=1 mode=A sg=-1 cap= 8 (2b= 8) restarts=   66 hits=    0 bestval_hist: 6:1 7:65
+V=13 d=1 mode=A sg=+1 cap= 9 (2b=10) restarts=   22 hits=    0 bestval_hist: 7:4 8:18
+V=13 d=1 mode=A sg=+1 cap=10 (2b=10) restarts=   85 hits=    0 bestval_hist: 7:26 8:59
+V=13 d=1 mode=A sg=-1 cap=10 (2b=10) restarts=   58 hits=    0 bestval_hist: 7:18 8:40
+V=14 d=1 mode=A sg=+1 cap= 9 (2b=10) restarts=   27 hits=   15 bestval_hist: 8:12 9:15
+V=14 d=1 mode=A sg=+1 cap=10 (2b=10) restarts=   71 hits=    0 bestval_hist: 8:30 9:41
+V=14 d=1 mode=A sg=-1 cap=10 (2b=10) restarts=   47 hits=    0 bestval_hist: 8:29 9:18
+V= 6 d=2 mode=P sg=+1 cap= 1 (2b= 2) restarts= 3148 hits= 3074 bestval_hist: 0:74 1:3074
+V= 8 d=2 mode=P sg=+1 cap= 3 (2b= 4) restarts=   80 hits=   13 bestval_hist: 1:7 2:60 3:13
+V=10 d=2 mode=P sg=+1 cap= 5 (2b= 6) restarts=   41 hits=    2 bestval_hist: 2:16 3:14 4:9 5:2
+V=12 d=2 mode=P sg=+1 cap= 7 (2b= 8) restarts=   29 hits=    2 bestval_hist: 1:1 2:3 3:11 4:5 5:3 6:4 7:2
+V=14 d=2 mode=P sg=+1 cap= 9 (2b=10) restarts=   22 hits=    0 bestval_hist: 3:4 4:1 5:6 6:7 7:4

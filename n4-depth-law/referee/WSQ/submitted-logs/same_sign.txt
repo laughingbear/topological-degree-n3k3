@@ -1,0 +1,13 @@
+V=7 (p,q)=(1,2) same-sign deg=1 X=3 w={1} bound=3 D=3
+V=7 (p,q)=(2,3) same-sign deg=3 X=2 w={2} bound=3 D=3
+V=8 (p,q)=(2,3) same-sign deg=3 X=4 w={2} bound=3 D=3
+V=9 (p,q)=(3,4) same-sign deg=6 X=3 w={3} bound=6 D=6
+V=10 (p,q)=(3,4) same-sign deg=6 X=6 w={3} bound=6 D=6
+V=11 (p,q)=(4,5) same-sign deg=10 X=4 w={4} bound=10 D=10
+V=12 (p,q)=(4,5) same-sign deg=10 X=8 w={4} bound=10 D=10
+V=13 (p,q)=(5,6) same-sign deg=15 X=5 w={5} bound=15 D=15
+V=14 (p,q)=(5,6) same-sign deg=15 X=10 w={5} bound=16 D=15
+V=15 (p,q)=(6,7) same-sign deg=21 X=6 w={6} bound=21 D=21
+V=17 (p,q)=(7,8) same-sign deg=28 X=7 w={7} bound=28 D=28
+V=19 (p,q)=(8,9) same-sign deg=36 X=8 w={8} bound=36 D=36
+same-sign maps tested 186 violations 0

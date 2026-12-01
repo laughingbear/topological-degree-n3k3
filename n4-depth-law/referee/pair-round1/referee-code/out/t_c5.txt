@@ -1,0 +1,30 @@
+   420  deg(point configuration)=0
+  3780  vertices
+   195  vertices with omega_v != 0
+     0    of these: w_v == -omega_v  (as stated in RECORD 4.1, lift (P,-1))
+   195    of these: w_v == +omega_v
+  3780  w_v == +omega_v (all vertices)
+   420  hs configurations
+   420  deg = w_x+w_y-w_xy (A2)
+   300  w_y(C) = +omega_y(Z^{X*})   (as stated)
+   420  w_y(C) = -omega_y(Z^{X*})   (corrected sign)
+   120     ... cases with omega_y(Z^{X*}) != 0
+   403  w_y(C^(x)) = +omega_y(Z)   (as stated)
+   420  w_y(C^(x)) = -omega_y(Z)   (corrected sign)
+    17     ... cases with omega_y(Z) != 0
+   299  w_x(C) = +omega_x(Z^{Y*})   (as stated)
+   420  w_x(C) = -omega_x(Z^{Y*})   (corrected sign)
+   121     ... cases with omega_x(Z^{Y*}) != 0
+   399  w_x(C^(y)) = +omega_x(Z)   (as stated)
+   420  w_x(C^(y)) = -omega_x(Z)   (corrected sign)
+    21     ... cases with omega_x(Z) != 0
+   382  deg = +omega_x(Z)+omega_y(Z)+w_xy(C)
+   420  deg = -omega_x(Z)-omega_y(Z)+w_xy(C)  (corrected sign)
+   420  w_y(C^(x)) = w_y - w_xy (A1 on link)
+     3  authors one-sided ex. V=10 dist=4: omega_y(Z),omega_y(Z^X*),w_y(C^x),w_y(C) = (3, 3, -3, -3), patterns +.+..+ +.+..+
+    13  authors one-sided ex. V=8 dist=2: omega_y(Z),omega_y(Z^X*),w_y(C^x),w_y(C) = (2, 2, -2, -2), patterns +.+. +.+.
+     6  authors one-sided ex. V=8 dist=3: omega_y(Z),omega_y(Z^X*),w_y(C^x),w_y(C) = (2, 2, -2, -2), patterns +.+. +..+
+     1  authors one-sided ex. V=8 dist=3: omega_y(Z),omega_y(Z^X*),w_y(C^x),w_y(C) = (2, 2, -2, -2), patterns +..+ +.+.
+    29  authors one-sided ex. V=8 dist=4: omega_y(Z),omega_y(Z^X*),w_y(C^x),w_y(C) = (2, 2, -2, -2), patterns +..+ +..+
+distribution of omega_v over tested vertices (V,omega):count -> {(6, 0): 358, (6, 1): 2, (7, -1): 5, (7, 0): 407, (7, 1): 8, (8, -1): 8, (8, 0): 460, (8, 1): 11, (8, 2): 1, (9, -1): 9, (9, 0): 520, (9, 1): 11, (10, -1): 17, (10, 0): 555, (10, 1): 28, (11, -1): 16, (11, 0): 621, (11, 1): 23, (12, -1): 21, (12, 0): 664, (12, 1): 34, (12, 2): 1}
+(F): #[PX crosses W_y]+#[PX* crosses W_y] == [p in -K_y] in 200000 of 200000 samples

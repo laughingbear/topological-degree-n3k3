@@ -1,0 +1,1 @@
+(X on A-side of Pi_y, Y on B-side of Pi_x) among locally consistent samples: {(-1, -1): 39302, (-1, 1): 13278, (1, -1): 13347}

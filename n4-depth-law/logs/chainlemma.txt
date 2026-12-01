@@ -1,0 +1,12 @@
+60000 coordinates of A=(.,+,0), B=(.,0,+)
+60000 h*alpha_X*(phi_A-phi_X)>0
+60000 h*beta_Y*(psi_B-psi_Y)<0
+1966 odd edges tested
+1966 perspectivity e_Q=alpha_Q*phi+beta_Q*psi
+1013 ('even edge type', "a'", 'h*(phi_d-phi_A) sign', -1, 'slope increases', False)
+907 ('even edge type', 'b', 'h*(phi_d-phi_A) sign', 1, 'slope increases', True)
+988 ('odd edge type', "b'", 'h*(psi_c-psi_B) sign', 1, 'slope increases', False)
+978 ('odd edge type', 'a', 'h*(psi_c-psi_B) sign', -1, 'slope increases', True)
+configurations 60000
+identity sum mu_k G_k - sum n_k S_k = 0 fails in 0 of 2000 random (r,t)
+short chain lemma: identities fail in 0 cases (3000 random exact (r,T), n = 1..15)

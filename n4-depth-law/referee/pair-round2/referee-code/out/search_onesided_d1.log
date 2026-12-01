@@ -1,0 +1,13 @@
+V= 6 d=1 mode=G sg=+1 cap= 2 (2b= 2) restarts=52820 hits=52820 bestval_hist: 2:52820
+V= 6 d=1 mode=H sg=+1 cap= 2 (2b= 2) restarts=53310 hits=53310 bestval_hist: 2:53310
+V= 8 d=1 mode=G sg=+1 cap= 4 (2b= 4) restarts= 4038 hits= 4038 bestval_hist: 4:4038
+V= 8 d=1 mode=H sg=+1 cap= 4 (2b= 4) restarts= 3953 hits= 3953 bestval_hist: 4:3953
+V=10 d=1 mode=G sg=+1 cap= 6 (2b= 6) restarts=  477 hits=  477 bestval_hist: 6:477
+V=10 d=1 mode=H sg=+1 cap= 6 (2b= 6) restarts=  510 hits=  510 bestval_hist: 6:510
+V=12 d=1 mode=G sg=+1 cap= 8 (2b= 8) restarts=  100 hits=  100 bestval_hist: 8:100
+V=12 d=1 mode=H sg=+1 cap= 8 (2b= 8) restarts=  111 hits=  111 bestval_hist: 8:111
+V= 5 d=1 mode=G sg=+1 cap= 2 (2b= 2) restarts=  131 hits=    0 bestval_hist: 1:131
+V= 7 d=1 mode=G sg=+1 cap= 4 (2b= 4) restarts=   68 hits=    0 bestval_hist: 3:68
+V= 9 d=1 mode=G sg=+1 cap= 6 (2b= 6) restarts=   41 hits=    0 bestval_hist: 5:41
+V=11 d=1 mode=G sg=+1 cap= 8 (2b= 8) restarts=   27 hits=    0 bestval_hist: 7:27
+V=13 d=1 mode=G sg=+1 cap=10 (2b=10) restarts=   19 hits=    0 bestval_hist: 9:19

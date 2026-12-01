@@ -1,0 +1,12 @@
+cyc9: V 9 b 3 | (hyperplane,side) pairs with h>=2: 168 (of which in ties: 168) | pairs where my exact witness does NOT show coverage <= f_b(h): 0 | worst per h (best-found - f, found, f, hyperplane): {3: (0, 6, 6, (0, 1, 2))}
+V10_d4_6cuts: V 10 b 3 | (hyperplane,side) pairs with h>=2: 120 (of which in ties: 0) | pairs where my exact witness does NOT show coverage <= f_b(h): 0 | worst per h (best-found - f, found, f, hyperplane): {2: (-1, 4, 5, (0, 1, 3)), 3: (-2, 4, 6, (0, 1, 2))}
+rnd10_0: V 10 b 3 | (hyperplane,side) pairs with h>=2: 110 (of which in ties: 0) | pairs where my exact witness does NOT show coverage <= f_b(h): 0 | worst per h (best-found - f, found, f, hyperplane): {2: (-4, 1, 5, (0, 1, 7)), 3: (-5, 1, 6, (0, 1, 2))}
+ucov10_1: V 10 b 3 | (hyperplane,side) pairs with h>=2: 120 (of which in ties: 0) | pairs where my exact witness does NOT show coverage <= f_b(h): 0 | worst per h (best-found - f, found, f, hyperplane): {2: (-3, 2, 5, (0, 2, 4)), 3: (-2, 4, 6, (2, 3, 7))}
+V11_d8: V 11 b 4 | (hyperplane,side) pairs with h>=2: 316 (of which in ties: 302) | pairs where my exact witness does NOT show coverage <= f_b(h): 0 | worst per h (best-found - f, found, f, hyperplane): {3: (-1, 8, 9, (1, 2, 4)), 4: (-2, 8, 10, (0, 1, 2))}
+cyc11: V 11 b 4 | (hyperplane,side) pairs with h>=2: 330 (of which in ties: 330) | pairs where my exact witness does NOT show coverage <= f_b(h): 0 | worst per h (best-found - f, found, f, hyperplane): {4: (0, 10, 10, (0, 1, 2))}
+V12_d10_57: V 12 b 4 | (hyperplane,side) pairs with h>=2: 220 (of which in ties: 0) | pairs where my exact witness does NOT show coverage <= f_b(h): 0 | worst per h (best-found - f, found, f, hyperplane): {4: (0, 10, 10, (0, 1, 2))}
+rnd12_1: V 12 b 4 | (hyperplane,side) pairs with h>=2: 220 (of which in ties: 0) | pairs where my exact witness does NOT show coverage <= f_b(h): 0 | worst per h (best-found - f, found, f, hyperplane): {2: (-4, 3, 7, (2, 5, 6)), 3: (-6, 3, 9, (0, 1, 8)), 4: (-7, 3, 10, (0, 1, 3))}
+
+real	0m17.094s
+user	0m11.043s
+sys	0m0.015s

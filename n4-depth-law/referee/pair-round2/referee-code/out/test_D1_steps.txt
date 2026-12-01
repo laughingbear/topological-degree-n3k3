@@ -1,0 +1,199 @@
+   4000  opposite-sign control V= 6: chains
+    463  opposite-sign control V= 6: last edge crosses W_x negatively (configuration EXISTS)
+   4000  opposite-sign control V= 8: chains
+    554  opposite-sign control V= 8: last edge crosses W_x negatively (configuration EXISTS)
+   4000  opposite-sign control V=10: chains
+    526  opposite-sign control V=10: last edge crosses W_x negatively (configuration EXISTS)
+   4000  opposite-sign control V=12: chains
+    624  opposite-sign control V=12: last edge crosses W_x negatively (configuration EXISTS)
+      0  same sign  V= 6: (S1) n_x.(B-X) not a positive multiple of h b_B a a_X (phi_A-phi_X)
+      0  same sign  V= 6: (S1) n_y.(A-Y) not a positive multiple of h a b_Y b_B (psi_B-psi_Y)
+      0  same sign  V= 6: (S1) ratio lhs/rhs differs between the two expansions
+      0  same sign  V= 6: (S2) phi_1 != phi_A or psi_2b != psi_B
+      0  same sign  V= 6: (S3) perspectivity fails
+      0  same sign  V= 6: (S3) r_i <= 0
+      0  same sign  V= 6: (S4) edge 1 not of type a
+      0  same sign  V= 6: (S4) edge 2b not of type b
+      0  same sign  V= 6: (S5) odd edge: type a but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V= 6: LAST EDGE crosses W_x with the required sign (= the excluded configuration)
+      0  same sign  V= 6: REFEREE invariant h*u_i<0 violated (i=1..2b-1)
+      0  same sign  V= 6: REFEREE: h u_n != h(phi_2b - phi_A)
+      0  same sign  V= 6: chain lemma prediction G_n>0 violated
+   4000  same sign  V= 6: chains
+      1  same sign  V= 6: constructed/tries = 4000/21734
+      0  same sign  V= 6: coords: A=(.,a>0,0), B=(.,0,beta_B>0) violated
+   4000  same sign  V= 6: odd edges of type a
+      0  same sign  V= 6: quadrants of Q_2..Q_2b wrong
+      0  same sign  V= 6: sec.3: h(phi_2j-phi_A) != -G_{2j-1}
+      0  same sign  V= 6: sec.3: h(psi_2j+1-psi_B) != -S_{2j+1}
+    626  same sign  V= 6: sign case (sgn alpha_X, sgn beta_Y) = (+1,+1)
+   1341  same sign  V= 6: sign case (sgn alpha_X, sgn beta_Y) = (+1,-1)
+    646  same sign  V= 6: sign case (sgn alpha_X, sgn beta_Y) = (-1,+1)
+   1387  same sign  V= 6: sign case (sgn alpha_X, sgn beta_Y) = (-1,-1)
+    145  same sign  V= 6: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,+1)
+   1341  same sign  V= 6: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,-1)
+    646  same sign  V= 6: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,+1)
+   1387  same sign  V= 6: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,-1)
+      0  same sign  V= 8: (S1) n_x.(B-X) not a positive multiple of h b_B a a_X (phi_A-phi_X)
+      0  same sign  V= 8: (S1) n_y.(A-Y) not a positive multiple of h a b_Y b_B (psi_B-psi_Y)
+      0  same sign  V= 8: (S1) ratio lhs/rhs differs between the two expansions
+      0  same sign  V= 8: (S2) phi_1 != phi_A or psi_2b != psi_B
+      0  same sign  V= 8: (S3) perspectivity fails
+      0  same sign  V= 8: (S3) r_i <= 0
+      0  same sign  V= 8: (S4) edge 1 not of type a
+      0  same sign  V= 8: (S4) edge 2b not of type b
+      0  same sign  V= 8: (S4) even edge: type a' but slope goes the wrong way
+      0  same sign  V= 8: (S4) even edge: type b but slope goes the wrong way
+      0  same sign  V= 8: (S4) odd edge: type a but slope goes the wrong way
+      0  same sign  V= 8: (S4) odd edge: type b' but slope goes the wrong way
+      0  same sign  V= 8: (S5) even edge: type a' but h(phi_d-phi_A) has the wrong sign
+      0  same sign  V= 8: (S5) even edge: type b but h(phi_d-phi_A) has the wrong sign
+      0  same sign  V= 8: (S5) odd edge: type a but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V= 8: (S5) odd edge: type b' but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V= 8: LAST EDGE crosses W_x with the required sign (= the excluded configuration)
+      0  same sign  V= 8: REFEREE invariant h*u_i<0 violated (i=1..2b-1)
+      0  same sign  V= 8: REFEREE: h u_n != h(phi_2b - phi_A)
+      0  same sign  V= 8: chain lemma prediction G_n>0 violated
+   4000  same sign  V= 8: chains
+      1  same sign  V= 8: constructed/tries = 4000/32751
+      0  same sign  V= 8: coords: A=(.,a>0,0), B=(.,0,beta_B>0) violated
+   2684  same sign  V= 8: even edges of type a'
+   1316  same sign  V= 8: even edges of type b
+   7576  same sign  V= 8: odd edges of type a
+    424  same sign  V= 8: odd edges of type b'
+      0  same sign  V= 8: quadrants of Q_2..Q_2b wrong
+      0  same sign  V= 8: sec.3: h(phi_2j-phi_A) != -G_{2j-1}
+      0  same sign  V= 8: sec.3: h(psi_2j+1-psi_B) != -S_{2j+1}
+    916  same sign  V= 8: sign case (sgn alpha_X, sgn beta_Y) = (+1,+1)
+   2037  same sign  V= 8: sign case (sgn alpha_X, sgn beta_Y) = (+1,-1)
+    324  same sign  V= 8: sign case (sgn alpha_X, sgn beta_Y) = (-1,+1)
+    723  same sign  V= 8: sign case (sgn alpha_X, sgn beta_Y) = (-1,-1)
+    227  same sign  V= 8: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,+1)
+   2037  same sign  V= 8: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,-1)
+    324  same sign  V= 8: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,+1)
+    723  same sign  V= 8: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,-1)
+      0  same sign  V=10: (S1) n_x.(B-X) not a positive multiple of h b_B a a_X (phi_A-phi_X)
+      0  same sign  V=10: (S1) n_y.(A-Y) not a positive multiple of h a b_Y b_B (psi_B-psi_Y)
+      0  same sign  V=10: (S1) ratio lhs/rhs differs between the two expansions
+      0  same sign  V=10: (S2) phi_1 != phi_A or psi_2b != psi_B
+      0  same sign  V=10: (S3) perspectivity fails
+      0  same sign  V=10: (S3) r_i <= 0
+      0  same sign  V=10: (S4) edge 1 not of type a
+      0  same sign  V=10: (S4) edge 2b not of type b
+      0  same sign  V=10: (S4) even edge: type a' but slope goes the wrong way
+      0  same sign  V=10: (S4) even edge: type b but slope goes the wrong way
+      0  same sign  V=10: (S4) odd edge: type a but slope goes the wrong way
+      0  same sign  V=10: (S4) odd edge: type b' but slope goes the wrong way
+      0  same sign  V=10: (S5) even edge: type a' but h(phi_d-phi_A) has the wrong sign
+      0  same sign  V=10: (S5) even edge: type b but h(phi_d-phi_A) has the wrong sign
+      0  same sign  V=10: (S5) odd edge: type a but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V=10: (S5) odd edge: type b' but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V=10: LAST EDGE crosses W_x with the required sign (= the excluded configuration)
+      0  same sign  V=10: REFEREE invariant h*u_i<0 violated (i=1..2b-1)
+      0  same sign  V=10: REFEREE: h u_n != h(phi_2b - phi_A)
+      0  same sign  V=10: chain lemma prediction G_n>0 violated
+   4000  same sign  V=10: chains
+      1  same sign  V=10: constructed/tries = 4000/36169
+      0  same sign  V=10: coords: A=(.,a>0,0), B=(.,0,beta_B>0) violated
+   5970  same sign  V=10: even edges of type a'
+   2030  same sign  V=10: even edges of type b
+  10962  same sign  V=10: odd edges of type a
+   1038  same sign  V=10: odd edges of type b'
+      0  same sign  V=10: quadrants of Q_2..Q_2b wrong
+      0  same sign  V=10: sec.3: h(phi_2j-phi_A) != -G_{2j-1}
+      0  same sign  V=10: sec.3: h(psi_2j+1-psi_B) != -S_{2j+1}
+   1126  same sign  V=10: sign case (sgn alpha_X, sgn beta_Y) = (+1,+1)
+   2213  same sign  V=10: sign case (sgn alpha_X, sgn beta_Y) = (+1,-1)
+    212  same sign  V=10: sign case (sgn alpha_X, sgn beta_Y) = (-1,+1)
+    449  same sign  V=10: sign case (sgn alpha_X, sgn beta_Y) = (-1,-1)
+    295  same sign  V=10: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,+1)
+   2213  same sign  V=10: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,-1)
+    212  same sign  V=10: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,+1)
+    449  same sign  V=10: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,-1)
+      0  same sign  V=12: (S1) n_x.(B-X) not a positive multiple of h b_B a a_X (phi_A-phi_X)
+      0  same sign  V=12: (S1) n_y.(A-Y) not a positive multiple of h a b_Y b_B (psi_B-psi_Y)
+      0  same sign  V=12: (S1) ratio lhs/rhs differs between the two expansions
+      1  same sign  V=12: (S2) phi_1 != phi_A or psi_2b != psi_B
+      1  same sign  V=12: (S3) perspectivity fails
+      0  same sign  V=12: (S3) r_i <= 0
+      0  same sign  V=12: (S4) edge 1 not of type a
+      0  same sign  V=12: (S4) edge 2b not of type b
+      0  same sign  V=12: (S4) even edge: type a' but slope goes the wrong way
+      0  same sign  V=12: (S4) even edge: type b but slope goes the wrong way
+      0  same sign  V=12: (S4) odd edge: type a but slope goes the wrong way
+      0  same sign  V=12: (S4) odd edge: type b' but slope goes the wrong way
+      0  same sign  V=12: (S5) even edge: type a' but h(phi_d-phi_A) has the wrong sign
+      0  same sign  V=12: (S5) even edge: type b but h(phi_d-phi_A) has the wrong sign
+      0  same sign  V=12: (S5) odd edge: type a but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V=12: (S5) odd edge: type b' but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V=12: LAST EDGE crosses W_x with the required sign (= the excluded configuration)
+      0  same sign  V=12: REFEREE invariant h*u_i<0 violated (i=1..2b-1)
+      1  same sign  V=12: REFEREE: h u_n != h(phi_2b - phi_A)
+      0  same sign  V=12: chain lemma prediction G_n>0 violated
+   4000  same sign  V=12: chains
+      1  same sign  V=12: constructed/tries = 4000/38495
+      0  same sign  V=12: coords: A=(.,a>0,0), B=(.,0,beta_B>0) violated
+   9341  same sign  V=12: even edges of type a'
+   2659  same sign  V=12: even edges of type b
+  14543  same sign  V=12: odd edges of type a
+   1457  same sign  V=12: odd edges of type b'
+      0  same sign  V=12: quadrants of Q_2..Q_2b wrong
+      1  same sign  V=12: sec.3: h(phi_2j-phi_A) != -G_{2j-1}
+      4  same sign  V=12: sec.3: h(psi_2j+1-psi_B) != -S_{2j+1}
+   1116  same sign  V=12: sign case (sgn alpha_X, sgn beta_Y) = (+1,+1)
+   2356  same sign  V=12: sign case (sgn alpha_X, sgn beta_Y) = (+1,-1)
+    173  same sign  V=12: sign case (sgn alpha_X, sgn beta_Y) = (-1,+1)
+    355  same sign  V=12: sign case (sgn alpha_X, sgn beta_Y) = (-1,-1)
+    271  same sign  V=12: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,+1)
+   2356  same sign  V=12: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,-1)
+    173  same sign  V=12: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,+1)
+    355  same sign  V=12: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,-1)
+      0  same sign  V=14: (S1) n_x.(B-X) not a positive multiple of h b_B a a_X (phi_A-phi_X)
+      0  same sign  V=14: (S1) n_y.(A-Y) not a positive multiple of h a b_Y b_B (psi_B-psi_Y)
+      0  same sign  V=14: (S1) ratio lhs/rhs differs between the two expansions
+      1  same sign  V=14: (S2) phi_1 != phi_A or psi_2b != psi_B
+      1  same sign  V=14: (S3) perspectivity fails
+      0  same sign  V=14: (S3) r_i <= 0
+      0  same sign  V=14: (S4) edge 1 not of type a
+      0  same sign  V=14: (S4) edge 2b not of type b
+      0  same sign  V=14: (S4) even edge: type a' but slope goes the wrong way
+      0  same sign  V=14: (S4) even edge: type b but slope goes the wrong way
+      0  same sign  V=14: (S4) odd edge: type a but slope goes the wrong way
+      0  same sign  V=14: (S4) odd edge: type b' but slope goes the wrong way
+      0  same sign  V=14: (S5) even edge: type a' but h(phi_d-phi_A) has the wrong sign
+      0  same sign  V=14: (S5) even edge: type b but h(phi_d-phi_A) has the wrong sign
+      0  same sign  V=14: (S5) odd edge: type a but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V=14: (S5) odd edge: type b' but h(psi_c-psi_B) has the wrong sign
+      0  same sign  V=14: LAST EDGE crosses W_x with the required sign (= the excluded configuration)
+      0  same sign  V=14: REFEREE invariant h*u_i<0 violated (i=1..2b-1)
+      0  same sign  V=14: REFEREE: h u_n != h(phi_2b - phi_A)
+      0  same sign  V=14: chain lemma prediction G_n>0 violated
+   1500  same sign  V=14: chains
+      1  same sign  V=14: constructed/tries = 1500/14693
+      0  same sign  V=14: coords: A=(.,a>0,0), B=(.,0,beta_B>0) violated
+   4861  same sign  V=14: even edges of type a'
+   1139  same sign  V=14: even edges of type b
+   6759  same sign  V=14: odd edges of type a
+    741  same sign  V=14: odd edges of type b'
+      0  same sign  V=14: quadrants of Q_2..Q_2b wrong
+      1  same sign  V=14: sec.3: h(phi_2j-phi_A) != -G_{2j-1}
+      5  same sign  V=14: sec.3: h(psi_2j+1-psi_B) != -S_{2j+1}
+    437  same sign  V=14: sign case (sgn alpha_X, sgn beta_Y) = (+1,+1)
+    917  same sign  V=14: sign case (sgn alpha_X, sgn beta_Y) = (+1,-1)
+     45  same sign  V=14: sign case (sgn alpha_X, sgn beta_Y) = (-1,+1)
+    101  same sign  V=14: sign case (sgn alpha_X, sgn beta_Y) = (-1,-1)
+    104  same sign  V=14: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,+1)
+    917  same sign  V=14: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (+1,-1)
+     45  same sign  V=14: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,+1)
+    101  same sign  V=14: with the four non-crossings of slots (X,A),(B,Y) also imposed: sign case (-1,-1)
+
+chains with a failed floating-point equality test: 2; exact recheck of the same equalities:
+   V=12: exact failures 0; invariant of constant sign (exact): True; largest coordinate 5.6e+07
+   V=14: exact failures 0; invariant of constant sign (exact): True; largest coordinate 3.78e+05
+
+-- chain lemma: exact identity and signs of the multipliers (Fractions)
+identity fails: 0 of 3000;  sign/telescoping claims about mu, nu fail: 0
+
+-- chain lemma as an LP: for random slopes r, is there T with all the required signs of G_{2j-1}, S_{2j+1}?
+feasible systems: 0 of 4000  (the lemma says 0)
+after dropping any single inequality: feasible in 10300 of 10300 cases

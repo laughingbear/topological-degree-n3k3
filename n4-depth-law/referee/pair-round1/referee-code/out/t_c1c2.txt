@@ -1,0 +1,58 @@
+      1  authors' data V=10 dist=2 exact (w_x,w_y,w_xy,deg)=(-3, -3, 0, -4) half-space pair (my LP): False patterns at x,y: .+.+.+,+.+.+.
+      2  authors' data V=10 dist=2 exact (w_x,w_y,w_xy,deg)=(3, 3, 0, 3) half-space pair (my LP): False patterns at x,y: +.+.+.,.+.+.+
+      1  authors' data V=10 dist=4 exact (w_x,w_y,w_xy,deg)=(-3, -3, 0, -3) half-space pair (my LP): False patterns at x,y: +..+.+,+.+..+
+      5  authors' data V=8 dist=2 exact (w_x,w_y,w_xy,deg)=(-2, -2, 0, -2) half-space pair (my LP): False patterns at x,y: +.+.,.+.+
+      4  authors' data V=8 dist=2 exact (w_x,w_y,w_xy,deg)=(-2, -2, 0, -2) half-space pair (my LP): False patterns at x,y: .+.+,+.+.
+      1  authors' data V=8 dist=2 exact (w_x,w_y,w_xy,deg)=(-2, -2, 0, -3) half-space pair (my LP): False patterns at x,y: +.+.,.+.+
+      1  authors' data V=8 dist=2 exact (w_x,w_y,w_xy,deg)=(-2, -2, 0, -3) half-space pair (my LP): False patterns at x,y: .+.+,+.+.
+      9  authors' data V=8 dist=2 exact (w_x,w_y,w_xy,deg)=(2, 2, 0, 2) half-space pair (my LP): False patterns at x,y: +.+.,.+.+
+      8  authors' data V=8 dist=2 exact (w_x,w_y,w_xy,deg)=(2, 2, 0, 2) half-space pair (my LP): False patterns at x,y: .+.+,+.+.
+      1  authors' data V=8 dist=2 exact (w_x,w_y,w_xy,deg)=(2, 2, 0, 3) half-space pair (my LP): False patterns at x,y: +.+.,.+.+
+      1  authors' data V=8 dist=2 exact (w_x,w_y,w_xy,deg)=(2, 2, 0, 3) half-space pair (my LP): False patterns at x,y: .+.+,+.+.
+      1  authors' data V=8 dist=4 exact (w_x,w_y,w_xy,deg)=(-2, -2, 0, -2) half-space pair (my LP): False patterns at x,y: +..+,+..+
+      1  authors' data V=8 dist=4 exact (w_x,w_y,w_xy,deg)=(2, 2, 0, 1) half-space pair (my LP): False patterns at x,y: +..+,+..+
+      3  authors' data V=8 dist=4 exact (w_x,w_y,w_xy,deg)=(2, 2, 0, 2) half-space pair (my LP): False patterns at x,y: +..+,+..+
+      3  authors' data V=8 dist=4 exact (w_x,w_y,w_xy,deg)=(2, 2, 0, 3) half-space pair (my LP): False patterns at x,y: +..+,+..+
+      2  authors' data: S=2b at V=10 dist=2
+     21  authors' data: S=2b at V=8 dist=2
+      8  authors' data: S=2b at V=8 dist=4
+      4  authors' data: V=10 k=[0]
+      1  authors' data: V=10 k=[1]
+      1  authors' data: V=10 k=[2]
+      5  authors' data: V=10 k=[3]
+     46  authors' data: V=8 k=[0]
+     51  authors' data: V=8 k=[1]
+     50  authors' data: V=8 k=[2]
+    158  authors' data: extremal vertices V%2=0
+     42  authors' data: maps
+   1244  authors' data: pairs
+    158  authors' data: pattern ok
+    337  climbed: S=2b at V=10 dist=2
+     68  climbed: S=2b at V=10 dist=4
+   8642  climbed: S=2b at V=6 dist=2
+   2268  climbed: S=2b at V=8 dist=2
+    564  climbed: S=2b at V=8 dist=4
+   1075  climbed: V=10 k=[0]
+   3319  climbed: V=10 k=[1]
+   3739  climbed: V=10 k=[2]
+    896  climbed: V=10 k=[3]
+  17635  climbed: V=6 k=[0]
+  17568  climbed: V=6 k=[1]
+   4130  climbed: V=8 k=[0]
+   4994  climbed: V=8 k=[1]
+   3864  climbed: V=8 k=[2]
+  57220  climbed: extremal vertices V%2=0
+  13060  climbed: extremal vertices V%2=1
+  44287  climbed: maps
+1561039  climbed: pairs
+  70280  climbed: pattern ok
+      5  random: S=2b at V=6 dist=2
+     71  random: V=6 k=[0]
+     52  random: V=6 k=[1]
+      5  random: V=8 k=[1]
+    128  random: extremal vertices V%2=0
+    103  random: extremal vertices V%2=1
+   1200  random: maps
+  41400  random: pairs
+    231  random: pattern ok
+VIOLATIONS: 0 []

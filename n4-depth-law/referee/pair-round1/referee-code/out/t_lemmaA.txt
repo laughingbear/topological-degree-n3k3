@@ -1,0 +1,9 @@
+distribution 0 Lemma A                      : samples 4800000, (i),(i'),(ii),(ii') hold: 59698, of these (a) holds: 0   [with (i),(i') only, (a) holds in 119565: so (ii),(ii') are needed]
+distribution 0 CONTROL (sides at x reversed): samples 4800000, (i),(i'),(ii),(ii') hold: 59420, of these (a) holds: 43507   [with (i),(i') only, (a) holds in 206227: so (ii),(ii') are needed]
+distribution 1 Lemma A                      : samples 4800000, (i),(i'),(ii),(ii') hold: 58780, of these (a) holds: 0   [with (i),(i') only, (a) holds in 117465: so (ii),(ii') are needed]
+distribution 1 CONTROL (sides at x reversed): samples 4800000, (i),(i'),(ii),(ii') hold: 58783, of these (a) holds: 36059   [with (i),(i') only, (a) holds in 173160: so (ii),(ii') are needed]
+distribution 2 Lemma A                      : samples 4800000, (i),(i'),(ii),(ii') hold: 59949, of these (a) holds: 0   [with (i),(i') only, (a) holds in 119248: so (ii),(ii') are needed]
+distribution 2 CONTROL (sides at x reversed): samples 4800000, (i),(i'),(ii),(ii') hold: 60234, of these (a) holds: 44156   [with (i),(i') only, (a) holds in 206622: so (ii),(ii') are needed]
+distribution 3 Lemma A                      : samples 4800000, (i),(i'),(ii),(ii') hold: 41206, of these (a) holds: 0   [with (i),(i') only, (a) holds in 2052: so (ii),(ii') are needed]
+distribution 3 CONTROL (sides at x reversed): samples 4800000, (i),(i'),(ii),(ii') hold: 384060, of these (a) holds: 334110   [with (i),(i') only, (a) holds in 377693: so (ii),(ii') are needed]
+4.2, eight points: samples 16000000; both edges cross W_y positively and P_(x±2) on the stated sides of Pi_x: 2509; of these (ii) holds: 2509

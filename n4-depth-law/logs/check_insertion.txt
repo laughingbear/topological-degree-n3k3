@@ -1,0 +1,6 @@
+V = 8: cyclic map on C(7,4) has degree 3; after insertion, degree on C(8,4) = 3 (D(V) = 3); all 4x4 minors nonzero
+V = 10: cyclic map on C(9,4) has degree 6; after insertion, degree on C(10,4) = 6 (D(V) = 6); all 4x4 minors nonzero
+V = 12: cyclic map on C(11,4) has degree 10; after insertion, degree on C(12,4) = 10 (D(V) = 10); all 4x4 minors nonzero
+V = 14: cyclic map on C(13,4) has degree 15; after insertion, degree on C(14,4) = 15 (D(V) = 15); all 4x4 minors nonzero
+V = 16: cyclic map on C(15,4) has degree 21; after insertion, degree on C(16,4) = 21 (D(V) = 21); all 4x4 minors nonzero
+written ../data/inserted_maps.json

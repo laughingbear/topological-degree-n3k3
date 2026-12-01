@@ -1,0 +1,8 @@
+V=11 sum>=16 gp=all: SAT (15s, 111944 clauses)
+V=11 sum>=17 gp=all: UNSAT (12s, 111944 clauses)
+V=12 sum>=20 gp=all: SAT (21s, 223128 clauses)
+V=12 sum>=21 gp=all: UNSAT (63s, 223128 clauses)
+V=13 sum>=25 gp=all: SAT (99s, 413550 clauses)
+V=13 sum>=26 gp=all: UNSAT (233s, 413550 clauses)
+V=14 sum>=30 gp=all: SAT (604s, 722810 clauses)
+V=14 sum>=31 gp=all: UNSAT (874s, 722810 clauses)

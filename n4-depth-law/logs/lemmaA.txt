@@ -1,0 +1,2 @@
+Lemma A hypotheses           | samples satisfying (i),(ii): 123824 | of these with condition (a) [no generator inside]: 0 | with quadrilateral winding: 115644
+sides at x reversed (control) | samples satisfying (i),(ii): 124408 | of these with condition (a) [no generator inside]: 91439 | with quadrilateral winding: 32969

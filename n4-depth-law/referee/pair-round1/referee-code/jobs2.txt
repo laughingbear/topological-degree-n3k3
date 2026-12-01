@@ -1,0 +1,22 @@
+seeded.py 8 3 60 5
+seeded.py 10 3 90 5
+seeded.py 10 5 90 5
+seeded.py 12 3 120 5
+seeded.py 12 5 120 5
+hs_walk.py 8 4 120 2
+hs_walk.py 8 2 120 2
+hs_walk.py 8 2 60 2 3
+hs_walk.py 10 4 150 2
+hs_walk.py 10 4 80 2 5
+hs_walk.py 10 2 150 2
+hs_walk.py 12 4 120 2
+hs_walk.py 12 6 120 2
+hs_walk.py 12 2 120 2
+search.py 12 4 240 7 hs
+search.py 12 6 240 7 hs
+search.py 10 4 240 7 hs
+search.py 8 4 120 7 hs
+search.py 12 3 240 7
+search.py 12 5 240 7
+search.py 11 3 200 7
+search.py 9 3 120 7

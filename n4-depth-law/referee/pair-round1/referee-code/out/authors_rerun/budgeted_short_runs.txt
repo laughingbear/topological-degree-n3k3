@@ -1,0 +1,27 @@
+V=8 b=2 distance=3 restarts=732 best S: {1: 175, 2: 404, 3: 141}  reached 2b=4: 0V=8 b=2 distance=4 restarts=729 best S: {2: 307, 3: 228, 4: 24}  reached 2b=4: 24
+
+V=10 b=3 distance=3 restarts=480 best S: {3: 201, 4: 75, 5: 3}  reached 2b=6: 0
+V=10 b=3 distance=5 restarts=482 best S: {3: 202, 4: 77, 5: 18}  reached 2b=6: 0
+V=8 b=2 distance=2 restarts=782 best S: {2: 395, 3: 199, 4: 50}  reached 2b=4: 50
+V=10 b=3 distance=4 restarts=448 best S: {3: 150, 4: 98, 5: 17}  reached 2b=6: 0
+V=8 b=2 dist=3 mode=two target=8 restarts=344 best scores: {0: 101, 2: 151, 4: 85, 6: 7} reached target: 0
+V=8 b=2 dist=2 mode=two target=8 restarts=346 best scores: {0: 102, 2: 147, 4: 92, 6: 5} reached target: 0
+V=8 b=2 dist=4 mode=two target=8 restarts=356 best scores: {0: 111, 2: 169, 4: 70, 6: 6} reached target: 0
+V=10 b=3 dist=4 mode=two target=12 restarts=258 best scores: {4: 80, 6: 25, 8: 4, 10: 1} reached target: 0
+V=8 b=2 dist=4 mode=one target=4 restarts=667 best scores: {1: 290, 2: 108, 3: 76, 4: 49} reached target: 49
+V=8 b=2 dist=3 mode=one target=4 restarts=630 best scores: {1: 262, 2: 101, 3: 102, 4: 11} reached target: 11
+V 8 b 2 opp best scores {0: 230, 1: 268, 2: 142, 3: 25, 4: 1}
+   ((1, -2), 'om_xy', 0, 'dist', 3) 1
+   ((1, -2), 'om_xy', 0, 'dist', 4) 7
+   ((1, -2), 'om_xy', 1, 'dist', 3) 2
+   ((1, -2), 'om_xy', 1, 'dist', 4) 1
+   ((2, -1), 'om_xy', -1, 'dist', 3) 7
+   ((2, -1), 'om_xy', 0, 'dist', 4) 7
+   ((2, -2), 'om_xy', 0, 'dist', 4) 1
+V 8 b 2 same best scores {0: 220, 1: 243, 2: 168, 3: 33, 4: 2}
+   ((1, 2), 'om_xy', -1, 'dist', 3) 21
+   ((1, 2), 'om_xy', -1, 'dist', 4) 1
+   ((2, 1), 'om_xy', -1, 'dist', 3) 9
+   ((2, 1), 'om_xy', -1, 'dist', 4) 2
+   ((2, 2), 'om_xy', -1, 'dist', 3) 2
+8 30

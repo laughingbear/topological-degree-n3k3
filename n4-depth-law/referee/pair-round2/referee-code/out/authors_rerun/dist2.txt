@@ -1,0 +1,2 @@
+samples with the two forced crossings and sides: 2 | of these also with all four non-crossings (locally consistent): 1
+constructed 16000000 | forced crossings and sides hold: 280238 | all local conditions hold: 262709

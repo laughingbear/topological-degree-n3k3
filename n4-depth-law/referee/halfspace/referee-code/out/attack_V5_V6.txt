@@ -1,0 +1,6 @@
+triple V=5 b=1 bound=0: best value 1 (COUNTEREXAMPLE CANDIDATE) info={'deg': 1, 'val': 1, 'score': (1.0, 10.0, 10.0), 'start': 'cyclic'} | 50538 map evaluations, 80 restarts, final values of climbs {1: 80}
+   BEST_MAP [[932, 273, 1532, 842], [-1136, -852, 421, -1344], [452, 1342, -1145, -827], [441, -1345, -1144, 830], [-1152, 828, 440, 1339]]
+triple V=6 b=1 bound=0: best value 2 (COUNTEREXAMPLE CANDIDATE) info={'deg': 1, 'val': 2, 'score': (2.0, 2.0, 20.0), 'start': 'cyclic'} | 51626 map evaluations, 82 restarts, final values of climbs {2: 82}
+   BEST_MAP [[1267, 73, 1546, 6], [-1161, -731, 252, -1433], [702, 1219, -1421, -8], [687, -570, 978, 1499], [-969, 1246, 933, 798], [-1311, 122, -277, 1480]]
+pair V=6 b=1 bound=1: best value 2 (COUNTEREXAMPLE CANDIDATE) info={'deg': 1, 'val': 2, 'score': (2.0, 1.0, 14.0), 'start': 'cyclic'} | 52305 map evaluations, 80 restarts, final values of climbs {2: 80}
+   BEST_MAP [[1267, 73, 1546, 6], [-1161, -731, 252, -1433], [702, 1219, -1421, -8], [687, -570, 978, 1499], [-969, 1246, 933, 798], [1274, -125, 246, -1516]]

@@ -1,0 +1,5 @@
+V= 6 d=2 mode=C sg=+1 cap= 1 (2b= 2) restarts=20793 hits=20793 bestval_hist: 1:11520 2:9273 unstable_rejected=0 | best margin at val>=cap: 0.6532
+V= 8 d=2 mode=C sg=+1 cap= 3 (2b= 4) restarts=  229 hits=  226 bestval_hist: 3:46 4:183 unstable_rejected=0 | best margin at val>=cap: 0.3705
+V=10 d=2 mode=C sg=+1 cap= 5 (2b= 6) restarts=   82 hits=   26 bestval_hist: 5:64 6:18 unstable_rejected=0 | best margin at val>=cap: 0.1129
+V=12 d=2 mode=C sg=+1 cap= 7 (2b= 8) restarts=   53 hits=    0 bestval_hist: 7:52 8:1 unstable_rejected=0 | best margin at val>=cap: -0.007391
+V=14 d=2 mode=C sg=+1 cap= 9 (2b=10) restarts=   39 hits=    1 bestval_hist: 9:39 unstable_rejected=0 | best margin at val>=cap: 0.07266

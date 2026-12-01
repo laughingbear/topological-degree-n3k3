@@ -1,0 +1,17 @@
+==== D2 ====
+      0  a fan facet {y-1,y,j,j+1} contains x
+      0  a mirrored fan facet {x,x+1,j,j+1} contains y
+      0  neighbouring covering slots with EQUAL sign
+      0  one-sided at x: -p_{x+1} not in cone(p_j,p_{j+1}) for some slot j=x+2..x-3
+      0  one-sided at x: -p_{y-1} NOT in cone(p_{y+2},p_{y-2})  (D2 says always in)
+      0  one-sided at x: last slot: -p_{x+1} not in cone(p_{y-2},p_{y-1})
+   1311  one-sided at x: maps
+      0  one-sided at x: mirrored patterns do not cover every slot exactly once with +
+      0  one-sided at y: -p_{y-1} IN cone(p_{y+2},p_{y-2})  (D2 says never)
+      0  one-sided at y: -p_{y-1} not in cone(p_j,p_{j+1}) for some slot
+   1300  one-sided at y: maps
+      0  one-sided at y: p_{y+2}, p_{y-2} not on the same side
+      0  one-sided at y: patterns are not {k=0, k=b}
+      0  one-sided at y: sides of p_{y+2..y-2} w.r.t. R p_{y-1} do not alternate
+   2400  random maps
+      0  supports of p and p' not disjoint

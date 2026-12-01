@@ -1,0 +1,7 @@
+Example 1 (V=6), points P_0..P_5 = [[0, 0, 0], [0, 1, 0], [-1, -1, -1], [-1, -1, 1], [2, 3, 5], [1, 0, 0]]
+  facet determinants (authors' order): [2, 7, -4, 5, -11, -10, 1, 2, 8]
+  omega_0(Z) = (1, '+.')  exact link degree w_0 for C_k=(P_k,-1): 1   for C_k=(P_k,+1): -1
+  all vertices: omega = [1, 0, 0, 0, 0, 0]  w (lift -1) = [1, 0, 0, 0, 0, 0]
+Example 2 (V=8, half-space pair x=4, y=0), points = [[0, -5, 2], [2, 2, -4], [5, -6, 5], [0, -1, 3], [-2, -3, -2], [-4, 0, -3], [3, -6, -3], [-6, -6, 0]]
+  C_k=(P_k,-1), C_x=(-X,1), C_y=(-Y,1) as in RECORD 4.1:
+  omega_y(Z) = -1 , w_y(C^(x)) = 1 ;  omega_y(Z^{X*}) = -1 , w_y(C) = 1 ; w_xy = 0 ; deg = 0 ; omega_x(Z) = 1

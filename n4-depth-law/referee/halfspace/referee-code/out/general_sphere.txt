@@ -1,0 +1,5 @@
+cross-polytope boundary, dimension 2 cumulative OK 144 FAIL 0
+cross-polytope boundary, dimension 3 cumulative OK 288 FAIL 0
+cross-polytope boundary, dimension 4 cumulative OK 432 FAIL 0
+cross-polytope boundary, dimension 5 cumulative OK 576 FAIL 0
+cross-polytope boundary, dimension 6 cumulative OK 720 FAIL 0

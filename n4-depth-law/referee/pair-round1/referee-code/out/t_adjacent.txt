@@ -1,0 +1,17 @@
+V=6 b=1: best w_y(C)+w_y(C^(y+1)) over restarts: {1: 1, 2: 948}  (2b=2); one-sided extremal examples: 948
+V=7 b=2: best w_y(C)+w_y(C^(y+1)) over restarts: {2: 5, 3: 128}  (2b=4); one-sided extremal examples: 0
+V=8 b=2: best w_y(C)+w_y(C^(y+1)) over restarts: {3: 57, 4: 142}  (2b=4); one-sided extremal examples: 142
+V=9 b=3: best w_y(C)+w_y(C^(y+1)) over restarts: {3: 6, 4: 64, 5: 47}  (2b=6); one-sided extremal examples: 0
+V=10 b=3: best w_y(C)+w_y(C^(y+1)) over restarts: {4: 21, 5: 79, 6: 22}  (2b=6); one-sided extremal examples: 22
+V=11 b=4: best w_y(C)+w_y(C^(y+1)) over restarts: {4: 2, 5: 45, 6: 55, 7: 5}  (2b=8); one-sided extremal examples: 0
+V=12 b=4: best w_y(C)+w_y(C^(y+1)) over restarts: {4: 1, 5: 13, 6: 50, 7: 38}  (2b=8); one-sided extremal examples: 0
+  1200  (1) mirrored fan sum == w_x
+  1200  (1) tested
+  1200  (2) fan(apex y-1) at +C_x == w_y(C^(x))
+  1200  (2) fan(apex y-1) at -C_x == w_y(C)
+    22  (3) V=10: -p_(y-1) in cone(p_j,p_j+1) for all slots: True; sides alternate: True; p_(y+2), p_(y-2) same side: True
+    22  (3) V=10: patterns at -C_x / +C_x complementary (every slot covered exactly once, all +): True
+   948  (3) V=6: -p_(y-1) in cone(p_j,p_j+1) for all slots: True; sides alternate: True; p_(y+2), p_(y-2) same side: True
+   948  (3) V=6: patterns at -C_x / +C_x complementary (every slot covered exactly once, all +): True
+   142  (3) V=8: -p_(y-1) in cone(p_j,p_j+1) for all slots: True; sides alternate: True; p_(y+2), p_(y-2) same side: True
+   142  (3) V=8: patterns at -C_x / +C_x complementary (every slot covered exactly once, all +): True

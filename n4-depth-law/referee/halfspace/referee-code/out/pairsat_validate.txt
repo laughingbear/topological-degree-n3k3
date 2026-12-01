@@ -1,0 +1,7 @@
+pair V=8 b=2:  V 8 encoding reproduces exact S(U) on 10 sets: True
+triple V=8 b=2 V 8 encoding reproduces exact S(U) on 10 sets: True
+pair V=10 b=3: V 10 encoding reproduces exact S(U) on 10 sets: True
+triple V=10 b= V 10 encoding reproduces exact S(U) on 10 sets: True
+cyc9 V 9 encoding reproduces exact S(U) on 10 sets: True
+rnd9 V 9 encoding reproduces exact S(U) on 10 sets: True
+rnd8 V 8 encoding reproduces exact S(U) on 10 sets: True
