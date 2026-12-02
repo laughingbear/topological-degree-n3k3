@@ -1,0 +1,5 @@
+V=13 config 0: depth 4
+V=13 config 1: depth 4
+V=13 config 2: depth 4
+V=13 config 3: depth 4
+V=13 config 4: depth 4

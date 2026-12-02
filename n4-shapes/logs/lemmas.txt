@@ -1,0 +1,95 @@
+V=9 Qy <= 6 when e=1 (exceeding UNSAT, attained SAT): OK
+V=9 Qy <= 7 when e=0 (exceeding UNSAT, attained SAT): OK
+V=9 Qx <= 6 when e=1 (exceeding UNSAT, attained SAT): OK
+V=9 Qx <= 7 when e=0 (exceeding UNSAT, attained SAT): OK
+V=9 B3 <= 4 when e=1 (exceeding UNSAT, attained SAT): OK
+V=9 B3 <= 3 when e=0 (exceeding UNSAT, attained SAT): OK
+V=9 B-2 <= 4 when e=1 (exceeding UNSAT, attained SAT): OK
+V=9 B-2 <= 3 when e=0 (exceeding UNSAT, attained SAT): OK
+V=9 L4  B3=V-5 => sig2=+, sig3=+, det(2,3,1,4) = -det(2,3,0,4): OK
+V=9 L4' B-2=V-5 => sig-3=+, sig-2=+, det(-3,-2,1,-1) = -det(-3,-2,0,-1): OK
+V=9 L5  Qx=2V-12 & e-2 => sig2=sig3, det(1,2,3,4)*det(0,1,4,2)*sig3=+, sig4=-det(0,1,4,2): OK
+V=9 L5' Qy=2V-12 & e3 => -det(-1,0,-3,-2)*det(-1,0,-3,1)*sig-3=+, sig-4=det(-1,0,-3,1), sig alternates on 4..-4: OK
+V=9 control: B3=V-5 with det(2,3,1,4)=+1 is SAT: OK
+V=9 control: B-2=V-5 with det(-3,-2,1,-1)=+1 is SAT: OK
+V=9 control: B3=V-5 with det(2,3,1,4)=-1 is SAT: OK
+V=9 control: B-2=V-5 with det(-3,-2,1,-1)=-1 is SAT: OK
+V=9 control: Qx=2V-12 & e-2 with sig2=sig3 is SAT: OK
+V=9 control: Qy=2V-12 & e3 SAT: OK
+ALL OK
+V=11 Qy <= 10 when e=1 (exceeding UNSAT, attained SAT): OK
+V=11 Qy <= 11 when e=0 (exceeding UNSAT, attained SAT): OK
+V=11 Qx <= 10 when e=1 (exceeding UNSAT, attained SAT): OK
+V=11 Qx <= 11 when e=0 (exceeding UNSAT, attained SAT): OK
+V=11 B3 <= 6 when e=1 (exceeding UNSAT, attained SAT): OK
+V=11 B3 <= 5 when e=0 (exceeding UNSAT, attained SAT): OK
+V=11 B-2 <= 6 when e=1 (exceeding UNSAT, attained SAT): OK
+V=11 B-2 <= 5 when e=0 (exceeding UNSAT, attained SAT): OK
+V=11 L4  B3=V-5 => sig2=+, sig3=+, det(2,3,1,4) = -det(2,3,0,4): OK
+V=11 L4' B-2=V-5 => sig-3=+, sig-2=+, det(-3,-2,1,-1) = -det(-3,-2,0,-1): OK
+V=11 L5  Qx=2V-12 & e-2 => sig2=sig3, det(1,2,3,4)*det(0,1,4,2)*sig3=+, sig4=-det(0,1,4,2): OK
+V=11 L5' Qy=2V-12 & e3 => -det(-1,0,-3,-2)*det(-1,0,-3,1)*sig-3=+, sig-4=det(-1,0,-3,1), sig alternates on 4..-4: OK
+V=11 control: B3=V-5 with det(2,3,1,4)=+1 is SAT: OK
+V=11 control: B-2=V-5 with det(-3,-2,1,-1)=+1 is SAT: OK
+V=11 control: B3=V-5 with det(2,3,1,4)=-1 is SAT: OK
+V=11 control: B-2=V-5 with det(-3,-2,1,-1)=-1 is SAT: OK
+V=11 control: Qx=2V-12 & e-2 with sig2=sig3 is SAT: OK
+V=11 control: Qy=2V-12 & e3 SAT: OK
+ALL OK
+V=13 Qy <= 14 when e=1 (exceeding UNSAT, attained SAT): OK
+V=13 Qy <= 15 when e=0 (exceeding UNSAT, attained SAT): OK
+V=13 Qx <= 14 when e=1 (exceeding UNSAT, attained SAT): OK
+V=13 Qx <= 15 when e=0 (exceeding UNSAT, attained SAT): OK
+V=13 B3 <= 8 when e=1 (exceeding UNSAT, attained SAT): OK
+V=13 B3 <= 7 when e=0 (exceeding UNSAT, attained SAT): OK
+V=13 B-2 <= 8 when e=1 (exceeding UNSAT, attained SAT): OK
+V=13 B-2 <= 7 when e=0 (exceeding UNSAT, attained SAT): OK
+V=13 L4  B3=V-5 => sig2=+, sig3=+, det(2,3,1,4) = -det(2,3,0,4): OK
+V=13 L4' B-2=V-5 => sig-3=+, sig-2=+, det(-3,-2,1,-1) = -det(-3,-2,0,-1): OK
+V=13 L5  Qx=2V-12 & e-2 => sig2=sig3, det(1,2,3,4)*det(0,1,4,2)*sig3=+, sig4=-det(0,1,4,2): OK
+V=13 L5' Qy=2V-12 & e3 => -det(-1,0,-3,-2)*det(-1,0,-3,1)*sig-3=+, sig-4=det(-1,0,-3,1), sig alternates on 4..-4: OK
+V=13 control: B3=V-5 with det(2,3,1,4)=+1 is SAT: OK
+V=13 control: B-2=V-5 with det(-3,-2,1,-1)=+1 is SAT: OK
+V=13 control: B3=V-5 with det(2,3,1,4)=-1 is SAT: OK
+V=13 control: B-2=V-5 with det(-3,-2,1,-1)=-1 is SAT: OK
+V=13 control: Qx=2V-12 & e-2 with sig2=sig3 is SAT: OK
+V=13 control: Qy=2V-12 & e3 SAT: OK
+ALL OK
+V=15 Qy <= 18 when e=1 (exceeding UNSAT, attained SAT): OK
+V=15 Qy <= 19 when e=0 (exceeding UNSAT, attained SAT): OK
+V=15 Qx <= 18 when e=1 (exceeding UNSAT, attained SAT): OK
+V=15 Qx <= 19 when e=0 (exceeding UNSAT, attained SAT): OK
+V=15 B3 <= 10 when e=1 (exceeding UNSAT, attained SAT): OK
+V=15 B3 <= 9 when e=0 (exceeding UNSAT, attained SAT): OK
+V=15 B-2 <= 10 when e=1 (exceeding UNSAT, attained SAT): OK
+V=15 B-2 <= 9 when e=0 (exceeding UNSAT, attained SAT): OK
+V=15 L4  B3=V-5 => sig2=+, sig3=+, det(2,3,1,4) = -det(2,3,0,4): OK
+V=15 L4' B-2=V-5 => sig-3=+, sig-2=+, det(-3,-2,1,-1) = -det(-3,-2,0,-1): OK
+V=15 L5  Qx=2V-12 & e-2 => sig2=sig3, det(1,2,3,4)*det(0,1,4,2)*sig3=+, sig4=-det(0,1,4,2): OK
+V=15 L5' Qy=2V-12 & e3 => -det(-1,0,-3,-2)*det(-1,0,-3,1)*sig-3=+, sig-4=det(-1,0,-3,1), sig alternates on 4..-4: OK
+V=15 control: B3=V-5 with det(2,3,1,4)=+1 is SAT: OK
+V=15 control: B-2=V-5 with det(-3,-2,1,-1)=+1 is SAT: OK
+V=15 control: B3=V-5 with det(2,3,1,4)=-1 is SAT: OK
+V=15 control: B-2=V-5 with det(-3,-2,1,-1)=-1 is SAT: OK
+V=15 control: Qx=2V-12 & e-2 with sig2=sig3 is SAT: OK
+V=15 control: Qy=2V-12 & e3 SAT: OK
+ALL OK
+V=17 Qy <= 22 when e=1 (exceeding UNSAT, attained SAT): OK
+V=17 Qy <= 23 when e=0 (exceeding UNSAT, attained SAT): OK
+V=17 Qx <= 22 when e=1 (exceeding UNSAT, attained SAT): OK
+V=17 Qx <= 23 when e=0 (exceeding UNSAT, attained SAT): OK
+V=17 B3 <= 12 when e=1 (exceeding UNSAT, attained SAT): OK
+V=17 B3 <= 11 when e=0 (exceeding UNSAT, attained SAT): OK
+V=17 B-2 <= 12 when e=1 (exceeding UNSAT, attained SAT): OK
+V=17 B-2 <= 11 when e=0 (exceeding UNSAT, attained SAT): OK
+V=17 L4  B3=V-5 => sig2=+, sig3=+, det(2,3,1,4) = -det(2,3,0,4): OK
+V=17 L4' B-2=V-5 => sig-3=+, sig-2=+, det(-3,-2,1,-1) = -det(-3,-2,0,-1): OK
+V=17 L5  Qx=2V-12 & e-2 => sig2=sig3, det(1,2,3,4)*det(0,1,4,2)*sig3=+, sig4=-det(0,1,4,2): OK
+V=17 L5' Qy=2V-12 & e3 => -det(-1,0,-3,-2)*det(-1,0,-3,1)*sig-3=+, sig-4=det(-1,0,-3,1), sig alternates on 4..-4: OK
+V=17 control: B3=V-5 with det(2,3,1,4)=+1 is SAT: OK
+V=17 control: B-2=V-5 with det(-3,-2,1,-1)=+1 is SAT: OK
+V=17 control: B3=V-5 with det(2,3,1,4)=-1 is SAT: OK
+V=17 control: B-2=V-5 with det(-3,-2,1,-1)=-1 is SAT: OK
+V=17 control: Qx=2V-12 & e-2 with sig2=sig3 is SAT: OK
+V=17 control: Qy=2V-12 & e3 SAT: OK
+ALL OK

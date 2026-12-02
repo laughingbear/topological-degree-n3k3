@@ -1,0 +1,10 @@
+V=13 D=15: excess distribution over 300 random labelings {-1: 153, 0: 147}; source of best bound {'P': 62, "P'": 155, 'Q': 83}
+
+real	0m3.108s
+user	0m1.737s
+sys	0m0.000s
+V=15 D=21: excess distribution over 300 random labelings {-2: 90, -1: 28, 0: 182}; source of best bound {'P': 71, 'Q': 111, "P'": 118}
+
+real	0m5.649s
+user	0m3.422s
+sys	0m0.000s

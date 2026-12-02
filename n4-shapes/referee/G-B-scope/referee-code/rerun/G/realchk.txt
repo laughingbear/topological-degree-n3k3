@@ -1,0 +1,6 @@
+V=9 general maps: {'n': 300, 'fail': 0, 'eqQy': 0, 'eqQx': 0, 'eqB3': 1, 'eqBm': 0, 'maxS': 3, 'minS': -3}
+V=9 lifted points: {'n': 300, 'fail': 0, 'eqQy': 0, 'eqQx': 0, 'eqB3': 1, 'eqBm': 0, 'maxS': 2, 'minS': -2}
+V=11 general maps: {'n': 300, 'fail': 0, 'eqQy': 0, 'eqQx': 0, 'eqB3': 0, 'eqBm': 0, 'maxS': 3, 'minS': -4}
+V=11 lifted points: {'n': 300, 'fail': 0, 'eqQy': 0, 'eqQx': 0, 'eqB3': 0, 'eqBm': 0, 'maxS': 3, 'minS': -2}
+V=13 general maps: {'n': 300, 'fail': 0, 'eqQy': 0, 'eqQx': 0, 'eqB3': 0, 'eqBm': 0, 'maxS': 3, 'minS': -4}
+V=13 lifted points: {'n': 300, 'fail': 0, 'eqQy': 0, 'eqQx': 0, 'eqB3': 0, 'eqBm': 0, 'maxS': 2, 'minS': -2}

@@ -1,0 +1,5 @@
+confs_11_4_4.json#0 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#1 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#2 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#3 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#4 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0

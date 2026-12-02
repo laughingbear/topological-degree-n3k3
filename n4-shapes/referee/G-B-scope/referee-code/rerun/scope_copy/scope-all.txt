@@ -1,0 +1,738 @@
+# scope (12-01, Opus): code and logs of the covering scoping. Split at '===== FILE:'.
+===== FILE: SCOPING.md =====
+# Scoping the next proof: which half-space shapes does the upper bound need? (2026-12-01, 13:45–15:25 PT, Opus)
+
+**Status: computer exploration from one session. NOT cold-reviewed, NOT published.** Asked by Bear ("scope out the next
+proof"). Code and logs: `math-lab/review-gap2thm-and-scope-2026-12-01.zip`, folder `scope/` (`scope-all.txt` is all
+code and logs in one file; `COMMANDS.txt` gives the command for each log). Scripts there expect the published repo at
+`/home/claude/topological-degree-n3k3`. Hand-proved inputs: h ≤ 2 (add. 7), Theorem P (add. 8), Theorems Q and
+P′ (add. 9), Theorem G (12-01, unreviewed).
+
+## 1. The covering reformulation (exact, simple)
+At odd V = 2b + 3 we want |deg C| ≤ D(V) = f_b(b) = f_b(b+1) for every map. If U is a half-space set of C, then
+deg C = S(U) (A2). So **C is settled as soon as SOME half-space set U of C has a hand-proved bound |S(U)| ≤ D.** Call such a
+map *covered*. Hand-proved bounds by shape (odd V):
+- f_b(h) for h ≤ 2, for sparse U (Thm P), for Theorem Q shapes, for {−2,0,1,3} (Thm G);
+- ⌊Σ_y β(y, U∖y)/2⌋ for every U (Thm P′).
+Only sets with |U| ≤ b + 1 are needed: the complement of a half-space set is one too. Two facts cut the problem down:
+- **Depth.** Let the depth be the least size of a half-space set (the Tukey depth of the origin). At odd V the depth is
+  ≤ b, because a hyperplane through any three vectors splits the other 2b, so one open side holds ≤ b of them. Rotating
+  ℓ shows that every size from the depth up to V − depth occurs.
+- **Maps of depth ≤ 2 are covered** by the h ≤ 2 theorem. **Only maps of depth 3..b matter.**
+
+So max C(V,4) = D(V) at odd V would follow from this statement:
+**Covering statement:** every map has a half-space set of size ≤ b + 1 whose shape has a proved bound ≤ D.
+This is a statement about labeled vector configurations. The geometry fixes the family of half-space sets, and the
+labeling (which vector is which vertex of C(V,4)) fixes their shapes.
+
+## 2. The deepest configurations
+- The extremal map of the published lower bound, C_i = (−1)^i (cos t, sin t, cos 3t, sin 3t) with t = πi/V (the
+  "trig map"), has **depth b** (V = 9, 11, 13, 15) and degree D.
+- **In its natural labeling, its half-space sets of size b are exactly the sparse b-subsets of the cycle** (30 at
+  V = 9, 55 at V = 11, 91 at V = 13). Theorem P therefore covers it. Its (b+1)-sets are sparse, Theorem Q shapes, or
+  shapes with one adjacent pair and gaps of 2 (`log_exhaustive.txt`, t1).
+- **The depth-b family is NOT unique.** The 27 random depth-3 configurations at V = 9 and the 5 random depth-4
+  configurations at V = 11 have the same size profile as the trig map: (30, 63) and (55, 121) sets of sizes b and b+1.
+  But their size-b sets are not the independent b-sets of any Hamiltonian cycle, and the pair multiplicities differ
+  (`uniq.py`, `log_uniq.txt`). So they are genuinely different families, and all of them are covered (§3).
+
+## 3. Exhaustive results, V = 9 and 11 (every labeling; `log_exhaustive.txt`)
+| configurations | labelings each | covered by h ≤ 2 + P + Q alone |
+|---|---|---|
+| V = 9: trig map + 27 random depth-3 configurations | 40,320 | **all** |
+| V = 11: trig map (depth 4) + 5 random depth-4 configurations + 15 random depth-3 configurations (12 set profiles) | 3,628,800 | **all** |
+
+- Ablations at V = 11 (trig map): P alone leaves 8,804 labelings uncovered; P + P′ leaves 706; **P + Q leaves 0**.
+  G and P′ are not needed. Q + G + P′ without P also leaves 0.
+- The minimum number of covering half-space sets over all labelings is 3 at both V = 9 and V = 11.
+- Negative controls: an empty predicate leaves all 40,320 uncovered; "Q only" leaves 2 uncovered at V = 9.
+- **So at V = 9 and 11 the published Theorems P and Q cover every configuration tested, in every labeling.**
+
+## 4. Adversarial search at V = 13, 15, 17 (deepest configuration; hill climbing over labelings; not exhaustive)
+| V | allowed shapes | uncovered labelings found | what they all contain |
+|---|---|---|---|
+| 13 | h ≤ 2, P, Q, P′, G | 19 distinct families / 300 restarts; best proved bound D + 1; \|deg\| of these maps 0–3 | **block of 4 + one far vertex, {0,1,2,3,8}**: P′ gives 16, pattern maximum 14 < D = 15 |
+| 13 | + **B** (below) | **0 / 300** | |
+| 15 | h ≤ 2, P, Q, P′, G | 300 / 300 (excess 2) | (multi-block shapes) |
+| 15 | + B | 12 / 300 (excess 2–4; \|deg\| ≤ 6) | {0,1,2,5,6,9,10}: three blocks spaced 3 apart, pattern maximum 22 > 21 |
+| 15 | + B + **B\*** (below) | **0 / 300** | |
+| 17 | + B + B\* | 6 / 150 (excess 3; \|deg\| ≤ 4) | **{0,1,2,3,5,6,10,15}: a block of 4 and a pair separated by a gap of 2**, plus two far vertices. Pattern maximum not computed (h = 8; no answer within the 25-minute limit). In the survey, two blocks at distance 2 with far singletons satisfy the law in 17 of 20 classes |
+
+300 random labelings at V = 13 and at V = 15 are all covered. The uncovered labelings are rare and found only
+adversarially, and the maps they give have tiny degree: they are proof gaps, not threats.
+Lower depth is easier: depth-3 and depth-4 configurations at V = 13 keep ≥ 26 and ≥ 11 covering sets even
+adversarially (`log_adv13_low.txt`).
+
+## 5. The families that would close the gaps (pattern level, from the published survey, odd V ≤ 15, h ≤ b + 1)
+- **B: one block of any length ℓ ≥ 2 plus isolated vertices, each at distance ≥ 3 from the block** (Theorem Q with the
+  pair replaced by a block). The depth law holds at pattern level in **all 137 classes, 0 failures**, and the pattern
+  maximum is ≤ h(V − 2 − h)/2, Theorem Q's value, in all of them. With a vertex at distance 2 from the block it fails
+  in 34 classes (pairs: the reason for Theorem G).
+- **B\*: several blocks pairwise at distance ≥ 4, isolated vertices at distance ≥ 3 from the blocks.** Holds in all 23
+  classes. At distance 2 or 3 it fails, as for Conjecture R. This is exactly the "restricted extension (blocks far
+  apart, distance ≥ 4?)" that the adjacent-sets review outcome said to test first.
+- (Even V, family B: 2 of 183 classes exceed h(V−2−h)/2, at V = 12, h = 5.)
+
+## 6. What this says about the next proof
+1. **Next proof target: Theorem B**, i.e. Theorem Q with a block of any length in place of the pair; then B\*. Both are
+   sign-pattern statements, so no geometry is needed. Theorem Q's machinery (Lemma M, shared facet signs, Lemma B, a
+   sum of a few orderings) is the natural tool. First step: ask the solver which ordering sum suffices for a block of
+   3 and of 4 plus far vertices, as was done for Theorem G today.
+2. With P, Q, B, B\* (and G, P′) the deepest configuration has no uncovered labeling found up to V = 15.
+3. **The route does not close by itself.** At V = 17 a shape with a gap of 2 between two blocks is needed. Gaps of 2
+   often need geometry (Theorem G's windows) or GP relations, though not always at pattern level (17 of 20 classes
+   hold). The list of needed shapes grew with V
+   (V = 13: B; V = 15: B\*; V = 17: block–gap 2–block). So the covering route gives a sequence of shape theorems, each
+   checkable, but it reaches all V only if the families become general enough. Whether they do is the open question.
+4. The covering statement is a clean finite check per V. For V ≤ 15 it is already known by computer (max C(V,4) = D(V),
+   published), so its value lies in showing which hand-proof families suffice.
+
+## 7. Caveats
+- The searches at V ≥ 13 are adversarial hill climbs, not exhaustive. At depth b only the trig configuration was searched
+  for V ≥ 13; a random depth-5 configuration at V = 13 was not found in the time allowed. Other depth-b families exist
+  (§2), so V ≥ 13 needs them too.
+- Theorem G is unreviewed. At V = 9 and 11 it is not needed (§3 uses only P and Q). In the V ≥ 13 runs G was allowed;
+  whether it mattered there was not checked.
+- Families B and B\* are supported at pattern level by the published survey only (odd V ≤ 15, h ≤ b + 1).
+
+===== FILE: COMMANDS.txt =====
+Scoping 12-01 (Opus). Requires python-sat, numpy, the published repo cloned at /home/claude/topological-degree-n3k3 (paths in hs.py, cover.py, survey.py).
+log_exhaustive.txt : python3 t1.py; python3 chk.py trig.json; python3 chk.py confs_9_3_2.json; python3 chk.py confs_11_3_3.json;
+                     ablate.py 11 <allowed> for 7 predicate sets; python3 mincov.py 9 11; ctl.py 9 {Ponly,noP,Pprime}; negative controls (inline, same script as ctl)
+confs_*.json       : python3 gen.py <V> <target depth> <n> <seed> <seconds>   (random configurations climbed to the target depth)
+log_uncov*.txt     : python3 uncov.py <V> <restarts> <seed> <allowed>          (adversarial labelings of the trig map; greedy hitting set of shapes)
+log_adv13_low.txt  : python3 adv.py 13 30 3000 3 confs_13_{3_12,4_11}.json <allowed>
+survey tables      : python3 survey.py ; python3 survey2.py                    (read n4-sparse-and-V14/logs/survey of the published repo)
+log_pat17.txt      : pat.best(17, (0,1,2,3,5,6,10,15))
+gapdist            : python3 gapdist.py <V> 300                                 (random labelings: excess of best proved bound over D)
+
+===== FILE: hs.py =====
+# Half-space sets of a map (vectors C_0..C_{V-1} in R^4, all 4x4 minors nonzero) and "proved shapes" at odd V.
+import sys, itertools, math, random
+sys.path.insert(0,'/home/claude/topological-degree-n3k3/n4-adjacent-pairs/verify')
+from exact import det4, Map
+def chis(C):
+    V=len(C); return {S: (1 if det4([C[k] for k in S])>0 else -1) for S in itertools.combinations(range(V),4)}
+def psign(T):
+    s=1; T=list(T)
+    for i in range(4):
+        for j in range(i+1,4):
+            if T[i]>T[j]: s=-s
+    return s
+def halfspace_sets(C, hmax, chi=None):
+    """all U with |U|<=hmax such that some linear l has l>0 exactly on U (generic). Via the extreme rays l0 = C_a x C_b x C_c."""
+    V=len(C); chi=chi or chis(C); out=set()
+    for T in itertools.combinations(range(V),3):
+        sg={}
+        for k in range(V):
+            if k in T: continue
+            Q=T+(k,); sg[k]=psign(Q)*chi[tuple(sorted(Q))]
+        for s in (1,-1):
+            P0=[k for k in sg if s*sg[k]>0]
+            if len(P0)>hmax: continue
+            for r in range(0,min(3,hmax-len(P0))+1):
+                for sub in itertools.combinations(T,r):
+                    U=frozenset(P0)|frozenset(sub)
+                    if 0<len(U): out.add(U)
+    return out
+def adj(i,j,V): return (i-j)%V in (1,V-1)
+def blocks(U,V):
+    return [u for u in U if (u-1)%V not in U]          # block starts
+def is_sparse(U,V): return all((u+1)%V not in U for u in U)
+def is_Q(U,V):
+    pairs=[u for u in U if (u+1)%V in U]
+    if len(pairs)!=1: return False
+    y=pairs[0]; x=(y+1)%V
+    if (y-1)%V in U or (x+1)%V in U: return False      # a block of length >= 3
+    Z=[z for z in U if z not in (y,x)]
+    for z in Z:
+        if (z-y)%V in (V-2,V-1,2,3): return False       # z must be in {y+4..y-3}
+    return all(not adj(a,b,V) for a,b in itertools.combinations(Z,2))
+def is_G(U,V):
+    if len(U)!=4 or V<9: return False
+    return any(frozenset({(r-2)%V,r,(r+1)%V,(r+3)%V})==U for r in range(V))
+def proved(U,V):
+    """hand-proved depth law at odd V for a half-space set of this shape"""
+    if len(U)<=2: return 'h<=2'
+    if is_sparse(U,V): return 'P'
+    if is_Q(U,V): return 'Q'
+    if is_G(U,V): return 'G'
+    return None
+def canon(U,V):
+    best=None
+    for r in range(V):
+        for sgn in (1,-1):
+            W=tuple(sorted((sgn*(u-r))%V for u in U))
+            if best is None or W<best: best=W
+    return best
+def gaps(U,V):
+    """cyclic gap sequence of a canonical form, as a readable label"""
+    W=sorted(canon(U,V)); return tuple(((W[(i+1)%len(W)]-W[i])%V) for i in range(len(W)))
+def trigmap(V, scale=10**6, eps=0, rng=None):
+    C=[[round(scale*(-1)**i*f(k*math.pi*i/V)) for f,k in ((math.cos,1),(math.sin,1),(math.cos,3),(math.sin,3))] for i in range(V)]
+    if eps and rng: C=[[c+rng.randint(-eps,eps) for c in row] for row in C]
+    return C
+
+===== FILE: cover.py =====
+# Coverage: does a map have a half-space set U whose HAND-PROVED bound on |S(U)| (= |deg C|) is <= D(V)?
+# proved bounds (odd V): f_b(h) for h<=2, sparse (Thm P), Thm Q shape, Thm G shape;  floor(sum_y beta(y,U-y)/2) for every U (Thm P').
+import sys, functools, itertools, random
+sys.path.insert(0,'/home/claude/topological-degree-n3k3/n4-adjacent-pairs/solver')
+from hs import *
+import model
+def f(b,h): return h*b-h*(h-1)//2
+@functools.lru_cache(maxsize=None)
+def bound_shape(V, Uc):
+    U=frozenset(Uc); b=(V-3)//2; h=len(U)
+    pb=sum(model.beta(V, frozenset(U-{y}), y) for y in U)//2
+    p=proved(U,V)
+    return (min(pb, f(b,h)), p) if p else (pb, "P'")
+def bound(U,V): return bound_shape(V, canon(U,V))
+def coverage(C, chi=None):
+    V=len(C); b=(V-3)//2; D=(V-1)*(V-3)//8
+    H=halfspace_sets(C, b+1, chi)
+    best=None
+    for U in H:
+        bd,src=bound(U,V)
+        if best is None or bd<best[0]: best=(bd,src,canon(U,V))
+    depth=min(len(U) for U in H)
+    return dict(depth=depth, best=best, margin=D-best[0], nH=len(H), H=H)
+if __name__=='__main__':
+    for V in (9,11,13):
+        b=(V-3)//2; D=(V-1)*(V-3)//8
+        # P' alone per shape: which shapes of size b, b+1 have P' bound <= D ?
+        for h in (b,b+1):
+            ok=bad=0; worst=[]
+            for t in sorted({canon(U,V) for U in itertools.combinations(range(V),h)}):
+                bd,src=bound_shape(V,t)
+                if bd<=D: ok+=1
+                else: bad+=1; worst.append((t,bd))
+            print(f'V={V} b={b} D={D} h={h}: shapes with proved bound <= D: {ok}; not: {bad}', worst[:6])
+
+===== FILE: exh.py =====
+# Exhaustive over ALL labelings of a fixed configuration: is some half-space set (|U|<=b+1) of a shape with a hand-proved bound <= D?
+# good(shape) uses: h<=2 (add. 7), sparse (Thm P), Thm Q, [Thm G if --G], Thm P' (sum of beta)/2.  Labelings mod rotation (fix vector 0 -> label 0).
+import sys, itertools, numpy as np, json
+from cover import *
+def run(C, useG=True, tag=''):
+    V=len(C); b=(V-3)//2; D=(V-1)*(V-3)//8
+    H=[sorted(U) for U in halfspace_sets(C,b+1)]
+    good=np.zeros(1<<V,dtype=bool); src={}
+    for mask in range(1<<V):
+        h=bin(mask).count('1')
+        if h==0 or h>b+1: continue
+        U=frozenset(i for i in range(V) if mask>>i&1)
+        bd,s=bound(U,V)
+        if not useG and s=='G': bd=sum(model.beta(V,frozenset(U-{y}),y) for y in U)//2
+        good[mask]= bd<=D
+    Hm=np.zeros((len(H),V),dtype=np.int64)
+    for r,U in enumerate(H): Hm[r,U]=1
+    bad=0; total=0; badex=None
+    rest=list(range(1,V))
+    chunk=[]
+    def flush(ch):
+        nonlocal bad,total,badex
+        P=np.array(ch,dtype=np.int64)              # P[n,k] = label of vector k
+        bits=(1<<P)                                 # N x V
+        masks=bits@Hm.T                             # N x |H|
+        cov=good[masks].any(axis=1)
+        total+=len(ch); nb=(~cov).sum(); bad+=int(nb)
+        if nb and badex is None: badex=P[np.where(~cov)[0][0]].tolist()
+    for p in itertools.permutations(rest):
+        chunk.append((0,)+p)
+        if len(chunk)==200000: flush(chunk); chunk=[]
+    if chunk: flush(chunk)
+    print(f'{tag} V={V}: half-space sets <= b+1: {len(H)}; labelings checked {total}; NOT covered: {bad}' + (f'; example labeling {badex}' if badex else ''), flush=True)
+    return bad, badex
+if __name__=='__main__':
+    V=int(sys.argv[1]); useG = (len(sys.argv)<3 or sys.argv[2]!='noG')
+    run(trigmap(V), useG, tag=f'trig map, G={useG}')
+
+===== FILE: chk.py =====
+# For each configuration in a json list: exhaustive over labelings (vector 0 -> label 0), predicate = hand-proved shapes.
+# allowed shapes: h<=2 (add. 7), P (sparse, Thm P), Q (Thm Q); optional extra: G, Pp (Thm P').  Reports uncovered labelings and,
+# for them, which shape classes (of half-space sets <= b+1) would cover them (greedy hitting set over shape classes).
+import sys, json, itertools, numpy as np, collections, functools
+import cover
+from hs import *
+def analyse(C, allowed=('h<=2','P','Q'), tag='', keep=2000):
+    V=len(C); b=(V-3)//2; D=(V-1)*(V-3)//8
+    H=[sorted(U) for U in halfspace_sets(C,b+1)]
+    sizes=collections.Counter(len(U) for U in H)
+    good=np.zeros(1<<V,dtype=bool); cls=np.full(1<<V,-1,dtype=np.int64); shapes=[]; sid={}
+    for mask in range(1,1<<V):
+        h=bin(mask).count('1')
+        if h>b+1: continue
+        U=frozenset(i for i in range(V) if mask>>i&1); p=cover.proved(U,V); f=h*b-h*(h-1)//2
+        g = p in allowed
+        if 'Pp' in allowed and not g: g = cover.bound(U,V)[0]<=D
+        good[mask]=g
+        c=canon(U,V)
+        if c not in sid: sid[c]=len(shapes); shapes.append(c)
+        cls[mask]=sid[c]
+    Hm=np.zeros((len(H),V),dtype=np.int64)
+    for r,U in enumerate(H): Hm[r,U]=1
+    bad=0; total=0; badsets=[]
+    def flush(ch):
+        nonlocal bad,total
+        P=np.array(ch,dtype=np.int64); masks=(1<<P)@Hm.T; cov=good[masks].any(axis=1)
+        total+=len(ch); idx=np.where(~cov)[0]; bad+=len(idx)
+        for i in idx[:max(0,keep-len(badsets))]: badsets.append(frozenset(cls[masks[i]].tolist()))
+    ch=[]
+    for p in itertools.permutations(range(1,V)):
+        ch.append((0,)+p)
+        if len(ch)==200000: flush(ch); ch=[]
+    if ch: flush(ch)
+    hit=[]
+    rem=list(badsets)
+    while rem:
+        cnt=collections.Counter(s for B in rem for s in B)
+        s,c=cnt.most_common(1)[0]; hit.append((shapes[s],c)); rem=[B for B in rem if s not in B]
+    print(f'{tag} V={V}: #half-space sets by size {dict(sorted(sizes.items()))}; labelings {total}; uncovered {bad}'
+          + (f'; greedy shapes to add (shape, #uncovered labelings it covers among {len(badsets)} kept): {hit[:6]}' if bad else ''), flush=True)
+    return bad
+if __name__=='__main__':
+    fn=sys.argv[1]; allowed=tuple(sys.argv[2].split(',')) if len(sys.argv)>2 else ('h<=2','P','Q')
+    for i,C in enumerate(json.load(open(fn))): analyse(C, allowed, tag=f'{fn}#{i} allowed={allowed}')
+
+===== FILE: ablate.py =====
+import sys, cover, exh
+V=int(sys.argv[1]); allowed=set(sys.argv[2].split(','))
+D=(V-1)*(V-3)//8; b=(V-3)//2
+def fn(U,V_):
+    U=frozenset(U); h=len(U); f=h*b-h*(h-1)//2; p=cover.proved(U,V_)
+    best=10**6
+    if p and p in allowed: best=f
+    if "Pp" in allowed: best=min(best, sum(cover.model.beta(V_,frozenset(U-{y}),y) for y in U)//2)
+    return (best,'x')
+import functools
+cf=functools.lru_cache(None)(lambda Uc: fn(Uc,V))
+exh.bound=lambda U,V_: cf(cover.canon(U,V_))
+exh.run(cover.trigmap(V), True, tag=f'allowed={sorted(allowed)}')
+
+===== FILE: mincov.py =====
+# exact minimum, over ALL labelings, of the number of half-space sets (<= b+1) with a hand-proved shape (h<=2, P, Q)
+import sys, json, itertools, numpy as np, collections
+import cover
+from hs import *
+def mincov(C, allowed=('h<=2','P','Q')):
+    V=len(C); b=(V-3)//2
+    H=[sorted(U) for U in halfspace_sets(C,b+1)]
+    good=np.zeros(1<<V,dtype=np.int64)
+    for mask in range(1,1<<V):
+        if bin(mask).count('1')>b+1: continue
+        U=frozenset(i for i in range(V) if mask>>i&1); good[mask]= cover.proved(U,V) in allowed
+    Hm=np.zeros((len(H),V),dtype=np.int64)
+    for r,U in enumerate(H): Hm[r,U]=1
+    hist=collections.Counter(); ex=None; mn=10**9; ch=[]
+    def flush(ch):
+        nonlocal mn,ex
+        P=np.array(ch,dtype=np.int64); cnt=good[(1<<P)@Hm.T].sum(axis=1)
+        hist.update(cnt.tolist()); i=int(cnt.argmin())
+        if cnt[i]<mn: mn=int(cnt[i]); ex=P[i].tolist()
+    for p in itertools.permutations(range(1,V)):
+        ch.append((0,)+p)
+        if len(ch)==200000: flush(ch); ch=[]
+    if ch: flush(ch)
+    return mn, ex, dict(sorted(hist.items())[:8]), len(H)
+if __name__=='__main__':
+    for V in map(int, sys.argv[1:]):
+        mn,ex,h,nH=mincov(trigmap(V)); print(f'trig V={V}: min #covering sets over all labelings = {mn} (of {nH}); example {ex}; histogram (lowest counts) {h}',flush=True)
+
+===== FILE: ctl.py =====
+# controls for exh.py: restrict the "good" predicate and confirm the exhaustive check can find uncovered labelings
+import sys, numpy as np, itertools
+import cover, exh
+V=int(sys.argv[1]); which=sys.argv[2]
+orig=cover.bound_shape
+def restricted(V_, Uc):
+    U=frozenset(Uc); b=(V_-3)//2; h=len(U); f=h*b-h*(h-1)//2
+    p=cover.proved(U,V_)
+    if which=='Ponly':  return (f,'P') if p=='P' else (10**6,'x')
+    if which=='noP':    return (f,p) if p in ('Q','G','h<=2') else (10**6,'x')
+    if which=='Pprime': return (sum(cover.model.beta(V_,frozenset(U-{y}),y) for y in U)//2,"P'")
+cover.bound_shape=restricted; exh.bound=lambda U,V_: restricted(V_, cover.canon(U,V_))
+exh.run(cover.trigmap(V), True, tag=f'CONTROL good={which}')
+
+===== FILE: adv.py =====
+# adversarial labelings (hill climbing with restarts, objective = number of covering half-space sets, to be driven to 0) for a configuration
+import sys, json, random, numpy as np, time
+import cover
+from survey import family
+def isBstar(U,V):
+    from survey import blocks, dist_set
+    bl=blocks(tuple(U),V); big=[[(s+i)%V for i in range(L)] for s,L in bl if L>=2]; sing=[[s] for s,L in bl if L==1]
+    if not big: return False
+    if any(dist_set(A,B,V)<4 for i,A in enumerate(big) for B in big[i+1:]): return False
+    return all(dist_set(z,B,V)>=3 for z in sing for B in big)
+def isB(U,V):
+    fam=family(tuple(U),V)
+    return fam is not None and fam[1]>=3
+from hs import *
+def setup(C, allowed=('h<=2','P','Q')):
+    V=len(C); b=(V-3)//2; D=(V-1)*(V-3)//8
+    H=[sorted(U) for U in halfspace_sets(C,b+1)]
+    good={}
+    def g(mask):
+        if mask not in good:
+            U=frozenset(i for i in range(V) if mask>>i&1); p=cover.proved(U,V)
+            good[mask]= (p in allowed) or ('Pp' in allowed and cover.bound(U,V)[0]<=D) or ('B' in allowed and isB(U,V)) or ('Bs' in allowed and isBstar(U,V))
+        return good[mask]
+    return V,H,g
+def ncov(perm,H,g):
+    return sum(g(sum(1<<perm[k] for k in U)) for U in H)
+def search(C, restarts, iters, rng, allowed=('h<=2','P','Q')):
+    V,H,g=setup(C,allowed); best=None
+    for r in range(restarts):
+        perm=list(range(V)); rng.shuffle(perm); c=ncov(perm,H,g)
+        for it in range(iters):
+            i,j=rng.sample(range(V),2); p2=perm[:]; p2[i],p2[j]=p2[j],p2[i]
+            if rng.random()<0.3:   # also try 3-cycles
+                k=rng.randrange(V); p2[j],p2[k]=p2[k],p2[j]
+            c2=ncov(p2,H,g)
+            if c2<=c: perm,c=p2,c2
+            if c==0: break
+        if best is None or c<best[0]: best=(c,perm[:])
+        if c==0: break
+    return best, len(H)
+if __name__=='__main__':
+    V=int(sys.argv[1]); restarts=int(sys.argv[2]); iters=int(sys.argv[3]); seed=int(sys.argv[4]); src=sys.argv[5] if len(sys.argv)>5 else 'trig'
+    allowed=tuple(sys.argv[6].split(',')) if len(sys.argv)>6 else ('h<=2','P','Q')
+    rng=random.Random(seed); t0=time.time()
+    confs=[trigmap(V)] if src=='trig' else json.load(open(src))
+    for i,C in enumerate(confs):
+        (c,perm),nH=search(C,restarts,iters,rng,allowed)
+        print(f'V={V} {src}#{i} seed={seed} allowed={allowed}: fewest covering half-space sets over adversarial labelings = {c} (of {nH}); labeling {perm}; {time.time()-t0:.0f} s',flush=True)
+
+===== FILE: uncov.py =====
+# Collect uncovered labelings of the deepest configuration (hand-proved shapes h<=2, P, Q, P'; optionally G) by adversarial search;
+# for each: excess of the best proved bound over D, its degree, and the shape classes present.  Greedy hitting set of shape classes.
+import sys, random, collections, json
+from cover import *
+from adv import setup, ncov
+V=int(sys.argv[1]); R=int(sys.argv[2]); seed=int(sys.argv[3]); allowed=tuple(sys.argv[4].split(','))
+b=(V-3)//2; D=(V-1)*(V-3)//8; rng=random.Random(seed)
+C=trigmap(V); V_,H,g=setup(C,allowed)
+found={}
+for r in range(R):
+    perm=list(range(V)); rng.shuffle(perm); c=ncov(perm,H,g)
+    for it in range(4000):
+        if c==0: break
+        i,j=rng.sample(range(V),2); p2=perm[:]; p2[i],p2[j]=p2[j],p2[i]
+        c2=ncov(p2,H,g)
+        if c2<=c: perm,c=p2,c2
+    if c==0:
+        shapes=frozenset(canon(frozenset(perm[k] for k in U),V) for U in H)
+        key=shapes
+        if key not in found: found[key]=perm
+print(f'V={V} allowed={allowed}: {R} restarts, distinct uncovered shape-families found: {len(found)}',flush=True)
+rows=[]
+for shapes,perm in found.items():
+    best=min(bound_shape(V,s)[0] for s in shapes)
+    Cl=[None]*V
+    for k in range(V): Cl[perm[k]]=C[k]
+    rows.append((best-D, Map(Cl).deg(rng), perm, shapes))
+ex=collections.Counter(r[0] for r in rows); dg=collections.Counter(abs(r[1]) for r in rows)
+print('  excess of best proved bound over D:',dict(sorted(ex.items())),' |deg| of these maps:',dict(sorted(dg.items())))
+rem=[r[3] for r in rows]; hit=[]
+while rem:
+    cnt=collections.Counter(s for B in rem for s in B); s,cn=cnt.most_common(1)[0]
+    hit.append((s,cn,bound_shape(V,s)[0])); rem=[B for B in rem if s not in B]
+print('  greedy shapes (shape, #families covered, current proved bound):',hit[:10], f'... total {len(hit)}')
+json.dump([{'excess':r[0],'deg':r[1],'perm':r[2]} for r in rows], open(f'uncov_{V}_{seed}.json','w'))
+
+===== FILE: gen.py =====
+# random configurations climbed to a target depth (>= 3); objective (depth, fewer minimal half-space sets); small moves
+import sys, random, itertools, time, json
+from hs import *
+def ok(C,V): return all(det4([C[q] for q in S])!=0 for S in itertools.combinations(range(V),4))
+def score(C,b):
+    H=halfspace_sets(C,b+1); d=min(len(U) for U in H)
+    return d*10000-sum(len(U)==d for U in H), d
+def climb(V, target, rng, T=60, R=1000):
+    b=(V-3)//2
+    while True:
+        C=[[rng.randint(-R,R) for _ in range(4)] for _ in range(V)]
+        if ok(C,V): break
+    sc,d=score(C,b); t0=time.time()
+    while d<target and time.time()-t0<T:
+        C2=[list(r) for r in C]; k=rng.randrange(V)
+        C2[k]=[c+rng.randint(-R//4,R//4) for c in C2[k]] if rng.random()<0.8 else [rng.randint(-R,R) for _ in range(4)]
+        if not ok(C2,V): continue
+        s2,d2=score(C2,b)
+        if s2>=sc: C,sc,d=C2,s2,d2
+    return C,d
+if __name__=='__main__':
+    V=int(sys.argv[1]); target=int(sys.argv[2]); n=int(sys.argv[3]); seed=int(sys.argv[4]); T=float(sys.argv[5])
+    rng=random.Random(seed); out=[]
+    for i in range(n):
+        C,d=climb(V,target,rng,T)
+        print(f'V={V} config {i}: depth {d}', flush=True)
+        if d>=target: out.append(C)
+    json.dump(out, open(f'confs_{V}_{target}_{seed}.json','w'))
+
+===== FILE: gapdist.py =====
+# For random labelings of the deepest configuration: excess := (min over half-space sets U, |U|<=b+1, of the hand-proved bound) - D.
+# excess <= 0: covered.  Distribution over random labelings, and the shape attaining the best bound.
+import sys, random, collections
+from cover import *
+V=int(sys.argv[1]); n=int(sys.argv[2]); b=(V-3)//2; D=(V-1)*(V-3)//8; rng=random.Random(5)
+C=trigmap(V); H=[tuple(U) for U in halfspace_sets(C,b+1)]
+dist=collections.Counter(); srcs=collections.Counter()
+for t in range(n):
+    perm=list(range(V)); rng.shuffle(perm)
+    best=min((bound(frozenset(perm[k] for k in U),V) for U in H), key=lambda x:x[0])
+    dist[best[0]-D]+=1; srcs[best[1]]+=1
+print(f'V={V} D={D}: excess distribution over {n} random labelings {dict(sorted(dist.items()))}; source of best bound {dict(srcs)}',flush=True)
+
+===== FILE: survey.py =====
+# read the published pattern-only survey (n4-sparse-and-V14/logs/survey) and classify classes by block structure
+import re, glob, collections
+S='/home/claude/topological-degree-n3k3/n4-sparse-and-V14/logs/survey/'
+rows=[]
+for fn in glob.glob(S+'p_*_*.txt'):
+    for line in open(fn):
+        m=re.search(r'V=(\d+) h=(\d+) U=\(([^)]*)\): max sum = h\*b - (\S+) = (\S+)',line)
+        if not m: continue
+        V,h=int(m[1]),int(m[2]); U=tuple(int(x) for x in m[3].split(',') if x.strip()); mx=None if m[5]=='?' else int(m[5])
+        rows.append((V,h,U,mx))
+def blocks(U,V):
+    Us=set(U); starts=[u for u in U if (u-1)%V not in Us]; out=[]
+    for s in starts:
+        L=0
+        while (s+L)%V in Us: L+=1
+        out.append((s,L))
+    return out
+def cdist(a,b,V): d=(a-b)%V; return min(d,V-d)
+def dist_set(A,B,V): return min(cdist(a,b,V) for a in A for b in B)
+def family(U,V):
+    """one block of length >=2, all other vertices isolated singletons; returns (len, min distance singleton-block, min distance singleton-singleton)"""
+    bl=blocks(U,V); big=[x for x in bl if x[1]>=2]
+    if len(big)!=1: return None
+    s,L=big[0]; B=[(s+i)%V for i in range(L)]; Z=[x[0] for x in bl if x[1]==1]
+    dB=min((dist_set([z],B,V) for z in Z),default=99); dZ=min((cdist(a,c,V) for a in Z for c in Z if a!=c),default=99)
+    return L, dB, dZ
+if __name__=='__main__':
+    T=collections.defaultdict(lambda:[0,0,0,[]])   # key -> [classes, law true, capped, violations]
+    for V,h,U,mx in rows:
+        if V%2==0: continue
+        b=(V-3)//2
+        if h>b+1: continue
+        fam=family(U,V)
+        if fam is None: continue
+        L,dB,dZ=fam; key=(L, 'dB>=3' if dB>=3 else f'dB={dB}')
+        f=h*b-h*(h-1)//2; t=T[key]; t[0]+=1
+        if mx is None: t[2]+=1; t[1]+=1
+        elif mx<=f: t[1]+=1
+        else: t[3].append((V,U,mx,f))
+    for k in sorted(T): c,ok,cap,viol=T[k]; print(f'block length {k[0]}, singletons {k[1]}: classes {c}, law holds for patterns {ok} (capped {cap}), fails {len(viol)}', viol[:4])
+
+===== FILE: survey2.py =====
+# survey: classes with >= 2 blocks of length >= 2 (isolated singletons allowed), by min distance between blocks (and singleton-block distance)
+import collections
+from survey import rows, blocks, cdist, dist_set
+T=collections.defaultdict(lambda:[0,0,[]])
+for V,h,U,mx in rows:
+    if V%2==0: continue
+    b=(V-3)//2
+    if h>b+1: continue
+    bl=blocks(U,V); big=[[(s+i)%V for i in range(L)] for s,L in bl if L>=2]; sing=[[s] for s,L in bl if L==1]
+    if len(big)<2: continue
+    dBB=min(dist_set(A,B,V) for i,A in enumerate(big) for B in big[i+1:])
+    dSB=min((dist_set(z,B,V) for z in sing for B in big),default=99)
+    key=(len(big), min(dBB,5), 'sing far' if dSB>=3 else 'sing near')
+    f=h*b-h*(h-1)//2; t=T[key]; t[0]+=1
+    if mx is None or mx<=f: t[1]+=1
+    else: t[2].append((V,U,mx,f))
+for k in sorted(T): c,ok,viol=T[k]; print(f'blocks {k[0]}, min block distance {k[1]}{"+" if k[1]==5 else ""}, singletons {k[2]}: classes {c}, law holds {ok}, fails {len(viol)}', viol[:3])
+
+===== FILE: uniq.py =====
+# Is the family of size-b half-space sets of a depth-b configuration exactly the set of independent b-sets of some Hamiltonian cycle?
+# (pairs that never lie together in a size-b half-space set must form one V-cycle, and every independent b-set of it must occur)
+import json, sys, itertools
+from hs import *
+def check(C):
+    V=len(C); b=(V-3)//2; H=[U for U in halfspace_sets(C,b+1) if len(U)==b]
+    together=set()
+    for U in H:
+        for p in itertools.combinations(sorted(U),2): together.add(p)
+    E=[p for p in itertools.combinations(range(V),2) if p not in together]
+    deg={v:0 for v in range(V)}; adjl={v:[] for v in range(V)}
+    for a,c in E: deg[a]+=1; deg[c]+=1; adjl[a].append(c); adjl[c].append(a)
+    if any(d!=2 for d in deg.values()): return False, len(E)
+    seen=[0]; prev=None; cur=0
+    while True:
+        nxt=[w for w in adjl[cur] if w!=prev][0] if prev is not None else adjl[cur][0]
+        if nxt==0: break
+        seen.append(nxt); prev,cur=cur,nxt
+    if len(seen)!=V: return False, 'not one cycle'
+    pos={v:i for i,v in enumerate(seen)}
+    indep={frozenset(S) for S in itertools.combinations(range(V),b) if all((pos[x]-pos[y])%V not in (1,V-1) for x,y in itertools.combinations(S,2))}
+    return indep==set(H), len(H)
+for fn in sys.argv[1:]:
+    res=[check(C) for C in json.load(open(fn))]
+    print(fn, 'size-b sets = independent b-sets of a Hamiltonian cycle:', [r[0] for r in res])
+
+===== FILE: log_exhaustive.txt =====
+V=9 b=3 deg=6 D=6 depth m=3; half-space sets <= b+1: 93
+   h 3 [((2, 2, 5), 'P'), ((2, 3, 4), 'P'), ((3, 3, 3), 'P')]
+   h 4 [((1, 2, 2, 4), None), ((1, 2, 3, 3), None), ((1, 2, 4, 2), 'G'), ((1, 3, 2, 3), 'Q'), ((2, 2, 2, 3), 'P')]
+V=11 b=4 deg=10 D=10 depth m=4; half-space sets <= b+1: 176
+   h 4 [((2, 2, 2, 5), 'P'), ((2, 2, 3, 4), 'P'), ((2, 3, 2, 4), 'P'), ((2, 3, 3, 3), 'P')]
+   h 5 [((1, 2, 2, 2, 4), None), ((1, 2, 2, 3, 3), None), ((1, 2, 2, 4, 2), None), ((1, 2, 3, 2, 3), None), ((1, 2, 3, 3, 2), None), ((1, 3, 2, 2, 3), 'Q'), ((2, 2, 2, 2, 3), 'P')]
+V=13 b=5 deg=15 D=15 depth m=5; half-space sets <= b+1: 299
+   h 5 [((2, 2, 2, 2, 5), 'P'), ((2, 2, 2, 3, 4), 'P'), ((2, 2, 3, 2, 4), 'P'), ((2, 2, 3, 3, 3), 'P'), ((2, 3, 2, 3, 3), 'P')]
+   h 6 [((1, 2, 2, 2, 2, 4), None), ((1, 2, 2, 2, 3, 3), None), ((1, 2, 2, 2, 4, 2), None), ((1, 2, 2, 3, 2, 3), None), ((1, 2, 2, 3, 3, 2), None), ((1, 2, 2, 4, 2, 2), None), ((1, 2, 3, 2, 2, 3), None), ((1, 2, 3, 2, 3, 2), None), ((1, 3, 2, 2, 2, 3), 'Q'), ((2, 2, 2, 2, 2, 3), 'P')]
+V=15 b=6 deg=21 D=21 depth m=6; half-space sets <= b+1: 470
+   h 6 [((2, 2, 2, 2, 2, 5), 'P'), ((2, 2, 2, 2, 3, 4), 'P'), ((2, 2, 2, 3, 2, 4), 'P'), ((2, 2, 2, 3, 3, 3), 'P'), ((2, 2, 3, 2, 2, 4), 'P'), ((2, 2, 3, 2, 3, 3), 'P'), ((2, 3, 2, 3, 2, 3), 'P')]
+   h 7 [((1, 2, 2, 2, 2, 2, 4), None), ((1, 2, 2, 2, 2, 3, 3), None), ((1, 2, 2, 2, 2, 4, 2), None), ((1, 2, 2, 2, 3, 2, 3), None), ((1, 2, 2, 2, 3, 3, 2), None), ((1, 2, 2, 2, 4, 2, 2), None), ((1, 2, 2, 3, 2, 2, 3), None), ((1, 2, 2, 3, 2, 3, 2), None), ((1, 2, 2, 3, 3, 2, 2), None), ((1, 2, 3, 2, 2, 2, 3), None), ((1, 2, 3, 2, 2, 3, 2), None), ((1, 3, 2, 2, 2, 2, 3), 'Q'), ((2, 2, 2, 2, 2, 2, 3), 'P')]
+trig.json#0 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+trig.json#1 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_9_3_2.json#0 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#1 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#2 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#3 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#4 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#5 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#6 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#7 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#8 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#9 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#10 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#11 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#12 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#13 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#14 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#15 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#16 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#17 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#18 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#19 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#20 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#21 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#22 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#23 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#24 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#25 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#26 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_11_3_3.json#0 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 14, 4: 57, 5: 105}; labelings 3628800; uncovered 0
+confs_11_3_3.json#1 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 14, 4: 53, 5: 109}; labelings 3628800; uncovered 0
+confs_11_3_3.json#2 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 58, 5: 105}; labelings 3628800; uncovered 0
+confs_11_3_3.json#3 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 58, 5: 105}; labelings 3628800; uncovered 0
+confs_11_3_3.json#4 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 17, 4: 56, 5: 103}; labelings 3628800; uncovered 0
+confs_11_3_3.json#5 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 10, 4: 55, 5: 111}; labelings 3628800; uncovered 0
+confs_11_3_3.json#6 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 15, 4: 54, 5: 107}; labelings 3628800; uncovered 0
+confs_11_3_3.json#7 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 14, 4: 61, 5: 101}; labelings 3628800; uncovered 0
+confs_11_3_3.json#8 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 55, 5: 108}; labelings 3628800; uncovered 0
+confs_11_3_3.json#9 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 14, 4: 59, 5: 103}; labelings 3628800; uncovered 0
+confs_11_3_3.json#10 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 12, 4: 62, 5: 102}; labelings 3628800; uncovered 0
+confs_11_3_3.json#11 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 59, 5: 104}; labelings 3628800; uncovered 0
+confs_11_3_3.json#12 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 58, 5: 105}; labelings 3628800; uncovered 0
+confs_11_3_3.json#13 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 12, 4: 54, 5: 110}; labelings 3628800; uncovered 0
+confs_11_3_3.json#14 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 15, 4: 54, 5: 107}; labelings 3628800; uncovered 0
+allowed=['G', 'P', 'Q', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 0
+allowed=['P', 'Pp', 'Q', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 0
+allowed=['P', 'Pp', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 706; example labeling [0, 1, 3, 5, 2, 4, 6, 8, 10, 7, 9]
+allowed=['P', 'Q', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 0
+allowed=['P', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 8804; example labeling [0, 1, 3, 2, 4, 10, 7, 9, 6, 8, 5]
+allowed=['G', 'Pp', 'Q', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 0
+allowed=['Pp'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 706; example labeling [0, 1, 3, 5, 2, 4, 6, 8, 10, 7, 9]
+trig V=9: min #covering sets over all labelings = 3 (of 93); example [0, 4, 8, 3, 7, 2, 6, 1, 5]; histogram (lowest counts) {3: 2, 11: 36, 13: 18, 15: 24, 16: 180, 17: 216, 18: 108, 19: 396}
+trig V=11: min #covering sets over all labelings = 3 (of 176); example [0, 2, 8, 1, 5, 3, 6, 9, 7, 10, 4]; histogram (lowest counts) {3: 154, 4: 594, 5: 1276, 6: 1452, 7: 3938, 8: 6138, 9: 10758, 10: 15752}
+CONTROL good=Ponly V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 0
+CONTROL good=noP V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 0
+CONTROL good=Pprime V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 0
+NEGATIVE CONTROL none V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 40320; example labeling [0, 1, 2, 3, 4, 5, 6, 7, 8]
+NEGATIVE CONTROL sparse size b only V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 0
+NEGATIVE CONTROL Q only V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 2; example labeling [0, 4, 8, 3, 7, 2, 6, 1, 5]
+confs_11_4_4.json#0 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#1 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#2 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#3 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#4 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+
+===== FILE: log_uniq.txt =====
+trigs.json size-b sets = independent b-sets of a Hamiltonian cycle: [True, True, True, True]
+confs_9_3_2.json size-b sets = independent b-sets of a Hamiltonian cycle: [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]
+confs_11_4_4.json size-b sets = independent b-sets of a Hamiltonian cycle: [False, False, False, False, False]
+
+===== FILE: log_uncovB13.txt =====
+V=13 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): 300 restarts, distinct uncovered shape-families found: 0
+  excess of best proved bound over D: {}  |deg| of these maps: {}
+  greedy shapes (shape, #families covered, current proved bound): [] ... total 0
+
+===== FILE: log_uncov15.txt =====
+V=15 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): 300 restarts, distinct uncovered shape-families found: 300
+  excess of best proved bound over D: {2: 300}  |deg| of these maps: {0: 68, 1: 134, 2: 70, 3: 27, 4: 1}
+  greedy shapes (shape, #families covered, current proved bound): [((0, 1, 2, 6, 7, 9, 10), 295, 27), ((0, 1, 2, 5, 7, 10), 5, 24)] ... total 2
+
+===== FILE: log_uncovB15.txt =====
+V=15 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): 300 restarts, distinct uncovered shape-families found: 12
+  excess of best proved bound over D: {2: 9, 3: 2, 4: 1}  |deg| of these maps: {0: 3, 1: 2, 2: 3, 3: 1, 4: 2, 6: 1}
+  greedy shapes (shape, #families covered, current proved bound): [((0, 1, 2, 5, 6, 9, 10), 12, 27)] ... total 1
+
+===== FILE: log_uncovBs15.txt =====
+V=15 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B', 'Bs'): 300 restarts, distinct uncovered shape-families found: 0
+  excess of best proved bound over D: {}  |deg| of these maps: {}
+  greedy shapes (shape, #families covered, current proved bound): [] ... total 0
+
+===== FILE: log_uncovBs17.txt =====
+V=17 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B', 'Bs'): 150 restarts, distinct uncovered shape-families found: 6
+  excess of best proved bound over D: {3: 6}  |deg| of these maps: {1: 1, 2: 4, 4: 1}
+  greedy shapes (shape, #families covered, current proved bound): [((0, 1, 2, 3, 5, 6, 10, 15), 6, 36)] ... total 1
+
+===== FILE: log_adv13_low.txt =====
+V=13 confs_13_3_12.json#0 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 33 (of 299); labeling [11, 1, 5, 2, 12, 10, 9, 0, 6, 3, 8, 7, 4]; 22 s
+V=13 confs_13_3_12.json#1 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 28 (of 299); labeling [12, 2, 0, 3, 7, 1, 5, 6, 9, 11, 4, 8, 10]; 45 s
+V=13 confs_13_3_12.json#2 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 26 (of 299); labeling [0, 2, 8, 3, 9, 10, 5, 1, 7, 12, 11, 4, 6]; 67 s
+V=13 confs_13_3_12.json#3 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 37 (of 299); labeling [2, 3, 10, 12, 7, 0, 4, 11, 9, 8, 6, 5, 1]; 90 s
+V=13 confs_13_3_12.json#4 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 21 (of 299); labeling [0, 11, 5, 4, 10, 2, 8, 6, 9, 7, 12, 3, 1]; 113 s
+V=13 confs_13_3_12.json#0 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 52 (of 299); labeling [6, 4, 9, 12, 2, 5, 7, 3, 8, 11, 1, 0, 10]; 21 s
+V=13 confs_13_3_12.json#1 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 44 (of 299); labeling [8, 1, 0, 10, 5, 4, 12, 9, 2, 3, 7, 6, 11]; 43 s
+V=13 confs_13_3_12.json#2 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 48 (of 299); labeling [11, 12, 5, 6, 1, 10, 9, 7, 0, 8, 3, 2, 4]; 66 s
+V=13 confs_13_3_12.json#3 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 55 (of 299); labeling [7, 2, 8, 1, 0, 5, 3, 10, 11, 6, 9, 4, 12]; 88 s
+V=13 confs_13_3_12.json#4 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 40 (of 299); labeling [3, 5, 12, 11, 6, 1, 9, 7, 2, 10, 4, 0, 8]; 105 s
+V=13 confs_13_4_11.json#0 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 11 (of 299); labeling [6, 4, 11, 9, 3, 12, 2, 5, 10, 7, 8, 0, 1]; 16 s
+V=13 confs_13_4_11.json#1 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 10 (of 299); labeling [10, 4, 12, 11, 6, 8, 0, 2, 7, 9, 3, 5, 1]; 30 s
+V=13 confs_13_4_11.json#2 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 10 (of 299); labeling [0, 10, 4, 9, 1, 5, 8, 6, 2, 3, 12, 11, 7]; 49 s
+V=13 confs_13_4_11.json#3 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 10 (of 299); labeling [4, 2, 0, 6, 10, 12, 3, 11, 1, 8, 5, 9, 7]; 72 s
+V=13 confs_13_4_11.json#4 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G'): fewest covering half-space sets over adversarial labelings = 11 (of 299); labeling [0, 2, 8, 3, 5, 7, 10, 12, 1, 9, 4, 6, 11]; 94 s
+V=13 confs_13_4_11.json#0 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 32 (of 299); labeling [7, 5, 12, 1, 4, 11, 8, 6, 0, 3, 2, 10, 9]; 23 s
+V=13 confs_13_4_11.json#1 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 29 (of 299); labeling [6, 0, 4, 12, 10, 9, 1, 11, 3, 8, 5, 7, 2]; 47 s
+V=13 confs_13_4_11.json#2 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 30 (of 299); labeling [5, 3, 8, 0, 6, 7, 1, 4, 10, 9, 11, 12, 2]; 71 s
+V=13 confs_13_4_11.json#3 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 32 (of 299); labeling [0, 10, 12, 4, 8, 2, 1, 11, 9, 6, 3, 5, 7]; 94 s
+V=13 confs_13_4_11.json#4 seed=3 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): fewest covering half-space sets over adversarial labelings = 25 (of 299); labeling [2, 0, 1, 6, 11, 7, 9, 12, 3, 8, 5, 10, 4]; 119 s
+
+===== FILE: log_adv_trig.txt =====
+V=13 trig#0 seed=7: fewest covering half-space sets over adversarial labelings = 0 (of 299); labeling [1, 5, 3, 12, 11, 6, 10, 2, 9, 4, 8, 0, 7]; 0 s
+V=15 trig#0 seed=7: fewest covering half-space sets over adversarial labelings = 0 (of 470); labeling [3, 11, 14, 12, 1, 4, 7, 9, 13, 8, 0, 10, 6, 2, 5]; 0 s
+V=17 trig#0 seed=7: fewest covering half-space sets over adversarial labelings = 0 (of 697); labeling [3, 14, 12, 2, 7, 9, 15, 16, 5, 11, 8, 1, 0, 13, 6, 4, 10]; 0 s
+
+===== FILE: log_adv_trig_Pp.txt =====
+V=13 trig#0 seed=7 allowed=('h<=2', 'P', 'Q', 'Pp'): fewest covering half-space sets over adversarial labelings = 0 (of 299); labeling [8, 10, 12, 3, 1, 4, 7, 5, 9, 2, 6, 0, 11]; 0 s
+V=15 trig#0 seed=7 allowed=('h<=2', 'P', 'Q', 'Pp'): fewest covering half-space sets over adversarial labelings = 0 (of 470); labeling [8, 12, 1, 11, 7, 5, 13, 14, 3, 0, 9, 10, 6, 2, 4]; 0 s
+V=17 trig#0 seed=7 allowed=('h<=2', 'P', 'Q', 'Pp'): fewest covering half-space sets over adversarial labelings = 0 (of 697); labeling [3, 14, 12, 2, 7, 9, 15, 16, 5, 11, 8, 1, 0, 13, 6, 4, 10]; 0 s
+
+===== FILE: log_pat17.txt =====
+pat.best(17,(0,1,2,3,5,6,10,15)): no answer within the 1500 s limit (killed by timeout)
+
+===== survey tables =====
+block length 2, singletons dB=2: classes 80, law holds for patterns 63 (capped 0), fails 17 [(15, (0, 1, 3, 5, 13), 21, 20), (15, (0, 1, 3, 6, 13), 21, 20), (15, (0, 1, 3, 7, 13), 21, 20), (15, (0, 1, 3, 8, 13), 21, 20)]
+block length 2, singletons dB>=3: classes 77, law holds for patterns 77 (capped 0), fails 0 []
+block length 3, singletons dB=2: classes 30, law holds for patterns 18 (capped 1), fails 12 [(11, (0, 1, 2, 4, 6), 11, 10), (11, (0, 1, 2, 4, 7), 11, 10), (11, (0, 1, 2, 4, 8), 11, 10), (11, (0, 1, 2, 4, 9), 11, 10)]
+block length 3, singletons dB>=3: classes 37, law holds for patterns 37 (capped 6), fails 0 []
+block length 4, singletons dB=2: classes 8, law holds for patterns 3 (capped 0), fails 5 [(13, (0, 1, 2, 3, 5, 7), 16, 15), (13, (0, 1, 2, 3, 5, 8), 16, 15), (13, (0, 1, 2, 3, 5, 9), 16, 15), (13, (0, 1, 2, 3, 5, 10), 16, 15)]
+block length 4, singletons dB>=3: classes 17, law holds for patterns 17 (capped 2), fails 0 []
+block length 5, singletons dB=2: classes 1, law holds for patterns 1 (capped 0), fails 0 []
+block length 5, singletons dB>=3: classes 5, law holds for patterns 5 (capped 2), fails 0 []
+block length 6, singletons dB>=3: classes 1, law holds for patterns 1 (capped 0), fails 0 []
+blocks 2, min block distance 2, singletons sing far: classes 20, law holds 17, fails 3 [(13, (0, 1, 2, 4, 5, 8), 16, 15), (13, (0, 1, 2, 4, 5, 9), 16, 15), (13, (0, 1, 3, 4, 7, 10), 16, 15)]
+blocks 2, min block distance 2, singletons sing near: classes 9, law holds 0, fails 9 [(15, (0, 1, 3, 4, 6), 21, 20), (11, (0, 1, 3, 4, 6), 11, 10), (13, (0, 1, 3, 4, 6), 16, 15)]
+blocks 2, min block distance 3, singletons sing far: classes 18, law holds 15, fails 3 [(11, (0, 1, 4, 5, 8), 11, 10), (13, (0, 1, 2, 5, 6, 9), 16, 15), (13, (0, 1, 4, 5, 8, 10), 16, 15)]
+blocks 2, min block distance 3, singletons sing near: classes 8, law holds 1, fails 7 [(15, (0, 1, 3, 11, 12), 21, 20), (11, (0, 1, 3, 7, 8), 11, 10), (13, (0, 1, 3, 9, 10), 16, 15)]
+blocks 2, min block distance 4, singletons sing far: classes 12, law holds 12, fails 0 []
+blocks 2, min block distance 4, singletons sing near: classes 13, law holds 5, fails 8 [(15, (0, 1, 3, 5, 6), 21, 20), (11, (0, 1, 3, 5, 6), 11, 10), (13, (0, 1, 3, 5, 6), 16, 15)]
+blocks 2, min block distance 5+, singletons sing far: classes 11, law holds 11, fails 0 []
+blocks 2, min block distance 5+, singletons sing near: classes 12, law holds 7, fails 5 [(13, (0, 1, 2, 4, 7, 8), 16, 15), (13, (0, 1, 3, 5, 7, 8), 16, 15), (13, (0, 1, 3, 6, 7, 9), 16, 15)]
+blocks 3, min block distance 2, singletons sing far: classes 3, law holds 0, fails 3 [(13, (0, 1, 3, 4, 6, 7), 17, 15), (13, (0, 1, 3, 4, 7, 8), 17, 15), (13, (0, 1, 3, 4, 8, 9), 16, 15)]
+blocks 3, min block distance 3, singletons sing far: classes 1, law holds 0, fails 1 [(13, (0, 1, 4, 5, 8, 9), 16, 15)]

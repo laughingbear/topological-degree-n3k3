@@ -1,0 +1,7 @@
+V=7 b=2: 4S>=16b-20 pattern SAT (control), 4S>=16b-19 UNSAT; with R(W1),R(W2): SAT; R(W1) only: SAT, R(W2) only: SAT; W1 circuit all + possible: True, all -: False
+V=9 b=3: 4S>=16b-20 pattern SAT (control), 4S>=16b-19 UNSAT; with R(W1),R(W2): UNSAT; R(W1) only: SAT, R(W2) only: SAT; W1 circuit all + possible: True, all -: False
+V=11 b=4: 4S>=16b-20 pattern SAT (control), 4S>=16b-19 UNSAT; with R(W1),R(W2): UNSAT; R(W1) only: SAT, R(W2) only: SAT; W1 circuit all + possible: True, all -: False
+V=13 b=5: 4S>=16b-20 pattern SAT (control), 4S>=16b-19 UNSAT; with R(W1),R(W2): UNSAT; R(W1) only: SAT, R(W2) only: SAT; W1 circuit all + possible: True, all -: False
+V=15 b=6: 4S>=16b-20 pattern SAT (control), 4S>=16b-19 UNSAT; with R(W1),R(W2): UNSAT; R(W1) only: SAT, R(W2) only: SAT; W1 circuit all + possible: True, all -: False
+V=17 b=7: 4S>=16b-20 pattern SAT (control), 4S>=16b-19 UNSAT; with R(W1),R(W2): UNSAT; R(W1) only: SAT, R(W2) only: SAT; W1 circuit all + possible: True, all -: False
+V=19 b=8: 4S>=16b-20 pattern SAT (control), 4S>=16b-19 UNSAT; with R(W1),R(W2): UNSAT; R(W1) only: SAT, R(W2) only: SAT; W1 circuit all + possible: True, all -: False

@@ -1,0 +1,16 @@
+Commands for the logs in this folder (run from n4-shapes/scoping/ or with full paths; every script runs with python3 -I from any folder).
+Requires numpy and python-sat; uses ../../n4-adjacent-pairs/verify/exact.py, ../../n4-adjacent-pairs/solver/model.py and the
+published survey ../../n4-sparse-and-V14/logs/survey/ (found automatically).
+log_exhaustive.txt : python3 -I t1.py; python3 -I chk.py trig.json; python3 -I chk.py confs_9_3_2.json; python3 -I chk.py confs_11_3_3.json;
+                     python3 -I ablate.py 11 <allowed> for 7 predicate sets; python3 -I mincov.py 9 11; python3 -I ctl.py 9 {Ponly,noP,Pprime};
+                     the "NEGATIVE CONTROL" lines were run inline (no script shipped)
+log_chk*.txt       : python3 -I chk.py <configuration file>
+confs_*.json       : python3 -I gen.py <V> <target depth> <n> <seed> <seconds>   (random configurations climbed to the target depth; logs log_gen*.txt)
+log_uniq.txt       : python3 -I uniq.py <configuration files>     (exact arguments not recorded)
+log_uncov*.txt     : python3 -I uncov.py <V> <restarts> <seed> <allowed>          (adversarial labelings of the trig map; greedy hitting set of shapes)
+log_adv_trig*.txt  : python3 -I adv.py <V> <restarts> <iters> 7 trig [<allowed>]   (early runs; exact arguments not recorded)
+log_adv13_low.txt  : python3 -I adv.py 13 30 3000 3 confs_13_{3_12,4_11}.json <allowed>
+log_e2_*.txt       : python3 -I e2.py <V> <seed> [<seconds>]      (early experiment; exact arguments not recorded)
+survey tables      : python3 -I survey.py ; python3 -I survey2.py                 (read the published survey; odd V only)
+log_pat17.txt      : pat.best(17, (0,1,2,3,5,6,10,15)) with ../../n4-sparse-and-V14/solver/pat.py, killed after 1500 s
+gapdist (no log)   : python3 -I gapdist.py <V> 300; the referee's run is ../referee/G-B-scope/referee-code/rerun/scope/gapdist.txt

@@ -1,0 +1,3 @@
+trigs.json size-b sets = independent b-sets of a Hamiltonian cycle: [True, True, True, True]
+confs_9_3_2.json size-b sets = independent b-sets of a Hamiltonian cycle: [False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False, False]
+confs_11_4_4.json size-b sets = independent b-sets of a Hamiltonian cycle: [False, False, False, False, False]

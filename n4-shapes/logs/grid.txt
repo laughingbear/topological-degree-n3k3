@@ -1,0 +1,37 @@
+V=9 l=2 k=0 Z=[]: 4-sum max 16 -> S <= 4; target floor(h(V-2-h)/2) = 5  OK
+V=9 l=2 k=1 Z=[5]: 4-sum max 20 -> S <= 5; target floor(h(V-2-h)/2) = 6  OK
+V=9 l=3 k=0 Z=[]: 4-sum max 20 -> S <= 5; target floor(h(V-2-h)/2) = 6  OK
+V=9 l=4 k=0 Z=[]: 4-sum max 22 -> S <= 5; target floor(h(V-2-h)/2) = 6  OK
+V=11 l=2 k=0 Z=[]: 4-sum max 24 -> S <= 6; target floor(h(V-2-h)/2) = 7  OK
+V=11 l=2 k=1 Z=[6]: 4-sum max 32 -> S <= 8; target floor(h(V-2-h)/2) = 9  OK
+V=11 l=2 k=2 Z=[4, 8]: 4-sum max 40 -> S <= 10; target floor(h(V-2-h)/2) = 10  OK
+V=11 l=3 k=0 Z=[]: 4-sum max 28 -> S <= 7; target floor(h(V-2-h)/2) = 9  OK
+V=11 l=3 k=1 Z=[7]: 4-sum max 40 -> S <= 10; target floor(h(V-2-h)/2) = 10  OK
+V=11 l=4 k=0 Z=[]: 4-sum max 34 -> S <= 8; target floor(h(V-2-h)/2) = 10  OK
+V=11 l=4 k=1 Z=[7]: 4-sum max 40 -> S <= 10; target floor(h(V-2-h)/2) = 10  OK
+V=11 l=5 k=0 Z=[]: 4-sum max 36 -> S <= 9; target floor(h(V-2-h)/2) = 10  OK
+V=13 l=2 k=0 Z=[]: 4-sum max 32 -> S <= 8; target floor(h(V-2-h)/2) = 9  OK
+V=13 l=2 k=1 Z=[7]: 4-sum max 44 -> S <= 11; target floor(h(V-2-h)/2) = 12  OK
+V=13 l=2 k=2 Z=[4, 10]: 4-sum max 56 -> S <= 14; target floor(h(V-2-h)/2) = 14  OK
+V=13 l=2 k=3 Z=[4, 7, 10]: 4-sum max 60 -> S <= 15; target floor(h(V-2-h)/2) = 15  OK
+V=13 l=3 k=0 Z=[]: 4-sum max 36 -> S <= 9; target floor(h(V-2-h)/2) = 12  OK
+V=13 l=3 k=1 Z=[8]: 4-sum max 52 -> S <= 13; target floor(h(V-2-h)/2) = 14  OK
+V=13 l=3 k=2 Z=[5, 10]: 4-sum max 58 -> S <= 14; target floor(h(V-2-h)/2) = 15  OK
+V=13 l=4 k=0 Z=[]: 4-sum max 46 -> S <= 11; target floor(h(V-2-h)/2) = 14  OK
+V=13 l=4 k=1 Z=[8]: 4-sum max 56 -> S <= 14; target floor(h(V-2-h)/2) = 15  OK
+V=13 l=4 k=2 Z=[6, 10]: 4-sum max 62 -> S <= 15; target floor(h(V-2-h)/2) = 15  OK
+V=13 l=5 k=0 Z=[]: 4-sum max 48 -> S <= 12; target floor(h(V-2-h)/2) = 15  OK
+V=13 l=5 k=1 Z=[9]: 4-sum max 60 -> S <= 15; target floor(h(V-2-h)/2) = 15  OK
+V=13 l=6 k=0 Z=[]: 4-sum max 52 -> S <= 13; target floor(h(V-2-h)/2) = 15  OK
+V=15 l=2 k=0 Z=[]: 4-sum max 40 -> S <= 10; target floor(h(V-2-h)/2) = 11  OK
+V=15 l=2 k=1 Z=[8]: 4-sum max 56 -> S <= 14; target floor(h(V-2-h)/2) = 15  OK
+V=15 l=2 k=2 Z=[4, 12]: 4-sum max 72 -> S <= 18; target floor(h(V-2-h)/2) = 18  OK
+V=15 l=2 k=3 Z=[4, 8, 12]: 4-sum max 80 -> S <= 20; target floor(h(V-2-h)/2) = 20  OK
+V=15 l=2 k=4 Z=[4, 7, 9, 12]: 4-sum max 84 -> S <= 21; target floor(h(V-2-h)/2) = 21  OK
+V=15 l=3 k=0 Z=[]: 4-sum max 44 -> S <= 11; target floor(h(V-2-h)/2) = 15  OK
+V=15 l=3 k=1 Z=[9]: 4-sum max 64 -> S <= 16; target floor(h(V-2-h)/2) = 18  OK
+V=15 l=3 k=2 Z=[5, 12]: 4-sum max 74 -> S <= 18; target floor(h(V-2-h)/2) = 20  OK
+V=15 l=3 k=3 Z=[5, 9, 12]: 4-sum max 84 -> S <= 21; target floor(h(V-2-h)/2) = 21  OK
+V=15 l=4 k=0 Z=[]: 4-sum max 58 -> S <= 14; target floor(h(V-2-h)/2) = 18  OK
+V=15 l=4 k=1 Z=[9]: 4-sum max 72 -> S <= 18; target floor(h(V-2-h)/2) = 20  OK
+V=15 l=4 k=2 Z=[6, 12]: 4-sum max 82 -> S <= 20; target floor(h(V-2-h)/2) = 21  OK

@@ -1,0 +1,9 @@
+V=9 K=[0, 1, 2] Z=[]: maps so far 40, failures 0
+V=9 K=[0, 1, 2] Z=[6]: maps so far 80, failures 0
+V=11 K=[0, 1, 2] Z=[6]: maps so far 120, failures 0
+V=11 K=[0, 1, 2, 3] Z=[7]: maps so far 160, failures 0
+V=13 K=[0, 1, 2, 3] Z=[8]: maps so far 200, failures 0
+V=13 K=[0, 1, 2] Z=[5, 9]: maps so far 240, failures 0
+V=13 K=[0, 1, 2, 3, 4] Z=[]: maps so far 280, failures 0
+V=11 K=[0, 1, 2] Z=[5, 8]: maps so far 320, failures 0
+total 320 failures 0

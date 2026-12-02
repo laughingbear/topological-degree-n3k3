@@ -1,0 +1,31 @@
+11 Qy pattern max 11  | +R(W1,W2): 11
+11 Qx pattern max 11  | +R(W1,W2): 11
+11 2B3 pattern max 12  | +R(W1,W2): 12
+11 2B-2 pattern max 12  | +R(W1,W2): 12
+11 4S pattern max 44  | +R(W1,W2): 42
+targets: 4(4b-6)= 40  4(4b-5)= 44
+13 Qy pattern max 15  | +R(W1,W2): 15
+13 Qx pattern max 15  | +R(W1,W2): 15
+13 2B3 pattern max 16  | +R(W1,W2): 16
+13 2B-2 pattern max 16  | +R(W1,W2): 16
+13 4S pattern max 60  | +R(W1,W2): 58
+targets: 4(4b-6)= 56  4(4b-5)= 60
+V 11 equality case, no branch: sig2+ sig3+ sig-3+ tau-2+ p4+ p-4+ tau'3- rho4+ rho-4+ tau3_-3+ taum_4-
+(A)  tau3_1+ : sig2+ sig3+ sig4- sig5+ sig-5- sig-4+ sig-3+ tau4+ tau5- tau-4- tau-3+ tau-2+ p4+ p-4+ p-3- tau'3- tau'4+ tau'5- tau'-3+ rho3+ rho4+ rho-4+ tau3_-3+ tau3_0- tau3_1+ taum_0+ taum_1- taum_4-
+(B)  tau3_1- : sig2+ sig3+ sig4+ sig5- sig-5+ sig-4- sig-3+ tau4- tau5+ tau-4+ tau-3- tau-2+ p4+ p-4+ p-3+ tau'3- tau'4- tau'5+ tau'-3- rho3- rho4+ rho-4+ tau3_-3+ tau3_0+ tau3_1- taum_0- taum_1+ taum_4-
+(A') taum_1+ : sig2+ sig3+ sig4+ sig5- sig-5+ sig-4- sig-3+ tau4- tau5+ tau-4+ tau-3- tau-2+ p4+ p-4+ p-3+ tau'3- tau'4- tau'5+ tau'-3- rho3- rho4+ rho-4+ tau3_-3+ tau3_0+ tau3_1- taum_0- taum_1+ taum_4-
+(B') taum_1- : sig2+ sig3+ sig4- sig5+ sig-5- sig-4+ sig-3+ tau4+ tau5- tau-4- tau-3+ tau-2+ p4+ p-4+ p-3- tau'3- tau'4+ tau'5- tau'-3+ rho3+ rho4+ rho-4+ tau3_-3+ tau3_0- tau3_1+ taum_0+ taum_1- taum_4-
+(B)&(B')     : UNSAT
+V 13 equality case, no branch: sig2+ sig3+ sig-3+ tau-2+ p4+ p-4+ tau'3- rho4+ rho-4+ tau3_-3+ taum_4-
+(A)  tau3_1+ : sig2+ sig3+ sig4- sig5+ sig6- sig-6+ sig-5- sig-4+ sig-3+ tau4+ tau5- tau-4- tau-3+ tau-2+ p4+ p-4+ p-3- tau'3- tau'4+ tau'5- tau'-3+ rho3+ rho4+ rho-4+ tau3_-3+ tau3_0- tau3_1+ taum_0+ taum_1- taum_4-
+(B)  tau3_1- : sig2+ sig3+ sig4+ sig5- sig6+ sig-6- sig-5+ sig-4- sig-3+ tau4- tau5+ tau-4+ tau-3- tau-2+ p4+ p-4+ p-3+ tau'3- tau'4- tau'5+ tau'-3- rho3- rho4+ rho-4+ tau3_-3+ tau3_0+ tau3_1- taum_0- taum_1+ taum_4-
+(A') taum_1+ : sig2+ sig3+ sig4+ sig5- sig6+ sig-6- sig-5+ sig-4- sig-3+ tau4- tau5+ tau-4+ tau-3- tau-2+ p4+ p-4+ p-3+ tau'3- tau'4- tau'5+ tau'-3- rho3- rho4+ rho-4+ tau3_-3+ tau3_0+ tau3_1- taum_0- taum_1+ taum_4-
+(B') taum_1- : sig2+ sig3+ sig4- sig5+ sig6- sig-6+ sig-5- sig-4+ sig-3+ tau4+ tau5- tau-4- tau-3+ tau-2+ p4+ p-4+ p-3- tau'3- tau'4+ tau'5- tau'-3+ rho3+ rho4+ rho-4+ tau3_-3+ tau3_0- tau3_1+ taum_0+ taum_1- taum_4-
+(B)&(B')     : UNSAT
+11 4S>=16b-20: window circuit vectors: [(1, 1, 1, 1, 1, -1, -1, 1, -1, 1), (-1, -1, 1, -1, 1, 1, 1, 1, 1, 1)]
+  W1 cyc 14 forced: (-3, -2, -1, 0)+ (-3, -2, -1, 1)- (-3, -2, -1, 4)- (-3, -2, 0, 1)+ (-3, -1, 0, 1)+ (-3, 0, 1, 2)- (-3, 2, 3, 4)- (-2, -1, 0, 1)+ (-1, 0, 1, 4)+ (0, 1, 2, 3)+ (0, 1, 2, 4)- (0, 1, 3, 4)+ (0, 2, 3, 4)- (1, 2, 3, 4)+
+  W2 cyc 14 forced: (-3, -2, -1, 0)- (-3, -2, -1, 1)+ (-3, -2, -1, 4)- (-3, -2, 0, 1)+ (-3, -1, 0, 1)- (-3, 0, 1, 2)+ (-3, 2, 3, 4)- (-2, -1, 0, 1)+ (-1, 0, 1, 4)- (0, 1, 2, 3)+ (0, 1, 2, 4)+ (0, 1, 3, 4)+ (0, 2, 3, 4)+ (1, 2, 3, 4)-
+V=11 sum>=11: 2 projected sign vectors on the two windows (circuit literals of W1=(0, 1, 2, 3, 4), W2=(0, 1, 8, 9, 10))
+  (W1 type, W2 type): Counter({('CONST+', 'radon'): 1, ('radon', 'CONST+'): 1})
+    (1, 1, 1, 1, 1, -1, -1, 1, -1, 1)
+    (-1, -1, 1, -1, 1, 1, 1, 1, 1, 1)

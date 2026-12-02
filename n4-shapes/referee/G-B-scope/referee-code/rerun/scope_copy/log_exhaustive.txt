@@ -1,0 +1,76 @@
+V=9 b=3 deg=6 D=6 depth m=3; half-space sets <= b+1: 93
+   h 3 [((2, 2, 5), 'P'), ((2, 3, 4), 'P'), ((3, 3, 3), 'P')]
+   h 4 [((1, 2, 2, 4), None), ((1, 2, 3, 3), None), ((1, 2, 4, 2), 'G'), ((1, 3, 2, 3), 'Q'), ((2, 2, 2, 3), 'P')]
+V=11 b=4 deg=10 D=10 depth m=4; half-space sets <= b+1: 176
+   h 4 [((2, 2, 2, 5), 'P'), ((2, 2, 3, 4), 'P'), ((2, 3, 2, 4), 'P'), ((2, 3, 3, 3), 'P')]
+   h 5 [((1, 2, 2, 2, 4), None), ((1, 2, 2, 3, 3), None), ((1, 2, 2, 4, 2), None), ((1, 2, 3, 2, 3), None), ((1, 2, 3, 3, 2), None), ((1, 3, 2, 2, 3), 'Q'), ((2, 2, 2, 2, 3), 'P')]
+V=13 b=5 deg=15 D=15 depth m=5; half-space sets <= b+1: 299
+   h 5 [((2, 2, 2, 2, 5), 'P'), ((2, 2, 2, 3, 4), 'P'), ((2, 2, 3, 2, 4), 'P'), ((2, 2, 3, 3, 3), 'P'), ((2, 3, 2, 3, 3), 'P')]
+   h 6 [((1, 2, 2, 2, 2, 4), None), ((1, 2, 2, 2, 3, 3), None), ((1, 2, 2, 2, 4, 2), None), ((1, 2, 2, 3, 2, 3), None), ((1, 2, 2, 3, 3, 2), None), ((1, 2, 2, 4, 2, 2), None), ((1, 2, 3, 2, 2, 3), None), ((1, 2, 3, 2, 3, 2), None), ((1, 3, 2, 2, 2, 3), 'Q'), ((2, 2, 2, 2, 2, 3), 'P')]
+V=15 b=6 deg=21 D=21 depth m=6; half-space sets <= b+1: 470
+   h 6 [((2, 2, 2, 2, 2, 5), 'P'), ((2, 2, 2, 2, 3, 4), 'P'), ((2, 2, 2, 3, 2, 4), 'P'), ((2, 2, 2, 3, 3, 3), 'P'), ((2, 2, 3, 2, 2, 4), 'P'), ((2, 2, 3, 2, 3, 3), 'P'), ((2, 3, 2, 3, 2, 3), 'P')]
+   h 7 [((1, 2, 2, 2, 2, 2, 4), None), ((1, 2, 2, 2, 2, 3, 3), None), ((1, 2, 2, 2, 2, 4, 2), None), ((1, 2, 2, 2, 3, 2, 3), None), ((1, 2, 2, 2, 3, 3, 2), None), ((1, 2, 2, 2, 4, 2, 2), None), ((1, 2, 2, 3, 2, 2, 3), None), ((1, 2, 2, 3, 2, 3, 2), None), ((1, 2, 2, 3, 3, 2, 2), None), ((1, 2, 3, 2, 2, 2, 3), None), ((1, 2, 3, 2, 2, 3, 2), None), ((1, 3, 2, 2, 2, 2, 3), 'Q'), ((2, 2, 2, 2, 2, 2, 3), 'P')]
+trig.json#0 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+trig.json#1 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_9_3_2.json#0 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#1 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#2 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#3 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#4 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#5 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#6 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#7 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#8 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#9 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#10 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#11 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#12 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#13 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#14 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#15 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#16 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#17 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#18 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#19 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#20 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#21 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#22 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#23 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#24 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#25 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_9_3_2.json#26 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+confs_11_3_3.json#0 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 14, 4: 57, 5: 105}; labelings 3628800; uncovered 0
+confs_11_3_3.json#1 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 14, 4: 53, 5: 109}; labelings 3628800; uncovered 0
+confs_11_3_3.json#2 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 58, 5: 105}; labelings 3628800; uncovered 0
+confs_11_3_3.json#3 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 58, 5: 105}; labelings 3628800; uncovered 0
+confs_11_3_3.json#4 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 17, 4: 56, 5: 103}; labelings 3628800; uncovered 0
+confs_11_3_3.json#5 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 10, 4: 55, 5: 111}; labelings 3628800; uncovered 0
+confs_11_3_3.json#6 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 15, 4: 54, 5: 107}; labelings 3628800; uncovered 0
+confs_11_3_3.json#7 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 14, 4: 61, 5: 101}; labelings 3628800; uncovered 0
+confs_11_3_3.json#8 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 55, 5: 108}; labelings 3628800; uncovered 0
+confs_11_3_3.json#9 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 14, 4: 59, 5: 103}; labelings 3628800; uncovered 0
+confs_11_3_3.json#10 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 12, 4: 62, 5: 102}; labelings 3628800; uncovered 0
+confs_11_3_3.json#11 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 59, 5: 104}; labelings 3628800; uncovered 0
+confs_11_3_3.json#12 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 13, 4: 58, 5: 105}; labelings 3628800; uncovered 0
+confs_11_3_3.json#13 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 12, 4: 54, 5: 110}; labelings 3628800; uncovered 0
+confs_11_3_3.json#14 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {3: 15, 4: 54, 5: 107}; labelings 3628800; uncovered 0
+allowed=['G', 'P', 'Q', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 0
+allowed=['P', 'Pp', 'Q', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 0
+allowed=['P', 'Pp', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 706; example labeling [0, 1, 3, 5, 2, 4, 6, 8, 10, 7, 9]
+allowed=['P', 'Q', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 0
+allowed=['P', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 8804; example labeling [0, 1, 3, 2, 4, 10, 7, 9, 6, 8, 5]
+allowed=['G', 'Pp', 'Q', 'h<=2'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 0
+allowed=['Pp'] V=11: half-space sets <= b+1: 176; labelings checked 3628800; NOT covered: 706; example labeling [0, 1, 3, 5, 2, 4, 6, 8, 10, 7, 9]
+trig V=9: min #covering sets over all labelings = 3 (of 93); example [0, 4, 8, 3, 7, 2, 6, 1, 5]; histogram (lowest counts) {3: 2, 11: 36, 13: 18, 15: 24, 16: 180, 17: 216, 18: 108, 19: 396}
+trig V=11: min #covering sets over all labelings = 3 (of 176); example [0, 2, 8, 1, 5, 3, 6, 9, 7, 10, 4]; histogram (lowest counts) {3: 154, 4: 594, 5: 1276, 6: 1452, 7: 3938, 8: 6138, 9: 10758, 10: 15752}
+CONTROL good=Ponly V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 0
+CONTROL good=noP V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 0
+CONTROL good=Pprime V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 0
+NEGATIVE CONTROL none V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 40320; example labeling [0, 1, 2, 3, 4, 5, 6, 7, 8]
+NEGATIVE CONTROL sparse size b only V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 0
+NEGATIVE CONTROL Q only V=9: half-space sets <= b+1: 93; labelings checked 40320; NOT covered: 2; example labeling [0, 4, 8, 3, 7, 2, 6, 1, 5]
+confs_11_4_4.json#0 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#1 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#2 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#3 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0
+confs_11_4_4.json#4 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0

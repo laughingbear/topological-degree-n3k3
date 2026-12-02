@@ -1,0 +1,2 @@
+trig.json#0 allowed=('h<=2', 'P', 'Q') V=9: #half-space sets by size {3: 30, 4: 63}; labelings 40320; uncovered 0
+trig.json#1 allowed=('h<=2', 'P', 'Q') V=11: #half-space sets by size {4: 55, 5: 121}; labelings 3628800; uncovered 0

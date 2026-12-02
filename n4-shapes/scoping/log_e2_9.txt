@@ -1,0 +1,5 @@
+V=9 seed=2: depth 3 (b=3), #sets of min size 30; random labelings: min margin 0, uncovered 0/100; ADVERSARIAL: margin 0, best proved set (6, 'P', (0, 2, 4, 6)); deg 0 (D=6); min-size shapes: 7
+V=9 seed=3: depth 3 (b=3), #sets of min size 30; random labelings: min margin 0, uncovered 0/100; ADVERSARIAL: margin 0, best proved set (6, 'P', (0, 2, 5)); deg 0 (D=6); min-size shapes: 6
+V=9 seed=4: depth 3 (b=3), #sets of min size 30; random labelings: min margin 0, uncovered 0/100; ADVERSARIAL: margin 0, best proved set (6, 'Q', (0, 1, 5)); deg 0 (D=6); min-size shapes: 6
+V=9 seed=5: depth 3 (b=3), #sets of min size 30; random labelings: min margin 0, uncovered 0/100; ADVERSARIAL: margin 0, best proved set (6, 'Q', (0, 1, 4)); deg 0 (D=6); min-size shapes: 7
+V=9 seed=6: depth 3 (b=3), #sets of min size 30; random labelings: min margin 0, uncovered 0/100; ADVERSARIAL: margin 0, best proved set (6, 'P', (0, 2, 5)); deg 3 (D=6); min-size shapes: 6

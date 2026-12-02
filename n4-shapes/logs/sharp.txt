@@ -1,0 +1,5 @@
+V=7 b=2: relaxation max of S = 4b-5 = 3  (depth law f = 2; pattern-only = 3) (0 s)
+V=9 b=3: relaxation max of S = 4b-6 = 6  (depth law f = 6; pattern-only = 7) (0 s)
+V=11 b=4: relaxation max of S = 4b-7 = 9  (depth law f = 10; pattern-only = 11) (0 s)
+V=13 b=5: relaxation max of S = 4b-8 = 12  (depth law f = 14; pattern-only = 15) (1 s)
+V=15 b=6: relaxation max of S = 4b-8 = 16  (depth law f = 18; pattern-only = 19) (3 s)

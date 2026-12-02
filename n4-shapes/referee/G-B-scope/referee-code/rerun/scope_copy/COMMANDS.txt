@@ -1,0 +1,9 @@
+Scoping 12-01 (Opus). Requires python-sat, numpy, the published repo cloned at /home/claude/topological-degree-n3k3 (paths in hs.py, cover.py, survey.py).
+log_exhaustive.txt : python3 t1.py; python3 chk.py trig.json; python3 chk.py confs_9_3_2.json; python3 chk.py confs_11_3_3.json;
+                     ablate.py 11 <allowed> for 7 predicate sets; python3 mincov.py 9 11; ctl.py 9 {Ponly,noP,Pprime}; negative controls (inline, same script as ctl)
+confs_*.json       : python3 gen.py <V> <target depth> <n> <seed> <seconds>   (random configurations climbed to the target depth)
+log_uncov*.txt     : python3 uncov.py <V> <restarts> <seed> <allowed>          (adversarial labelings of the trig map; greedy hitting set of shapes)
+log_adv13_low.txt  : python3 adv.py 13 30 3000 3 confs_13_{3_12,4_11}.json <allowed>
+survey tables      : python3 survey.py ; python3 survey2.py                    (read n4-sparse-and-V14/logs/survey of the published repo)
+log_pat17.txt      : pat.best(17, (0,1,2,3,5,6,10,15))
+gapdist            : python3 gapdist.py <V> 300                                 (random labelings: excess of best proved bound over D)

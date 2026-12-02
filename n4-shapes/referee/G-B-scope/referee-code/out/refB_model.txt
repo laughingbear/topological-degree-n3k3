@@ -1,0 +1,72 @@
+(b') check V=7 l=3: assignments 1024; referee formula agrees 1024; CLAIMS formula agrees 768
+(b') check V=8 l=3: assignments 8192; referee formula agrees 8192; CLAIMS formula agrees 6144
+(b') check V=8 l=4: assignments 8192; referee formula agrees 8192; CLAIMS formula agrees 6144
+V=9 l=3 Z=[] L1  Q1 e1=0: max 10 bound 10 OK attained
+V=9 l=3 Z=[] L2  Q2: max 6 bound 6 OK attained
+V=9 l=3 Z=[] L1' Q3 e=0: max 10 bound 10 OK attained
+V=9 l=3 Z=[5] L1  Q1 e1=0: max 8 bound 8 OK attained
+V=9 l=3 Z=[5] L1  Q1 e1=1: max 7 bound 7 OK attained
+V=9 l=3 Z=[5] L2  Q2: max 5 bound 5 OK attained
+V=9 l=3 Z=[5] L1' Q3 e=0: max 8 bound 8 OK attained
+V=9 l=3 Z=[5] L1' Q3 e=1: max 7 bound 7 OK attained
+V=9 l=3 Z=[5] L3  B5 d=0: max 5 bound 5 OK attained
+V=9 l=3 Z=[5] L3  B5 d=1: max 4 bound 4 OK attained
+V=9 l=3 Z=[5] L3  B5 d=2: max 3 bound 3 OK attained
+V=9 l=4 Z=[] L1  Q1 e1=0: max 8 bound 8 OK attained
+V=9 l=4 Z=[] L2  Q2: max 6 bound 6 OK attained
+V=9 l=4 Z=[] L2  Q3: max 6 bound 6 OK attained
+V=9 l=4 Z=[] L1' Q4 e=0: max 8 bound 8 OK attained
+V=9 l=4 Z=[6] L1  Q1 e1=0: max 6 bound 6 OK attained
+V=9 l=4 Z=[6] L1  Q1 e1=1: max 5 bound 5 OK attained
+V=9 l=4 Z=[6] L2  Q2: max 5 bound 5 OK attained
+V=9 l=4 Z=[6] L2  Q3: max 5 bound 5 OK attained
+V=9 l=4 Z=[6] L1' Q4 e=0: max 6 bound 6 OK attained
+V=9 l=4 Z=[6] L1' Q4 e=1: max 5 bound 5 OK attained
+V=9 l=4 Z=[6] L3  B6 d=0: max 5 bound 5 OK attained
+V=9 l=4 Z=[6] L3  B6 d=1: max 4 bound 4 OK attained
+V=9 l=4 Z=[6] L3  B6 d=2: max 3 bound 3 OK attained
+V=9 l=4 Z=[6] L3  B6 d=3: max 2 bound 2 OK attained
+V=11 l=3 Z=[6] L1  Q1 e1=0: max 12 bound 12 OK attained
+V=11 l=3 Z=[6] L1  Q1 e1=1: max 11 bound 11 OK attained
+V=11 l=3 Z=[6] L2  Q2: max 7 bound 7 OK attained
+V=11 l=3 Z=[6] L1' Q3 e=0: max 12 bound 12 OK attained
+V=11 l=3 Z=[6] L1' Q3 e=1: max 11 bound 11 OK attained
+V=11 l=3 Z=[6] L3  B6 d=0: max 7 bound 7 OK attained
+V=11 l=3 Z=[6] L3  B6 d=1: max 6 bound 6 OK attained
+V=11 l=3 Z=[6] L3  B6 d=2: max 5 bound 5 OK attained
+V=11 l=3 Z=[5, 8] L1  Q1 e1=0: max 10 bound 10 OK attained
+V=11 l=3 Z=[5, 8] L1  Q1 e1=1: max 9 bound 9 OK attained
+V=11 l=3 Z=[5, 8] L1  Q1 e1=2: max 8 bound 8 OK attained
+V=11 l=3 Z=[5, 8] L2  Q2: max 6 bound 6 OK attained
+V=11 l=3 Z=[5, 8] L1' Q3 e=0: max 10 bound 10 OK attained
+V=11 l=3 Z=[5, 8] L1' Q3 e=1: max 9 bound 9 OK attained
+V=11 l=3 Z=[5, 8] L1' Q3 e=2: max 8 bound 8 OK attained
+V=11 l=3 Z=[5, 8] L3  B5 d=0: max 6 bound 6 OK attained
+V=11 l=3 Z=[5, 8] L3  B5 d=1: max 5 bound 5 OK attained
+V=11 l=3 Z=[5, 8] L3  B5 d=2: max 4 bound 4 OK attained
+V=11 l=3 Z=[5, 8] L3  B8 d=0: max 6 bound 6 OK attained
+V=11 l=3 Z=[5, 8] L3  B8 d=1: max 5 bound 5 OK attained
+V=11 l=3 Z=[5, 8] L3  B8 d=2: max 4 bound 4 OK attained
+V=11 l=4 Z=[7] L1  Q1 e1=0: max 10 bound 10 OK attained
+V=11 l=4 Z=[7] L1  Q1 e1=1: max 9 bound 9 OK attained
+V=11 l=4 Z=[7] L2  Q2: max 7 bound 7 OK attained
+V=11 l=4 Z=[7] L2  Q3: max 7 bound 7 OK attained
+V=11 l=4 Z=[7] L1' Q4 e=0: max 10 bound 10 OK attained
+V=11 l=4 Z=[7] L1' Q4 e=1: max 9 bound 9 OK attained
+V=11 l=4 Z=[7] L3  B7 d=0: max 7 bound 7 OK attained
+V=11 l=4 Z=[7] L3  B7 d=1: max 6 bound 6 OK attained
+V=11 l=4 Z=[7] L3  B7 d=2: max 5 bound 5 OK attained
+V=11 l=4 Z=[7] L3  B7 d=3: max 4 bound 4 OK attained
+V=11 l=5 Z=[] L1  Q1 e1=0: max 12 bound 12 OK attained
+V=11 l=5 Z=[] L2  Q2: max 6 bound 6 OK attained
+V=11 l=5 Z=[] L2  Q3: max 8 bound 8 OK attained
+V=11 l=5 Z=[] L2  Q4: max 6 bound 6 OK attained
+V=11 l=5 Z=[] L1' Q5 e=0: max 12 bound 12 OK attained
+V=11 l=4 Z=[] L1  Q1 e1=0: max 12 bound 12 OK attained
+V=11 l=4 Z=[] L2  Q2: max 8 bound 8 OK attained
+V=11 l=4 Z=[] L2  Q3: max 8 bound 8 OK attained
+V=11 l=4 Z=[] L1' Q4 e=0: max 12 bound 12 OK attained
+V=11 l=3 Z=[] L1  Q1 e1=0: max 14 bound 14 OK attained
+V=11 l=3 Z=[] L2  Q2: max 8 bound 8 OK attained
+V=11 l=3 Z=[] L1' Q3 e=0: max 14 bound 14 OK attained
+ALL OK

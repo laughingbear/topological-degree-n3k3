@@ -1,0 +1,3 @@
+V=13 allowed=('h<=2', 'P', 'Q', 'Pp', 'G', 'B'): 300 restarts, distinct uncovered shape-families found: 0
+  excess of best proved bound over D: {}  |deg| of these maps: {}
+  greedy shapes (shape, #families covered, current proved bound): [] ... total 0

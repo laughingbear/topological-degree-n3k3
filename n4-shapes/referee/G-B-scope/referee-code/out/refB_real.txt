@@ -1,0 +1,46 @@
+V=9 K=[0, 1, 2] Z=[]: random 20 maps, failures 0, max|S| 1 (target 6)
+   climb general sign=+1: best sign*S = 5 (target 6); records 5, fails 0; last Q={1: 8, 2: 4, 3: 8} B={}
+   climb general sign=-1: best sign*S = 4 (target 6); records 4, fails 0; last Q={1: -4, 2: -4, 3: -8} B={}
+   climb lifted sign=+1: best sign*S = 4 (target 6); records 5, fails 0; last Q={1: 4, 2: 2, 3: 10} B={}
+   climb lifted sign=-1: best sign*S = 2 (target 6); records 2, fails 0; last Q={1: -2, 2: -2, 3: -4} B={}
+V=9 K=[0, 1, 2] Z=[6]: random 20 maps, failures 0, max|S| 1 (target 6)
+   climb general sign=+1: best sign*S = 4 (target 6); records 4, fails 0; last Q={1: 3, 2: 4, 3: 3} B={6: 3}
+   climb general sign=-1: best sign*S = 6 (target 6); records 6, fails 0; last Q={1: -5, 2: -2, 3: -7} B={6: -5}
+   climb lifted sign=+1: best sign*S = 3 (target 6); records 4, fails 0; last Q={1: 4, 2: 0, 3: 4} B={6: 2}
+   climb lifted sign=-1: best sign*S = 3 (target 6); records 3, fails 0; last Q={1: -3, 2: -2, 3: -5} B={6: -1}
+V=9 K=[0, 1, 2, 3] Z=[]: random 20 maps, failures 0, max|S| 1 (target 6)
+   climb general sign=+1: best sign*S = 5 (target 6); records 5, fails 0; last Q={1: 6, 2: 4, 3: 4, 4: 6} B={}
+   climb general sign=-1: best sign*S = 5 (target 6); records 6, fails 0; last Q={1: -6, 2: -2, 3: -4, 4: -8} B={}
+   climb lifted sign=+1: best sign*S = 2 (target 6); records 2, fails 0; last Q={1: 2, 2: 2, 3: 2, 4: 2} B={}
+   climb lifted sign=-1: best sign*S = 4 (target 6); records 4, fails 0; last Q={1: -4, 2: -2, 3: -6, 4: -4} B={}
+V=11 K=[0, 1, 2] Z=[7]: random 20 maps, failures 0, max|S| 3 (target 10)
+   climb general sign=+1: best sign*S = 7 (target 10); records 7, fails 0; last Q={1: 5, 2: 2, 3: 11} B={7: 5}
+   climb general sign=-1: best sign*S = 6 (target 10); records 6, fails 0; last Q={1: -5, 2: -5, 3: -4} B={7: -5}
+   climb lifted sign=+1: best sign*S = 3 (target 10); records 3, fails 0; last Q={1: 3, 2: 4, 3: 3} B={7: 1}
+   climb lifted sign=-1: best sign*S = 4 (target 10); records 4, fails 0; last Q={1: -6, 2: -3, 3: -1} B={7: -3}
+V=11 K=[0, 1, 2, 3] Z=[7]: random 20 maps, failures 0, max|S| 3 (target 10)
+   climb general sign=+1: best sign*S = 7 (target 10); records 6, fails 0; last Q={1: 7, 2: 5, 3: 4, 4: 6} B={7: 3}
+   climb general sign=-1: best sign*S = 8 (target 10); records 8, fails 0; last Q={1: -5, 2: -6, 3: -6, 4: -5} B={7: -5}
+   climb lifted sign=+1: best sign*S = 4 (target 10); records 3, fails 0; last Q={1: 3, 2: 1, 3: 4, 4: 4} B={7: 2}
+   climb lifted sign=-1: best sign*S = 4 (target 10); records 4, fails 0; last Q={1: -3, 2: -3, 3: -1, 4: -3} B={7: -3}
+V=11 K=[0, 1, 2] Z=[5, 8]: random 20 maps, failures 0, max|S| 1 (target 10)
+   climb general sign=+1: best sign*S = 7 (target 10); records 8, fails 0; last Q={1: 5, 2: 0, 3: 7} B={5: 4, 8: 4}
+   climb general sign=-1: best sign*S = 6 (target 10); records 6, fails 0; last Q={1: -4, 2: 0, 3: -4} B={5: -4, 8: -4}
+   climb lifted sign=+1: best sign*S = 5 (target 10); records 6, fails 0; last Q={1: 4, 2: 0, 3: 4} B={5: 2, 8: 4}
+   climb lifted sign=-1: best sign*S = 6 (target 10); records 7, fails 0; last Q={1: -4, 2: -2, 3: -6} B={5: -4, 8: -2}
+V=11 K=[0, 1, 2, 3, 4] Z=[]: random 20 maps, failures 0, max|S| 2 (target 10)
+   climb general sign=+1: best sign*S = 6 (target 10); records 7, fails 0; last Q={1: 6, 2: 0, 3: 6, 4: 2, 5: 10} B={}
+   climb general sign=-1: best sign*S = 6 (target 10); records 6, fails 0; last Q={1: -6, 2: -2, 3: -4, 4: -6, 5: -6} B={}
+   climb lifted sign=+1: best sign*S = 4 (target 10); records 4, fails 0; last Q={1: 4, 2: 2, 3: 6, 4: 2, 5: 2} B={}
+   climb lifted sign=-1: best sign*S = 5 (target 10); records 6, fails 0; last Q={1: -6, 2: -4, 3: -4, 4: -2, 5: -4} B={}
+V=13 K=[0, 1, 2, 3] Z=[8]: random 20 maps, failures 0, max|S| 2 (target 15)
+   climb general sign=+1: best sign*S = 9 (target 15); records 11, fails 0; last Q={1: 9, 2: 4, 3: 2, 4: 7} B={8: 7}
+   climb general sign=-1: best sign*S = 10 (target 15); records 9, fails 0; last Q={1: -9, 2: -6, 3: -5, 4: -6} B={8: -7}
+   climb lifted sign=+1: best sign*S = 6 (target 15); records 5, fails 0; last Q={1: 3, 2: 2, 3: 3, 4: 6} B={8: 5}
+   climb lifted sign=-1: best sign*S = 7 (target 15); records 7, fails 0; last Q={1: -5, 2: -8, 3: -8, 4: -5} B={8: -1}
+V=13 K=[0, 1, 2] Z=[5, 10]: random 20 maps, failures 0, max|S| 3 (target 15)
+   climb general sign=+1: best sign*S = 10 (target 15); records 11, fails 0; last Q={1: 8, 2: 4, 3: 8} B={5: 6, 10: 4}
+   climb general sign=-1: best sign*S = 11 (target 15); records 13, fails 0; last Q={1: -10, 2: -4, 3: -10} B={5: -7, 10: -3}
+   climb lifted sign=+1: best sign*S = 6 (target 15); records 7, fails 0; last Q={1: 3, 2: 1, 3: 6} B={5: 5, 10: 2}
+   climb lifted sign=-1: best sign*S = 6 (target 15); records 7, fails 0; last Q={1: -4, 2: -3, 3: -5} B={5: -4, 10: -2}
+done
