@@ -1,0 +1,6 @@
+U {"ok": true, "k0": 0, "n_k0": 3, "bounds": [[3, 6]], "sec": 0.2}
+C {"ok": false, "fail_n": 3, "bound": 6, "bounds": [[3, 6]], "sec": 0.3}
+C2 {"ok": false, "fail_n": 3, "bound": 6, "bounds": [[3, 6]], "sec": 0.3}
+CONTROL_level2_must_fail {"ok": false, "fail_n": 3, "bound": 6, "bounds": [[3, 6]], "sec": 0.3}
+CONTROL_U_minus1_must_fail {"ok": false, "fail_n": 3, "bound": 6, "bounds": [[3, 6]], "sec": 0.2}
+F_max 3

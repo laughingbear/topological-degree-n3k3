@@ -1,0 +1,6 @@
+cover {"F_max": 3, "covered": true, "each_needed": true, "enumerated_phi": 400000, "enumeration_complete": false, "uncovered_in_enumeration": 0, "hits_histogram": {"4": 15457, "3": 97011, "2": 216407, "1": 69290, "5": 1803, "6": 32}, "enum_sec": 117.8, "covered_without_F8_relations": false}
+z3 11 {"FIXge3_ARCge2m_nocube": "unsat", "cases_feasible": 22, "cases_unsat": 22, "n": 22, "sec": 130.1}
+z3 13 {"FIXge3_ARCge2m_nocube": "unsat", "cases_feasible": 22, "cases_unsat": 22, "n": 22, "sec": 152.2}
+z3 15 {"FIXge3_ARCge2m_nocube": "unsat", "cases_feasible": 22, "cases_unsat": 22, "n": 22, "sec": 199.0}
+z3 {"F_ge4": "unsat", "F_ge3": "sat", "cover_uncovered": "unsat"}
+fuzz {"trials": 70, "comparisons": 210, "chain_below_exact": 0, "chain_equals_exact": 63, "sec": 246.8}

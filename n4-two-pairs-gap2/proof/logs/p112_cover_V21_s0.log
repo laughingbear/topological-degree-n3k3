@@ -1,0 +1,10 @@
+case 1 size 2 21.0
+case 2 size 2 40.7
+case 3 size 2 58.7
+case 4 size 3 77.4
+case 5 size 2 96.1
+case 6 size 2 114.8
+case 7 size 2 132.6
+case 8 size 3 150.0
+case 9 size 2 171.1
+FAIL {'ok': False, 'fail_n': 3, 'bound': 6, 'bounds': [[3, 6]]}

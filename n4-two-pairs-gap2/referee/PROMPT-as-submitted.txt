@@ -1,0 +1,20 @@
+You are a referee. Review a computer-assisted proof cold: you have not seen it before, and your job is to find errors, not to agree.
+
+Attached: twopairs-gap2-2026-12-04.zip. Start with p110/topdeg-twopairs-gap2-2026-12-04.md (the claim, the proof, the checks, section 7 = the points
+most worth attacking). Code: p110/code/ (tp.py = encoder; chain4.py = the max-plus chain, adapted from chain4_original_TP3.py of a published,
+cold-reviewed proof - diff the two first; gap2.py, lemmas.py, cover.py, cover2.py, verify.py). Logs: p110/logs/ (prereg6.txt = predictions written
+before each run; p112b_cover_V21.json = the 22-case cover; p113_verify_V25_glucose.json = the independent checks).
+
+Setting (all objects are defined in tp.py and the record): odd V, b = (V-3)/2, U = (0,1,4,5), ordering (0,1,4,5), fan side +1, transfer family T8
+(relations inside F8 + {j, j+1}, F8 = {V-1,0,...,6}). Claim (Theorem G2): every sign function satisfying T8 has S <= 4b - 8 for every odd V >= 11.
+
+Please:
+1. Diff chain4.py against chain4_original_TP3.py. Check that the hypothesis FIX >= fixmin enters every solve of every model, that it is sound to add
+   (FIX reads only F8 brackets), and that all_lengths(n0=3) starts the period check correctly.
+2. Check the slot bookkeeping of section 2 (FIX = 14 slots on edges V-1..5, ARC = 4m+2 slots on edges 6..V-2, m = V-8) against tp.py/edge_slots.
+3. Re-run lemmas.py, cover2.py's verification step (or verify.py) and, independently, write your OWN small encoder for at least 3 of the 22 cases
+   (e.g. z3 or another SAT library) and confirm the case tables or the direct statement "cube + FIX >= 3 => ARC <= 2m-1" at m = 3, 5, 7.
+4. Check the cover: every sign assignment on the 70 fixed 4-sets with FIX >= 3 contains one of the 22 cubes (re-derive with your own code).
+5. Check the assembly (section 4) and that the bound is not above the known exact values (transfer max = law - 2 at V = 11..25, p110_gap2.jsonl).
+6. Attack the weak point named in section 5 (attainment control) if you have time.
+Report: a numbered list of findings (CONFIRMED / ERROR / GAP / WORDING) with the evidence, and an overall verdict. Put your scripts and logs in a zip.

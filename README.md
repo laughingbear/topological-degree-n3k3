@@ -1,5 +1,12 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-04, fifteenth addendum): n = 4, two adjacent pairs with a gap of two cost two units.** For two adjacent pairs with
+> exactly two free vertices between them, {0, 1, 4, 5}, the degree change is at least two units below the depth law at every odd
+> V ≥ 11, for every uniform chirotope with the half-space condition — the true value at 13 to 21 vertices. With the fourteenth
+> addendum, at every odd V ≥ 13 any two adjacent pairs whose gaps both have at least two free vertices now cost at least two units,
+> as the sharpened depth law asks. Same method as the fourteenth addendum, with 22 cases. Proof, code, checks and the independent review are in
+> [n4-two-pairs-gap2/](n4-two-pairs-gap2/README.md).
+
 > **New (2026-12-03, fourteenth addendum): n = 4, two far adjacent pairs cost at least three units.** For two adjacent pairs with at
 > least three free vertices between them on each side, the degree change is at most f_b(4) − 3 for every uniform chirotope with the
 > half-space condition, at every odd V ≥ 13 — the true value at 15 and 17 vertices. Same method as the thirteenth addendum, with a

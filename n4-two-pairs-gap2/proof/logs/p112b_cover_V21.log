@@ -1,0 +1,5 @@
+resumed 37 cases
+case 38 seed core 32 size 3 bits 5 36.8
+case 39 seed core 37 size 3 bits 5 76.5
+cover found: 39 cases
+OK kept 22 of 39 needed True

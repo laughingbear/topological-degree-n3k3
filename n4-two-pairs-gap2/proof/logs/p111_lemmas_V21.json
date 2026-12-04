@@ -1,0 +1,88 @@
+{
+ "F_max": 3,
+ "F_sec": 0.0,
+ "U": {
+  "ok": true,
+  "k0": 0,
+  "n_k0": 3,
+  "bounds": [
+   [
+    3,
+    6
+   ]
+  ],
+  "sec": 0.3
+ },
+ "C": {
+  "ok": false,
+  "fail_n": 3,
+  "bound": 6,
+  "bounds": [
+   [
+    3,
+    6
+   ]
+  ],
+  "sec": 0.5
+ },
+ "C2": {
+  "ok": false,
+  "fail_n": 3,
+  "bound": 6,
+  "bounds": [
+   [
+    3,
+    6
+   ]
+  ],
+  "sec": 0.5
+ },
+ "CONTROL_level2_must_fail": {
+  "ok": false,
+  "fail_n": 3,
+  "bound": 6,
+  "bounds": [
+   [
+    3,
+    6
+   ]
+  ],
+  "sec": 0.4
+ },
+ "CONTROL_U_minus1_must_fail": {
+  "ok": false,
+  "fail_n": 3,
+  "bound": 6,
+  "bounds": [
+   [
+    3,
+    6
+   ]
+  ],
+  "sec": 0.3
+ },
+ "V": 21,
+ "z": 4,
+ "bits": [
+  [
+   "ym",
+   "y",
+   "x"
+  ],
+  [
+   "y",
+   "x",
+   "xp"
+  ],
+  [
+   "zm",
+   "z",
+   "w"
+  ],
+  [
+   "z",
+   "w",
+   "wp"
+  ]
+ ]
+}

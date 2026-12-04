@@ -1,0 +1,72 @@
+case 1 size 2 bits 4 20.4
+case 2 size 2 bits 4 40.7
+case 3 size 2 bits 4 61.6
+case 4 size 3 bits 4 82.1
+case 5 size 2 bits 4 101.8
+case 6 size 2 bits 4 120.9
+case 7 size 2 bits 4 139.8
+case 8 size 3 bits 4 160.3
+case 9 size 2 bits 4 181.6
+case 10 size 5 bits 5 232.9
+case 11 size 6 bits 5 284.9
+case 12 size 4 bits 5 338.8
+case 13 size 4 bits 5 400.2
+case 14 size 4 bits 5 457.7
+case 15 size 4 bits 5 514.7
+case 16 size 3 bits 5 568.6
+case 17 size 3 bits 5 616.8
+case 18 size 3 bits 5 670.5
+case 19 size 3 bits 5 722.6
+case 20 size 3 bits 5 778.0
+case 21 size 4 bits 5 835.8
+case 22 size 2 bits 4 855.9
+case 23 size 4 bits 5 910.0
+case 24 size 4 bits 4 931.4
+case 25 size 3 bits 4 952.8
+case 26 size 3 bits 4 973.5
+case 27 size 3 bits 4 993.9
+case 28 size 3 bits 4 1016.0
+case 29 size 7 bits 5 1066.4
+case 30 size 4 bits 5 1118.7
+case 31 size 4 bits 5 1172.8
+case 32 size 6 bits 5 1230.6
+case 33 size 5 bits 7 1572.8
+case 34 size 6 bits 7 1888.0
+case 35 size 3 bits 5 1936.6
+case 36 size 7 bits 5 1987.9
+case 37 size 3 bits 5 2040.6
+Traceback (most recent call last):
+  File "/home/claude/results/p110/code/cover.py", line 34, in <module>
+    cb, r = find_bits(phi)
+            ~~~~~~~~~^^^^^
+  File "/home/claude/results/p110/code/cover.py", line 24, in find_bits
+    b.append(min((t for t in C.TRIPLES if t not in b), key=lambda t: bound3(cube, b + [t])))
+             ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/p110/code/cover.py", line 24, in <lambda>
+    b.append(min((t for t in C.TRIPLES if t not in b), key=lambda t: bound3(cube, b + [t])))
+                                                                     ~~~~~~^^^^^^^^^^^^^^^
+  File "/home/claude/results/p110/code/cover.py", line 15, in bound3
+    T = C.arc_tables(V, z, 2, bits, cube=cube, fixmin=3); v = T['L']
+  File "/home/claude/results/p110/code/chain4.py", line 83, in arc_tables
+    'W': step_table(V, z, j, bits, cube, solver, fixmin)}
+         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/results/p110/code/chain4.py", line 70, in step_table
+    M = Model(V, z, (j, j+1), [j], solver, fixmin); n = 1 << len(bits); ca = M.base + M.cube(cube)
+  File "/home/claude/results/p110/code/chain4.py", line 48, in __init__
+    self.S = Solver(name=solver, bootstrap_with=E.cl + extra + self.tot.cnf.clauses)
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/ca9ef5349c57a9eccfe3f33627c91e0cf03a65c956e6c958c817bfcc744a03e0/lib/python3.13/site-packages/pysat/solvers.py", line 415, in __init__
+    self.new(name, bootstrap_with, use_timer, **kwargs)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/ca9ef5349c57a9eccfe3f33627c91e0cf03a65c956e6c958c817bfcc744a03e0/lib/python3.13/site-packages/pysat/solvers.py", line 474, in new
+    self.solver = Cadical195(bootstrap_with, use_timer, **extra)
+                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/ca9ef5349c57a9eccfe3f33627c91e0cf03a65c956e6c958c817bfcc744a03e0/lib/python3.13/site-packages/pysat/solvers.py", line 2619, in __init__
+    self.new(bootstrap_with, use_timer, with_proof, native_card)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/ca9ef5349c57a9eccfe3f33627c91e0cf03a65c956e6c958c817bfcc744a03e0/lib/python3.13/site-packages/pysat/solvers.py", line 2665, in new
+    self.add_clause(clause)
+    ~~~~~~~~~~~~~~~^^^^^^^^
+  File "/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/ca9ef5349c57a9eccfe3f33627c91e0cf03a65c956e6c958c817bfcc744a03e0/lib/python3.13/site-packages/pysat/solvers.py", line 2962, in add_clause
+    res = pysolvers.cadical195_add_cl(self.cadical, clause)
+KeyboardInterrupt

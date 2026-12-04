@@ -1,0 +1,2 @@
+part 1 {"F_max": 3, "U": true, "chain_cases_ok": 22, "chain_cases": 22, "k0": [0], "covered": true} 16.4
+part 2 {"checks": 88, "violations": 0, "infeasible": 0, "attained": 3, "control_stronger_claim_refuted": 3}
