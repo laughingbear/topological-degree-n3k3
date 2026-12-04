@@ -1,0 +1,5 @@
+{"21": {"solver": "cadical195", "F7_max": 2, "U_2m": {"ok": true, "k0": 0, "n_k0": 4, "bounds": [[4, 8]]}, "CONTROL_2m_minus1_must_fail": false}, "25": {"solver": "glucose4", "F7_max": 2, "U_2m": {"ok": true, "k0": 0, "n_k0": 4, "bounds": [[4, 8]]}, "CONTROL_2m_minus1_must_fail": false}}
+
+real	0m0.318s
+user	0m0.288s
+sys	0m0.024s

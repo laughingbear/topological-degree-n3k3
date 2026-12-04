@@ -1,0 +1,21 @@
+You are a referee. Review a computer-assisted proof cold: you have not seen it before, and your job is to find errors, not to agree.
+
+Attached: twopairs-gap1-2026-12-04.zip. Start with p115/topdeg-twopairs-gap1-2026-12-04.md (claim, proof, checks; section 7 = points most
+worth attacking). Code: p115/code/ (tp.py = encoder; chaingen.py = a NEW generic max-plus chain module, written for this proof; compare it with
+chain4_addendum15.py, the chain of a published, cold-reviewed proof of the same kind; gap1.py, lemmaU2m.py, cover7b.py, merge7b.py,
+direct7b.py, needbits.py). Logs: p115/logs/ (prereg6.txt = predictions written before each run; p120_level1_merged.json and
+p120_level2_merged.json = the two covers; p120_*_V25_glucose.json and p120_direct.json = the independent checks).
+
+Setting: odd V, b = (V-3)/2, U = (0,1,3,4), ordering (0,1,3,4), fan side +1, transfer family T7 (relations inside F7 + {j, j+1},
+F7 = {V-1,0,...,5}). Claim (Theorem G1): every sign function satisfying T7 has S <= 4b - 8 for every odd V >= 11.
+
+Please:
+1. Read chaingen.py line by line against chain4_addendum15.py: block/arc detection, FIX edges, end and step models, that the assumption
+   FIX >= fixmin enters every solve of every model, the period check with slope inc (here 4) from n0 = 4, and variable-id safety.
+2. Check the slot bookkeeping of section 2 (FIX = 10 slots on edges V-1..4, ARC = 4m+2 on edges 5..V-2, m = V-7).
+3. Re-run lemmaU2m.py, merge7b.py (both levels) and direct7b.py; then write your OWN encoder and confirm at least 5 cases of each level, and
+   the direct statement "cube + FIX >= L => ARC <= 2m - L" at m = 4, 6, 8, with an independent solver.
+4. Re-derive both covers with your own code (every phi on F7 satisfying the T7 relations inside F7 with FIX >= L contains a cube).
+5. Check the assembly (section 4) and that the bound is not above known exact values (transfer max = law - (b-2) at V = 11..19).
+6. If time: attack the claim directly (e.g. S >= law - 1 at V = 11..21 must be UNSAT).
+Report: numbered findings (CONFIRMED / ERROR / GAP / WORDING) with evidence, and an overall verdict. Put your scripts and logs in a zip.

@@ -1,0 +1,147 @@
+{
+ "V": 31,
+ "j": 20,
+ "solver": "minisat22",
+ "mode": "cases",
+ "LEVEL": 1,
+ "cases": [
+  {
+   "i": 73,
+   "ncube": 7,
+   "nbits": 8,
+   "ok": true,
+   "k0": 0,
+   "B4": 7,
+   "bounds": [
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    254,
+    254
+   ],
+   "sec": 29.8
+  },
+  {
+   "i": 96,
+   "ncube": 7,
+   "nbits": 7,
+   "ok": true,
+   "k0": 0,
+   "B4": 7,
+   "bounds": [
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    127,
+    127
+   ],
+   "sec": 10.2
+  },
+  {
+   "i": 99,
+   "ncube": 6,
+   "nbits": 7,
+   "ok": true,
+   "k0": 0,
+   "B4": 7,
+   "bounds": [
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    128,
+    128
+   ],
+   "sec": 10.2
+  },
+  {
+   "i": 39,
+   "ncube": 5,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 7,
+   "bounds": [
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 40,
+   "ncube": 6,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 7,
+   "bounds": [
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  }
+ ],
+ "n_ok": 5,
+ "n": 5,
+ "sec": 50.6
+}

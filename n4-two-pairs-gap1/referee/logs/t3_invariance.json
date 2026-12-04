@@ -1,0 +1,16 @@
+{
+ "V": 23,
+ "j": 10,
+ "solver": "cms",
+ "mode": "invariance",
+ "tables_equal_to_base": {
+  "11,7": true,
+  "11,8": true,
+  "13,6": true,
+  "21,7": true,
+  "25,7": true,
+  "31,20": true,
+  "41,38": true
+ },
+ "sec": 1.5
+}

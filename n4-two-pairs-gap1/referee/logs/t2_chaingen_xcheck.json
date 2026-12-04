@@ -1,0 +1,56 @@
+{
+ "shape_ok_V11_59": true,
+ "variable_ids_disjoint": true,
+ "fixmin_assumption_binds": true,
+ "tables_equal_rowbits_nocube": {
+  "None": true,
+  "1": true,
+  "2": true
+ },
+ "tables_equal_sample_cases": {
+  "1": {
+   "83": true,
+   "38": true,
+   "104": true,
+   "12": true,
+   "18": true,
+   "24": true,
+   "94": true,
+   "14": true,
+   "54": true,
+   "9": true,
+   "22": true,
+   "114": true
+  },
+  "2": {
+   "14": true,
+   "2": true,
+   "7": true,
+   "18": true,
+   "9": true,
+   "6": true,
+   "0": true,
+   "10": true,
+   "1": true,
+   "3": true,
+   "13": true,
+   "19": true
+  }
+ },
+ "all_lengths_same_as_chain4": true,
+ "brute_bounds_n4_60_le_2n": true,
+ "brute_bounds_odd_n_too": [
+  [
+   3,
+   6
+  ],
+  [
+   5,
+   10
+  ],
+  [
+   7,
+   14
+  ]
+ ]
+}

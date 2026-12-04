@@ -1,0 +1,552 @@
+{
+ "V": 23,
+ "j": 10,
+ "solver": "cms",
+ "mode": "cases",
+ "LEVEL": 2,
+ "cases": [
+  {
+   "i": 0,
+   "ncube": 3,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 1,
+   "ncube": 3,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 2,
+   "ncube": 2,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 3,
+   "ncube": 2,
+   "nbits": 6,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    64,
+    64
+   ],
+   "sec": 2.1
+  },
+  {
+   "i": 4,
+   "ncube": 4,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 5,
+   "ncube": 3,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.3
+  },
+  {
+   "i": 6,
+   "ncube": 3,
+   "nbits": 6,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    62,
+    62
+   ],
+   "sec": 1.6
+  },
+  {
+   "i": 7,
+   "ncube": 3,
+   "nbits": 6,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    13,
+    16,
+    19,
+    22,
+    26,
+    29,
+    32,
+    35,
+    38
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    64,
+    64
+   ],
+   "sec": 2.1
+  },
+  {
+   "i": 8,
+   "ncube": 6,
+   "nbits": 9,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    457,
+    457
+   ],
+   "sec": 66.9
+  },
+  {
+   "i": 9,
+   "ncube": 4,
+   "nbits": 6,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    13,
+    17,
+    20,
+    24,
+    27,
+    31,
+    34,
+    38,
+    41
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    48,
+    48
+   ],
+   "sec": 0.9
+  },
+  {
+   "i": 10,
+   "ncube": 7,
+   "nbits": 5,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    32,
+    32
+   ],
+   "sec": 0.4
+  },
+  {
+   "i": 11,
+   "ncube": 4,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 12,
+   "ncube": 3,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 13,
+   "ncube": 2,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 14,
+   "ncube": 4,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 15,
+   "ncube": 5,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    9,
+    13,
+    16,
+    19,
+    22,
+    25,
+    29,
+    32,
+    35,
+    38
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 16,
+   "ncube": 2,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.2
+  },
+  {
+   "i": 17,
+   "ncube": 4,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.3
+  },
+  {
+   "i": 18,
+   "ncube": 3,
+   "nbits": 4,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    14,
+    18,
+    22,
+    26,
+    30,
+    34,
+    38,
+    42,
+    46
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    16,
+    16
+   ],
+   "sec": 0.4
+  },
+  {
+   "i": 19,
+   "ncube": 2,
+   "nbits": 5,
+   "ok": true,
+   "k0": 0,
+   "B4": 6,
+   "bounds": [
+    6,
+    10,
+    13,
+    17,
+    20,
+    24,
+    27,
+    31,
+    34,
+    38,
+    41
+   ],
+   "stronger_also_ok": false,
+   "states": [
+    32,
+    32
+   ],
+   "sec": 0.7
+  }
+ ],
+ "n_ok": 20,
+ "n": 20,
+ "sec": 77.7
+}

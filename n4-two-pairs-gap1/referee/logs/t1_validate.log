@@ -1,0 +1,11 @@
+bookkeeping ok
+11 {'total': 8, 'law': 10, 'FIXmax': 2, 'ARCmax': 8, 'prof': {2: 6, 1: 7, 0: 7}, 'sec': 0.7}
+11 point tests agree 400 of which sat 87
+13 {'total': 11, 'law': 14, 'FIXmax': 2, 'ARCmax': 11, 'prof': {2: 9, 1: 10, 0: 10}, 'sec': 6.4}
+13 point tests agree 400 of which sat 104
+15 {'total': 14, 'law': 18, 'FIXmax': 2, 'ARCmax': 14, 'prof': {2: 12, 1: 13, 0: 13}, 'sec': 17.8}
+agrees with p115_gap1.jsonl: {11: True, 13: True, 15: True}
+
+real	0m46.280s
+user	0m45.974s
+sys	0m0.075s

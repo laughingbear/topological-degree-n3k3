@@ -1,0 +1,50 @@
+{
+ "bookkeeping_V11_39": "ok",
+ "exact": {
+  "11": {
+   "total": 8,
+   "law": 10,
+   "FIXmax": 2,
+   "ARCmax": 8,
+   "prof": {
+    "2": 6,
+    "1": 7,
+    "0": 7
+   },
+   "sec": 0.7,
+   "point_tests": 400,
+   "point_tests_sat": 87
+  },
+  "13": {
+   "total": 11,
+   "law": 14,
+   "FIXmax": 2,
+   "ARCmax": 11,
+   "prof": {
+    "2": 9,
+    "1": 10,
+    "0": 10
+   },
+   "sec": 6.4,
+   "point_tests": 400,
+   "point_tests_sat": 104
+  },
+  "15": {
+   "total": 14,
+   "law": 18,
+   "FIXmax": 2,
+   "ARCmax": 14,
+   "prof": {
+    "2": 12,
+    "1": 13,
+    "0": 13
+   },
+   "sec": 17.8
+  }
+ },
+ "agrees_with_p115_gap1": {
+  "11": true,
+  "13": true,
+  "15": true
+ }
+}

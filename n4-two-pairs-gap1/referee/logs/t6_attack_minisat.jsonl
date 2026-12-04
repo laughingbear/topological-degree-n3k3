@@ -1,0 +1,8 @@
+{"V": 11, "b": 4, "law": 10, "m": 4, "solver": "minisat22", "nvars": 8100, "nclauses": 36058, "nR": 263, "nGP": 2070, "S_ge_law_minus_1_SAT": false, "sec_claim": 0.2, "sanity_base_SAT": true, "sec": 0.2}
+{"V": 13, "b": 5, "law": 14, "m": 6, "solver": "minisat22", "nvars": 12740, "nclauses": 56750, "nR": 401, "nGP": 3230, "S_ge_law_minus_1_SAT": false, "sec_claim": 0.2, "sanity_base_SAT": true, "sec": 0.2}
+{"V": 15, "b": 6, "law": 18, "m": 8, "solver": "minisat22", "nvars": 17636, "nclauses": 78466, "nR": 539, "nGP": 4390, "S_ge_law_minus_1_SAT": false, "sec_claim": 0.3, "sanity_base_SAT": true, "sec": 0.3}
+{"V": 17, "b": 7, "law": 22, "m": 10, "solver": "minisat22", "nvars": 22788, "nclauses": 101206, "nR": 677, "nGP": 5550, "S_ge_law_minus_1_SAT": false, "sec_claim": 0.4, "sanity_base_SAT": true, "sec": 0.4}
+{"V": 19, "b": 8, "law": 26, "m": 12, "solver": "minisat22", "nvars": 28196, "nclauses": 124970, "nR": 815, "nGP": 6710, "S_ge_law_minus_1_SAT": false, "sec_claim": 0.6, "sanity_base_SAT": true, "sec": 0.6}
+{"V": 21, "b": 9, "law": 30, "m": 14, "solver": "minisat22", "nvars": 33860, "nclauses": 149758, "nR": 953, "nGP": 7870, "S_ge_law_minus_1_SAT": false, "sec_claim": 0.7, "sanity_base_SAT": true, "sec": 0.7}
+{"V": 23, "b": 10, "law": 34, "m": 16, "solver": "minisat22", "nvars": 39780, "nclauses": 175570, "nR": 1091, "nGP": 9030, "S_ge_law_minus_1_SAT": false, "sec_claim": 0.8, "sanity_base_SAT": true, "sec": 0.9}
+{"V": 25, "b": 11, "law": 38, "m": 18, "solver": "minisat22", "nvars": 45956, "nclauses": 202406, "nR": 1229, "nGP": 10190, "S_ge_law_minus_1_SAT": false, "sec_claim": 1.1, "sanity_base_SAT": true, "sec": 1.2}

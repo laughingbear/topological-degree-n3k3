@@ -1,0 +1,5 @@
+{"LEVEL": 2, "Vt": 25, "solver": "glucose4", "files": ["logs/p120_level2_merged.json"], "cases_in": 20, "cases_chain_ok": 20, "k0": [0], "union_covers": true, "kept": 20, "every_kept_case_needed": true, "covered_after_minimisation": true, "cube_sizes": [2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 6, 7], "bits": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 6, 6, 6, 6, 9], "sec": 27.3}
+
+real	0m27.353s
+user	0m26.538s
+sys	0m0.616s

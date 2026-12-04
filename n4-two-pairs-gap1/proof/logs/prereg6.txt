@@ -1,0 +1,134 @@
+# prereg6.txt -- continues fable5/logs/prereg5.txt (last used P98). Session 2026-12-03 evening, Fable 5.2, chat session_01EDiT5XiEnrUdaNALMr4QZT
+04:52 UTC P99 (before running): three far pairs U = P1,P2,P3 in cyclic order, ordering (P1,P2,P3), fan side +1, transfer family T12.
+     A_i = the two fans of P_i with their twists in this ordering. Quantities: max A_i, max (A_i + A_j), max S, all in T12.
+     Predictions: (a) max(A1+A2) = 4b-9 (Theorem 14.1 value). (b) the twisted last pair alone is NOT small: max A3 >= 2b-4, so
+     max(A1+A2) + max A3 exceeds the exact value (law-5) by >= 6 and the one-ordering pair split is looser than FIX + arcs. Belief 65%.
+     Alternative (35%): max A3 <= 2b-10, which with Theorem 14.1 would give law-4 for all V at once.
+     Tested at V = 15 (3,3,3) first, then V = 17 (3,4,4).
+04:55 UTC P99 RESULT V=15 (3,3,3), b=6, T12 (p99/logs/p99_pairsplit.jsonl): max A1 = 10 = 2b-2, A2 = 10, A3 = 9 = 2b-3; A1+A2 = 15 = 4b-9 [(a) CONFIRMED], A2+A3 = 15, A1+A3 = 14; exact S = 16. (b) CONFIRMED: max(A1+A2) + max A3 = 24 = exact + 8; half the sum of the three two-pair maxima = 22 = law + 1. The pair split in one ordering is looser than FIX + arcs (excess 5).
+04:55 UTC P100 (before running): piece lattice. Pieces: F_i = the 12 slots on the 3 edges at pair i (fans of the other two pairs), R_i = slots on the arc after pair i
+     (ARC_i of P98). For every union X of pieces: m(X) = exact max of the slots in X (T12), defect d(X) = sum of piece maxima - m(X).
+     Predictions for V=15 (3,3,3): (a) every F_i has max 3 and F1+F2+F3 has max 9 (defect 0); (b) every R_i has max 4;
+     (c) defects appear only when an arc is joined with fixed pieces: d(F_all + R_i) = 1 for each i, d(F_all + R_i + R_j) = 3, d(all) = 5;
+     (d) arcs without any F piece: defect 0. Belief 40% for (c) as stated; (a),(b),(d) 80%. Cap 150 s per solver call; capped rows are reported as intervals.
+05:02 UTC P100 RESULT V=15 (3,3,3) (logs/p100_lattice_V15_333_p0/p1.jsonl; all 63 unions exact, total 2.5 min; control: all six pieces = 16 = known exact value). (a) REFUTED as stated: each F_i alone has max 6 (not 3); any two F's 9, all three 9. (b) CONFIRMED R_i = 4. (d) CONFIRMED (arcs alone: 8, 12). (c) REFUTED in detail: with FIX = F1+F2+F3: FIX + one arc = 13 (defect 0), FIX + two arcs = 15 for each of the three choices (defect 2), all = 16 (defect 5). Not symmetric in the pairs: F1+F2+R1+R2+R3 = 19, F1+F3+arcs = 17, F2+F3+arcs = 16. Note: totalizer on negated literals decides the full V=15 problem in 65 s (seqcounter on the server: 1765 s).
+05:02 UTC P101 (before running): profile by FIX level, V=15 (3,3,3), T12. For f = 9..3 and every nonempty set A of arcs: M(f, A) = max of the arcs in A subject to FIX >= f.
+     Predictions: (a) M(f, all three) = 16 - f for f = 5..9 (every level is tight: the theorem needs loss exactly f - 4 at level f) and = 12 for f <= 4. Belief 45%.
+     (b) M(9, two arcs) = 6, M(9, one arc) = 4. Belief 70% (follows from P100 if FIX = 9 is where the two-arc maximum 15 sits).
+05:04 UTC P101 RESULT V=15 (3,3,3) (logs/p101_profile_V15_333.jsonl), f = 9,8,...,3: one arc 4 at every level; two arcs (each of the three choices) 6,7,8,8,8,8,8; three arcs 7,8,9,10,11,12,12. (a) CONFIRMED: every level f = 5..9 is tight (needed loss f-4). (b) CONFIRMED. Two arcs lose f-7, the Theorem-14.1 pattern (two levels).
+05:05 UTC P102 (before running; seen so far from the V=17 (3,4,4) lattice: R1 = 4, R2 = R3 = 7, FIX+R1+R2 = 18 (defect 2), FIX+R2+R3 = 19 (defect 4)):
+     profiles at V = 17 (3,4,4), V = 19 (4,4,5), (3,3,7), (3,5,5), V = 21 (5,5,5). n_i = g_i - 2, arc maximum 3n_i + 1.
+     Predictions: (a) three arcs: loss exactly f - 4 at every level f = 5..9 in every class (the total is law - 5 at every level). Belief 60%.
+     (b) two arcs: loss max(0, f - 7) if one of the two has n = 1, and max(0, f - 5) if both have n >= 2. Belief 45%.
+     (c) one arc: loss 0 at every level when n = 1; for n >= 2 a single arc already loses at high levels (max(0, f - 8))? Belief 30%.
+05:16 UTC P102 partial (three arcs only; logs/p102_profile_*.jsonl): V=17 (3,4,4), arcs' max 18: f=9..5 -> 12,14,15,16,16 (totals 21,22,22,22,21; law-5 = 22); V=19 (4,4,5), arcs' max 24: f=9,8,7 -> 17,18,19 (totals 26; law-5 = 28). (a) REFUTED in detail: top levels are not tight for longer arcs. (b),(c) not reached. Lemma F12 (FIX <= 9 on the 12-point model alone): see logs/p102_lemmaF12.jsonl.
+05:23 UTC P103 (before running): exact three-pair maxima in T12 at V = 19 (8 classes) and V = 21 (12 classes), fast encoding, descending from job 021's upper bounds.
+     Predictions: (a) all gaps >= 3: exactly law - 5 in all 11 classes (belief 80%). (b) exactly one gap of 2: law - 5 (as V = 17 (2,3,6), (2,4,5)); two gaps of 2: law - 4
+     (as (2,2,5), (2,2,7)). Belief 65%.
+05:23 UTC P104 (before running): counterexample-guided cover search on the 12 fixed points, class of arc lengths starting (1,1,1), lengths tried n = 1, 3 per arc
+     (exact arc instances, no state-bit abstraction yet). Statement searched: FIX - (sum over arcs of the best k among holding cases) <= 4.
+     Predictions: (a) no FAIL (a FAIL at lengths (1,1,1) would contradict the exact value 16 at V = 15). (b) the search does NOT terminate within 30 minutes
+     (more than 1,000 cases needed). Belief in (b): 60%.
+05:52 UTC P103 interim (logs/p103_exact3.jsonl, run continuing): V=19 (2, 2, 9) max 29 = law-4; V=19 (2, 3, 8) max 28 = law-5; V=19 (3, 3, 7) max 27 = law-6; V=19 (4, 4, 5) max 27 = law-6; V=19 (2, 4, 7) max 28 = law-5. (a) REFUTED: the all-far classes (3,3,7) and (4,4,5) at V = 19 have transfer maximum law - 6, not law - 5 (K = 28 UNSAT, K = 27 SAT). (b) so far as predicted: (2,2,9) law - 4; (2,3,8), (2,4,7) law - 5.
+05:52 UTC P104 interim (code/cs6.py; logs/cs6_111_len1.*; lengths (1,1,1) only): first version (cubes without the hypothesis FIX >= f) gave cubes of 20-40 brackets and did not close level 9 in 4 min (1,197 cases). With the hypothesis FIX >= f in the core extraction and credits spread evenly: cubes of 1-7 brackets, LEVEL 9 CLOSED in 52 s with 329 distinct cases. Level 8 running: 1297 cases after 790 iterations (status RUNNING level 8). No FAIL. (a) holds so far; (b) open.
+06:26 UTC P105 (stated 22:36 PT, after reading V=19 (3,3,7), (4,4,5), (3,4,6) = law-6 and V=21 (4,5,6) = law-7, (4,4,7) = law-6; before (3,5,5), (3,6,6), (5,5,5),
+     (3,3,9), (3,4,8), (3,5,7) are known): for three pairs with all gaps >= 3, n_i = g_i - 2, transfer maximum = law - D with
+     D = 5 + #{arcs with n_i >= 3}. Fits all 7 all-far classes known (n = 111, 122, 115, 223, 124, 225, 234 -> 5,5,6,6,6,6,7).
+     Predictions: V=19 (3,5,5) [n 133]: D = 7, max 26. V=21 (3,6,6) [144]: D = 7, max 32; (5,5,5) [333]: D = 8, max 31; (3,5,7) [135]: 7, max 32;
+     (3,4,8) [126]: 6, max 33; (3,3,9) [117]: 6, max 33. Belief 55% that all six hold (risk: a second step at larger n, e.g. n >= 5 or 7; ordering effects).
+07:06 UTC P105 RESULT so far: REFUTED. V=19 (3,5,5) [n 133] = 27 (D 6, predicted 7). V=21: (3,6,6) [144] = 32 (D 7, as predicted), (5,5,5) [333] = 32 (D 7, predicted 8), (3,5,7) [135] <= 32 (D >= 7). All-far data now: n 111:5, 122:5, 115:6, 223:6, 124:6, 133:6, 225:6, 234:7, 144:7, 333:7. Also (2,3,10) = 34 (D 5).
+07:06 UTC P106 (before running): the all-far deficit follows V rather than the single gaps: D = b - 2 for V >= 17 (5, 6, 7 at V = 17, 19, 21), i.e. max = 5b - 13,
+     with (4,4,7) at V = 21 the one exception seen (D 6). Predictions: V=21 (3,5,7) = 32; (3,4,8) = 32; (3,3,9) = 32 or 33 (no call).
+     V = 23 (b = 10, law 45): (5,6,6) [n 344] max = 37 (D 8); (3,7,7) [155] max = 37; (4,4,9) [227]: 38 (the (4,4,7) pattern). Belief 45% for (5,6,6) = 37.
+     If it holds, three far pairs behave like 5b, not 6b: the shortfall grows without bound and no fixed 'law - c' rule exists for three pairs.
+07:24 UTC P103 RESULT (V=19 complete, V=21 all but (3,4,8); logs/p103_exact3.jsonl, p103_exact3_b.jsonl). V=19: (2,2,9) D4; (2,3,8), (2,4,7), (2,5,6) D5; (3,3,7), (3,4,6), (3,5,5), (4,4,5) D6. V=21: (2,2,11) D4; (2,3,10), (2,4,9), (2,5,8), (2,6,7) D5; (3,3,9), (4,4,7) D6; (3,5,7), (3,6,6), (4,5,6), (5,5,5) D7. (a) REFUTED (not law-5); (b) CONFIRMED in all 9 gap-2 classes. P106: (3,5,7) = 32 CONFIRMED; (3,3,9) = 33; V=23 pending on the InstaBox.
+07:24 UTC P107 (before any V=23 value is read): for three far pairs, V >= 17: D = min(b - 2, 5 + #{arcs with n_i >= 3}) (fits the 11 all-far classes at V = 17, 19, 21; V = 15 has D = 5 > b - 2).
+     Predictions: V=21 (3,4,8) [n 126]: D 6, max 33. V=23 (b = 10, law 45): (5,6,6) [344] D 8 (37); (5,5,7) [335] D 8 (37); (3,7,7) [155] D 7 (38); (4,4,9) [227] D 6 (39: the run starts at 39 and
+     would stop there at once, so 40 would have to be excluded separately). Differs from P106 on (3,7,7) (P106: 37) and (4,4,9) (P106: 38). Belief 40%.
+11:37 UTC MORNING CHECK 12-04 03:40 PT. InstaBox: xcheck V=19 (4,4,5) K=28 UNSAT with Glucose 4 + tp.decide sequential counter (17,967 s): agrees with the fast encoding; the other three xcheck calls still running.
+     V=23 (5,6,6): K=39 UNSAT (3,766 s) -> max <= 38, deficit >= 7; K=38 running since ~08:10 UTC. P106/P107 predicted 37 (D 8): open.
+     cs6 (1,1,1): level 8 CLOSED with 6,382 cases at 15,157 s; level 7 running (7,492 cases at 20,274 s). No FAIL.
+     The old a3s V=17 driver on the box (/data/st/ibst/s19, drive.py pid 17938) has retried three classes 9 times, all 3-h timeouts, using 3 of 4 cores; stopping it needs Bear's OK.
+     PC: job 020 minus_t210 still running (no result; started after minus_t220 ended 12-03 13:02 PT); 022 waiting. Simular: hibernated, idle, 2,846 credits.
+11:52 UTC P108 (before running): profile by FIX level at V=21, three-pair transfer family, classes (5,5,5) [n 333, D 7], (3,3,9) [n 117, D 6], (4,4,7) [n 225, D 6].
+     Arc maxima 3n+1 (10,10,10 / 4,4,22 / 7,7,16), FIX <= 9, sum of piece maxima = 39 = law. M(f, A) = max of the arcs in A given FIX >= f.
+     Predictions: (a) the total max (f + M(f,123)) is reached at a LOW level, f <= 6, in all three classes (the long arcs need a small fixed part). Belief 60%.
+     (b) single arcs alone lose nothing at f <= 6 (M(f, i) = 3n_i+1) and lose at f = 9 (for n >= 3). Belief 55%.
+     (c) the extra unit of (5,5,5) over (3,3,9) shows in the THREE-arc row only (pairs of arcs behave alike). Belief 40%.
+12:33 UTC P108 interim (cloud logs/p108_profile_V21_555.jsonl; Simular /workspace/p108/logs/*.jsonl; Simular runs died at ~12:11 UTC with a session reset, restarted with setsid 12:31 UTC, resumable).
+     M(f,123) for f = 9,8,7: (5,5,5): 21, 23 (arc maxima 30; totals 30, 31; true max 32 is lower); (3,3,9): 24, 25, 26 (totals 33, 33, 33 = the true max, already at f = 9);
+     (4,4,7): 22, 23 (totals 31, 31; true max 33 lower). (5,5,5) single arcs R2, R3 (n = 3) for f = 9..3: 9,9,9,10,10,10,10 (lose 1 alone when FIX >= 7);
+     pairs R1R3, R2R3: 16,17,18,19,19,20,20 (loss max(0, f-5) except f = 5).
+     (a) REFUTED for (3,3,9): its maximum is reached at f = 9 (arcs lose exactly f - 3 at f = 7..9; V = 15 had f - 4: one extra unit at every level). Open for (5,5,5), (4,4,7).
+     (b) for (5,5,5): CONFIRMED (no loss at f <= 6, loss at f = 9; also at 7, 8).
+12:39 UTC (12-04 04:40 PT) Bear's go: stopped the looping a3s V=17 driver on the InstaBox (pid 17938 + three gpone runs, all 3-h timeouts, 9 in a row).
+P109 (before running): ONE-ARC TABLE. L1(f, n, a) = (3n+1) - max of arc a alone given FIX >= f, transfer family, arc a of length n = 1..9 (the other two gaps 3,3 or 3,4 for odd V),
+     a = arc after pair 1, 2, 3 (ordering (P1,P2,P3), fan side +1). Known: n = 1: 0 at every f (V=15); n = 3 (V=21 (5,5,5), arcs 2, 3): 1 at f >= 7, 0 below.
+     Predictions: (a) L1 does not depend on the other gaps (transfer family: arcs independent given the 12 fixed points). Belief 90%.
+     (b) L1(9, n) is BOUNDED: 1 for every n >= 2 (single arcs cannot explain the growth; it must come from arc-arc interaction through FIX). Belief 55%.
+     Alternative (45%): L1(9, n) grows like (n-1)/2, which alone would give the growing deficit.
+     (c) The position a matters (the twists differ): arc 1 (after the first pair) loses least. Belief 50%.
+12:57 UTC P109 RESULT (logs/p109_onearc_n*_a*.jsonl; n = 1..9, all three positions except n = 9 arcs 2, 3 running): single-arc loss at f = 9..3:
+     n=1 0000000; n=2 1000000; n=3 1110000; n=4 2100000; n=5 2210000; n=6 2100000; n=7 3210000; n=8 2100000; n=9 32... (arc 1).
+     (a) CONFIRMED (identical in all positions and both 'other gap' choices). (c) REFUTED (position does not matter). (b) REFUTED as stated (n = 4..8 lose 2-3, not 1),
+     but the alternative (n-1)/2 is REFUTED too (n = 9 loses 3, not 4): at f = 9 the loss is 0,1,1,2,2,2,3,2,3 for n = 1..9 -- small and apparently BOUNDED (<= 3); odd n above even n.
+     A single arc loses only when FIX >= 7; at FIX <= 6 never. So single arcs cannot produce an unbounded deficit; the growth (if unbounded) is arc-arc interaction at mid levels.
+     Note also: law - 5 holds in EVERY all-far class computed (D >= 5 at V = 15..21), so 'three far pairs cost at least five' stays a true (not tight) target for all V tested.
+13:02 UTC (12-04 05:01 PT) Bear: "Bank and switch". Three pairs banked (record + start doc updated; runs left to finish). Switch to TWO PAIRS WITH A GAP OF 2: U = (0,1,4,5), ordering (0,1,4,5), fan side +1.
+P110 (before running): transfer family (relations inside F ∪ {j,j+1}, F = {V-1,...,6}, 8 consecutive points, ONE arc of free points 7..V-2, m = V - 9 points).
+     Known exact OM values (all GP + (R)): D = law - max = 2 at V = 13..21 (law = 4b - 6).
+     Predictions: (a) the transfer maximum equals law - 2 at V = 11..25 (as for 13.1/14.1, the relaxation is exact). Belief 75%.
+     (b) piece split FIX (slots on edges V-1..5, all inside F) + ARC (edges 6..V-2): max ARC = 2m + c with c a constant, and max FIX + max ARC = law - 1 or law
+         (so a one-level or two-level cover is needed, like Theorem 13.1). Belief 50%.
+     (c) V = 11 is an exception (as for 14.1). Belief 30%.
+13:04 UTC P110 RESULT V = 11..19 (p110/logs/p110_gap2.jsonl): transfer max = law - 2 at every V incl. V = 11 ((a) CONFIRMED, (c) REFUTED). FIX max 3, ARC max 2m + 2 (m = V - 9),
+     FIX + ARC = law - 1 ((b) CONFIRMED: one level). Profile: max ARC given FIX >= 3 is 2m (loss 2); given FIX >= 2 it is 2m + 2.
+P111 (before running): proof scheme for U = (0,1,4,5) in the transfer family, Theorem 14.1's chain (chain4.py, z = 4, F8 = {V-1,0,...,6}, one arc 7..V-2, 4 row bits):
+     Lemma F: FIX <= 3 on the 8-point model (FIX edges V-1,0,1,2,3,4,5). Lemma U: chain bound ARC <= 2m + 2 for all even m >= 2. Lemma C: with the hypothesis FIX >= 3 added to every
+     step and end model (sound: FIX reads only fixed brackets), chain bound ARC <= 2m + 1 for all even m >= 2 -- NO cover.
+     Predictions: F and U hold (85%); C holds with the 4 row bits and no cube (45%); if not, a small cover (< 50 cases) does (70%).
+13:04 UTC P111 correction (before the rerun): the arc has m = V - 8 free points (odd), not V - 9; ARC max = 2m; FIX >= 3 forces ARC <= 2m - 1 (V = 11) / 2m - 2 (V >= 13).
+     First chain run used even lengths and targets 2m+2 / 2m+1: meaningless (it bounded lengths that never occur). Rerun: U short 0, C short 1, C2 short 2, controls
+     'FIX >= 2 => ARC <= 2m - 1' and 'ARC <= 2m - 1' must FAIL. Predictions unchanged (F, U 85%; C with no cover 45%).
+13:05 UTC P111 RESULT (p110/logs/p111_lemmas_V21.*; chain tables at V = 21, 4 row bits): Lemma F: FIX <= 3 (8-point model). Lemma U: ARC <= 2m for all odd m >= 3 (k0 = 0).
+     Lemma C with the bare hypothesis FIX >= 3: FAILS (bound 2m at m = 3): the hypothesis alone does not survive the abstraction. Controls fail as required.
+P112 (before running): Lemma C by a cover (code/cover.py): cubes on the 70 fixed brackets, chain with cube + FIX >= 3. Predictions: no FAIL (90%); cover found with < 50 cases
+     before minimisation (65%); after greedy minimisation < 15 cases (60%).
+13:16 UTC P112 first run: 9 cases (cubes of 2-3 brackets), then FAIL on a phi where even the full phi gives chain bound 2m at m = 3, 5, 7 -- but the exact transfer instances give
+     4, 7, 10 (loss 2, 3, 4). Cause: the 4 row bits are too coarse. Adding ONE bit, the triple (V-1, 1, 5), gives chain bounds 5, 9, 13 = 2m - 1. Rerun: each case carries its own bits
+     (row bits + up to 3 extra, chosen greedily), as in Theorem 14.1. Predictions unchanged.
+13:55 UTC P112b RESULT (p110/logs/p112b_cover_V21.*; cover2.py resumed from cover.py's 37 cases): COVER CLOSED: 39 cases found, greedy minimisation keeps 22, every kept case needed.
+     Cubes of 2-7 fixed brackets; state bits 4 (row bits) or 5 (one extra triple). No FAIL.
+P113 (before running): independent checks (code/verify.py): (1) tables rebuilt at V = 25 labels with Glucose 4: all 22 cases pass from length 3; coverage, Lemma F, Lemma U again. Belief 85%.
+     (2) direct real-instance check at V = 11, 13, 15, 17: cube + FIX >= 3 => ARC <= 2m - 1, 0 violations (90%); the bound 2m - 1 attained in most checks (60%),
+     so the stronger 2m - 2 is refuted by the control.
+13:59 UTC P113 RESULT (p110/logs/p113_verify_V25_glucose.json): (1) V = 25 labels, Glucose 4: F = 3, U holds, 22/22 cases pass (k0 = 0), cover complete. CONFIRMED.
+     (2) 88 direct checks (V = 11, 13, 15, 17): 0 violations; bound attained in 3 (fewer than predicted: the real arc mostly loses more than one). CONFIRMED with a weak attainment control.
+     => Theorem G2 (provisional): two adjacent pairs with a gap of 2 cost two units in the transfer family, every odd V >= 11. Record p110/topdeg-twopairs-gap2-2026-12-04.md. Next P114.
+14:19 UTC COLD REVIEW of G2 (Fable 5.2, report in project + math-lab): CONFIRMED, no error; gaps of scope (A1-OM etc. inherited) and no DRAT; 4 wording points applied.
+P114: regression after the referee's code fixes (m field, E.nv assert): identical. Next P115.
+14:27 UTC (12-04 06:27 PT) Addendum 15 published (47b232b), tweeted by Bear. Next target (Bear's ask "what's next"): TWO PAIRS WITH A GAP OF 1, U = (0,1,3,4).
+P115 (before running): transfer family, fixed block F7 = {V-1,0,...,5} (7 points), ONE arc {6..V-2} (m = V-7 points, even), FIX = slots on edges V-1,0,...,4, ARC = edges 5..V-2.
+     Known exact OM values: D = b - 2 (3, 4, 5 at V = 13, 15, 17). Predictions: (a) transfer max = law - D' with D' >= 2 at V = 11..23 (85%); D' = b - 2 exactly (50%).
+     (b) arc max 2m + c (c constant) and FIX max a small constant (75%). (c) the deficit grows because FIX max + ARC max stays near law while the profile loss grows with m (50%).
+14:30 UTC P115 RESULT V = 11..17 (p115/logs/p115_gap1.jsonl): transfer max = 8, 11, 14, 17 = law - (b - 2) exactly ((a) CONFIRMED incl. D' = b - 2). FIX max 2; ARC max 8, 11, 14, 17 = 3m/2 + 2 (m = V - 7 even): slope 3/2, not 2 ((b) refuted in form: c not constant per point -- the arc is worth 1.5 per point). f + max ARC given FIX >= f: flat at the max for f = 2, 1, then down by one per two levels.
+P116 (before running): chain for F7 (generic chain module): Lemma F7: FIX <= 2 (7-point model); Lemma U7: ARC <= 3m/2 + 2 for every even m >= 4 (period +3 per two points).
+     Together: S <= 3m/2 + 4 = 3b - 2, i.e. deficit >= b - 4 for every odd V >= 11; with the exact values at V = 11, 13 (D = 2, 3) => D >= 2 for every odd V >= 11 (A_a for gap 1).
+     Predictions: F7 holds (90%); U7 holds with the row bits (u-1,u,u+1) for u in U, k0 <= 1 (55%); needs extra bits (35%); false (10%).
+14:34 UTC P116 RESULT (p115/logs/p116_*): Lemma F7 (FIX <= 2) holds. U7 with the row bits: chain bound 2m (8, 12, 16 vs exact 8, 11, 14): sound but too weak; greedy single extra bits: no improvement.
+P117 (needbits.py): with all fixed brackets SHARED along the arc, sharing 7 triples (rows + 3) suffices at m = 6, 8, 10; but the chain with those 7 bits still gives 12 at m = 6 --
+     because the chain lets each step choose the fixed brackets afresh. So U7 needs a cover over fixed configurations (cubes), as Lemma C of G2.
+P118 (before running): cover7.py, cubes on the 35 fixed 4-sets of F7, per-case bits = rows + triples named by the needbits core (with the cube), chain from m = 4 with slope 3/2.
+     Predictions: no FAIL (85%); cover closes within 2 h in the cloud (50%); cases need 5-9 bits (60%).
+15:08 UTC P118 status: slope-3/2 cover (U7) slow: 4 parts (Simular 0,1; cloud 2,3) from 91 seed cases, ~1-2 cases/min/part, cubes 10-14, bits 5-8; >300k fixed configurations. Kept as background.
+P119 (before running the real runs; smoke test seen: 11 cases in 80 s, cubes 2-4, bits 4-6): the A_a statement for gap 1, S <= law - 2 = 2m, by two levels
+     (cover7b.py): FIX >= 2 => ARC <= 2m - 2; FIX >= 1 => ARC <= 2m - 1 (every even m >= 4, from V = 11), plus F7 (FIX <= 2) and ARC <= 2m (row-bit chain, no cube).
+     Predictions: both levels close within 1 h on Simular (65%); < 100 cases each after minimisation (60%); ARC <= 2m by the row-bit chain holds (90%).
+15:19 UTC P118 (slope 3/2 cover) STOPPED: parts 2, 3 ended FAIL = per-case bit search gave up at > 10 bits (not a counterexample: the real-instance core step asserts the bound and passed); parts 0, 1 stopped by hand.
+     Background result for later: needs another tool (e.g. exact full-state chain with the cube fixed). P119: level 2 cover CLOSED (49 found, 20 kept, every case needed); level 1 running.
+15:47 UTC P119 RESULT: level 2 (FIX >= 2 => ARC <= 2m - 2): 49 cases -> 20; level 1 (FIX >= 1 => ARC <= 2m - 1): 382 cases (4 parts, Simular + cloud) -> 132; F7 = 2; ARC <= 2m (row bits).
+P120 RESULT: both levels rebuilt at V = 25 labels with Glucose 4: 20/20, 132/132, covers complete, each needed; 608 direct real-instance checks (V = 11-17), 0 violations, 7 attained.
+     => Theorem G1 (provisional): gap-1 two pairs cost two units in the transfer family, every odd V >= 11. Record p115/topdeg-twopairs-gap1-2026-12-04.md. Next P121.
+16:21 UTC P106/P107 V = 23 first result (InstaBox /data/cs6/logs/p106_exact3_V23.*): (5,6,6) K = 39 UNSAT, 38 UNSAT (19,628 s), 37 SAT -> max 37 = law - 8 (law 45).
+     P106 (D = b - 2 = 8) and P107 (min(b - 2, 5 + 3) = 8) both CONFIRMED for this class. Three far pairs: D = 5, 5, 6, 7, 8 at V = 15..23 (largest classes).
+COLD REVIEW of G1 (Fable 5.2): CONFIRMED, no error; Lemma F and both covers re-derived without a SAT solver (2,636,064 phi); 6 wording points applied; P121 regression of direct7b.py identical.
