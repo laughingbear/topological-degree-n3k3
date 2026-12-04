@@ -1,0 +1,5 @@
+six-sets inside one of the three 11-point arcs: 1365 | identical to fable_logs/fam_V15_arc11.json: True
+V=15 U=(0,1,5,6,10,11), 48 pair-block orderings >= 20, (R) everywhere, GP: none (0 six-sets): Cadical153: SAT (re-evaluated: ordering sums take values [20, 21]; (R) and the GP family hold) 2s | Glucose4: SAT (re-evaluated: ordering sums take values [20, 21]; (R) and the GP family hold) 4s
+V=15 U=(0,1,5,6,10,11), 48 pair-block orderings >= 21, (R) everywhere, GP: none (0 six-sets): Cadical153: UNSAT 38s | Glucose4: UNSAT 62s
+V=15 U=(0,1,5,6,10,11), 48 pair-block orderings >= 18, (R) everywhere, GP: arcs (1365 six-sets): Cadical153: SAT (re-evaluated: ordering sums take values [18]; (R) and the GP family hold) 14s
+V=15 U=(0,1,5,6,10,11), 48 pair-block orderings >= 19, (R) everywhere, GP: arcs (1365 six-sets): Cadical153: UNSAT 10s

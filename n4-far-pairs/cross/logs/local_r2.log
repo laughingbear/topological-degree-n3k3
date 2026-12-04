@@ -1,0 +1,20 @@
+V,U=17 0,1,7,8 r=2 fam=all WE=1 WC=1
+{"T": 33, "result": "UNSAT", "value": null, "sec": 0.6}
+{"Tmax": 32, "bound_S": 22, "norm": 4}
+V,U=17 0,1,7,8 r=2 fam=all WE=0 WC=1
+{"T": 25, "result": "UNSAT", "value": null, "sec": 0.5}
+{"Tmax": 24, "bound_S": 20, "norm": 4}
+V,U=17 0,1,7,8 r=2 fam=all WE=1 WC=0
+{"T": 9, "result": "UNSAT", "value": null, "sec": 0.0}
+{"Tmax": 8, "bound_S": 16, "norm": 4}
+V,U=19 0,1,8,9 r=2 fam=all WE=1 WC=1
+{"T": 33, "result": "UNSAT", "value": null, "sec": 0.3}
+{"Tmax": 32, "bound_S": 26, "norm": 4}
+V,U=19 0,1,8,9 r=2 fam=all WE=0 WC=1
+{"T": 25, "result": "UNSAT", "value": null, "sec": 0.4}
+{"Tmax": 24, "bound_S": 24, "norm": 4}
+V,U=19 0,1,8,9 r=2 fam=all WE=1 WC=0
+{"T": 9, "result": "UNSAT", "value": null, "sec": 0.0}
+{"Tmax": 8, "bound_S": 20, "norm": 4}
+V,U=19 0,1,8,9 r=2 fam=none WE=0 WC=1
+{"Tmax": 28, "bound_S": 25, "norm": 4}

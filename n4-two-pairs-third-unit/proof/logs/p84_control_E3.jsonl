@@ -1,0 +1,5 @@
+{"V": 13, "order": [0, 1, 6], "fam": "transfer", "max": 10, "b": 5, "nR": 349, "nsix": 273, "nclauses": 38168, "sec": 0.2}
+{"V": 15, "order": [0, 1, 6], "fam": "transfer", "max": 13, "b": 6, "nR": 479, "nsix": 385, "nclauses": 53368, "sec": 0.3}
+{"V": 15, "order": [0, 1, 8], "fam": "transfer", "max": 13, "b": 6, "nR": 479, "nsix": 385, "nclauses": 53368, "sec": 0.3}
+{"V": 13, "order": [0, 1, 5], "fam": "transfer", "max": 11, "b": 5, "nR": 349, "nsix": 273, "nclauses": 38168, "sec": 0.2}
+{"V": 13, "order": [0, 1, 7], "fam": "transfer", "max": 11, "b": 5, "nR": 349, "nsix": 273, "nclauses": 38168, "sec": 0.2}

@@ -1,0 +1,45 @@
+# prereg5.txt -- Fable 5.2, new chat, started 2026-12-04 00:28 UTC. Continues prereg2 (P83 last used). Task 1(a): third unit of two far pairs.
+Setting: odd V, b=(V-3)/2, U=(0,1,z,z+1), ordering (0,1,z,z+1), fan side +1, twists {}, {0}, {0,1}, {0,1,z}; law = 4b-6.
+F8 = {V-1,0,1,2,z-1,z,z+1,z+2}. Transfer family T8: (R) on 5-sets meeting U and three-term GP with pair meeting U, inside F8+{j,j+1}, all j.
+P84 (control, written before any run): my new general encoder (tp.py) reproduces E3 on U=(0,1,t): transfer max (F7) = 3b-5 at (V,t)=(13,6),(15,6),(15,8)
+     and 3b-4 at (13,5),(13,7). Expect: all equal.
+P85 (control): full family (all (R), all GP), ONE ordering (0,1,z,z+1), V=13, z=5 and z=6: max S = 11 = law-3 (K=11 SAT, K=12 UNSAT).
+P86 (the test): T8 max S in the one ordering = law-3 at V=13 (z=5,6), V=15 (z=6,7), V=17 (z=7,8).
+     My belief before running: about 60% that T8 gives law-3 at all six; otherwise law-2 (the C5 value), in which case the third unit needs
+     relations between two free points that are not neighbours, or the other orderings.
+00:29 UTC P84 CONFIRMED: 10,13,13 (=3b-5) and 11,11 (=3b-4); logs/p84_control_E3.jsonl
+00:30 UTC P85 CONFIRMED (full family, one ordering, V=13: 11, 11; logs/p85_full.jsonl). P86 CONFIRMED at all six: T8 max = law-3
+     (V=13: 11, 11; V=15: 15, 15; V=17: 19, 19; logs/p86_transfer.jsonl). Side: (R) only, one ordering, V=13: 14 = law; GP with pair meeting U, all points: 11.
+P87 (before running): split S by edges into FIX (12 slots on the 6 edges inside F8), ARC1 (edges 2..z-2, 4n+2 slots, n=z-4), ARC2 (edges z+2..V-2,
+     4m+2 slots, m=V-z-4; n+m=2b-5). Prediction: max ARC = 2n + c with c depending only on arc and parity of n (step +4 per two points);
+     max FIX + max ARC1 + max ARC2 exceeds law-3 = 4b-9 by 1 or 2, the same for every V. Not predicted: the constants.
+00:49 UTC P87 CONFIRMED on all 25 rows V=13..21 (z=5..V//2+1): FIX 3, ARC = 2n (c = 0), S = law-3, excess 2. logs/p87_pieces.jsonl
+P88 (before running): (a) Lemma F: FIX <= 3 on the 8-point model alone. (b) Lemma U: the abstract chain with the four row bits
+     (ym,y,x),(y,x,xp),(zm,z,w),(z,w,wp) as state (16 states) gives bound exactly 2n for every n >= 1, both arcs, with the period identity
+     v_(k+1) <= 4 + v_k from a small k0. Belief 75% (in E3 the row bits sufficed for Lemma U).
+00:49 UTC P88 CONFIRMED: max FIX = 3 (8-point model); chain bound with the 4 row bits = 2n for n = 1..12 and all n by the period identity (k0 = 0), both arcs. logs/p88_lemmaFU.json
+P89 (exploration, before running): for sampled fixed configurations phi (all 70 fixed brackets), exact arc maxima A1(phi,n), A2(phi,m) on the arc
+     instance (relations inside F8+{j,j+1} only). Since the arcs share only fixed brackets, max S given phi = FIX + A1 + A2 exactly.
+     Predictions: (a) deficit d_a(phi,n) = 2n - A_a depends on n only through its parity for n >= 3; (b) FIX=3 => d1+d2 >= 2 and FIX=2 => d1+d2 >= 1
+     for (n even, m odd) and (n odd, m even) [this is just the theorem at these sizes; a failure would be a bug]; (c) deficits of 2 on a single arc occur.
+00:51 UTC P89 result (logs/p89_deficits.json, 120 sampled phi per level): (a) REFUTED for generic phi: deficits keep growing with n
+     (e.g. 1,2,2,3,3,4); (b) holds: FIX=3 min d1+d2 = 2 at (2,1),(1,2); FIX=2 min 1; (c) confirmed; (1,1) splits occur at FIX=3.
+P90 (before running): the two-level counterexample-guided cover search terminates for both parity pairings (arc1 even/arc2 odd and arc1 odd/arc2 even),
+     lengths even 2,4,6,8 and odd 1,3,5,7, with at most 6 position bits per (arc, k). Cases expected: 50-300 per pairing. Belief 55%. A FAIL
+     (a phi with no cube even with all 56 position bits) would be a candidate counterexample to law-3 in T8 at V <= 23 and must be looked at.
+00:54 UTC P90 first run: FAIL at level 3 in both pairings after 164 / 595 cases (logs/cover_even_odd.*, cover_odd_even.*). Cause found, not a
+     counterexample: the fail configurations have exact deficits d1 = 1,1,2,2,.. d2 = 0,1,1,2,.. (n = 1..8), so only (n,m) = (2,1) resp. (1,2)
+     reach law-2: that is V = 11, where law-2 is the known truth. The search wrongly demanded one cube for ALL lengths of a parity.
+P91 (before running): with length thresholds the search terminates in the four classes (arc1 >= 2 even, arc2 >= 3 odd), (>= 4 even, >= 1 odd),
+     (>= 1 odd, >= 4 even), (>= 3 odd, >= 2 even), which together are all (n,m) with n+m odd except (2,1), (1,2), i.e. all V >= 13, z = 5..V-5. Belief 60%.
+00:59 UTC P91 CONFIRMED (search stage): all four classes terminate OK: (2,3) 334 cases, (4,1) 732, (1,4) 543, (3,2) 381; at most 7 position bits seen so far.
+P92 (before running): prove4.py passes in all four classes: cover holds after greedy minimisation, and EVERY kept case has tables + period identity
+     (+4 per two points) giving bound <= 2n - k for all n >= start. Belief 70% (risk: some case true for the 4 searched lengths but not pumpable).
+01:15 UTC P92 CONFIRMED: prove4.py DONE in all four classes: (2,3) 104/104, (4,1) 148/148, (1,4) 97/97, (3,2) 110/110 kept cases ok; logs/prove4_*.{json,log}
+P93 (before running): sample_check4.py (referee evaluator refenc.ev_slot on sampled models of the full instance, V=13..19): 0 violations.
+01:37 UTC P93 CONFIRMED but WEAK: 404 models, 2624 edge checks, 0 violations (logs/p93_sample_check.*); negative control (all table entries lowered by 1,
+     V=15 z=7, 6 models) gave 0 violations too, so those sampled models never touch a table entry. indep4 (tables at (27,13), third step, Glucose; end
+     vectors on shortest instances): equal in all 459 cases (logs/indep4_*.json). Direct chain bounds to n=60: all <= 2n-k (p94_stats.json).
+P95 (before running): for EVERY kept case and n = start, start+2, start+4: on the real arc instance (F8 + n free points, relations inside F8+{j,j+1}),
+     cube => exact arc maximum <= 2n-k (direct, no chain). For models attaining the chain bound: table check with the referee evaluator gives 0 violations
+     with the true tables and >= 1 violation when every entry is lowered by 1 (negative control must fire for every tight model).

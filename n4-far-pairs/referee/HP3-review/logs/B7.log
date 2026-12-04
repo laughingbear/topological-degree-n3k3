@@ -1,0 +1,11 @@
+B7 V=13 U=(0, 1, 6, 7) K=12: relation-level cores inside ">=3 of U" (5580 relations)
+    seed 0: 115 relations; deletion-minimal verified: True; points [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] [4s]
+    seed 1: 115 relations; deletion-minimal verified: True; points [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] [1s]
+    pairs s by kind: {'P+f': 33, 'Q+f': 32, 'P+Q': 23, 'QQ': 12, 'PP': 13, 'ff': 2}
+    core re-checked from scratch: {'cadical195': 'UNSAT', 'minisat22': 'UNSAT'}
+    pairs s by kind: {'P+Q': 23, 'P+f': 33, 'PP': 13, 'Q+f': 32, 'QQ': 12, 'ff': 2}
+    core re-checked from scratch: {'cadical195': 'UNSAT', 'minisat22': 'UNSAT'}
+B7 V=13 U=(0, 1, 5, 6) K=12: relation-level cores inside ">=3 of U" (5580 relations)
+    seed 0: 119 relations; deletion-minimal verified: True; points [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] [5s]
+    pairs s by kind: {'ff': 4, 'P+f': 27, 'PP': 14, 'Q+f': 36, 'P+Q': 22, 'QQ': 16}
+    core re-checked from scratch: {'cadical195': 'UNSAT', 'minisat22': 'UNSAT'}

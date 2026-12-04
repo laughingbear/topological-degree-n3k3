@@ -1,0 +1,5 @@
+family sizes: {'minus_mids': 547, 'arcplus_t220': 1410, 'arcplus_t000': 1428, 'ctl_arc_K18': 1365} (job 020: minus_mids 547, arcplus_t220 1410, arcplus_t000 1428, arc11 1365; base 3846 )
+minus_mids: K=17, 547 six-sets: SAT 48 ordering sums evaluated: values [17]; (R) violations 0; GP violations inside the family 0 [1s]
+arcplus_t220: K=17, 1410 six-sets: SAT 48 ordering sums evaluated: values [17]; (R) violations 0; GP violations inside the family 0 [54s]
+arcplus_t000: K=17, 1428 six-sets: SAT 48 ordering sums evaluated: values [17]; (R) violations 0; GP violations inside the family 0 [73s]
+ctl_arc_K18: K=18, 1365 six-sets: SAT 48 ordering sums evaluated: values [18]; (R) violations 0; GP violations inside the family 0 [38s]

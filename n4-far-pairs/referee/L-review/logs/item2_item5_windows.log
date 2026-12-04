@@ -1,0 +1,24 @@
+max CROSS by descending search from the sign-pattern bound; each step decided by CaDiCaL 1.5.3 and Glucose 4 (must agree); SAT models re-evaluated; UNSAT at max+1 is part of the search
+r=3 V=21 pairs (0,1),(9,10); constraints on all 5-/6-sets of the 16 window points: none : max CROSS = 44 (sign-pattern bound 44, 112 terms)  [0s]
+r=3 V=21 pairs (0,1),(9,10); constraints on all 5-/6-sets of the 16 window points: R    : max CROSS = 44 (sign-pattern bound 44, 112 terms)  [0s]
+r=3 V=21 pairs (0,1),(9,10); constraints on all 5-/6-sets of the 16 window points: GP   : max CROSS = 44 (sign-pattern bound 44, 112 terms)  [7s]
+r=3 V=21 pairs (0,1),(9,10); constraints on all 5-/6-sets of the 16 window points: R+GP : max CROSS = 40 (sign-pattern bound 44, 112 terms)  [29s]
+--- item 5: smaller / asymmetric windows (constraints = all 5-/6-sets inside the window points) ---
+r=2 V=17 pairs (0,1),(7,8) windows A=[0, 1, 2, 3, 15, 16] B=[5, 6, 7, 8, 9, 10] (12 points, 5 cross slots per fan, sign-pattern bound 28): max CROSS -> none: 28; R: 28; R+GP: 24  [4s]
+r=2 V=19 pairs (0,1),(8,9) windows A=[0, 1, 2, 3, 17, 18] B=[6, 7, 8, 9, 10, 11] (12 points, 5 cross slots per fan, sign-pattern bound 28): max CROSS -> none: 28; R: 28; R+GP: 24  [7s]
+r=2 adjacent windows (free gap 4) V=17 pairs (0,1),(6,7) windows A=[0, 1, 2, 3, 15, 16] B=[4, 5, 6, 7, 8, 9] (12 points, 5 cross slots per fan, sign-pattern bound 28): max CROSS -> none: 28; R: 28; R+GP: 24  [10s]
+r=1 V=17 pairs (0,1),(7,8) windows A=[0, 1, 2, 16] B=[6, 7, 8, 9] (8 points, 3 cross slots per fan, sign-pattern bound 12): max CROSS -> none: 12; R: 12; R+GP: 12  [10s]
+A=(l2,r1) B=(l1,r2): ten points y-2..x+1, z-1..w+2 V=21 pairs (0,1),(9,10) windows A=[0, 1, 2, 19, 20] B=[8, 9, 10, 11, 12] (10 points, 4 cross slots per fan, sign-pattern bound 20): max CROSS -> none: 20; R: 20; R+GP: 18  [11s]
+A=(l1,r2) B=(l2,r1): ten points y-1..x+2, z-2..w+1 V=21 pairs (0,1),(9,10) windows A=[0, 1, 2, 3, 20] B=[7, 8, 9, 10, 11] (10 points, 4 cross slots per fan, sign-pattern bound 20): max CROSS -> none: 20; R: 20; R+GP: 18  [12s]
+A=(l2,r1) B=(l2,r1) V=21 pairs (0,1),(9,10) windows A=[0, 1, 2, 19, 20] B=[7, 8, 9, 10, 11] (10 points, 4 cross slots per fan, sign-pattern bound 20): max CROSS -> none: 20; R: 20; R+GP: 18  [12s]
+A=(l1,r2) B=(l1,r2) V=21 pairs (0,1),(9,10) windows A=[0, 1, 2, 3, 20] B=[8, 9, 10, 11, 12] (10 points, 4 cross slots per fan, sign-pattern bound 20): max CROSS -> none: 20; R: 20; R+GP: 18  [13s]
+free gap 3, ten points through the far side: y-2..x+1, z-1..w+2 V=15 pairs (0,1),(5,6) windows A=[0, 1, 2, 13, 14] B=[4, 5, 6, 7, 8] (10 points, 4 cross slots per fan, sign-pattern bound 20): max CROSS -> none: 20; R: 20; R+GP: 18  [13s]
+free gap 3, through the short gap (windows share the point x+2=z-2; 9 points) V=15 pairs (0,1),(5,6) windows A=[0, 1, 2, 3, 14] B=[3, 4, 5, 6, 7] (9 points, 4 cross slots per fan, sign-pattern bound 20): max CROSS -> none: 20; R: 20; R+GP: 16  [14s]
+free gap 2, ten points through the far side: y-2..x+1, z-1..w+2 V=15 pairs (0,1),(4,5) windows A=[0, 1, 2, 13, 14] B=[3, 4, 5, 6, 7] (10 points, 4 cross slots per fan, sign-pattern bound 20): max CROSS -> none: 20; R: 20; R+GP: 18  [15s]
+free gap 1, far side: y-2..x+1, z-1..w+2 (x+1 = z-1 shared; 9 points) V=15 pairs (0,1),(3,4) windows A=[0, 1, 2, 13, 14] B=[2, 3, 4, 5, 6] (9 points, 3 cross slots per fan, sign-pattern bound 18): max CROSS -> none: 16; R: 16; R+GP: 16  [15s]
+--- item 5: joint local test (end triples + r=2 cross slots, overlaps counted once); Theorem L's count for two pairs needs JOINT <= 2*sum|S_u| - 24 ---
+free gap 3: V=23 pairs (0,1),(5,6); 13 local points; slots per fan [7, 7, 7, 7]; needed JOINT <= 32; max JOINT: no constraints 36, (R) 36, (R)+GP on all local 5-/6-sets 32 (CaDiCaL and Glucose agree) -> unit SURVIVES  [44s]
+free gap 2: V=23 pairs (0,1),(4,5); 12 local points; slots per fan [6, 6, 6, 6]; needed JOINT <= 24; max JOINT: no constraints 32, (R) 32, (R)+GP on all local 5-/6-sets 28 (CaDiCaL and Glucose agree) -> bound MISSED by 4 (= 1.0 in units of S)  [56s]
+free gap 1: V=23 pairs (0,1),(3,4); 11 local points; slots per fan [5, 5, 5, 5]; needed JOINT <= 16; max JOINT: no constraints 24, (R) 24, (R)+GP on all local 5-/6-sets 24 (CaDiCaL and Glucose agree) -> bound MISSED by 8 (= 2.0 in units of S)  [58s]
+free gap 4: V=23 pairs (0,1),(6,7); 14 local points; slots per fan [8, 8, 8, 8]; needed JOINT <= 40; max JOINT: no constraints 44, (R) 44, (R)+GP on all local 5-/6-sets 40 (CaDiCaL and Glucose agree) -> unit SURVIVES  [118s]
+free gaps 5, 6 of the joint test: not run to the end (cancelled for time; the disjoint r=2 / r=3 accounting covers them)

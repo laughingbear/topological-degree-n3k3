@@ -1,0 +1,4 @@
+B1 V=13 U=(0, 1, 5, 6) all GP, K=11: {'cadical195': 'SAT', 'glucose4': 'SAT', 'minisat22': 'SAT'} 8 block sums evaluated [11, 11, 11, 11, 11, 11, 11, 11]; all 24 orderings [11]; (R),GP violations (0, 0)
+B1 V=13 U=(0, 1, 5, 6) all GP, K=12: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'} 
+B1 V=13 U=(0, 1, 6, 7) all GP, K=11: {'cadical195': 'SAT', 'glucose4': 'SAT', 'minisat22': 'SAT'} 8 block sums evaluated [11, 11, 11, 11, 11, 11, 11, 11]; all 24 orderings [11]; (R),GP violations (0, 0)
+B1 V=13 U=(0, 1, 6, 7) all GP, K=12: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'} 

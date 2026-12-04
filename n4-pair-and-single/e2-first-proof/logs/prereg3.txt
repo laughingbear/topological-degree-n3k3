@@ -1,0 +1,60 @@
+2026-12-03 22:38:30 UTC
+prereg3.txt -- Fable 5.2 session on rule E's second unit via the transfer relaxation (continues prereg2.txt, P46-P47).
+Written BEFORE any new run in this session. Only inputs read so far: the four records, refenc.py, fxtransfer.py, prereg2.txt, p46/p47 logs.
+Plan: (i) re-derive Lemma T by hand in the form "every +1 slot of fan u sits on a descent of R'_u(i) = chi^N(u-1,u,u+1,i)";
+(ii) replace [w_t >= b] by the per-step conditions it is equivalent to; (iii) bound the pair's fans by an ABSTRACT max-plus chain:
+state = a few bracket signs of the position of a free point, edge weight = SAT-maximum of slot_0 + slot_1 over one step model
+(F7 + j, j+1) given the two abstract states; any abstraction is sound (upper bound); the question is tightness.
+P48 (reproduction): fxtransfer.py at V = 11, 13, 15 gives the logged answers (97 %).
+P49: an independent encoder (own sign routine, own slot tuples, per-step T-conditions in place of the cardinality demand) agrees with
+fxtransfer.py on every t = 3..(V+1)/2 at V = 11, 13, 15, 17 (90 %).
+P50: exact maximum of w_0 + w_1 in the transfer relaxation under w_t = b: even arcs >= 4: 2b - 5 (must hold: P46 + true models);
+odd arcs >= 3: exactly 2b - 4, i.e. the relaxation loses nothing there either (60 %); rival: 2b - 3 somewhere (40 %).
+P51: the abstraction with only the two row signs (R'_0(j), R'_1(j)) (the alternation bound) is NOT tight for even arcs: bound >= 2b - 4 (85 %).
+P52: there is an abstraction with <= 8 position bits and <= 6 fixed bits (global parameter) whose max-plus bound is 2b - 5 for all even
+arcs >= 4 at every length, with exact period 2 (matrix identity M^(k+1) = 2 (x) M^k at some k <= 6) (35 %). Main rival: the fixed
+configuration needs many bits, or the two arcs interact through f in a way a small parameter does not capture (45 %); other failure (20 %).
+P53: for odd arcs the same abstraction gives exactly 2b - 4 (so it does not "prove too much"; must be >= 2b - 4 by soundness) (50 % that it is exactly 2b - 4).
+2026-12-03 22:42:22 UTC
+Results read so far: P48 CONFIRMED (15/15). P49 CONFIRMED (own encoder, both t-modes, V = 11-17, t >= 4). P50 CONFIRMED incl. odd arcs exactly 2b - 4.
+P51 CONFIRMED: two-row-sign chain gives arc bounds n and m (n, m = free points per arc), fixed slots <= 0, total n + m = 2b - 4.
+P54 (no prediction made; exploratory): per-arc exact maxima are n and m, fixed slots max 0, arcs jointly n + m; all three jointly n + m - 1 (even).
+P55 (exploratory): any two of {arc1 = n, arc2 = m, fix = 0} are compatible; no fixed bracket is forced by any of them.
+Implied short clauses at V = 17, t = 8 (exploratory) suggest, with a, b, c = chi(0,1,2,t-1), chi(0,1,2,t), chi(0,1,2,t+1):
+  (L1) arc1 = n  =>  a or b;   (L2) arc2 = m  =>  not b or not c;   (L3) fix >= 0  =>  (a => b), (a => c), (b => c).  These five clauses are contradictory.
+P56 (before the run): L1, L2, L3 hold in the transfer relaxation (direct SAT) for every even-arc t >= 6 at V = 11..21 (85 %).
+P57 (before the run): L1 and L2 are provable by the abstract chain with (a, b) resp. (b, c) as fixed parameter and a state of <= 6 position
+bits, with the max-plus identity giving all even lengths (45 %); with only the two row signs as state (15 %).
+2026-12-03 22:44:55 UTC
+Results read: P56 CONFIRMED (21/21 cases, V = 11..21, incl. mirror placements): arc1 <= n, arc2 <= m, fix <= 0, L1, L2, L3 all hold by direct SAT.
+P57 partly read: two-row-sign state does NOT prove L1/L2 (bound n, m), no single extra bit does; the copy formulation + UNSAT cores gives
+joint bit sets for n = 2,4,6,8: arc 1: rows + [y,x,t-1,j], [y-1,t-1,t,j]; arc 2: rows + [y,x,t,j], [y,t-1,t,j], [y,t,t+1,j].
+P58 (before the run): with these bit sets the vector identity v_(k+1) <= 2 (x) v_k (v_k = L D (A D)^k) holds at some k0 <= 3 and
+L D (A D)^k R <= 2k + 1 for all k <= k0, for both arcs, i.e. L1 and L2 for ALL even n (70 %). And the row-only tables give arc <= n the same way (90 %).
+2026-12-03 22:46:08 UTC
+Result read: P58 CONFIRMED: arc 1 (4 bits, phi: a = b = -): k0 = 0; arc 2 (5 bits, phi: b = c = +): k0 = 1; bounds n - 1 for n = 2..12; row-only: arc <= n with k0 = 0.
+P52 as registered (one global abstraction with <= 6 fixed bits) is superseded by the three-lemma split (3 fixed bits a, b, c, used two at a time): counts as CONFIRMED in substance.
+P59 (before the run): an independent recomputation of every table entry with refenc.py + Glucose at a different (V, t) = (25, 12) and different
+step positions reproduces the certificate exactly (90 %).  P60: in 200 sampled models of the full transfer instance (V = 15, 17) every step weight is
+<= its table entry (soundness sanity; must hold; 97 %).  P61 (exploratory, before the run): the transfer relaxation WITHOUT assuming w_t = b,
+demand S >= 3b - 4 (law - 1), even arcs, V = 11, 13, 15: UNSAT (40 %) -- if SAT the theorem covers only the w_t = b branch.
+2026-12-03 22:46:40 UTC
+BUG FOUND by the script's own independence assertion (first run of prove_ruleE.py failed): abschain.Local added Lemma T's step condition of the
+edge (2,3) to the step model of (3,4) (and of (V-2,V-1) to a step model ending at V-2). True for that one step, but the table was then used for
+every D-step of arc 1. Fixed: a step model now carries t's step condition for its own edge only. Earlier numbers of P57/P58 for arc 1 are VOID;
+bit search redone: arc 1 now needs 5 bits: rows + [y,x,t-1,j], [y-1,t-1,t,j], [x,t,t+1,j]; arc 2 unchanged (its tabulated steps were not affected).
+P58 re-registered for the corrected tables (65 %).
+2026-12-03 22:48:51 UTC
+Results read: prove_ruleE.py (corrected) ALL ASSERTIONS PASSED: L1 k0 = 1, L2 k0 = 1, U1/U2 k0 = 0, odd U k0 = 0; order-type independence on 5 + 3 other instances.
+P59 CONFIRMED (independent check with refenc.py + Glucose at (25,12)/(25,11): all tables equal, same k0).  P60 CONFIRMED (0 violations in 27,753 step checks).
+P61 read: the transfer relaxation WITHOUT assuming w_t = b already gives S <= law - 2 (even arcs, V = 11..17, 6 cases) and law - 1 (odd, 2 cases). So the
+branch w_t <= b - 1 is also a chain statement in these cases.
+P62 (before the run): the same method (copies + cores, then tables + max-plus identity) proves S <= law - 2 for even arcs >= 4 WITHOUT assuming
+w_t = b, for all odd V, with <= 6 fixed bits as global parameter and <= 8 position bits (30 %). Rivals: needs more bits than can be tabulated in
+this session (45 %); the homogeneous chain has no period-2 identity with shift 3 (15 %); other (10 %).
+2026-12-03 22:49:23 UTC
+P62 read: REFUTED for this session (rival 1): joint deletion-minimal sharing sets over 7 instances (V = 11..17) need 11-14 fixed bits and 8-15 position
+bits (8 random orders). All-bits-shared is UNSAT at law - 1 in all 7, so the statement is a chain statement, but the abstraction is too large to
+tabulate naively. Not pursued further. The theorem delivered is the w_t = b branch (the "second unit" as defined in the task).
+2026-12-03 22:51:30 UTC
+Correction: the P60 total written above (27,753) was a mis-addition; the log p60_models.jsonl sums to 25753 step checks, 0 violations.

@@ -1,0 +1,21 @@
+MARCO over 28 slot groups, hard constraints (R)+GP on the 16 points: 279 minimal lossy sets, 168 maximal lossless sets, enumeration complete: False [600s]
+sizes of minimal lossy sets: {11: 70, 12: 52, 13: 98, 14: 55, 15: 4}
+sizes of maximal lossless sets: {22: 43, 23: 35, 24: 70, 25: 8, 26: 12}
+  lossy sets of size <= 11: 70; fractional packing / hitting LP value 1.6000; integer hitting number 2   (need LP > 3 for CROSS <= 40)
+  lossy sets of size <= 12: 122; fractional packing / hitting LP value 1.7143; integer hitting number 2   (need LP > 3 for CROSS <= 40)
+  lossy sets of size <= 13: 220; fractional packing / hitting LP value 1.7143; integer hitting number 2   (need LP > 3 for CROSS <= 40)
+  lossy sets of size <= 14: 275; fractional packing / hitting LP value 1.7143; integer hitting number 2   (need LP > 3 for CROSS <= 40)
+  lossy sets of size <= 15: 279; fractional packing / hitting LP value 1.7143; integer hitting number 2   (need LP > 3 for CROSS <= 40)
+all found sets: LP value 1.714286; dual solution uses 14 lossy sets, sizes [11, 11, 11, 11, 11, 11, 12, 12, 12, 13, 13, 14, 14, 14]
+   small lossy set: ['w:1', 'w:19', 'w:20', 'x:7', 'x:8', 'x:9', 'y:7', 'z:0', 'z:1', 'z:19', 'z:20']
+   small lossy set: ['w:2', 'x:10', 'x:11', 'x:8', 'x:9', 'y:10', 'y:11', 'z:0', 'z:1', 'z:2', 'z:20']
+   small lossy set: ['w:2', 'w:20', 'x:10', 'x:11', 'x:8', 'x:9', 'y:11', 'z:0', 'z:1', 'z:2', 'z:20']
+   small lossy set: ['w:1', 'w:19', 'w:20', 'x:7', 'y:7', 'y:8', 'y:9', 'z:0', 'z:1', 'z:19', 'z:20']
+   small lossy set: ['w:1', 'w:19', 'w:20', 'x:7', 'x:9', 'y:7', 'y:8', 'z:0', 'z:1', 'z:19', 'z:20']
+   small lossy set: ['w:1', 'w:2', 'w:20', 'x:7', 'x:9', 'y:7', 'y:8', 'z:0', 'z:1', 'z:2', 'z:20']
+   small lossy set: ['w:0', 'w:1', 'w:2', 'w:20', 'x:10', 'x:11', 'x:9', 'y:11', 'y:8', 'z:1', 'z:2']
+   small lossy set: ['w:1', 'w:2', 'w:20', 'x:10', 'x:7', 'x:8', 'x:9', 'y:7', 'y:8', 'z:0', 'z:2']
+   small lossy set: ['w:0', 'w:1', 'w:2', 'w:20', 'x:10', 'x:11', 'x:9', 'y:11', 'z:1', 'z:2', 'z:20']
+   small lossy set: ['w:2', 'x:10', 'x:7', 'x:9', 'y:10', 'y:7', 'y:8', 'z:0', 'z:1', 'z:2', 'z:20']
+   small lossy set: ['w:2', 'w:20', 'x:10', 'x:7', 'x:9', 'y:7', 'y:8', 'z:0', 'z:1', 'z:2', 'z:20']
+   small lossy set: ['w:19', 'w:20', 'x:10', 'x:11', 'y:10', 'y:11', 'y:8', 'y:9', 'z:0', 'z:1', 'z:19']

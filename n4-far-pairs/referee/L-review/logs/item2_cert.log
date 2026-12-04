@@ -1,0 +1,11 @@
+cert files sha256[:16]: 6aab9ce96792ef14 2f076381f53f4374
+drat-trim  -> c 1483 of 33551 clauses in core                             | c 1570 of 2241 lemmas in core using 90216 resolution steps | c 0 RAT lemmas in core; 461 redundant literals in core lemmas | s VERIFIED
+drat-trim -f -> c 1669 of 33551 clauses in core                             | c 1815 of 2241 lemmas in core using 117879 resolution steps | c 0 RAT lemmas in core; 0 redundant literals in core lemmas | s VERIFIED
+fxcross.py cert re-run: instance: 8289 variables 33551 clauses; solver says UNSAT || proof: 2240 lemmas checked by unit propagation, all RUP: True, empty clause derived: True 
+regenerated CNF identical to fable_cert/cross_seed3.cnf: True | regenerated proof identical: True
+header ['p', 'cnf', '8289', '33551'] clauses read 33551 max var 8289
+first 14 clauses of the CNF = (R) on the 7 five-sets, as my encoder writes them: True
+next 4080 clauses = GP on the 17 six-sets, same clause set as my encoder: True
+remaining clauses (fan definitions + cardinality): 29457 ; bracket variables that appear in them lie in the 16 window points: checked below
+bracket variables in the remaining clauses: 161 ; all inside the 16 window points: False (note: the script defines all 17 slots of each fan, so brackets of non-cross slots also occur if this is False)
+fan+cardinality part of the CNF, with all brackets fixed, is satisfiable exactly when my evaluator gives CROSS >= 41: 400/400 sign functions agree; CROSS values seen -14..44, of which >= 41: 17

@@ -1,0 +1,25 @@
+2026-12-03 23:01:07 UTC
+Q1 slot rule vs refenc.ev_slot: 36600 slot evaluations, 4689 nonzero, mismatches 0; facet tuples identical to refenc.slot_tuples for all (V,u,j), V=9,11
+2026-12-03 23:01:07 UTC
+Q2 Lemma T (no relations, twist {0,1}, z3):
+V=9 t=3: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=9 t=4: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=9 t=5: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=9 t=6: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=9 t=7: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=11 t=3: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=11 t=4: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=11 t=5: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=11 t=6: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=11 t=7: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=11 t=8: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=11 t=9: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=3: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=4: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=5: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=6: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=7: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=8: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=9: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=10: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat
+V=13 t=11: XOR([w_t>=b],[step conds]) unsat; w_t>=b+1 unsat; w_t>=b sat

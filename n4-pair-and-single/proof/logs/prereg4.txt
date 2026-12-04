@@ -1,0 +1,66 @@
+2026-12-03 23:19:25 UTC
+prereg4.txt -- Fable 5.2 session on the branch w_t <= b-1 of rule E (continues prereg3.txt, P48-P64).
+Written BEFORE any new run in this session. Inputs read so far: the E2 record, the cold-review report and outcome, the bundle's code
+(tchain, abschain, prove_ruleE, copies, refenc, fxtransfer, rev), p61_total.jsonl, p62_total_bits.json, prereg3.txt. No new computation yet
+(only an environment check and package install).
+Notation: S = w_0 + w_1 + w_t; n = t-4, m = V-t-3 free points on arcs 1, 2. Three-fan edge weight = all slots of fans 0, 1, t on the edge.
+Pieces (three fans, no assumption on t's fan):
+  FIX  = pair slots on (t-1,t),(t,t+1) + t's slots on (V-1,0),(0,1),(1,2);
+  ARC1 = all slots on edges (2,3) .. (t-2,t-1);  ARC2 = all slots on edges (t+1,t+2) .. (V-2,V-1).   S = FIX + ARC1 + ARC2.
+With w_t = b (E2): FIX <= 2, ARC1 <= 3n/2, ARC2 <= 3m/2 and not all three tight (even arcs); law - 2 = 3(n+m)/2 + 1.
+Key structural remark (hand): given ALL 35 fixed brackets phi on F7, the two arcs are independent problems, so
+  max S = max_phi [FIX(phi) + A1(phi, n) + A2(phi, m)].
+P65 (reproduction): prove_ruleE.py and check_ruleE.py pass in this environment and reproduce the shipped certificate (95 %).
+P66: direct optimisation of the full transfer instance with NO assumption on w_t gives max S = 3b-5 for every even t, 6 <= t <= V-5,
+     at V = 11..21 (88 %; P61 already has 6 cases at V <= 17), and 3b-4 for every odd t, 5 <= t <= V-4 (80 %).
+P67: without assuming anything on t: FIX <= 2 (75 %); ARC1 <= 3n/2 and ARC2 <= 3m/2 for even n, m (45 %). Rival (55 %): some piece can
+     exceed its E2 value when t's fan is defective (the pair alone can reach 2b = n+m+4 when t is unconstrained?), so the split must be
+     by a potential or by a finer parameter, not by the three E2 pieces.
+P68: the pair alone, no condition on t: max (w_0 + w_1) in the transfer relaxation is >= 2b-3 somewhere at V = 11..15 (70 %), i.e.
+     a defect of t really buys units for the pair, so the branch is not vacuous.
+P69: at fixed d = b - w_t, max pair = min(2b - 5 + d, cap) with cap <= 2b; the trade-off is exactly one unit per defect up to the cap (50 %).
+P70 (method): a proof for all odd V by small abstract chains (each table <= 2^7 states, total table computation < 30 min) plus a hand
+     assembly exists and is completed in this session (35 %). Main rivals: the profile max_phi needs too many fixed bits for a clean
+     lemma split (40 %); period identity fails / needs a non-uniform argument (10 %); other (15 %).
+P71: if P70 succeeds, the odd-arc counterpart S <= 3b-4 comes from the same tables with no extra idea (70 % conditional).
+2026-12-03 23:30:41 UTC
+Results read so far (logs p66_p69_explore.jsonl, p66_direct_max.jsonl, p72_cube_runs.json):
+P65 CONFIRMED (both scripts pass; certificate identical).
+NOTE (own bug, caught at once): the first version of tri.Opt used ITotalizer outputs as LOWER bounds; they only encode upper bounds. The first
+exploration table (max S = 3b, FIX = 7) was nonsense and is void; fixed with a second totalizer on the negated literals; log overwritten.
+P66 CONFIRMED: max S = 3b-5 in all 15 even cases and 3b-4 in all 20 odd cases at V = 11..21 (tchain + CaDiCaL); t = 4, V-3: 3b-4 (not claimed).
+P67 CONFIRMED (both halves): with no assumption on t, max FIX = 2, max ARC1 = 3n/2, max ARC2 = 3m/2 (even); odd n: (3n+1)/2.
+   So the E2 shape survives: three pieces, each with its own maximum, and the theorem is "not all three tight".
+P68 CONFIRMED: max pair = 2b-2 with t unconstrained.
+P69 REFUTED as stated: pair - 2b at d = 0..6 is -5,-4,-3,-3,-2,-2,-2 (even arcs): the bound 2b-5+d holds but is not attained at d = 3 and d >= 5.
+Exploratory steps done WITHOUT registered predictions (results already seen): three-copy core over fixed brackets (11 needed, as in P62);
+counterexample-guided cube covers of {FIX = 2}; position-bit searches; pumping tests.
+Two flaws of my own search code, both caught by the table/pumping test (which is the actual proof step) and fixed:
+ (i) fixed brackets were tied across copies even when not in the cube (cubes then too weak for cube-only tables);
+ (ii) several lengths n were put in ONE solver with all demands, so UNSAT only meant "some n fails"; now one solver per n.
+Seen after the fixes: covers of 22-27 cubes with <= 6-7 position bits per arc; every case passed v_(k+1) <= 3 + v_k at k0 <= 1 (even);
+odd arcs: 2 one-literal cubes, 3 row bits, k0 = 0.  The unconditional arc bounds pass with the 3 row bits, k0 = 0, both parities.
+PREDICTIONS for the runs still to come (written before they are run):
+P73: prove_branch.py on the seed-3 cover: all assertions pass, including order-type independence on other instances and on odd-t instances
+     (the chain is homogeneous, so the SAME tables must serve even and odd t) (90 %).
+P74: independent recomputation (rev.py encoder with facet-definition slots, Glucose, exact-pattern maximisation, other instance, own max-plus
+     with floating -inf) reproduces every table entry, every k0 and the cover check (88 %).
+P75: independent direct optimisation (rev.py + CP-SAT objective) at V = 11..17: same maxima as p66_direct_max.jsonl in every case (93 %).
+P76: in sampled models of the full transfer instance (V = 13..19) no edge weight exceeds its table entry, and whenever FIX = 2 at least
+     one case cube holds and that arc is short (must hold if the proof is sound; 95 %).
+P77: chain bounds computed directly for n up to 60 equal tgt(n) (unconditional) and are <= tgt(n) - 1 in every case (97 %).
+2026-12-03 23:34:38 UTC
+Results read: P73 CONFIRMED (prove_branch.py: all assertions passed, 14 s; 23 even cases + 2 odd cases; tables identical on 8 other instances incl. odd t).
+P74 CONFIRMED (check_branch.py: 19,408 table entries equal at (27,14) and at (23,11); k0 and bounds equal; covers and Lemma F by vector enumeration; 300 z3 sample entries equal).
+P76 CONFIRMED (409 sampled models, 6,988 step checks, 0 violations).  P77 CONFIRMED (n up to 60).
+P75 partly read (39 rows, V <= 19 in progress): all equal so far; optima of the even cases mostly sit at d = 1, i.e. INSIDE the new branch.
+P78 (before the run): direct maxima (tchain + CaDiCaL) at V = 9 (t = 5) and at V = 23, 25, 27 (every claimed t) equal the theorem's bound (93 %).
+P79 (before the run): the profile max pair at fixed d for V = 17, 19 (even t) is again 2b-5, 2b-4, 2b-3, 2b-3, 2b-2, 2b-2 for d = 0..5 (80 %).
+2026-12-03 23:39:12 UTC
+Results read: P75 CONFIRMED (rev.py + CP-SAT, V = 11..21: 21 even cases at 3b-5, 27 odd cases at 3b-4; 20 of the 21 even optima have d = 1, one has d = 2).
+P78 CONFIRMED (V = 9 and V = 23, 25, 27: all claimed cases equal the bound; direct_max.py now holds all direct runs, V = 9..27: 45 even + 55 odd cases).
+P79 CONFIRMED (even: -5,-4,-3,-3,-2,-2,-2,-2 in all 15 even cases at V = 11..19; odd: -4,-4,-4,-3,-3,-2,-2,-2 in 20 cases at V = 11..19).
+P70 CONFIRMED (proof completed in this session; tables <= 64 states; proof 14 s, independent check 36 s).  P71 CONFIRMED (odd arcs: same tables, 2 cases).
+search_cover.py re-run with seed 3 reproduces cover.json exactly.
+Housekeeping: exploratory logs p66_p69_explore.jsonl, p72_cube_runs.json, p78_direct_extra.jsonl, p79_pair_profile.jsonl were produced by notebook cells; their content
+is superseded by p66_direct_max.jsonl (script direct_max.py) and they were removed from logs/; the cells and their outputs remain in session-cells.ipynb.

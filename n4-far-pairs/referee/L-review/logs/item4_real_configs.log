@@ -1,0 +1,5 @@
+V=27 three pairs (0,1),(9,10),(18,19): 8000 sampled real configurations (gaussian, moment curve, two trigonometric curves): S ranges -7..6; first and last pair-block orderings agree on all; bound 54; values above bound: 0
+V=27 three pairs (0,1),(9,10),(18,19): hill climbing on |S| (16 starts x 4000 steps, 64000 evaluations): largest |S| found = 16; bound = 54; above bound: False; every final configuration re-checked on 7 pair-block orderings (all equal)  [22s]
+V=19 two pairs (0,1),(9,10): 8000 sampled real configurations (gaussian, moment curve, two trigonometric curves): S ranges -4..3; first and last pair-block orderings agree on all; bound 24; values above bound: 0
+V=19 two pairs (0,1),(9,10): hill climbing on |S| (12 starts x 3000 steps, 36000 evaluations): largest |S| found = 8; bound = 24; above bound: False; every final configuration re-checked on 7 pair-block orderings (all equal)  [8s]
+L6-type check: 9 real configurations at V=27, all 48 pair-block ordering sums equal (plain evaluator) and equal to the vectorised value

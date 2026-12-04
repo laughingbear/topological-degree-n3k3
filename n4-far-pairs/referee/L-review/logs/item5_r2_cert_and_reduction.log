@@ -1,0 +1,4 @@
+r=2 cross lemma, own encoder: V=17 (0,1),(7,8), 12 points, 80 terms, CROSS >= 25: Glucose 4 says UNSAT; CNF 1839 vars 238049 clauses; proof 4053 lines; drat-trim: s VERIFIED
+L1 with own encoder (16-point variables only): CNF 3804 vars 31951 clauses, Glucose 4 UNSAT, proof 16252 lines; drat-trim: s VERIFIED
+r=2 reduction, mechanical check on 60 random placements (k=2..4, all gaps >= 4, some equal to 4): per fan 1 own + 5 cross per other pair + V-5k outside slots; literals depend only on the stated part of the state; no end-triple slot is a cross slot: True
+count for r=2: per pair, the 2(V-5k+1) non-cross slots contain the two end triples (6 slots, 2-state sum <= 4 by the exhaustive L2 check) and 2(V-5k)-4 other plain slots (<= 1 each): 2-state sum <= 2(V-5k); cross <= 24 per pair of pairs.  Bound: k(V-5k) + 6*C(k,2) = kV - 2k^2 - 3k.

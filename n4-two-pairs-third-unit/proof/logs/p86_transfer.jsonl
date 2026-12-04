@@ -1,0 +1,9 @@
+{"V": 13, "order": [0, 1, 5, 6], "fam": "transfer", "max": 11, "b": 5, "nR": 557, "nsix": 518, "nclauses": 82434, "sec": 1.5}
+{"V": 13, "order": [0, 1, 6, 7], "fam": "transfer", "max": 11, "b": 5, "nR": 557, "nsix": 518, "nclauses": 82434, "sec": 1.6}
+{"V": 15, "order": [0, 1, 6, 7], "fam": "transfer", "max": 15, "b": 6, "nR": 799, "nsix": 770, "nclauses": 121078, "sec": 1.6}
+{"V": 15, "order": [0, 1, 7, 8], "fam": "transfer", "max": 15, "b": 6, "nR": 799, "nsix": 770, "nclauses": 121078, "sec": 2.2}
+{"V": 17, "order": [0, 1, 7, 8], "fam": "transfer", "max": 19, "b": 7, "nR": 1041, "nsix": 1022, "nclauses": 159722, "sec": 3.0}
+{"V": 17, "order": [0, 1, 8, 9], "fam": "transfer", "max": 19, "b": 7, "nR": 1041, "nsix": 1022, "nclauses": 159722, "sec": 3.1}
+{"V": 13, "order": [0, 1, 5, 6], "fam": "Ronly", "max": 14, "b": 5, "nR": 1287, "nsix": 0, "nclauses": 2934, "sec": 0.0}
+{"V": 13, "order": [0, 1, 5, 6], "fam": "fullU", "max": 11, "b": 5, "nR": 1161, "nsix": 1716, "nclauses": 224442, "sec": 2.3}
+{"V": 13, "order": [0, 1, 6, 7], "fam": "fullU", "max": 11, "b": 5, "nR": 1161, "nsix": 1716, "nclauses": 224442, "sec": 2.3}

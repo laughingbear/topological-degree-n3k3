@@ -1,0 +1,4 @@
+V=8 U=[(0, 1)]: first pair-block ordering against each of the other 1: "sum(o0) >= T and sum(o) <= T-1" satisfiable in 0 of 16 runs with (R)+all GP (0 = all ordering sums equal on every uniform chirotope with (R)); without GP: 6 of 16
+V=9 U=[(0, 1)]: first pair-block ordering against each of the other 1: "sum(o0) >= T and sum(o) <= T-1" satisfiable in 0 of 20 runs with (R)+all GP (0 = all ordering sums equal on every uniform chirotope with (R)); without GP: 8 of 20
+V=9 U=[(0, 1), (4, 5)]: first pair-block ordering against each of the other 7: "sum(o0) >= T and sum(o) <= T-1" satisfiable in 0 of 280 runs with (R)+all GP (0 = all ordering sums equal on every uniform chirotope with (R)); without GP: 98 of 280
+V=10 U=[(0,1),(5,6)]: NOT COMPLETED (stopped after about 6 min; the kernel died on cancel). No result for V=10.

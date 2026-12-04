@@ -1,0 +1,22 @@
+built 20.3
+  add bits (2, 1) [('y', 'z', 'w')] -> 5
+25 level 3 cases 26 k2 22 27.0
+  add bits (1, 1) [('x', 'zm', 'z')] -> 5
+  add bits (2, 1) [('ym', 'x', 'w')] -> 6
+  add bits (2, 1) [('ym', 'zm', 'w')] -> 7
+  add bits (2, 1) [('ym', 'y', 'z')] -> 8
+50 level 3 cases 64 k2 26 40.5
+75 level 3 cases 97 k2 43 46.6
+100 level 3 cases 142 k2 48 54.8
+  add bits (1, 1) [('xp', 'w', 'wp')] -> 6
+  add bits (2, 1) [('xp', 'zm', 'z')] -> 9
+125 level 2 cases 165 k2 51 61.4
+150 level 2 cases 190 k2 51 72.9
+  add bits (2, 1) [('x', 'xp', 'zm')] -> 10
+175 level 2 cases 214 k2 51 86.3
+200 level 2 cases 239 k2 51 103.1
+225 level 2 cases 264 k2 51 120.9
+250 level 2 cases 289 k2 51 141.1
+275 level 2 cases 314 k2 51 156.4
+OK 334 cases 163.1
+OK

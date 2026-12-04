@@ -1,0 +1,7 @@
+Lemma F (FIX <= 2) and both covers: confirmed on 4 instances by lower-bound-vector enumeration (Glucose)
+U arc 1 : tables equal at (27,14) and (23,11); k0 equal; bound(n) = tgt(n) for n = 1..60
+U arc 2 : tables equal at (27,14) and (23,11); k0 equal; bound(n) = tgt(n) for n = 1..60
+even cases: 23 all tables equal at (27,14) and (23,11); k0 and bounds equal; direct bounds to n = 60 short by >= 1
+odd cases: 2 all tables equal at (27,14) and (23,11); k0 and bounds equal; direct bounds to n = 60 short by >= 1
+table entries compared: 19408 (each recomputed twice) | z3 sample entries: 300 | seconds 36.2
+INDEPENDENT CHECK: ALL PASSED

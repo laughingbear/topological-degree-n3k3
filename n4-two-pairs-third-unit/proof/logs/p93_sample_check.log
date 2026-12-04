@@ -1,0 +1,17 @@
+13 5 class 1_4 models 37 10.3
+13 6 class 2_3 models 37 8.9
+13 7 class 3_2 models 39 9.0
+13 8 class 4_1 models 42 8.1
+15 6 class 2_3 models 34 24.0
+15 7 class 3_2 models 26 32.5
+15 9 class 3_2 models 35 19.2
+15 10 class 4_1 models 36 18.9
+17 8 class 4_1 models 29 49.5
+17 11 class 3_2 models 30 28.0
+19 9 class 3_2 models 29 51.3
+19 12 class 4_1 models 30 39.1
+{'models': 404, 'edge_checks': 2624, 'case_hits': 520, 'violations': 0}
+
+real	5m3.892s
+user	3m39.241s
+sys	0m0.842s

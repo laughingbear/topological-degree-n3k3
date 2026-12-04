@@ -1,0 +1,6 @@
+(a) real configurations (random / moment curve / shuffled moment curve, V=8..12, |U|=2,3,4, all h! orderings): 180 cases, cases with unequal ordering sums: 0; (R) and GP hold on all 5-/6-sets; range of S: -1..6
+(a2) random sign functions V=9, |U|=3: unequal ordering sums in 26/50 cases (the test can fail)
+GP clauses per six-set: 240  distinct: 240
+(b) (R)/GP clause blocks vs evaluator on 300 sign functions, V=8: 25200 comparisons, mismatches 0
+(c) V=9: 7200 slot values (all fans, twists of size 0,1,2,4, includes wrap-around facets): my clauses vs my evaluator mismatches 0; rad.py fan(side=+1) clauses vs my evaluator mismatches 0
+(c) V=12: 15360 slot values (all fans, twists of size 0,1,2,4, includes wrap-around facets): my clauses vs my evaluator mismatches 0; rad.py fan(side=+1) clauses vs my evaluator mismatches 0

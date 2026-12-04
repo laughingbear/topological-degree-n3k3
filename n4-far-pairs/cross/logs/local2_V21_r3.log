@@ -1,0 +1,6 @@
+{"V": 21, "U": [0, 1, 9, 10], "r": 3, "W": [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 18, 19, 20], "norders": 8, "inside_slot_terms": 320, "outside_slot_terms": 224, "out_edges": 14, "gp": true}
+{"T": 100, "result": "SAT", "value": 104, "sec": 8.8}
+{"T": 105, "result": "SAT", "value": 108, "sec": 3.0}
+{"T": 109, "result": "SAT", "value": 112, "sec": 2.2}
+{"T": 113, "result": "UNSAT", "value": null, "sec": 31.7}
+{"Tmax": 112, "bound_S": 28, "norders": 8}

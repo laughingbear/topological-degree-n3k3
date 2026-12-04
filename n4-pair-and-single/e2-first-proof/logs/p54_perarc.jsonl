@@ -1,0 +1,5 @@
+{"V": 15, "t": 6, "n": 2, "m": 6, "max_arc1": 2, "max_arc2": 6, "max_fix": 0, "max_arcs": 8, "max_all": 7}
+{"V": 15, "t": 8, "n": 4, "m": 4, "max_arc1": 4, "max_arc2": 4, "max_fix": 0, "max_arcs": 8, "max_all": 7}
+{"V": 17, "t": 8, "n": 4, "m": 6, "max_arc1": 4, "max_arc2": 6, "max_fix": 0, "max_arcs": 10, "max_all": 9}
+{"V": 15, "t": 7, "n": 3, "m": 5, "max_arc1": 3, "max_arc2": 5, "max_fix": 0, "max_arcs": 8, "max_all": 8}
+{"V": 17, "t": 7, "n": 3, "m": 7, "max_arc1": 3, "max_arc2": 7, "max_fix": 0, "max_arcs": 10, "max_all": 10}

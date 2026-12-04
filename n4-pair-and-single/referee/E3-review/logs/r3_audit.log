@@ -1,0 +1,69 @@
+instance (21, 10, 3, 12) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (21, 10, 7, 18) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (11, 6, 3, 8) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (9, 5, None, None) kinds ['arc1-L', 'arc1-R', 'arc2-L', 'arc2-R', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (11, 5, None, 7) kinds ['arc1-L', 'arc1-R', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (11, 7, 3, None) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (13, 7, 4, 10) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (13, 6, 3, 8) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (15, 11, 6, None) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (15, 10, 5, 12) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (17, 8, 4, 13) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (29, 16, 9, 22) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (41, 22, 19, 38) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (41, 5, None, 20) kinds ['arc1-L', 'arc1-R', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (41, 37, 30, None) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'fixed'] : relations inside the transfer family ; slots = full facet definitions; clause sets equal to the first instance
+instance (101, 50, 3, 98) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : (subset audit skipped, V > 41) ; slots = full facet definitions; clause sets equal to the first instance
+instance (101, 51, 47, 53) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : (subset audit skipped, V > 41) ; slots = full facet definitions; clause sets equal to the first instance
+instance (999, 400, 200, 700) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : (subset audit skipped, V > 41) ; slots = full facet definitions; clause sets equal to the first instance
+instance (1001, 997, 500, None) kinds ['arc1-L', 'arc1-R', 'arc1-step', 'arc2-L', 'arc2-R', 'fixed'] : (subset audit skipped, V > 41) ; slots = full facet definitions; clause sets equal to the first instance
+instance (1001, 5, None, 998) kinds ['arc1-L', 'arc1-R', 'arc2-L', 'arc2-R', 'arc2-step', 'fixed'] : (subset audit skipped, V > 41) ; slots = full facet definitions; clause sets equal to the first instance
+{
+ "fixed": {
+  "relation_clauses": 1242,
+  "slot_clauses": 70,
+  "slots": 7,
+  "instances": 20
+ },
+ "arc1-L": {
+  "relation_clauses": 4430,
+  "slot_clauses": 20,
+  "slots": 2,
+  "instances": 20
+ },
+ "arc1-R": {
+  "relation_clauses": 4430,
+  "slot_clauses": 20,
+  "slots": 2,
+  "instances": 20
+ },
+ "arc2-L": {
+  "relation_clauses": 4430,
+  "slot_clauses": 20,
+  "slots": 2,
+  "instances": 20
+ },
+ "arc2-R": {
+  "relation_clauses": 4430,
+  "slot_clauses": 20,
+  "slots": 2,
+  "instances": 20
+ },
+ "arc1-step": {
+  "relation_clauses": 12000,
+  "slot_clauses": 30,
+  "slots": 3,
+  "instances": 16
+ },
+ "arc2-step": {
+  "relation_clauses": 12000,
+  "slot_clauses": 30,
+  "slots": 3,
+  "instances": 15
+ }
+}
+R3: AUDIT PASSED on 20 instances
+
+real	0m29.673s
+user	0m28.830s
+sys	0m0.496s

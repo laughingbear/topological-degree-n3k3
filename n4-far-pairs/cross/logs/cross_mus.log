@@ -1,0 +1,6 @@
+without (R): SAT | without GP: SAT
+{'seed': 1, 'nsix': 21, 'nfive': 14, 'points': [0, 1, 2, 3, 8, 9, 10, 11, 12, 19, 20], 'sec': 1.4}
+without (R): SAT | without GP: SAT
+{'seed': 2, 'nsix': 19, 'nfive': 9, 'points': [0, 1, 2, 8, 9, 10, 11, 12, 19, 20], 'sec': 1.4}
+without (R): SAT | without GP: SAT
+{'seed': 3, 'nsix': 17, 'nfive': 7, 'points': [0, 1, 2, 8, 9, 10, 11, 12, 19, 20], 'sec': 1.4}

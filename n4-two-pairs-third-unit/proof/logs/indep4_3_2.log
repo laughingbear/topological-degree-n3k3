@@ -1,0 +1,7 @@
+0 ok 1 2.3
+20 ok 21 17.3
+40 ok 41 177.0
+60 ok 61 238.9
+80 ok 81 369.8
+100 ok 101 536.4
+INDEP DONE [3, 2] cases 110 equal 110 mismatch 0 754.8

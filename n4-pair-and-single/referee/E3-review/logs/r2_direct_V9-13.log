@@ -1,0 +1,19 @@
+V 9 t 4 even UNCLAIMED | max S 5 bound 4 | FIX 2 | ARC1 1 0 | ARC2 3 3 | ok True | sat/unsat calls 4 5 | sec 0.1
+V 9 t 5 odd claimed | max S 5 bound 5 | FIX 2 | ARC1 2 2 | ARC2 2 2 | ok True | sat/unsat calls 9 11 | sec 0.1
+V 9 t 6 even UNCLAIMED | max S 5 bound 4 | FIX 2 | ARC1 3 3 | ARC2 1 0 | ok True | sat/unsat calls 4 5 | sec 0.1
+V 11 t 4 even UNCLAIMED | max S 8 bound 7 | FIX 2 | ARC1 1 0 | ARC2 6 6 | ok True | sat/unsat calls 4 5 | sec 0.2
+V 11 t 5 odd claimed | max S 8 bound 8 | FIX 2 | ARC1 2 2 | ARC2 5 5 | ok True | sat/unsat calls 9 11 | sec 0.2
+V 11 t 6 even claimed | max S 7 bound 7 | FIX 2 | ARC1 3 3 | ARC2 3 3 | ok True | sat/unsat calls 51 32 | sec 0.8
+V 11 t 7 odd claimed | max S 8 bound 8 | FIX 2 | ARC1 5 5 | ARC2 2 2 | ok True | sat/unsat calls 9 11 | sec 0.2
+V 11 t 8 even UNCLAIMED | max S 8 bound 7 | FIX 2 | ARC1 6 6 | ARC2 1 0 | ok True | sat/unsat calls 4 5 | sec 0.2
+V 13 t 4 even UNCLAIMED | max S 11 bound 10 | FIX 2 | ARC1 1 0 | ARC2 9 9 | ok True | sat/unsat calls 4 5 | sec 0.3
+V 13 t 5 odd claimed | max S 11 bound 11 | FIX 2 | ARC1 2 2 | ARC2 8 8 | ok True | sat/unsat calls 9 11 | sec 0.3
+V 13 t 6 even claimed | max S 10 bound 10 | FIX 2 | ARC1 3 3 | ARC2 6 6 | ok True | sat/unsat calls 51 32 | sec 1.4
+V 13 t 7 odd claimed | max S 11 bound 11 | FIX 2 | ARC1 5 5 | ARC2 5 5 | ok True | sat/unsat calls 9 11 | sec 0.4
+V 13 t 8 even claimed | max S 10 bound 10 | FIX 2 | ARC1 6 6 | ARC2 3 3 | ok True | sat/unsat calls 51 32 | sec 1.5
+V 13 t 9 odd claimed | max S 11 bound 11 | FIX 2 | ARC1 8 8 | ARC2 2 2 | ok True | sat/unsat calls 9 11 | sec 0.4
+V 13 t 10 even UNCLAIMED | max S 11 bound 10 | FIX 2 | ARC1 9 9 | ARC2 1 0 | ok True | sat/unsat calls 4 5 | sec 0.3
+
+real	0m6.420s
+user	0m6.382s
+sys	0m0.020s

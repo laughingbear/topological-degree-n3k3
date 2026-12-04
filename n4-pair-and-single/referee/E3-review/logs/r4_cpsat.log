@@ -1,0 +1,14 @@
+positive control (real affine configurations): {'real configurations': 40, 'clauses tested': 933920, 'violated': 0, 'S exceeds bound': 0, 'max S - bound': -5}
+V 9 t 5 | max S 5 bound 5 | FIX 2 | ARC1 2 2 | ARC2 2 2 | cases (max under cube == tgt-1): 2 of 2 | ok True | sec 0.9
+V 11 t 5 | max S 8 bound 8 | FIX 2 | ARC1 2 2 | ARC2 5 5 | cases (max under cube == tgt-1): 2 of 2 | ok True | sec 2.5
+V 11 t 6 | max S 7 bound 7 | FIX 2 | ARC1 3 3 | ARC2 3 3 | cases (max under cube == tgt-1): 23 of 23 | ok True | sec 9.3
+V 11 t 7 | max S 8 bound 8 | FIX 2 | ARC1 5 5 | ARC2 2 2 | cases (max under cube == tgt-1): 2 of 2 | ok True | sec 2.6
+V 13 t 5 | max S 11 bound 11 | FIX 2 | ARC1 2 2 | ARC2 8 8 | cases (max under cube == tgt-1): 2 of 2 | ok True | sec 4.9
+V 13 t 6 | max S 10 bound 10 | FIX 2 | ARC1 3 3 | ARC2 6 6 | cases (max under cube == tgt-1): 23 of 23 | ok True | sec 17.7
+V 13 t 7 | max S 11 bound 11 | FIX 2 | ARC1 5 5 | ARC2 5 5 | cases (max under cube == tgt-1): 2 of 2 | ok True | sec 4.5
+V 13 t 8 | max S 10 bound 10 | FIX 2 | ARC1 6 6 | ARC2 3 3 | cases (max under cube == tgt-1): 23 of 23 | ok True | sec 17.9
+V 13 t 9 | max S 11 bound 11 | FIX 2 | ARC1 8 8 | ARC2 2 2 | cases (max under cube == tgt-1): 2 of 2 | ok True | sec 5.2
+
+real	1m10.972s
+user	1m8.676s
+sys	0m0.212s

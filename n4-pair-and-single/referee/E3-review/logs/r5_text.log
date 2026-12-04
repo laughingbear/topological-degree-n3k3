@@ -1,0 +1,17 @@
+(a) section 7 table vs cover.json and certificate: 25 rows, 0 mismatches; cube sizes [(2, 2), (3, 4), (6, 2), (7, 1), (9, 7), (10, 6), (11, 1)]
+(b) period test before k0, and minus infinity:
+    E1 k = 0 (k0 = 0) | finite violations 0 | finite-over-minus-infinity violations 0 | components minus infinity on both sides 1 | minus infinity on the left only 0
+    E9 k = 0 (k0 = 1) | finite violations 2 | finite-over-minus-infinity violations 0 | components minus infinity on both sides 0 | minus infinity on the left only 0
+    E10 k = 0 (k0 = 1) | finite violations 2 | finite-over-minus-infinity violations 0 | components minus infinity on both sides 0 | minus infinity on the left only 0
+    E18 k = 0 (k0 = 1) | finite violations 2 | finite-over-minus-infinity violations 0 | components minus infinity on both sides 2 | minus infinity on the left only 0
+    E18 k = 1 (k0 = 1) | finite violations 0 | finite-over-minus-infinity violations 0 | components minus infinity on both sides 2 | minus infinity on the left only 0
+    E22 k = 0 (k0 = 1) | finite violations 2 | finite-over-minus-infinity violations 0 | components minus infinity on both sides 0 | minus infinity on the left only 0
+    E23 k = 0 (k0 = 1) | finite violations 4 | finite-over-minus-infinity violations 0 | components minus infinity on both sides 0 | minus infinity on the left only 0
+(c) tallies:
+    p66_direct_max: V 9 - 27 | even 45 all equal True | odd 55 all equal True | unclaimed 3b - max [(4, 20)] | pieces at their targets True | max pair - 2b [(-2, 120)]
+    pair profile d = 0..5 (V >= 11): {('odd', (-4, -4, -4, -3, -3, -2)): 20, ('even', (-5, -4, -3, -3, -2, -2)): 15}
+    p75_direct_cpsat rows 60 keys ['V', 'b', 'class', 'd = b - w_t', 'encoder', 'equal', 'max_S', 'sec', 'solver', 't', 'theorem_bound', 'w_0,w_1,w_t at optimum']
+    p75: V 11 - 21 Counter({('odd', True): 27, ('even', True): 21, ('unclaimed', None): 12}) d values (even): Counter({None: 21})
+    p76 log: models 409 | step checks 6988 | violations 0
+    opus p80 rows 42 keys ['V', 'arcs', 'kind', 'maxS', 't']
+    opus p80 first row {'V': 11, 't': 4, 'arcs': [2, 6], 'kind': 'other', 'maxS': 8}

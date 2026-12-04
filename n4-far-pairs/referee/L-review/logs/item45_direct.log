@@ -1,0 +1,16 @@
+V=19 pairs at (0, 9): all 8 pair-block ordering sums >= 25; (R) on every 5-set + GP on the 17 relabelled six-sets only: Cadical153 UNSAT 0s | Glucose4 UNSAT 0s
+V=19 pairs at (0, 9): all 8 pair-block ordering sums >= 24; (R) on every 5-set + GP on the 17 relabelled six-sets only: Cadical153 SAT (re-evaluated: ordering sums [24]) 0s
+V=13 pairs at (0, 5): all 8 pair-block ordering sums >= 14; free gap 3 (other gap 6); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 UNSAT 0s
+V=13 pairs at (0, 5): all 8 pair-block ordering sums >= 13; free gap 3 (other gap 6); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 UNSAT 0s
+V=13 pairs at (0, 5): all 8 pair-block ordering sums >= 12; free gap 3 (other gap 6); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 UNSAT 1s
+V=13 pairs at (0, 5): all 8 pair-block ordering sums >= 11; free gap 3 (other gap 6); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 SAT (re-evaluated: ordering sums [11]) 3s
+  => V=13, free gap 3: largest K = 11  (<= 2V-14: bound holds)
+V=13 pairs at (0, 4): all 8 pair-block ordering sums >= 14; free gap 2 (other gap 7); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 UNSAT 0s
+V=13 pairs at (0, 4): all 8 pair-block ordering sums >= 13; free gap 2 (other gap 7); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 UNSAT 0s
+V=13 pairs at (0, 4): all 8 pair-block ordering sums >= 12; free gap 2 (other gap 7); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 SAT (re-evaluated: ordering sums [12]) 1s
+  => V=13, free gap 2: largest K = 12  (<= 2V-14: bound holds)
+V=13 pairs at (0, 3): all 8 pair-block ordering sums >= 14; free gap 1 (other gap 8); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 UNSAT 0s
+V=13 pairs at (0, 3): all 8 pair-block ordering sums >= 13; free gap 1 (other gap 8); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 UNSAT 1s
+V=13 pairs at (0, 3): all 8 pair-block ordering sums >= 12; free gap 1 (other gap 8); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 UNSAT 2s
+V=13 pairs at (0, 3): all 8 pair-block ordering sums >= 11; free gap 1 (other gap 8); (R) + GP on every 5-/6-set; Theorem-L-type bound 2V-14 = 12, law f = 14: Cadical153 SAT (re-evaluated: ordering sums [11]) 5s
+  => V=13, free gap 1: largest K = 11  (<= 2V-14: bound holds)

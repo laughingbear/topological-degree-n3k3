@@ -1,0 +1,38 @@
+2026-12-03 23:04:33 UTC
+Q6 Lemma F, even (23,12): max fix by (a,b',c): {'max_fix': 0, '---': 0, '--+': 0, '-+-': -1, '-++': 0, '+--': -1, '+-+': -1, '++-': -1, '+++': 0}
+Q6 odd (23,11): {'max_fix': 0, '---': 0, '--+': 0, '-+-': -1, '-++': 0, '+--': -1, '+-+': -1, '++-': -1, '+++': 0}
+Q4 even (11,6) L1 j0=3: have ['D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True}; first=D last=D
+Q4 even (11,6) U1 j0=3: have ['D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True}; first=D last=D
+Q4 even (11,6) L2 j0=8: have ['D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True}; first=D last=D
+Q4 even (11,6) U2 j0=8: have ['D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True}; first=D last=D
+Q4 even (13,6) L2 j0=8: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=D
+Q4 even (13,6) U2 j0=9: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=D
+Q4 even (13,8) L1 j0=3: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=D
+Q4 even (13,8) U1 j0=4: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=D
+Q4 even (13,6) L1 j0=3: have ['D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True}; first=D last=D
+Q4 even (13,8) L2 j0=10: have ['D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True}; first=D last=D
+Q4 even (17,8) L1 j0=4: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=D
+Q4 even (17,8) L2 j0=11: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=D
+Q4 even (31,22) L1 j0=16: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=D
+Q4 even (31,8) L2 j0=25: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,12): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=D
+Q4 odd (9,5) U1: have ['L', 'R']; equal to referee canonical (23,11): {'L': True, 'R': True}; first=A last=None
+Q4 odd (9,5) U2: have ['L', 'R']; equal to referee canonical (23,11): {'L': True, 'R': True}; first=D last=None
+Q4 odd (11,5) U2: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,11): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=A
+Q4 odd (11,7) U1: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,11): {'L': True, 'R': True, 'D': True, 'A': True}; first=A last=D
+Q4 odd (13,7) U1: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,11): {'L': True, 'R': True, 'D': True, 'A': True}; first=A last=D
+Q4 odd (13,7) U2: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,11): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=A
+Q4 odd (29,9) U2: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,11): {'L': True, 'R': True, 'D': True, 'A': True}; first=D last=A
+Q4 odd (29,21) U1: have ['A', 'D', 'L', 'R']; equal to referee canonical (23,11): {'L': True, 'R': True, 'D': True, 'A': True}; first=A last=D
+Q4 fixed even (11,6) equal: True
+Q4 fixed even (13,8) equal: True
+Q4 fixed even (27,6) equal: True
+Q4 fixed odd (9,5) equal: True
+Q4 fixed odd (15,9) equal: True
+-- Q4 done 115s
+Q5 L1: k0=1 (certificate 1); (n, bound, v_(k+1)<=2+v_k, #-inf in v_k, #components -inf->finite): [(2, 1.0, False, 8, 8), (4, 3.0, True, 0, 0), (6, 5.0, True, 0, 0), (8, 7.0, True, 0, 0)]; bounds n=2..60 all <= target: True, tight (== target) at all: True; base bounds equal certificate: True; v_k0, v_k0+1 equal certificate: True
+Q5 L2: k0=1 (certificate 1); (n, bound, v_(k+1)<=2+v_k, #-inf in v_k, #components -inf->finite): [(2, 1.0, False, 0, 0), (4, 3.0, True, 0, 0), (6, 5.0, True, 0, 0), (8, 7.0, True, 0, 0)]; bounds n=2..60 all <= target: True, tight (== target) at all: True; base bounds equal certificate: True; v_k0, v_k0+1 equal certificate: True
+Q5 U1: k0=0 (certificate 0); (n, bound, v_(k+1)<=2+v_k, #-inf in v_k, #components -inf->finite): [(2, 2.0, True, 0, 0), (4, 4.0, True, 0, 0), (6, 6.0, True, 0, 0), (8, 8.0, True, 0, 0)]; bounds n=2..60 all <= target: True, tight (== target) at all: True; base bounds equal certificate: True; v_k0, v_k0+1 equal certificate: True
+Q5 U2: k0=0 (certificate 0); (n, bound, v_(k+1)<=2+v_k, #-inf in v_k, #components -inf->finite): [(2, 2.0, True, 0, 0), (4, 4.0, True, 0, 0), (6, 6.0, True, 0, 0), (8, 8.0, True, 0, 0)]; bounds n=2..60 all <= target: True, tight (== target) at all: True; base bounds equal certificate: True; v_k0, v_k0+1 equal certificate: True
+Q5 U1_odd: k0=0 (certificate 0); (n, bound, v_(k+1)<=2+v_k, #-inf in v_k, #components -inf->finite): [(1, 1.0, True, 0, 0), (3, 3.0, True, 0, 0), (5, 5.0, True, 0, 0), (7, 7.0, True, 0, 0)]; bounds n=1..59 all <= target: True, tight (== target) at all: True; base bounds equal certificate: True; v_k0, v_k0+1 equal certificate: True
+Q5 U2_odd: k0=0 (certificate 0); (n, bound, v_(k+1)<=2+v_k, #-inf in v_k, #components -inf->finite): [(1, 1.0, True, 0, 0), (3, 3.0, True, 0, 0), (5, 5.0, True, 0, 0), (7, 7.0, True, 0, 0)]; bounds n=1..59 all <= target: True, tight (== target) at all: True; base bounds equal certificate: True; v_k0, v_k0+1 equal certificate: True
+Q5 control: U1 bound(2..10) = [2.0, 4.0, 6.0, 8.0, 10.0], L1 bound(2..10) = [1.0, 3.0, 5.0, 7.0, 9.0], L2 = [1.0, 3.0, 5.0, 7.0, 9.0]

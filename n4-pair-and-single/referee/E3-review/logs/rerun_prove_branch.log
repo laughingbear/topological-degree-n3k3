@@ -1,0 +1,8 @@
+fixed: {'max_FIX': 2, 'FIX>=2 feasible': True, 'cover_even: FIX>=2 and no cube UNSAT': True, 'cover_odd: FIX>=2 and no cube UNSAT': True}
+patterns with FIX >= 2: [[0, 0, 0, 0, 1, 0, 1], [0, 0, 0, 1, 1, 0, 0], [0, 0, 1, 0, 0, 0, 1], [0, 1, 0, 0, 1, 0, 0], [1, 0, 0, 0, 0, 0, 1]]
+U arc 1 {'even': (0, [[2, 3]]), 'odd': (0, [[1, 2]])}
+U arc 2 {'even': (0, [[2, 3]]), 'odd': (0, [[1, 2]])}
+even cases: 23 | arc 1: 11 | arc 2: 12 | state bits: [3, 5, 6] | k0 values: [0, 1] | table entries: 19088
+odd cases: 2 | arc 1: 1 | arc 2: 1 | state bits: [3] | k0 values: [0] | table entries: 160
+independence instances: [(25, 12, 28), (19, 8, 3), (27, 16, 3), (21, 9, 28), (23, 11, 3), (25, 15, 3), (13, 6, 3), (11, 6, 28)] | seconds 19.3
+THEOREM E3 COMPUTATION: ALL ASSERTIONS PASSED

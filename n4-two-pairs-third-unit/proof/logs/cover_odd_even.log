@@ -1,0 +1,22 @@
+built 8.1
+25 level 3 cases 25 k2 25 10.3
+50 level 3 cases 51 k2 49 11.6
+75 level 3 cases 76 k2 74 13.4
+100 level 3 cases 101 k2 99 15.4
+125 level 3 cases 127 k2 123 17.0
+150 level 3 cases 153 k2 147 17.9
+175 level 3 cases 183 k2 167 18.5
+  add bits (2, 1) [('ym', 'y', 'z')] -> 5
+200 level 3 cases 230 k2 168 20.0
+  add bits (1, 1) [('y', 'zm', 'w')] -> 5
+  add bits (2, 2) [('x', 'xp', 'z')] -> 5
+225 level 3 cases 266 k2 178 21.5
+  add bits (1, 1) [('y', 'x', 'zm')] -> 6
+250 level 3 cases 314 k2 178 23.6
+275 level 3 cases 361 k2 181 25.1
+300 level 3 cases 405 k2 187 26.0
+325 level 3 cases 453 k2 189 27.4
+350 level 3 cases 502 k2 190 29.0
+375 level 3 cases 546 k2 196 30.3
+400 level 3 cases 591 k2 201 31.6
+FAIL

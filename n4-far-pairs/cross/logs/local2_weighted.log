@@ -1,0 +1,57 @@
+WE=1 WC=1
+{"T": 50, "result": "SAT", "value": 56, "sec": 3.7}
+{"T": 57, "result": "UNSAT", "value": null, "sec": 20.2}
+{"Tmax": 56, "bound_S": 28, "norm": 4}
+WE=1 WC=2
+{"T": 80, "result": "SAT", "value": 88, "sec": 4.4}
+{"T": 89, "result": "SAT", "value": 94, "sec": 18.2}
+{"T": 95, "result": "SAT", "value": 96, "sec": 1.5}
+{"T": 97, "result": "UNSAT", "value": null, "sec": 19.0}
+{"Tmax": 96, "bound_S": 38, "norm": 4}
+WE=1 WC=3
+{"T": 110, "result": "SAT", "value": 118, "sec": 2.2}
+{"T": 119, "result": "SAT", "value": 130, "sec": 1.1}
+{"T": 131, "result": "SAT", "value": 136, "sec": 0.0}
+{"T": 137, "result": "UNSAT", "value": null, "sec": 18.7}
+{"Tmax": 136, "bound_S": 48, "norm": 4}
+WE=0 WC=1
+{"T": 30, "result": "SAT", "value": 32, "sec": 0.2}
+{"T": 33, "result": "SAT", "value": 36, "sec": 0.3}
+{"T": 37, "result": "SAT", "value": 40, "sec": 0.1}
+{"T": 41, "result": "UNSAT", "value": null, "sec": 0.8}
+{"Tmax": 40, "bound_S": 24, "norm": 4}
+WE=2 WC=1
+{"T": 60, "result": "SAT", "value": 64, "sec": 2.8}
+{"T": 65, "result": "SAT", "value": 72, "sec": 1.8}
+{"T": 73, "result": "UNSAT", "value": null, "sec": 34.1}
+{"Tmax": 72, "bound_S": 32, "norm": 4}
+WE=0 WC=1 V=21 U=0,1,9,10 fam=none
+{"T": 30, "result": "SAT", "value": 34, "sec": 0.0}
+{"T": 35, "result": "SAT", "value": 38, "sec": 0.0}
+{"T": 39, "result": "SAT", "value": 42, "sec": 0.0}
+{"T": 43, "result": "SAT", "value": 44, "sec": 0.0}
+{"T": 45, "result": "UNSAT", "value": null, "sec": 0.0}
+{"Tmax": 44, "bound_S": 25, "norm": 4}
+WE=1 WC=0 V=21 U=0,1,9,10 fam=all
+{"T": 8, "result": "SAT", "value": 12, "sec": 0.1}
+{"T": 13, "result": "SAT", "value": 16, "sec": 0.1}
+{"T": 17, "result": "UNSAT", "value": null, "sec": 0.1}
+{"Tmax": 16, "bound_S": 18, "norm": 4}
+WE=1 WC=0 V=21 U=0,1,9,10 fam=none
+{"T": 8, "result": "SAT", "value": 14, "sec": 0.0}
+{"T": 15, "result": "SAT", "value": 16, "sec": 0.0}
+{"T": 17, "result": "UNSAT", "value": null, "sec": 0.0}
+{"Tmax": 16, "bound_S": 18, "norm": 4}
+WE=0 WC=1 V=25 U=0,1,11,12 fam=all
+{"T": 30, "result": "SAT", "value": 32, "sec": 0.2}
+{"T": 33, "result": "SAT", "value": 36, "sec": 0.3}
+{"T": 37, "result": "SAT", "value": 40, "sec": 0.1}
+{"T": 41, "result": "UNSAT", "value": null, "sec": 1.0}
+{"Tmax": 40, "bound_S": 32, "norm": 4}
+WE=0 WC=1 V=22 U=0,1,9,10 fam=all
+{"T": 30, "result": "SAT", "value": 32, "sec": 0.2}
+{"T": 33, "result": "SAT", "value": 34, "sec": 0.0}
+{"T": 35, "result": "SAT", "value": 38, "sec": 0.0}
+{"T": 39, "result": "SAT", "value": 40, "sec": 0.2}
+{"T": 41, "result": "UNSAT", "value": null, "sec": 0.9}
+{"Tmax": 40, "bound_S": 26, "norm": 4}

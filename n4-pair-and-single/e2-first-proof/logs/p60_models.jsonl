@@ -1,0 +1,18 @@
+{"V": 15, "t": 6, "steps_checked": 1590, "violations": 0, "tight": 817, "case": "any f"}
+{"V": 15, "t": 6, "steps_checked": 450, "violations": 0, "tight": 326, "case": "a=-,b=-"}
+{"V": 15, "t": 6, "steps_checked": 1057, "violations": 0, "tight": 808, "case": "b=+,c=+"}
+{"V": 15, "t": 8, "steps_checked": 1560, "violations": 0, "tight": 785, "case": "any f"}
+{"V": 15, "t": 8, "steps_checked": 735, "violations": 0, "tight": 591, "case": "a=-,b=-"}
+{"V": 15, "t": 8, "steps_checked": 735, "violations": 0, "tight": 543, "case": "b=+,c=+"}
+{"V": 17, "t": 8, "steps_checked": 1980, "violations": 0, "tight": 1144, "case": "any f"}
+{"V": 17, "t": 8, "steps_checked": 790, "violations": 0, "tight": 582, "case": "a=-,b=-"}
+{"V": 17, "t": 8, "steps_checked": 1134, "violations": 0, "tight": 817, "case": "b=+,c=+"}
+{"V": 19, "t": 10, "steps_checked": 2268, "violations": 0, "tight": 1201, "case": "any f"}
+{"V": 19, "t": 10, "steps_checked": 1099, "violations": 0, "tight": 684, "case": "a=-,b=-"}
+{"V": 19, "t": 10, "steps_checked": 1120, "violations": 0, "tight": 824, "case": "b=+,c=+"}
+{"V": 21, "t": 8, "steps_checked": 2656, "violations": 0, "tight": 1349, "case": "any f"}
+{"V": 21, "t": 8, "steps_checked": 800, "violations": 0, "tight": 599, "case": "a=-,b=-"}
+{"V": 21, "t": 8, "steps_checked": 1793, "violations": 0, "tight": 1381, "case": "b=+,c=+"}
+{"V": 15, "t": 7, "steps_checked": 1710, "violations": 0, "tight": 881, "case": "odd, any f"}
+{"V": 17, "t": 5, "steps_checked": 1896, "violations": 0, "tight": 1020, "case": "odd, any f"}
+{"V": 19, "t": 9, "steps_checked": 2380, "violations": 0, "tight": 1365, "case": "odd, any f"}

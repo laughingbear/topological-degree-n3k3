@@ -1,0 +1,21 @@
+L3: every slot of every fan at V=13 and V=21 (wrap-around facets included), both partner positions, all 16 sign vectors of the four brackets: 15168 cases; (value partner out, value partner in) patterns that occur: [(-1, 0), (0, -1), (0, 0), (0, 1), (1, 0)]  -> never nonzero in both states
+value unchanged by twisting at points outside the slot's five points: True
+slot of u=0 edge (8,9), other pair (9, 10): max 4-state sum = 1; #nonzero states -> #sign vectors [(0, 8), (1, 8)]
+slot of u=0 edge (9,10), other pair (9, 10): max 4-state sum = 1; #nonzero states -> #sign vectors [(0, 8), (1, 8)]
+slot of u=0 edge (10,11), other pair (9, 10): max 4-state sum = 1; #nonzero states -> #sign vectors [(0, 8), (1, 8)]
+slot of u=1 edge (8,9), other pair (9, 10): max 4-state sum = 1; #nonzero states -> #sign vectors [(0, 8), (1, 8)]
+slot of u=1 edge (9,10), other pair (9, 10): max 4-state sum = 1; #nonzero states -> #sign vectors [(0, 8), (1, 8)]
+slot of u=1 edge (10,11), other pair (9, 10): max 4-state sum = 1; #nonzero states -> #sign vectors [(0, 8), (1, 8)]
+slot of u=0 edge (11,12), other pair (9, 10): max 4-state sum = 2; #nonzero states -> #sign vectors [(0, 12), (2, 4)]
+slot of u=0 edge (6,7), other pair (9, 10): max 4-state sum = 2; #nonzero states -> #sign vectors [(0, 12), (2, 4)]
+own slots (u, j) of pair (7,8), r=3: [(7, 4), (7, 9), (7, 10), (8, 4), (8, 5), (8, 10)]
+the six own slots are exactly the two end triples of Theorem C1: True
+end triple (y+2 of y, y+3 of y, y+3 of x): 6 (slot,state) terms on 9 brackets; exhaustive max of the sum over both partner states = 2 (attained by 24 of 512 sign vectors)
+end triple (y-3 of y, y-3 of x, y-2 of x): 6 (slot,state) terms on 9 brackets; exhaustive max of the sum over both partner states = 2 (attained by 24 of 512 sign vectors)
+all six own slots: 12 (slot,state) terms on 17 brackets; exhaustive max of the sum over both partner states = 4 (attained by 288 of 131072 sign vectors)
+=> average over the two partner states of the own-slot values <= 4/2 = 2.0 for every sign function (no (R), no GP needed)
+pair (20,0) at V=21: 17 brackets, exhaustive max own sum over both states = 4
+pair (19,20) at V=21: 17 brackets, exhaustive max own sum over both states = 4
+pair (18,19) at V=21: 17 brackets, exhaustive max own sum over both states = 4
+pair (0,1) at V=21: 17 brackets, exhaustive max own sum over both states = 4
+pair (2,3) at V=21: 17 brackets, exhaustive max own sum over both states = 4

@@ -1,0 +1,33 @@
+{"V": 11, "t": 3, "arcs": [1, 7], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 11, "t": 4, "arcs": [2, 6], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 11, "t": 5, "arcs": [3, 5], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 11, "t": 6, "arcs": [4, 4], "result": "UNSAT", "ruleE_predicts": "UNSAT", "match": true, "test": "P48"}
+{"V": 13, "t": 3, "arcs": [1, 9], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 13, "t": 4, "arcs": [2, 8], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 13, "t": 5, "arcs": [3, 7], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 13, "t": 6, "arcs": [4, 6], "result": "UNSAT", "ruleE_predicts": "UNSAT", "match": true, "test": "P48"}
+{"V": 13, "t": 7, "arcs": [5, 5], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 15, "t": 3, "arcs": [1, 11], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 15, "t": 4, "arcs": [2, 10], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 15, "t": 5, "arcs": [3, 9], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 15, "t": 6, "arcs": [4, 8], "result": "UNSAT", "ruleE_predicts": "UNSAT", "match": true, "test": "P48"}
+{"V": 15, "t": 7, "arcs": [5, 7], "result": "SAT", "ruleE_predicts": "SAT", "match": true, "test": "P48"}
+{"V": 15, "t": 8, "arcs": [6, 6], "result": "UNSAT", "ruleE_predicts": "UNSAT", "match": true, "test": "P48"}
+{"test": "P49/P50", "V": 11, "t": 4, "arcs": [2, 6], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 4, "2b": 8, "fxtransfer": "SAT"}
+{"test": "P49/P50", "V": 11, "t": 5, "arcs": [3, 5], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 4, "2b": 8, "fxtransfer": "SAT"}
+{"test": "P49/P50", "V": 11, "t": 6, "arcs": [4, 4], "dec_steps": "UNSAT", "dec_card": "UNSAT", "max_steps": 3, "2b": 8, "fxtransfer": "UNSAT"}
+{"test": "P49/P50", "V": 13, "t": 4, "arcs": [2, 8], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 6, "2b": 10, "fxtransfer": "SAT"}
+{"test": "P49/P50", "V": 13, "t": 5, "arcs": [3, 7], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 6, "2b": 10, "fxtransfer": "SAT"}
+{"test": "P49/P50", "V": 13, "t": 6, "arcs": [4, 6], "dec_steps": "UNSAT", "dec_card": "UNSAT", "max_steps": 5, "2b": 10, "fxtransfer": "UNSAT"}
+{"test": "P49/P50", "V": 13, "t": 7, "arcs": [5, 5], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 6, "2b": 10, "fxtransfer": "SAT"}
+{"test": "P49/P50", "V": 15, "t": 4, "arcs": [2, 10], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 8, "2b": 12, "fxtransfer": "SAT"}
+{"test": "P49/P50", "V": 15, "t": 5, "arcs": [3, 9], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 8, "2b": 12, "fxtransfer": "SAT"}
+{"test": "P49/P50", "V": 15, "t": 6, "arcs": [4, 8], "dec_steps": "UNSAT", "dec_card": "UNSAT", "max_steps": 7, "2b": 12, "fxtransfer": "UNSAT"}
+{"test": "P49/P50", "V": 15, "t": 7, "arcs": [5, 7], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 8, "2b": 12, "fxtransfer": "SAT"}
+{"test": "P49/P50", "V": 15, "t": 8, "arcs": [6, 6], "dec_steps": "UNSAT", "dec_card": "UNSAT", "max_steps": 7, "2b": 12, "fxtransfer": "UNSAT"}
+{"test": "P49/P50", "V": 17, "t": 4, "arcs": [2, 12], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 10, "2b": 14}
+{"test": "P49/P50", "V": 17, "t": 5, "arcs": [3, 11], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 10, "2b": 14}
+{"test": "P49/P50", "V": 17, "t": 6, "arcs": [4, 10], "dec_steps": "UNSAT", "dec_card": "UNSAT", "max_steps": 9, "2b": 14}
+{"test": "P49/P50", "V": 17, "t": 7, "arcs": [5, 9], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 10, "2b": 14}
+{"test": "P49/P50", "V": 17, "t": 8, "arcs": [6, 8], "dec_steps": "UNSAT", "dec_card": "UNSAT", "max_steps": 9, "2b": 14}
+{"test": "P49/P50", "V": 17, "t": 9, "arcs": [7, 7], "dec_steps": "SAT", "dec_card": "SAT", "max_steps": 10, "2b": 14}

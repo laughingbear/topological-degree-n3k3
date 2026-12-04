@@ -1,0 +1,39 @@
+V=21 (y,x,z,w)=(0,1,9,10); ten points [0, 1, 2, 8, 9, 10, 11, 12, 19, 20]; hypothesis: 252 (R) five-sets, 210 six-sets x 15 GP relations
+ordering (0, 1, 9, 10): CNF 6704 vars 52392 clauses; Glucose4 UNSAT; DRUP 252 lemmas; drat-trim VERIFIED: True; {'cadical195': 'UNSAT', 'minisat22': 'UNSAT', 'lingeling': 'UNSAT'}; ">= 10": SAT True, evaluated sum 10, (R)/GP violations on the ten points (0, 0) [0s]
+ordering (0, 1, 10, 9): CNF 6704 vars 52392 clauses; Glucose4 UNSAT; DRUP 304 lemmas; drat-trim VERIFIED: True; {'cadical195': 'UNSAT', 'minisat22': 'UNSAT', 'lingeling': 'UNSAT'}; ">= 10": SAT True, evaluated sum 10, (R)/GP violations on the ten points (0, 0) [1s]
+ordering (1, 0, 9, 10): CNF 6704 vars 52392 clauses; Glucose4 UNSAT; DRUP 218 lemmas; drat-trim VERIFIED: True; {'cadical195': 'UNSAT', 'minisat22': 'UNSAT', 'lingeling': 'UNSAT'}; ">= 10": SAT True, evaluated sum 10, (R)/GP violations on the ten points (0, 0) [1s]
+ordering (1, 0, 10, 9): CNF 6704 vars 52392 clauses; Glucose4 UNSAT; DRUP 196 lemmas; drat-trim VERIFIED: True; {'cadical195': 'UNSAT', 'minisat22': 'UNSAT', 'lingeling': 'UNSAT'}; ">= 10": SAT True, evaluated sum 10, (R)/GP violations on the ten points (0, 0) [1s]
+ordering (9, 10, 0, 1): CNF 6704 vars 52392 clauses; Glucose4 UNSAT; DRUP 231 lemmas; drat-trim VERIFIED: True; {'cadical195': 'UNSAT', 'minisat22': 'UNSAT', 'lingeling': 'UNSAT'}; ">= 10": SAT True, evaluated sum 10, (R)/GP violations on the ten points (0, 0) [1s]
+ordering (9, 10, 1, 0): CNF 6704 vars 52392 clauses; Glucose4 UNSAT; DRUP 283 lemmas; drat-trim VERIFIED: True; {'cadical195': 'UNSAT', 'minisat22': 'UNSAT', 'lingeling': 'UNSAT'}; ">= 10": SAT True, evaluated sum 10, (R)/GP violations on the ten points (0, 0) [0s]
+ordering (10, 9, 0, 1): CNF 6704 vars 52392 clauses; Glucose4 UNSAT; DRUP 282 lemmas; drat-trim VERIFIED: True; {'cadical195': 'UNSAT', 'minisat22': 'UNSAT', 'lingeling': 'UNSAT'}; ">= 10": SAT True, evaluated sum 10, (R)/GP violations on the ten points (0, 0) [0s]
+ordering (10, 9, 1, 0): CNF 6704 vars 52392 clauses; Glucose4 UNSAT; DRUP 292 lemmas; drat-trim VERIFIED: True; {'cadical195': 'UNSAT', 'minisat22': 'UNSAT', 'lingeling': 'UNSAT'}; ">= 10": SAT True, evaluated sum 10, (R)/GP violations on the ten points (0, 0) [0s]
+--- label invariance: same statement at other label sets (">= 11" must be UNSAT, ">= 10" SAT), solver cadical195 + glucose4 ---
+V=21 (y,x,z,w)=(1,2,10,11): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(2,3,11,12): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(3,4,12,13): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(4,5,13,14): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(5,6,14,15): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(6,7,15,16): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(7,8,16,17): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(8,9,17,18): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(9,10,18,19): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(10,11,19,20): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(11,12,20,0): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(12,13,0,1): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(13,14,1,2): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(14,15,2,3): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(15,16,3,4): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(16,17,4,5): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(17,18,5,6): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(18,19,6,7): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(19,20,7,8): 8 orderings, max = 10 in 8 of 8
+V=21 (y,x,z,w)=(20,0,8,9): 8 orderings, max = 10 in 8 of 8
+V=23 (y,x,z,w)=(0,1,10,11): 8 orderings, max = 10 in 8 of 8
+V=25 (y,x,z,w)=(0,1,11,12): 8 orderings, max = 10 in 8 of 8
+V=25 (y,x,z,w)=(0,1,12,13): 8 orderings, max = 10 in 8 of 8
+V=22 (y,x,z,w)=(0,1,9,10): 8 orderings, max = 10 in 8 of 8
+V=24 (y,x,z,w)=(3,4,13,14): 8 orderings, max = 10 in 8 of 8
+V=17 (y,x,z,w)=(0,1,8,9): 8 orderings, max = 10 in 8 of 8
+V=19 (y,x,z,w)=(0,1,8,9): 8 orderings, max = 10 in 8 of 8
+V=19 (y,x,z,w)=(0,1,9,10): 8 orderings, max = 10 in 8 of 8
+label invariance: 224 instances, 0 deviations

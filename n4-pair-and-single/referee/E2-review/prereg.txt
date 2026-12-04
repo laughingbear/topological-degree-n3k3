@@ -1,0 +1,18 @@
+2026-12-03 23:01:06 UTC
+COLD REVIEW of Theorem E2 / E1' -- referee pre-registration. Written BEFORE any referee computation.
+Read so far: claim document, refenc.py, tchain.py, abschain.py, prove_ruleE.py, prereg3.txt, transfer record. NOT yet read: certificate.json numbers.
+Hand checks done before computing: C1 (slot rule), C2 (Lemma T, D/A pattern), C3 (decomposition), C7 (assembly) -- no error found by hand.
+Q1 (C1): my slot formula (g>0,h<0,R'(j)>0,R'(j+1)<0 / reversed) equals refenc.ev_slot on random chi, all u, all slots, random twists,
+    V = 9, 11 (wrap-around included). Expect 100% equal (95%).
+Q2 (C2): with NO relations, for fan t with twist {0,1}: [w_t >= b] <=> [D-steps +1, row alternates, A-steps != -1]; and w_t >= b+1 UNSAT.
+    z3, V = 9, 11, 13, several t. Expect all UNSAT for the XOR (95%).
+Q3 (C6): my own tables (own encoder built from the facet definition, z3 solver, instance (V,t) = (23,12), other step positions than the author's)
+    equal certificate.json entry by entry for L1, L2, U1, U2 (L, R, D, A), and for odd U1, U2 at (23,11). Expect equal (85%). Rival: a mismatch
+    localised in a boundary vector (10%), other (5%).
+Q4 (C5): the same tables at the SMALLEST instances (V,t) = (11,6) [n = m = 2] and (13,6),(13,8) and odd (9,5) [n = m = 1], where points are adjacent
+    to F7, equal the canonical ones wherever the model exists. Expect equal (90%).
+Q5 (C6): my max-plus (float -inf arithmetic, own code): k0 = 1 for L1, L2; k0 = 0 for U1, U2 and odd U; base bounds L1/L2: 1 (n=2), 3 (n=4);
+    U: 2 (n=2); odd U: 1 (n=1). Expect as stated (85%, conditional on Q3).
+Q6 (C6, Lemma F): max fix = 0; fix >= 0 forces a<=b'<=c. Per (a,b',c) maximum of fix: 0 on the four monotone triples, <= -1 on the other four (90%).
+Q7 (direct): CP-SAT optimisation (objective, no Lemma T: cardinality w_t >= b) on my own full transfer instance, V = 11, 13, 15, every t = 3..V-2:
+    max(w_0+w_1) <= 2b-5 for even t in [6,V-5]; <= 2b-4 for odd t in [5,V-4]. Expect equality in both (80%); must be <= if theorem true.

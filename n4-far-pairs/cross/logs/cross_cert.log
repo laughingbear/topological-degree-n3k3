@@ -1,0 +1,2 @@
+instance: 8289 variables 33551 clauses; solver says UNSAT
+proof: 2240 lemmas checked by unit propagation, all RUP: True, empty clause derived: True

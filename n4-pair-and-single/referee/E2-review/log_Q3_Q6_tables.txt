@@ -1,0 +1,11 @@
+2026-12-03 23:02:04 UTC
+Q3/Q6 referee tables (own encoder rev.py, z3) vs logs/certificate.json
+even (23,12) L1: steps at j=5(D),6(A); first=D last=D; L slots 1, R slots 2; equal to certificate: {'L': True, 'R': True, 'D': True, 'A': True, 'first': True}; 9s
+even (23,12) L2: steps at j=18(D),17(A); first=D last=D; L slots 2, R slots 1; equal to certificate: {'L': True, 'R': True, 'D': True, 'A': True, 'first': True}; 18s
+even (23,12) U1: steps at j=5(D),6(A); first=D last=D; L slots 1, R slots 2; equal to certificate: {'L': True, 'R': True, 'D': True, 'A': True, 'first': True}; 21s
+even (23,12) U2: steps at j=18(D),17(A); first=D last=D; L slots 2, R slots 1; equal to certificate: {'L': True, 'R': True, 'D': True, 'A': True, 'first': True}; 25s
+Lemma F even (23,12): {'max_fix': 0, '---': 0, '--+': 0, '-+-': -1, '-++': 0, '+--': -1, '+-+': -1, '++-': -1, '+++': 0}
+odd (23,11) U1: steps at j=6(D),7(A); first=A last=D; equal to certificate: {'L': True, 'R': True, 'D': True, 'A': True, 'first': True}
+odd (23,11) U2: steps at j=15(D),16(A); first=D last=A; equal to certificate: {'L': True, 'R': True, 'D': True, 'A': True, 'first': True}
+Lemma F odd (23,11): {'max_fix': 0, '---': 0, '--+': 0, '-+-': -1, '-++': 0, '+--': -1, '+-+': -1, '++-': -1, '+++': 0}
+seconds 32

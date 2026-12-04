@@ -1,0 +1,1 @@
+slot rule (g>0,h<0,r0>0,r1<0 <=> +1; all reversed <=> -1) vs refenc.ev_slot: 768 (slot, sign pattern) cases at (V,t)=(11,6),(13,5), fans 0,1,t: all equal

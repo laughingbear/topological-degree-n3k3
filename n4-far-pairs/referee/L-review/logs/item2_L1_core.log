@@ -1,0 +1,8 @@
+python 3.13.18, python-sat 1.9.dev25; solvers: CaDiCaL 1.5.3 (Cadical153), Glucose 4.1 (Glucose4), MiniSat 2.2 (Minisat22) as bundled in python-sat
+points used by the minimal family: [0, 1, 2, 8, 9, 10, 11, 12, 19, 20] | #five 7 #six 17
+number of cross (u,j,N) terms: 112 (4 fans x 4 states x 7 slots)
+L1 own encoder, V=21 (0,1,9,10), 7 fives + 17 sixes, CROSS >= 40: vars 12988 clauses 27182: {'cadical153': 'SAT(model re-evaluated: CROSS=40, constraints hold) 0.0s', 'glucose4': 'SAT(model re-evaluated: CROSS=40, constraints hold) 0.1s', 'minisat22': 'SAT(model re-evaluated: CROSS=40, constraints hold) 0.0s'}
+L1 own encoder, V=21 (0,1,9,10), 7 fives + 17 sixes, CROSS >= 41: vars 12907 clauses 27022: {'cadical153': 'UNSAT 0.2s', 'glucose4': 'UNSAT 0.1s', 'minisat22': 'UNSAT 0.2s'}
+  same, CROSS >= 41 with totalizer cardinality: {'cadical153': 'UNSAT 0.1s', 'glucose4': 'UNSAT 0.1s', 'minisat22': 'UNSAT 0.0s'}
+without (R) (17 sixes only), CROSS >= 41: {'cadical153': 'SAT(model re-evaluated: CROSS=44, constraints hold) 0.0s'}
+without GP (7 fives only), CROSS >= 41: {'cadical153': 'SAT(model re-evaluated: CROSS=44, constraints hold) 0.0s'}

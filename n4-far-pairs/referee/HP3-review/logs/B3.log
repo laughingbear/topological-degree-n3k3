@@ -1,0 +1,14 @@
+B3 V=13 U=(0, 1, 5, 6): d = z-x = 4, d' = V-2-d = 7; slots per pair by kind: {('P', 'end'): 6, ('P', 'cross'): 6, ('P', 'mid'): 6, ('Q', 'end'): 6, ('Q', 'mid'): 6, ('Q', 'cross'): 6}
+    budget P: 6 cross x 1 + 6 middle x 2 + (6 end x 2 - 2 per triple x 2) = 26  (4V-26 = 26)
+    budget Q: 6 cross x 1 + 6 middle x 2 + (6 end x 2 - 2 per triple x 2) = 26  (4V-26 = 26)
+    free sign patterns, N_P >= 26 / >= 27: {(26, 'cadical195'): 'SAT', (26, 'glucose4'): 'SAT', (27, 'cadical195'): 'UNSAT', (27, 'glucose4'): 'UNSAT'}
+    free sign patterns, N_Q >= 26 / >= 27: {(26, 'cadical195'): 'SAT', (26, 'glucose4'): 'SAT', (27, 'cadical195'): 'UNSAT', (27, 'glucose4'): 'UNSAT'}
+    40 models in 153 tries: S(sorted ordering) {11: 40}; all-24-orderings value sets {(11,): 40}; N {44: 40}; first model (R),GP violations (0, 0)
+    (cross, middle, end-triple) deficits -> models: {(6, 0, 2): 4, (4, 4, 0): 13, (8, 0, 0): 12, (6, 2, 0): 7, (2, 6, 0): 2, (4, 2, 2): 2}
+B3 V=13 U=(0, 1, 6, 7): d = z-x = 5, d' = V-2-d = 6; slots per pair by kind: {('P', 'end'): 6, ('P', 'mid'): 6, ('P', 'cross'): 6, ('Q', 'end'): 6, ('Q', 'mid'): 6, ('Q', 'cross'): 6}
+    budget P: 6 cross x 1 + 6 middle x 2 + (6 end x 2 - 2 per triple x 2) = 26  (4V-26 = 26)
+    budget Q: 6 cross x 1 + 6 middle x 2 + (6 end x 2 - 2 per triple x 2) = 26  (4V-26 = 26)
+    free sign patterns, N_P >= 26 / >= 27: {(26, 'cadical195'): 'SAT', (26, 'glucose4'): 'SAT', (27, 'cadical195'): 'UNSAT', (27, 'glucose4'): 'UNSAT'}
+    free sign patterns, N_Q >= 26 / >= 27: {(26, 'cadical195'): 'SAT', (26, 'glucose4'): 'SAT', (27, 'cadical195'): 'UNSAT', (27, 'glucose4'): 'UNSAT'}
+    40 models in 203 tries: S(sorted ordering) {11: 40}; all-24-orderings value sets {(11,): 40}; N {44: 40}; first model (R),GP violations (0, 0)
+    (cross, middle, end-triple) deficits -> models: {(4, 4, 0): 20, (2, 6, 0): 12, (8, 0, 0): 8}

@@ -1,0 +1,7 @@
+inequalities with |S| <= 3: 3682 (pattern maxima; the three lossy 3-sets with their (R)+GP maxima [(['y:8', 'z:0', 'z:20'], 1), (['y:9', 'z:0', 'z:20'], 1), (['w:0', 'w:20', 'y:10'], 1)]) [17s]
+LP bound from |S| <= 3: pattern-level inequalities only: 12.3333; with the three lossy 3-set lemmas: 12.3333  (need < 11)
+  size 4 round 1: +0 inequalities (R+GP maxima computed for 250 sets) -> LP bound 12.3333 [53s]
+  size 5 round 1: +0 inequalities (R+GP maxima computed for 12 sets) -> LP bound 12.3333 [77s]
+  size 6 round 1: +0 inequalities (R+GP maxima computed for 0 sets) -> LP bound 12.3333 [96s]
+LP history (max size, #inequalities, bound): [(3, 3682, 12.3333), (4, 3682, 12.3333), (5, 3682, 12.3333), (6, 3682, 12.3333)]
+final LP bound 12.3333; active inequalities 15, of which lossy (need (R)+GP) 1; sizes of lossy active sets [3]

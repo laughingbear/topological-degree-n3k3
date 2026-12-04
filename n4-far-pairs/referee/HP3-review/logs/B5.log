@@ -1,0 +1,15 @@
+B5 V=13 U=(0, 1, 6, 7) K=12: minimal six-set families inside ">=3 of U" (372 six-sets)
+    seed 0: 42 six-sets; deletion-minimal verified: True; points [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] [5s]
+    seed 1: 42 six-sets; deletion-minimal verified: True; points [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] [0s]
+    six-sets by number of points of U: {3: 33, 4: 9}
+    family re-checked from scratch: {'cadical195': 'UNSAT', 'minisat22': 'UNSAT'}
+    six-sets by number of points of U: {3: 33, 4: 9}
+    family re-checked from scratch: {'cadical195': 'UNSAT', 'minisat22': 'UNSAT'}
+B5 V=13 U=(0, 1, 5, 6) K=12: minimal six-set families inside ">=3 of U" (372 six-sets)
+    seed 0: 53 six-sets; deletion-minimal verified: True; points [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] [6s]
+    six-sets by number of points of U: {3: 46, 4: 7}
+    family re-checked from scratch: {'cadical195': 'UNSAT', 'minisat22': 'UNSAT'}
+B5 V=15 U=(0, 1, 7, 8) K=16: minimal six-set families inside ">=3 of U" (715 six-sets)
+    seed 0: 60 six-sets; deletion-minimal verified: True; points [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] [9s]
+    six-sets by number of points of U: {3: 50, 4: 10}
+    family re-checked from scratch: {'cadical195': 'UNSAT', 'minisat22': 'UNSAT'}

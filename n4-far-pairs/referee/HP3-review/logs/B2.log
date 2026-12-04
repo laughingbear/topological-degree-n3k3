@@ -1,0 +1,18 @@
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=2 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=3 (924 six-sets), K=12: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'} 
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=4 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=7 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=8 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=9 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=10 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=11 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 5, 6) drop GP through v=12 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=2 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=3 (924 six-sets), K=12: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'} 
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=4 (924 six-sets), K=12: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'} 
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=5 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 13, 13, 13, 13]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=8 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=9 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=10 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=11 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0
+B2 V=13 U=(0, 1, 6, 7) drop GP through v=12 (924 six-sets), K=12: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [12, 12, 12, 12, 12, 12, 12, 12]; GP violations inside the family 0; (R) violations 0

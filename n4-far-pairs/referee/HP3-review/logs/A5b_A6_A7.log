@@ -1,0 +1,14 @@
+A5 four slots y:10,w:19,w:20,w:0 (states of ordering yxzw): sum >= 2, relations=none: {'cadical195': 'SAT', 'glucose4': 'SAT', 'minisat22': 'SAT'}
+A5 four slots y:10,w:19,w:20,w:0 (states of ordering yxzw): sum >= 3, relations=none: {'cadical195': 'SAT', 'glucose4': 'SAT', 'minisat22': 'SAT'}
+A5 four slots y:10,w:19,w:20,w:0 (states of ordering yxzw): sum >= 2, relations=one: {'cadical195': 'SAT', 'glucose4': 'SAT', 'minisat22': 'SAT'}
+A5 four slots y:10,w:19,w:20,w:0 (states of ordering yxzw): sum >= 3, relations=one: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT', 'minisat22': 'UNSAT'}
+y:10=w:19=w:0=+1, relation, and w:20 != -1 : UNSAT (so w:20 = -1 is forced)
+y:10=w:19=w:0=+1 with the relation (w:20 free): SAT
+A6 set y:9,z:0,z:20 : cadical195 pattern >=2 True pattern >=3 False | R+GP >=1 True R+GP >=2 False
+A6 set y:9,z:0,z:20 : glucose4 pattern >=2 True pattern >=3 False | R+GP >=1 True R+GP >=2 False
+A6 set y:9,z:0,z:20 : minisat22 pattern >=2 True pattern >=3 False | R+GP >=1 True R+GP >=2 False
+lossy sets of size 1 or 2 (pattern max not reached with R+GP): [] [18s]
+lossy sets of size 3: 3 of 3276 [156s]
+    (['y:8', 'z:0', 'z:20'], 2)
+    (['y:9', 'z:0', 'z:20'], 2)
+    (['w:0', 'w:20', 'y:10'], 2)

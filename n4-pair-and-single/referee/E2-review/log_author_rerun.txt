@@ -1,0 +1,13 @@
+2026-12-03 23:06:57 UTC
+author's prove_ruleE.py re-run (CaDiCaL via python-sat, clean copy of tchain.py/abschain.py/prove_ruleE.py): exit 0; output equals shipped logs/certificate.json (all keys but 'seconds'): True
+--- stdout ---
+fixed (even): {'max_fix': 0, 'fix>=0 feasible': True, 'L3 a=>b': True, 'L3 a=>c': True, 'L3 b=>c': True}
+fixed (odd): {'max_fix': 0, 'fix>=0 feasible': True, 'L3 a=>b': True, 'L3 a=>c': True, 'L3 b=>c': True}
+L1 k0 = 1 bounds [(2, 1), (4, 3)]
+L2 k0 = 1 bounds [(2, 1), (4, 3)]
+U1 k0 = 0 bounds [(2, 2)]
+U2 k0 = 0 bounds [(2, 2)]
+U1_odd k0 = 0 bounds [(1, 1)]
+U2_odd k0 = 0 bounds [(1, 1)]
+independence checks passed: 5 + 3 | seconds 4.9
+THEOREM E2 COMPUTATION: ALL ASSERTIONS PASSED

@@ -1,0 +1,17 @@
+cover ok; kept 148 of 732 {(1, 1): 101, (1, 2): 13, (2, 1): 33, (2, 2): 1} 2.0
+0 1 2 cube 15 bits 4 ok True k0 0 7.4 s; total 9.4
+10 1 1 cube 15 bits 4 ok True k0 0 0.8 s; total 29.0
+20 2 1 cube 14 bits 6 ok True k0 1 2.9 s; total 41.8
+30 1 1 cube 2 bits 4 ok True k0 0 0.5 s; total 51.7
+40 2 1 cube 10 bits 2 ok True k0 0 0.4 s; total 66.2
+50 1 1 cube 3 bits 4 ok True k0 0 0.6 s; total 72.9
+60 2 1 cube 12 bits 5 ok True k0 0 1.2 s; total 83.1
+70 1 1 cube 9 bits 5 ok True k0 0 1.2 s; total 94.3
+80 1 1 cube 7 bits 4 ok True k0 0 0.6 s; total 117.5
+90 1 1 cube 12 bits 7 ok True k0 0 10.1 s; total 170.7
+100 1 1 cube 11 bits 5 ok True k0 0 1.2 s; total 192.8
+110 1 1 cube 14 bits 7 ok True k0 0 7.4 s; total 246.4
+120 1 1 cube 11 bits 6 ok True k0 1 2.5 s; total 287.8
+130 1 1 cube 10 bits 7 ok True k0 0 6.2 s; total 306.5
+140 1 1 cube 3 bits 5 ok True k0 0 0.7 s; total 336.2
+DONE [4, 1] kept 148 verified ok 148 failed 0 seconds 406.7

@@ -1,0 +1,7 @@
+relabelled minimal family (7 fives, 17 sixes mapped run-to-run), V=16: 16 placements (y,z); CROSS>=41 UNSAT in 16, CROSS>=40 SAT in 16; placements with wrap edge (V-1,0) inside run A: 7, inside run B: 7, with a pair ON the wrap edge: 2, with adjacent windows (distance 0): 16  [4s]
+relabelled minimal family (7 fives, 17 sixes mapped run-to-run), V=17: 34 placements (y,z); CROSS>=41 UNSAT in 34, CROSS>=40 SAT in 34; placements with wrap edge (V-1,0) inside run A: 14, inside run B: 14, with a pair ON the wrap edge: 4, with adjacent windows (distance 0): 34  [11s]
+relabelled minimal family (7 fives, 17 sixes mapped run-to-run), V=19: 76 placements (y,z); CROSS>=41 UNSAT in 76, CROSS>=40 SAT in 76; placements with wrap edge (V-1,0) inside run A: 28, inside run B: 28, with a pair ON the wrap edge: 8, with adjacent windows (distance 0): 38  [27s]
+relabelled minimal family (7 fives, 17 sixes mapped run-to-run), V=22: 154 placements (y,z); CROSS>=41 UNSAT in 154, CROSS>=40 SAT in 154; placements with wrap edge (V-1,0) inside run A: 49, inside run B: 49, with a pair ON the wrap edge: 14, with adjacent windows (distance 0): 44  [57s]
+relabelled minimal family (7 fives, 17 sixes mapped run-to-run), V=30: 40 placements (y,z); CROSS>=41 UNSAT in 40, CROSS>=40 SAT in 40; placements with wrap edge (V-1,0) inside run A: 30, inside run B: 1, with a pair ON the wrap edge: 6, with adjacent windows (distance 0): 16  [64s]
+exceptions: []
+family mapped with the two pairs exchanged: CROSS>=41 UNSAT in 5/5 placements

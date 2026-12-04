@@ -1,0 +1,78 @@
+V=11: base 111804 clauses in 0s, solvers ['cadical195', 'glucose4']
+{'V': 11, 'U': (0, 1, 3), 'arcs': (1, 7), 'law': 9, 'max': 8, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [8], 'sec': 0.1} (0, 0)
+{'V': 11, 'U': (0, 1, 4), 'arcs': (2, 6), 'law': 9, 'max': 8, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [8], 'sec': 0.0} 
+{'V': 11, 'U': (0, 1, 5), 'arcs': (3, 5), 'law': 9, 'max': 8, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [8], 'sec': 0.1} 
+{'V': 11, 'U': (0, 1, 6), 'arcs': (4, 4), 'law': 9, 'max': 7, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [7], 'sec': 0.0} 
+{'V': 11, 'U': (0, 1, 7), 'arcs': (5, 3), 'law': 9, 'max': 8, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [8], 'sec': 0.0} 
+{'V': 11, 'U': (0, 1, 8), 'arcs': (6, 2), 'law': 9, 'max': 8, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [8], 'sec': 0.0} 
+{'V': 11, 'U': (0, 1, 9), 'arcs': (7, 1), 'law': 9, 'max': 8, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [8], 'sec': 0.0} 
+V=13: base 414414 clauses in 1s, solvers ['cadical195', 'glucose4']
+{'V': 13, 'U': (0, 1, 3), 'arcs': (1, 9), 'law': 12, 'max': 11, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [11], 'sec': 0.3} (0, 0)
+{'V': 13, 'U': (0, 1, 4), 'arcs': (2, 8), 'law': 12, 'max': 11, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [11], 'sec': 0.0} 
+{'V': 13, 'U': (0, 1, 5), 'arcs': (3, 7), 'law': 12, 'max': 11, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [11], 'sec': 0.1} 
+{'V': 13, 'U': (0, 1, 6), 'arcs': (4, 6), 'law': 12, 'max': 10, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [10], 'sec': 0.1} 
+{'V': 13, 'U': (0, 1, 7), 'arcs': (5, 5), 'law': 12, 'max': 11, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [11], 'sec': 0.0} 
+{'V': 13, 'U': (0, 1, 8), 'arcs': (6, 4), 'law': 12, 'max': 10, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [10], 'sec': 0.2} 
+{'V': 13, 'U': (0, 1, 9), 'arcs': (7, 3), 'law': 12, 'max': 11, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [11], 'sec': 0.0} 
+{'V': 13, 'U': (0, 1, 10), 'arcs': (8, 2), 'law': 12, 'max': 11, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [11], 'sec': 0.0} 
+{'V': 13, 'U': (0, 1, 11), 'arcs': (9, 1), 'law': 12, 'max': 11, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [11], 'sec': 0.1} 
+V=15: base 1207206 clauses in 3s, solvers ['cadical195', 'glucose4']
+{'V': 15, 'U': (0, 1, 3), 'arcs': (1, 11), 'law': 15, 'max': 14, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [14], 'sec': 0.8} (0, 0)
+{'V': 15, 'U': (0, 1, 4), 'arcs': (2, 10), 'law': 15, 'max': 14, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [14], 'sec': 0.2} 
+{'V': 15, 'U': (0, 1, 5), 'arcs': (3, 9), 'law': 15, 'max': 14, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [14], 'sec': 0.1} 
+{'V': 15, 'U': (0, 1, 6), 'arcs': (4, 8), 'law': 15, 'max': 13, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [13], 'sec': 0.3} 
+{'V': 15, 'U': (0, 1, 7), 'arcs': (5, 7), 'law': 15, 'max': 14, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [14], 'sec': 0.1} 
+{'V': 15, 'U': (0, 1, 8), 'arcs': (6, 6), 'law': 15, 'max': 13, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [13], 'sec': 0.5} 
+{'V': 15, 'U': (0, 1, 9), 'arcs': (7, 5), 'law': 15, 'max': 14, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [14], 'sec': 0.2} 
+{'V': 15, 'U': (0, 1, 10), 'arcs': (8, 4), 'law': 15, 'max': 13, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [13], 'sec': 0.3} 
+{'V': 15, 'U': (0, 1, 11), 'arcs': (9, 3), 'law': 15, 'max': 14, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [14], 'sec': 0.1} 
+{'V': 15, 'U': (0, 1, 12), 'arcs': (10, 2), 'law': 15, 'max': 14, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [14], 'sec': 0.2} 
+{'V': 15, 'U': (0, 1, 13), 'arcs': (11, 1), 'law': 15, 'max': 14, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [14], 'sec': 0.1} 
+V=17: base 2982616 clauses in 6s, solvers ['cadical195', 'glucose4']
+{'V': 17, 'U': (0, 1, 3), 'arcs': (1, 13), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 1.9} (0, 0)
+{'V': 17, 'U': (0, 1, 4), 'arcs': (2, 12), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 0.6} 
+{'V': 17, 'U': (0, 1, 5), 'arcs': (3, 11), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 0.4} 
+{'V': 17, 'U': (0, 1, 6), 'arcs': (4, 10), 'law': 18, 'max': 16, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [16], 'sec': 0.6} 
+{'V': 17, 'U': (0, 1, 7), 'arcs': (5, 9), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 0.2} 
+{'V': 17, 'U': (0, 1, 8), 'arcs': (6, 8), 'law': 18, 'max': 16, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [16], 'sec': 0.5} 
+{'V': 17, 'U': (0, 1, 9), 'arcs': (7, 7), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 1.0} 
+{'V': 17, 'U': (0, 1, 10), 'arcs': (8, 6), 'law': 18, 'max': 16, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [16], 'sec': 0.6} 
+{'V': 17, 'U': (0, 1, 11), 'arcs': (9, 5), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 0.2} 
+{'V': 17, 'U': (0, 1, 12), 'arcs': (10, 4), 'law': 18, 'max': 16, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [16], 'sec': 0.5} 
+{'V': 17, 'U': (0, 1, 13), 'arcs': (11, 3), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 0.2} 
+{'V': 17, 'U': (0, 1, 14), 'arcs': (12, 2), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 0.3} 
+{'V': 17, 'U': (0, 1, 15), 'arcs': (13, 1), 'law': 18, 'max': 17, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [17], 'sec': 0.9} 
+V=19: base 6534936 clauses in 14s, solvers ['cadical195', 'glucose4']
+{'V': 19, 'U': (0, 1, 3), 'arcs': (1, 15), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 4.0} (0, 0)
+{'V': 19, 'U': (0, 1, 4), 'arcs': (2, 14), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 1.6} 
+{'V': 19, 'U': (0, 1, 5), 'arcs': (3, 13), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 0.7} 
+{'V': 19, 'U': (0, 1, 6), 'arcs': (4, 12), 'law': 21, 'max': 19, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [19], 'sec': 1.7} 
+{'V': 19, 'U': (0, 1, 7), 'arcs': (5, 11), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 0.7} 
+{'V': 19, 'U': (0, 1, 8), 'arcs': (6, 10), 'law': 21, 'max': 19, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [19], 'sec': 3.2} 
+{'V': 19, 'U': (0, 1, 9), 'arcs': (7, 9), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 0.6} 
+{'V': 19, 'U': (0, 1, 10), 'arcs': (8, 8), 'law': 21, 'max': 19, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [19], 'sec': 1.2} 
+{'V': 19, 'U': (0, 1, 11), 'arcs': (9, 7), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 0.7} 
+{'V': 19, 'U': (0, 1, 12), 'arcs': (10, 6), 'law': 21, 'max': 19, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [19], 'sec': 1.0} 
+{'V': 19, 'U': (0, 1, 13), 'arcs': (11, 5), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 0.6} 
+{'V': 19, 'U': (0, 1, 14), 'arcs': (12, 4), 'law': 21, 'max': 19, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [19], 'sec': 2.3} 
+{'V': 19, 'U': (0, 1, 15), 'arcs': (13, 3), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 0.6} 
+{'V': 19, 'U': (0, 1, 16), 'arcs': (14, 2), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 2.6} 
+{'V': 19, 'U': (0, 1, 17), 'arcs': (15, 1), 'law': 21, 'max': 20, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [20], 'sec': 0.7} 
+V=21: base 13064058 clauses in 22s, solvers ['cadical195']
+{'V': 21, 'U': (0, 1, 3), 'arcs': (1, 17), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 7.7} (0, 0)
+{'V': 21, 'U': (0, 1, 4), 'arcs': (2, 16), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.3} 
+{'V': 21, 'U': (0, 1, 5), 'arcs': (3, 15), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.4} 
+{'V': 21, 'U': (0, 1, 6), 'arcs': (4, 14), 'law': 24, 'max': 22, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [22], 'sec': 1.7} 
+{'V': 21, 'U': (0, 1, 7), 'arcs': (5, 13), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.6} 
+{'V': 21, 'U': (0, 1, 8), 'arcs': (6, 12), 'law': 24, 'max': 22, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [22], 'sec': 4.3} 
+{'V': 21, 'U': (0, 1, 9), 'arcs': (7, 11), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.5} 
+{'V': 21, 'U': (0, 1, 10), 'arcs': (8, 10), 'law': 24, 'max': 22, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [22], 'sec': 0.9} 
+{'V': 21, 'U': (0, 1, 11), 'arcs': (9, 9), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.6} 
+{'V': 21, 'U': (0, 1, 12), 'arcs': (10, 8), 'law': 24, 'max': 22, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [22], 'sec': 4.1} 
+{'V': 21, 'U': (0, 1, 13), 'arcs': (11, 7), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 2.8} 
+{'V': 21, 'U': (0, 1, 14), 'arcs': (12, 6), 'law': 24, 'max': 22, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [22], 'sec': 0.9} 
+{'V': 21, 'U': (0, 1, 15), 'arcs': (13, 5), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.6} 
+{'V': 21, 'U': (0, 1, 16), 'arcs': (14, 4), 'law': 24, 'max': 22, 'deficit': 2, 'ruleE': 2, 'ok': True, 'orderings_evaluated': [22], 'sec': 1.3} 
+{'V': 21, 'U': (0, 1, 17), 'arcs': (15, 3), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.5} 
+{'V': 21, 'U': (0, 1, 18), 'arcs': (16, 2), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.7} 
+{'V': 21, 'U': (0, 1, 19), 'arcs': (17, 1), 'law': 24, 'max': 23, 'deficit': 1, 'ruleE': 1, 'ok': True, 'orderings_evaluated': [23], 'sec': 0.7} 

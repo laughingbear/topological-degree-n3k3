@@ -1,0 +1,5 @@
+  add bits arc 2 [('y', 't', 'tp'), ('ym', 'tm', 't')]
+  add bits arc 1 [('xp', 't', 'tp'), ('ym', 'y', 't')]
+  add bits arc 1 [('xp', 'tm', 't')]
+even OK 22 cases; all pumping ok: True
+odd OK 2 cases; all pumping ok: True

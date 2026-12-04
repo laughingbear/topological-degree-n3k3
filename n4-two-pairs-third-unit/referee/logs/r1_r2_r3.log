@@ -1,0 +1,10 @@
+R1 slot sets: instances 132 bad 0
+R2 E3 control (13,(0,1,6)) expect SAT@10 UNSAT@11: ((True, 10), (False, None)) 5.7
+R2 E3 control (13,(0,1,5)) expect SAT@11 UNSAT@12: ((True, 11), (False, None)) 12.2
+R2 R-only (13,(0,1,5,6)) expect SAT@14 UNSAT@15: ((True, 14), (False, None)) 12.5
+R3 Lemma F (23, 10) slots 12 max FIX 3
+R3 Lemma F (13, 5) slots 12 max FIX 3
+R3 Lemma F (13, 8) slots 12 max FIX 3
+R3 Lemma F (15, 10) slots 12 max FIX 3
+R3 Lemma U arc 1 equal to p88: True entries 288 19.4
+R3 Lemma U arc 2 equal to p88: True entries 288 25.1

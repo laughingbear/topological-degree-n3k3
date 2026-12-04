@@ -1,0 +1,5 @@
+L4 reduction, mechanical check on 70 placements (k=1..5, V=8..45, all gaps >= 6, random rotations incl. pairs on the wrap edge): every fan has exactly 3 own slots, 7 cross slots towards each other pair and V-7k outside slots; own/outside slots contain no point of another pair and their four bracket literals are IDENTICAL across all states of the other pairs; the literals of a cross slot towards Q are identical across all states of third pairs: False
+=> for these placements the state sum is exactly 2^(k-1)*[2-state sums of own + outside slots] + 2^(k-2)*[sum of CROSS over pairs of pairs]; with L3 (<=1 per plain slot over 2 states), L2 (<=4 per pair) and L1 (<=40) this is <= 2^k * (k(V-7k) + 2k + 10*C(k,2)).
+gap 5 (r=3): windows not disjoint
+failing placements of the mechanical check: [(8, (0,), True, {(4, 0, (), 0)})]
+same check without the degenerate case (k=1, V=8, where the single window is the whole cycle and the edge (x+3, y-3) has both ends in it): 73 placements, all pass: True

@@ -1,0 +1,4 @@
+{"T": 0, "result": "SAT", "value": 3, "sec": 0.0}
+{"T": 4, "result": "SAT", "value": 4, "sec": 0.0}
+{"T": 5, "result": "UNSAT", "value": null, "sec": 0.0}
+{"Tmax": 4, "bound_S": 16, "norm": 2}

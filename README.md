@@ -1,5 +1,23 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-03, fourteenth addendum): n = 4, two far adjacent pairs cost at least three units.** For two adjacent pairs with at
+> least three free vertices between them on each side, the degree change is at most f_b(4) − 3 for every uniform chirotope with the
+> half-space condition, at every odd V ≥ 13 — the true value at 15 and 17 vertices. Same method as the thirteenth addendum, with a
+> two-level case split (459 cases in four length classes); V = 11 is the one exception. Proof, computations and the independent
+> review are in [n4-two-pairs-third-unit/](n4-two-pairs-third-unit/README.md).
+
+> **New (2026-12-03, thirteenth addendum): n = 4, an adjacent pair and one more vertex.** Exact computations at 11–21 vertices show a
+> parity rule: the pair and a third vertex cost two units exactly when both free arcs have even length ≥ 4. We prove the upper half of
+> the rule for every odd V. The proof keeps only the relations among seven points and one moving pair of free points, counts edge by
+> edge, and closes with a 25-case split whose tables repeat with "+3 per two points", so one finite computation covers all V. Proof,
+> computations and two independent reviews are in [n4-pair-and-single/](n4-pair-and-single/README.md).
+
+> **New (2026-12-03, twelfth addendum): n = 4, many far adjacent pairs — each costs a unit.** If U consists of k adjacent pairs, each
+> at least four free vertices from the next, then |deg| ≤ f_b(2k) − k for every uniform chirotope with the half-space condition (and
+> every real map with it). Plain slots are bounded by hand; the slots of one pair next to another pair by a "cross lemma" with
+> machine-checked proofs, which for gaps ≥ 6 holds in every single ordering with all hypotheses on ten points. Proofs, certificates and
+> two independent reviews are in [n4-far-pairs/](n4-far-pairs/README.md). (It uses tools from the eleventh addendum, which follows shortly.)
+
 > **New (2026-12-01, tenth addendum): n = 4, the depth law for two more shapes.** For a half-space set made of an adjacent pair with a vertex at distance 2 on each side, {−2, 0, 1, 3}, the depth law holds at odd V ≥ 9: sign patterns stop one unit short, and in that last case five consecutive vectors would satisfy a positive linear relation, which a half-space set forbids (attained at V = 9). For a block of ℓ ≥ 3 consecutive vertices plus k far vertices, the bound h(V−2−h)/2 holds whenever V ≥ 3k + ℓ + 8 — the depth law for that shape at odd V. Also an exploratory computer scoping of which shapes a proof of the maximal degree needs. Proofs, exact checks and the independent review are in [n4-shapes/](n4-shapes/README.md).
 
 > **New (2026-12-01): a neighbouring problem — simplicial maps from 3-spheres to the boundary of the 4-simplex (vertex colourings).** Non-polytopal 3-spheres carry non-degenerate simplicial maps of every degree, which answers Question 42 of Basak–Gupta–Trivedi (arXiv:2409.00907) negatively. A census of all 247,882 ten-vertex 3-spheres finds a maximum degree of 6, on exactly one sphere. Combined with Q. Wang's recent preprint, it gives the least number of vertices n + 8 for degrees 7–10 in every dimension n ≥ 4. Note, code, data and the independent check are in [colourings-10/](colourings-10/README.md).

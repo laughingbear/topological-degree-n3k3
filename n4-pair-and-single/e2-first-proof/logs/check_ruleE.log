@@ -1,0 +1,9 @@
+fixed even: {'max_fix': 0, 'L3': [True, True, True]}
+L1 tables equal to certificate: True | entries 2112 | k0 = 1 at n = 4 bound 3
+L2 tables equal to certificate: True | entries 2112 | k0 = 1 at n = 4 bound 3
+U1 tables equal to certificate: True | entries 40 | k0 = 0 at n = 2 bound 2
+U2 tables equal to certificate: True | entries 40 | k0 = 0 at n = 2 bound 2
+fixed odd: {'max_fix': 0, 'L3': [True, True, True]}
+U1_odd tables equal to certificate: True | k0 = 0 at n = 1 bound 1
+U2_odd tables equal to certificate: True | k0 = 0 at n = 1 bound 1
+INDEPENDENT CHECK: ALL PASSED

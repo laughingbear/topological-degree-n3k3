@@ -1,0 +1,37 @@
+built 20.2
+25 level 3 cases 26 k2 24 29.1
+  add bits (2, 1) [('ym', 'x', 'w')] -> 5
+50 level 3 cases 54 k2 44 37.3
+  add bits (2, 1) [('y', 'w', 'wp')] -> 6
+75 level 3 cases 94 k2 52 45.3
+100 level 3 cases 125 k2 71 52.4
+125 level 3 cases 166 k2 80 58.0
+150 level 3 cases 197 k2 99 63.4
+175 level 3 cases 223 k2 123 73.8
+200 level 3 cases 262 k2 134 81.3
+  add bits (1, 2) [('x', 'xp', 'w')] -> 5
+225 level 2 cases 286 k2 136 87.7
+250 level 2 cases 311 k2 136 92.2
+275 level 2 cases 336 k2 136 96.5
+300 level 2 cases 361 k2 136 101.2
+325 level 2 cases 386 k2 136 105.9
+  add bits (1, 1) [('ym', 'y', 'zm')] -> 5
+  add bits (1, 1) [('xp', 'w', 'wp')] -> 6
+350 level 2 cases 409 k2 136 111.7
+375 level 2 cases 434 k2 136 118.4
+400 level 2 cases 459 k2 136 129.4
+425 level 2 cases 484 k2 136 137.0
+  add bits (1, 1) [('xp', 'z', 'w')] -> 7
+450 level 2 cases 508 k2 136 144.1
+475 level 2 cases 533 k2 136 156.9
+500 level 2 cases 558 k2 136 162.9
+525 level 2 cases 583 k2 136 167.8
+550 level 2 cases 608 k2 136 171.8
+575 level 2 cases 633 k2 136 176.4
+600 level 2 cases 658 k2 136 181.4
+625 level 2 cases 683 k2 136 187.7
+  add bits (1, 1) [('ym', 'x', 'zm')] -> 8
+650 level 2 cases 707 k2 136 191.9
+675 level 2 cases 732 k2 136 196.0
+OK 732 cases 196.0
+OK

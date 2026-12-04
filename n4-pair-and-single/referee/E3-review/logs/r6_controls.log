@@ -1,0 +1,13 @@
+1. period check rejects "ARC <= tgt - 1" for the unconditional tables (4 of 4): ok
+2. without its cube, the chain bound at the smallest n equals tgt(n) in 25 of 25 cases (the cube is what lowers it)
+3. without GP : chain bound of arc 1, arc 2 for n = 1..8: [2, 3, 5, 6, 8, 9, 11, 12] [2, 3, 5, 6, 8, 9, 11, 12] | max FIX 2 | period check passes for all n, k0 = [0, 0] [0, 0] | tgt: [2, 3, 5, 6, 8, 9, 11, 12]
+3. without (R) : chain bound of arc 1, arc 2 for n = 1..8: [2, 3, 5, 6, 8, 9, 11, 12] [2, 3, 5, 6, 8, 9, 11, 12] | max FIX 2 | period check passes for all n, k0 = [0, 0] [0, 0] | tgt: [2, 3, 5, 6, 8, 9, 11, 12]
+3. without GP and (R) : chain bound of arc 1, arc 2 for n = 1..8: [2, 3, 5, 6, 8, 9, 11, 12] [2, 3, 5, 6, 8, 9, 11, 12] | max FIX 2 | period check passes for all n, k0 = [0, 0] [0, 0] | tgt: [2, 3, 5, 6, 8, 9, 11, 12]
+4. planted error (one W entry lowered by 1) detected: True | true table equal: True
+5. slot values under chi -> -chi: mismatches 0 of 408 | relation clause set invariant under negating every bracket: True
+6. real vector configurations (no (R) imposed): 60 | with ordering-dependent sum: 0 | max |S| - bound over them: -4
+R6: CONTROLS DONE
+
+real	0m6.270s
+user	0m6.062s
+sys	0m0.119s

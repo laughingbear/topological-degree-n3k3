@@ -1,0 +1,12 @@
+Lemma M form vs the slot definition of section 0: 12000 random (sign function, u, N, j) cases, 0 mismatches
+bracket identities used in the hand proof of the one-relation lemma: 2000 random sign functions, 0 failures
+rule E: 72 positions (all t = 3..V-2), 72 agree with the rule; classes up to rotation and reflection: 39; classes where mirror images disagree: 0
+   V=11: 4 classes: (0, 1, 3):D=1 (0, 1, 4):D=1 (0, 1, 5):D=1 (0, 1, 6):D=2
+   V=13: 5 classes: (0, 1, 3):D=1 (0, 1, 4):D=1 (0, 1, 5):D=1 (0, 1, 6):D=2 (0, 1, 7):D=1
+   V=15: 6 classes: (0, 1, 3):D=1 (0, 1, 4):D=1 (0, 1, 5):D=1 (0, 1, 6):D=2 (0, 1, 7):D=1 (0, 1, 8):D=2
+   V=17: 7 classes: (0, 1, 3):D=1 (0, 1, 4):D=1 (0, 1, 5):D=1 (0, 1, 6):D=2 (0, 1, 7):D=1 (0, 1, 8):D=2 (0, 1, 9):D=1
+   V=19: 8 classes: (0, 1, 3):D=1 (0, 1, 4):D=1 (0, 1, 5):D=1 (0, 1, 6):D=2 (0, 1, 7):D=1 (0, 1, 8):D=2 (0, 1, 9):D=1 (0, 1, 10):D=2
+   V=21: 9 classes: (0, 1, 3):D=1 (0, 1, 4):D=1 (0, 1, 5):D=1 (0, 1, 6):D=2 (0, 1, 7):D=1 (0, 1, 8):D=2 (0, 1, 9):D=1 (0, 1, 10):D=2 (0, 1, 11):D=1
+   orderings evaluated on the models (all 6 orderings equal in every model): True
+   solvers per V: {11: ['cadical195', 'glucose4'], 13: ['cadical195', 'glucose4'], 15: ['cadical195', 'glucose4'], 17: ['cadical195', 'glucose4'], 19: ['cadical195', 'glucose4'], 21: ['cadical195']}
+   bundle rows compared (V = 15, 17, 19, 21): 30, differences 0

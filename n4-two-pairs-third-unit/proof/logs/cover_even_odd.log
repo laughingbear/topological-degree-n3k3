@@ -1,0 +1,9 @@
+built 8.1
+  add bits (1, 1) [('ym', 'zm', 'z')] -> 5
+  add bits (2, 1) [('y', 'x', 'z')] -> 5
+25 level 3 cases 31 k2 15 10.3
+  add bits (2, 1) [('y', 'z', 'w')] -> 6
+50 level 3 cases 79 k2 15 13.0
+75 level 3 cases 116 k2 28 14.1
+100 level 3 cases 160 k2 34 15.0
+FAIL

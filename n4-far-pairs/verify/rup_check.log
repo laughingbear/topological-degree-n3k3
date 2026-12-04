@@ -1,0 +1,21 @@
+# python3 -I verify/rup_check.py <cnf> <drup>, 2026-12-03, from the release folder
+cross/cert/cross_seed3: VERIFIED: 2240 lemmas, empty clause derived
+referee/L-review/cert/cross_r2_ge25: VERIFIED: 2911 lemmas, empty clause derived
+referee/L-review/cert/cross_r3_ge41_own: VERIFIED: 2867 lemmas, empty clause derived
+referee/HP3-review/proofs/ord_0_1_10_9.cnf: VERIFIED: 350 lemmas, empty clause derived
+referee/HP3-review/proofs/ord_0_1_9_10.cnf: VERIFIED: 239 lemmas, empty clause derived
+referee/HP3-review/proofs/ord_10_9_0_1.cnf: VERIFIED: 227 lemmas, empty clause derived
+referee/HP3-review/proofs/ord_10_9_1_0.cnf: VERIFIED: 213 lemmas, empty clause derived
+referee/HP3-review/proofs/ord_1_0_10_9.cnf: VERIFIED: 245 lemmas, empty clause derived
+referee/HP3-review/proofs/ord_1_0_9_10.cnf: VERIFIED: 203 lemmas, empty clause derived
+referee/HP3-review/proofs/ord_9_10_0_1.cnf: VERIFIED: 250 lemmas, empty clause derived
+referee/HP3-review/proofs/ord_9_10_1_0.cnf: VERIFIED: 287 lemmas, empty clause derived
+referee/HP3-review/proofs/ten_ord_0_1_10_9.cnf: VERIFIED: 304 lemmas, empty clause derived
+referee/HP3-review/proofs/ten_ord_0_1_9_10.cnf: VERIFIED: 252 lemmas, empty clause derived
+referee/HP3-review/proofs/ten_ord_10_9_0_1.cnf: VERIFIED: 282 lemmas, empty clause derived
+referee/HP3-review/proofs/ten_ord_10_9_1_0.cnf: VERIFIED: 292 lemmas, empty clause derived
+referee/HP3-review/proofs/ten_ord_1_0_10_9.cnf: VERIFIED: 196 lemmas, empty clause derived
+referee/HP3-review/proofs/ten_ord_1_0_9_10.cnf: VERIFIED: 218 lemmas, empty clause derived
+referee/HP3-review/proofs/ten_ord_9_10_0_1.cnf: VERIFIED: 231 lemmas, empty clause derived
+referee/HP3-review/proofs/ten_ord_9_10_1_0.cnf: VERIFIED: 283 lemmas, empty clause derived
+control: cross_r2_ge25 with the proof cut to 300 lines -> FAILED: no empty clause derived

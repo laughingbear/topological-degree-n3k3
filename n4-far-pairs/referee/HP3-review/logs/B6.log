@@ -1,0 +1,18 @@
+B6 V=11 U=(0, 1, 5, 6): (R) + 252 contraction relations (s = P or Q), K = law-1 = 9: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [9, 9, 9, 9, 9, 9, 9, 9]; violated contraction relations 0
+       (R) only, K = law = 10: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'}   -> (R) alone gives exactly law-1
+       no (R), no GP (free sign patterns), K = law = 10: {'cadical195': 'UNSAT'}
+B6 V=13 U=(0, 1, 5, 6): (R) + 660 contraction relations (s = P or Q), K = law-1 = 13: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [13, 13, 13, 13, 13, 13, 13, 13]; violated contraction relations 0
+       (R) only, K = law = 14: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'}   -> (R) alone gives exactly law-1
+       no (R), no GP (free sign patterns), K = law = 14: {'cadical195': 'UNSAT'}
+B6 V=13 U=(0, 1, 6, 7): (R) + 660 contraction relations (s = P or Q), K = law-1 = 13: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [13, 13, 13, 13, 13, 13, 13, 13]; violated contraction relations 0
+       (R) only, K = law = 14: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'}   -> (R) alone gives exactly law-1
+       no (R), no GP (free sign patterns), K = law = 14: {'cadical195': 'UNSAT'}
+B6 V=15 U=(0, 1, 6, 7): (R) + 1430 contraction relations (s = P or Q), K = law-1 = 17: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [17, 17, 17, 17, 17, 17, 17, 17]; violated contraction relations 0
+       (R) only, K = law = 18: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'}   -> (R) alone gives exactly law-1
+       no (R), no GP (free sign patterns), K = law = 18: {'cadical195': 'UNSAT'}
+B6 V=15 U=(0, 1, 7, 8): (R) + 1430 contraction relations (s = P or Q), K = law-1 = 17: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [17, 17, 17, 17, 17, 17, 17, 17]; violated contraction relations 0
+       (R) only, K = law = 18: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'}   -> (R) alone gives exactly law-1
+       no (R), no GP (free sign patterns), K = law = 18: {'cadical195': 'UNSAT'}
+B6 V=17 U=(0, 1, 8, 9): (R) + 2730 contraction relations (s = P or Q), K = law-1 = 21: {'cadical195': 'SAT', 'glucose4': 'SAT'} block sums [21, 21, 21, 21, 21, 21, 21, 21]; violated contraction relations 0
+       (R) only, K = law = 22: {'cadical195': 'UNSAT', 'glucose4': 'UNSAT'}   -> (R) alone gives exactly law-1
+       no (R), no GP (free sign patterns), K = law = 22: {'cadical195': 'UNSAT'}

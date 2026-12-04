@@ -1,0 +1,11 @@
+trial 0 V 13 U (9, 3, 0, 6) ordering sums [0] -deg(L^U) 0
+trial 1 V 9 U (0, 7) ordering sums [0] -deg(L^U) 0
+trial 2 V 12 U (11, 0) ordering sums [1] -deg(L^U) 1
+trial 3 V 13 U (1, 5) ordering sums [-1] -deg(L^U) -1
+trial 4 V 13 U (3, 11) ordering sums [0] -deg(L^U) 0
+real configurations: 40; (R) violations 0, GP violations 0
+terms w_u(chi^N) vs deg(L^N)-deg(L^(N+u)): 1588 checked, 0 mismatches
+ordering sums vs -deg(L^U): 428 orderings, 0 mismatches
+encoder vs evaluator with brackets fixed (SAT at S, UNSAT at S+1; 2 solvers): 48 calls, 0 wrong
+one flipped bracket -> (R),GP violations: (0, 69)
+unrestricted vectors (not in a half-space): (R) violations 18 GP 0
