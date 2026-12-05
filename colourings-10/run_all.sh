@@ -19,6 +19,7 @@ else
 fi
 python3 $C/post.py $D/c10a.txt.gz $D/c10b.txt.gz $D/polytopal_indices.json | tee post.log
 python3 $C/brute.py $D/spheres10.json.gz 0 198 15321 57765 101272 128691 | tee brute.log
+python3 $C/uniq.py $D/examples.json | tee uniq.log      # v2: uniqueness of the top-degree maps (compare ../logs/uniq.log)
 python3 $C/hulls.py $D/firsching_polytopalsimplicialspheres10_4.txt.xz $D/spheres10.json.gz polytopal_rerun.json | tee hulls.log
 cmp <(python3 -c "import json;print(sorted(json.load(open('polytopal_rerun.json'))))") <(python3 -c "import json;print(sorted(json.load(open('$D/polytopal_indices.json'))))") && echo "polytopal index list identical to shipped"
 python3 $C/q42nd.py $D/spheres10.json.gz nd_candidates.txt | tee q42nd.log
