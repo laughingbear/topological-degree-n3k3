@@ -1,0 +1,2 @@
+status STOPPED cases 58 unresolved 7 timeouts [{'unresolved_at': 436.4, 'timeout': [False, False]}, {'unresolved_at': 506.6, 'timeout': [False, False]}, {'unresolved_at': 516.8, 'timeout': [False, False]}, {'unresolved_at': 527.5, 'timeout': [False, False]}, {'unresolved_at': 541.5, 'timeout': [False, False]}, {'unresolved_at': 551.8, 'timeout': [False, False]}, {'unresolved_at': 562.4, 'timeout': [False, False]}]
+{"level": -2, "cases": 58, "unresolved": 7, "unresolved_inside_some_cube": 1, "unresolved_still_open": 6}

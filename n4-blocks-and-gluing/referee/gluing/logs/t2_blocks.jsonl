@@ -1,0 +1,23 @@
+{"V": 9, "order": [0, 1, 2], "b": 3, "max_T": 4, "sec_T": 0.0, "max_Tp": 5, "sec_Tp": 0.0}
+{"V": 11, "order": [0, 1, 2], "b": 4, "max_T": 6, "sec_T": 0.0, "max_Tp": 7, "sec_Tp": 0.0}
+{"V": 13, "order": [0, 1, 2], "b": 5, "max_T": 8, "sec_T": 0.0, "max_Tp": 9, "sec_Tp": 0.0}
+{"V": 15, "order": [0, 1, 2], "b": 6, "max_T": 10, "sec_T": 0.1, "max_Tp": 11, "sec_Tp": 0.0}
+{"V": 17, "order": [0, 1, 2], "b": 7, "max_T": 12, "sec_T": 0.2, "max_Tp": 13, "sec_Tp": 0.1}
+{"V": 19, "order": [0, 1, 2], "b": 8, "max_T": 14, "sec_T": 1.4, "max_Tp": 15, "sec_Tp": 0.5}
+{"V": 21, "order": [0, 1, 2], "b": 9, "max_T": 16, "sec_T": 2.7, "max_Tp": 17, "sec_Tp": 0.8}
+{"V": 23, "order": [0, 1, 2], "b": 10, "max_T": 18, "sec_T": 9.5, "max_Tp": 19, "sec_Tp": 6.7}
+{"V": 25, "order": [0, 1, 2], "b": 11, "max_T": 20, "sec_T": 82.2, "max_Tp": 21, "sec_Tp": 17.6}
+{"V": 27, "order": [0, 1, 2], "b": 12, "max_T": 22, "sec_T": 5.2, "max_Tp": 23, "sec_Tp": 1.8}
+{"V": 29, "order": [0, 1, 2], "b": 13, "max_T": 24, "sec_T": 1.8, "max_Tp": 25, "sec_Tp": 0.7}
+{"V": 31, "order": [0, 1, 2], "b": 14, "max_T": 26, "sec_T": 15.3, "max_Tp": 27, "sec_Tp": 4.6}
+{"V": 27, "order": [0, 1, 2, 3], "b": 12, "max_T": 31, "sec_T": 7.2, "max_Tp": 32, "sec_Tp": 3.5}
+{"V": 29, "order": [0, 1, 2, 3], "b": 13, "max_T": 34, "sec_T": 2.4, "max_Tp": 35, "sec_Tp": 1.6}
+{"V": 31, "order": [0, 1, 2, 3], "b": 14, "max_T": 37, "sec_T": 18.9, "max_Tp": 38, "sec_Tp": 9.9}
+{"V": 11, "order": [0, 1, 2, 3], "b": 4, "max_T": 7, "sec_T": 0.1, "max_Tp": 8, "sec_Tp": 0.1}
+{"V": 13, "order": [0, 1, 2, 3], "b": 5, "max_T": 10, "sec_T": 0.2, "max_Tp": 11, "sec_Tp": 0.1}
+{"V": 15, "order": [0, 1, 2, 3], "b": 6, "max_T": 13, "sec_T": 0.3, "max_Tp": 14, "sec_Tp": 0.2}
+{"V": 17, "order": [0, 1, 2, 3], "b": 7, "max_T": 16, "sec_T": 0.5, "max_Tp": 17, "sec_Tp": 0.3}
+{"V": 19, "order": [0, 1, 2, 3], "b": 8, "max_T": 19, "sec_T": 1.3, "max_Tp": 20, "sec_Tp": 0.6}
+{"V": 21, "order": [0, 1, 2, 3], "b": 9, "max_T": 22, "sec_T": 0.9, "max_Tp": 23, "sec_Tp": 0.3}
+{"V": 23, "order": [0, 1, 2, 3], "b": 10, "max_T": 25, "sec_T": 2.3, "max_Tp": 26, "sec_Tp": 1.1}
+{"V": 25, "order": [0, 1, 2, 3], "b": 11, "max_T": 28, "sec_T": 2.9, "max_Tp": 29, "sec_Tp": 1.4}

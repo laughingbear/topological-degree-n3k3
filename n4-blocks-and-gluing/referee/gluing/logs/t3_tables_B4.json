@@ -1,0 +1,4911 @@
+{
+ "U": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "slope": [
+  3,
+  2,
+  0
+ ],
+ "VREF": 23,
+ "rsolver": "minisat22",
+ "cases": [
+  {
+   "file": "b4_c0_L-2.json",
+   "level": -2,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 1
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 1
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 1
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 1
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 1
+   }
+  },
+  {
+   "file": "b4_c0_L-1.json",
+   "level": -1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L-1.json",
+   "level": -1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L-1.json",
+   "level": -1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 9,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 9,
+     "target": 8
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 9,
+     "target": 8
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 9,
+     "target": 8
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 9,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L-1.json",
+   "level": -1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 7
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 1
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 1
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 6,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 8,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 1
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 1
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L2.json",
+   "level": 2,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L2.json",
+   "level": 2,
+   "nbits": 5,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "b4_c0_L2.json",
+   "level": 2,
+   "nbits": 6,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "5": 5,
+      "7": 7
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 5,
+     "bound": 6,
+     "target": 5
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "5": 5,
+     "7": 7
+    },
+    "min_slack": 0
+   }
+  }
+ ],
+ "all_tables_equal_bundle": true,
+ "ncases": 109,
+ "nfail_1,1": 0,
+ "nfail_0,0": 82,
+ "nfail_1,0": 74,
+ "nfail_0,1": 72,
+ "nfail_plain": 0,
+ "all_monotone": true,
+ "sec": 45.7
+}

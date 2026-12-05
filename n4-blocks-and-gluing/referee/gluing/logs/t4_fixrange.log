@@ -1,0 +1,6 @@
+{"U": [0, 1, 2], "V": 21, "nF": 5, "n_fix_slots": 2, "feasible_FIX": {"cadical195": [-1, 0, 1], "glucose4": [-1, 0, 1]}}
+{"U": [0, 1, 2], "V": 25, "nF": 5, "n_fix_slots": 2, "feasible_FIX": {"cadical195": [-1, 0, 1], "glucose4": [-1, 0, 1]}}
+{"U": [0, 1, 2, 3], "V": 21, "nF": 6, "n_fix_slots": 6, "feasible_FIX": {"cadical195": [-2, -1, 0, 1, 2], "glucose4": [-2, -1, 0, 1, 2]}}
+{"U": [0, 1, 2, 3], "V": 25, "nF": 6, "n_fix_slots": 6, "feasible_FIX": {"cadical195": [-2, -1, 0, 1, 2], "glucose4": [-2, -1, 0, 1, 2]}}
+{"U": [0, 1, 3, 4], "V": 21, "nF": 7, "n_fix_slots": 10, "feasible_FIX": {"cadical195": [-2, -1, 0, 1, 2], "glucose4": [-2, -1, 0, 1, 2]}}
+{"U": [0, 1, 3, 4], "V": 25, "nF": 7, "n_fix_slots": 10, "feasible_FIX": {"cadical195": [-2, -1, 0, 1, 2], "glucose4": [-2, -1, 0, 1, 2]}}

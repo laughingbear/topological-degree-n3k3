@@ -1,0 +1,764 @@
+{"V": 11, "B": [0, 1, 2, 3], "D": [], "direct": 7, "word_bound": 7, "claim": 7, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5], "direct": 8, "word_bound": 8, "claim": 9, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [6], "direct": 7, "word_bound": 8, "claim": 9, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [7], "direct": 7, "word_bound": 8, "claim": 9, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [8], "direct": 7, "word_bound": 8, "claim": 9, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [9], "direct": 8, "word_bound": 8, "claim": 9, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 6], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 7], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 8], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 9], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [6, 7], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [6, 8], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [6, 9], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [7, 8], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [7, 9], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [8, 9], "direct": 8, "word_bound": 8, "claim": 11, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 6, 7], "direct": 8, "word_bound": 8, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 6, 8], "direct": 8, "word_bound": 9, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 6, 9], "direct": 8, "word_bound": 9, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 7, 8], "direct": 8, "word_bound": 9, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 7, 9], "direct": 8, "word_bound": 9, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 8, 9], "direct": 8, "word_bound": 9, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [6, 7, 8], "direct": 8, "word_bound": 8, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [6, 7, 9], "direct": 8, "word_bound": 9, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [6, 8, 9], "direct": 8, "word_bound": 9, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [7, 8, 9], "direct": 8, "word_bound": 8, "claim": 13, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8], "direct": 8, "word_bound": 9, "claim": 15, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9], "direct": 8, "word_bound": 9, "claim": 15, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9], "direct": 8, "word_bound": 9, "claim": 15, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9], "direct": 8, "word_bound": 9, "claim": 15, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9], "direct": 8, "word_bound": 9, "claim": 15, "tprime": 8, "ok": true}
+{"V": 11, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9], "direct": 8, "word_bound": 9, "claim": 17, "tprime": 8, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [], "direct": 10, "word_bound": 10, "claim": 10, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5], "direct": 11, "word_bound": 11, "claim": 12, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6], "direct": 10, "word_bound": 11, "claim": 12, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7], "direct": 10, "word_bound": 11, "claim": 12, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [8], "direct": 10, "word_bound": 11, "claim": 12, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [9], "direct": 10, "word_bound": 11, "claim": 12, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [10], "direct": 10, "word_bound": 11, "claim": 12, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [11], "direct": 11, "word_bound": 11, "claim": 12, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 8], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 9], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 10], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 11], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 8], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 9], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 10], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 11], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 8], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 9], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 10], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 11], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [8, 9], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [8, 10], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [8, 11], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [9, 10], "direct": 10, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [9, 11], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [10, 11], "direct": 11, "word_bound": 11, "claim": 14, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 8], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 9], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 10], "direct": 11, "word_bound": 12, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 11], "direct": 11, "word_bound": 12, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 8], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 9], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 10], "direct": 11, "word_bound": 12, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 11], "direct": 11, "word_bound": 12, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 8, 9], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 8, 10], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 8, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 9, 10], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 9, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 10, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 8], "direct": 10, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 9], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 10], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 8, 9], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 8, 10], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 8, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 9, 10], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 9, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 10, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 8, 9], "direct": 10, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 8, 10], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 8, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 9, 10], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 9, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 10, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [8, 9, 10], "direct": 10, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [8, 9, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [8, 10, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [9, 10, 11], "direct": 11, "word_bound": 11, "claim": 16, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 8, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 9, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 10, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 8, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 9, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 10, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 8, 9, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 8, 10, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 9, 10, 11], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 8, 11], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 9, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 10, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 8, 9, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 8, 10, 11], "direct": 11, "word_bound": 12, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 9, 10, 11], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 8, 9, 11], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 8, 10, 11], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 9, 10, 11], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [8, 9, 10, 11], "direct": 11, "word_bound": 11, "claim": 18, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9], "direct": 11, "word_bound": 11, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10], "direct": 11, "word_bound": 11, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10, 11], "direct": 11, "word_bound": 11, "claim": 20, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10], "direct": 11, "word_bound": 12, "claim": 22, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 11], "direct": 11, "word_bound": 12, "claim": 22, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10, 11], "direct": 11, "word_bound": 12, "claim": 22, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 22, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 22, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 22, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 22, "tprime": 11, "ok": true}
+{"V": 13, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10, 11], "direct": 11, "word_bound": 12, "claim": 24, "tprime": 11, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [], "direct": 13, "word_bound": 13, "claim": 13, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5], "direct": 14, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6], "direct": 13, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7], "direct": 13, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8], "direct": 13, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9], "direct": 13, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [10], "direct": 13, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [11], "direct": 13, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [12], "direct": 13, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [13], "direct": 14, "word_bound": 14, "claim": 15, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 10], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 11], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 12], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 13], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 10], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 11], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 12], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 13], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 10], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 11], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 12], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 13], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 10], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 11], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 12], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 13], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 10], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 11], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 12], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 13], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [10, 11], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [10, 12], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [10, 13], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [11, 12], "direct": 13, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [11, 13], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [12, 13], "direct": 14, "word_bound": 14, "claim": 17, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 10], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 11], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 12], "direct": 14, "word_bound": 15, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 13], "direct": 14, "word_bound": 15, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 10], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 11], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 12], "direct": 14, "word_bound": 15, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 13], "direct": 14, "word_bound": 15, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 10], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 11], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 12], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 10], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 11], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 12], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 10, 11], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 10, 12], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 10, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 11, 12], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 11, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 12, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 10], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 10], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 10], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 10, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 10, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 10, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 11, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 11, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 12, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 10], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 10], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 10, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 10, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 10, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 11, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 11, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 12, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 10], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 10, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 10, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 10, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 11, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 11, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 12, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 10, 11], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 10, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 10, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 11, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 11, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 12, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [10, 11, 12], "direct": 13, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [10, 11, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [10, 12, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [11, 12, 13], "direct": 14, "word_bound": 14, "claim": 19, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 10, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 10, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 10, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 11, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 11, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 12, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 10, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 10, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 10, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 11, 12], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 11, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 12, 13], "direct": 14, "word_bound": 15, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 10, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 10, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 10, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 11, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 10, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 11, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 11], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 10, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 10, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 10, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 11, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 10, 11], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 10, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 10, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 11, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 10, 11], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 10, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 11, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 10, 11, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 11], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 10, 11], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 10, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 10, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 11, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 10, 11], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 10, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 11, 12], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 10, 11, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 10, 11], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 10, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 11, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 10, 11, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 10, 11, 12], "direct": 13, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 21, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 11, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 11, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 11, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 11, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 11, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10], "direct": 13, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 11, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10, 11], "direct": 13, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 11, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 10, 11, 12], "direct": 13, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [9, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 23, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 11], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10, 11], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10, 12], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 11, 12], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10, 11, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10, 12, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [8, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 25, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10, 11], "direct": 14, "word_bound": 14, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10, 12], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 11, 12], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 11, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 8, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10, 11, 12], "direct": 14, "word_bound": 14, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 8, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [7, 8, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 14, "claim": 27, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10, 11, 12], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10, 11, 13], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10, 12, 13], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 8, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 7, 8, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [6, 7, 8, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 29, "tprime": 14, "ok": true}
+{"V": 15, "B": [0, 1, 2, 3], "D": [5, 6, 7, 8, 9, 10, 11, 12, 13], "direct": 14, "word_bound": 15, "claim": 31, "tprime": 14, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [], "direct": 19, "word_bound": 19, "claim": 19, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5], "direct": 20, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [10], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [11], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [12], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [13], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [14], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [15], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [16], "direct": 19, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [17], "direct": 20, "word_bound": 20, "claim": 21, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 6], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 7], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 8], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 9], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 10], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 11], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 12], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 13], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 14], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 15], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 16], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [5, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 7], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 8], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 9], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 10], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 11], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 12], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 13], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 14], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [6, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 8], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 9], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 10], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 11], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 12], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 13], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 14], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [7, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 9], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 10], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 11], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 12], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 13], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 14], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [8, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9, 10], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9, 11], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9, 12], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9, 13], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9, 14], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [9, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [10, 11], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [10, 12], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [10, 13], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [10, 14], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [10, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [10, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [10, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [11, 12], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [11, 13], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [11, 14], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [11, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [11, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [11, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [12, 13], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [12, 14], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [12, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [12, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [12, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [13, 14], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [13, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [13, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [13, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [14, 15], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [14, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [14, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [15, 16], "direct": 19, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [15, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}
+{"V": 19, "B": [0, 1, 2, 3], "D": [16, 17], "direct": 20, "word_bound": 20, "claim": 23, "tprime": 20, "ok": true}

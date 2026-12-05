@@ -1,0 +1,656 @@
+{
+ "U": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "slope": [
+  3,
+  2
+ ],
+ "const": 1,
+ "fix_range": {
+  "21/cadical195": {
+   "-6": false,
+   "-5": false,
+   "-4": false,
+   "-3": false,
+   "-2": true,
+   "-1": true,
+   "0": true,
+   "1": true,
+   "2": true,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "21/glucose4": {
+   "-6": false,
+   "-5": false,
+   "-4": false,
+   "-3": false,
+   "-2": true,
+   "-1": true,
+   "0": true,
+   "1": true,
+   "2": true,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "25/cadical195": {
+   "-6": false,
+   "-5": false,
+   "-4": false,
+   "-3": false,
+   "-2": true,
+   "-1": true,
+   "0": true,
+   "1": true,
+   "2": true,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  },
+  "25/glucose4": {
+   "-6": false,
+   "-5": false,
+   "-4": false,
+   "-3": false,
+   "-2": true,
+   "-1": true,
+   "0": true,
+   "1": true,
+   "2": true,
+   "3": false,
+   "4": false,
+   "5": false,
+   "6": false
+  }
+ },
+ "levels": {
+  "-2": {
+   "ncases": 1,
+   "union_covers": true,
+   "nkept": 1,
+   "each_needed": true,
+   "chain_V25_glucose_all_ok": true,
+   "control_target_minus_1_fails_somewhere": false,
+   "control_fail_count": 0
+  },
+  "-1": {
+   "ncases": 3,
+   "union_covers": true,
+   "nkept": 3,
+   "each_needed": true,
+   "chain_V25_glucose_all_ok": true,
+   "control_target_minus_1_fails_somewhere": true,
+   "control_fail_count": 3
+  },
+  "0": {
+   "ncases": 4,
+   "union_covers": true,
+   "nkept": 2,
+   "each_needed": true,
+   "chain_V25_glucose_all_ok": true,
+   "control_target_minus_1_fails_somewhere": true,
+   "control_fail_count": 2
+  },
+  "1": {
+   "ncases": 13,
+   "union_covers": true,
+   "nkept": 5,
+   "each_needed": true,
+   "chain_V25_glucose_all_ok": true,
+   "control_target_minus_1_fails_somewhere": true,
+   "control_fail_count": 5
+  },
+  "2": {
+   "ncases": 2,
+   "union_covers": true,
+   "nkept": 2,
+   "each_needed": true,
+   "chain_V25_glucose_all_ok": true,
+   "control_target_minus_1_fails_somewhere": true,
+   "control_fail_count": 2
+  }
+ },
+ "kept_cases": {
+  "-2": [
+   {
+    "cube": [],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   }
+  ],
+  "-1": [
+   {
+    "cube": [
+     [
+      [
+       -1,
+       0,
+       1,
+       2
+      ],
+      1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "cube": [
+     [
+      [
+       -1,
+       1,
+       2,
+       3
+      ],
+      1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "cube": [
+     [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   }
+  ],
+  "0": [
+   {
+    "cube": [
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "cube": [
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      -1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   }
+  ],
+  "1": [
+   {
+    "cube": [
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "cube": [
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      -1
+     ],
+     [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      -1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "cube": [
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      -1
+     ],
+     [
+      [
+       -1,
+       0,
+       1,
+       2
+      ],
+      -1
+     ],
+     [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "cube": [
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      -1
+     ],
+     [
+      [
+       0,
+       1,
+       2,
+       4
+      ],
+      -1
+     ],
+     [
+      [
+       -1,
+       1,
+       2,
+       4
+      ],
+      -1
+     ],
+     [
+      [
+       -1,
+       2,
+       3,
+       4
+      ],
+      -1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "cube": [
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      -1
+     ],
+     [
+      [
+       -1,
+       1,
+       2,
+       3
+      ],
+      -1
+     ],
+     [
+      [
+       -1,
+       1,
+       2,
+       4
+      ],
+      1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   }
+  ],
+  "2": [
+   {
+    "cube": [
+     [
+      [
+       -1,
+       1,
+       2,
+       3
+      ],
+      -1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "cube": [
+     [
+      [
+       0,
+       1,
+       2,
+       3
+      ],
+      -1
+     ]
+    ],
+    "bits": [
+     [
+      -1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      4
+     ]
+    ]
+   }
+  ]
+ },
+ "direct": {
+  "checks": 52,
+  "violations": 0
+ },
+ "sec": 2.3
+}

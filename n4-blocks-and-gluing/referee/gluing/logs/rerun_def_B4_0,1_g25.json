@@ -1,0 +1,1658 @@
+{
+ "U": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "KL": 0,
+ "KR": 1,
+ "solver": "glucose4",
+ "slope": [
+  3,
+  2
+ ],
+ "const": 0,
+ "V": 25,
+ "cases": [
+  {
+   "file": "b4_c0_L-2.json",
+   "level": -2,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L-1.json",
+   "level": -1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L-1.json",
+   "level": -1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L-1.json",
+   "level": -1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 9,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L-1.json",
+   "level": -1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 8,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 7,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L2.json",
+   "level": 2,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 6,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L2.json",
+   "level": 2,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 6,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "b4_c0_L2.json",
+   "level": 2,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 5,
+   "fail_bound": 6,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  }
+ ],
+ "all_ok": false,
+ "ncases": 109,
+ "nfail": 72,
+ "sec": 28.7
+}

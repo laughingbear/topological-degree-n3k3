@@ -1,0 +1,3 @@
+Command: python3 -I cover024.py L2test.json 21 2 7 wrong_level.json   (wrong_level.json = output of a LEVEL -2 trial run: 56 cases, 7 unresolved)
+First output line: level 2 part None resumed 56
+status RUNNING LEVEL 2 cases 58 resumed 56 unresolved 7

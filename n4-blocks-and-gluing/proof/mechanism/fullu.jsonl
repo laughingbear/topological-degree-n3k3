@@ -1,0 +1,9 @@
+{"fam": "fullU", "V": 13, "U": [0, 1, 2], "h": 3, "b": 5, "law": 12, "max": 8, "deficit": 4, "raised": 0, "nclauses": 176580, "sec": 0.9}
+{"fam": "fullU", "V": 15, "U": [0, 1, 2], "h": 3, "b": 6, "law": 15, "max": 10, "deficit": 5, "raised": 0, "nclauses": 450912, "sec": 2.2}
+{"fam": "fullU", "V": 13, "U": [0, 1, 2, 3], "h": 4, "b": 5, "law": 14, "max": 10, "deficit": 4, "raised": 0, "nclauses": 224442, "sec": 1.6}
+{"fam": "fullU", "V": 15, "U": [0, 1, 2, 3], "h": 4, "b": 6, "law": 18, "max": 13, "deficit": 5, "raised": 0, "nclauses": 577522, "sec": 3.0}
+{"fam": "fullU", "V": 13, "U": [0, 1, 2, 3, 4], "h": 5, "b": 5, "law": 15, "max": 11, "deficit": 4, "raised": 0, "nclauses": 266912, "sec": 8.6}
+{"fam": "fullU", "V": 15, "U": [0, 1, 2, 3, 4], "h": 5, "b": 6, "law": 20, "max": 14, "deficit": 6, "raised": 0, "nclauses": 692452, "sec": 66.3}
+{"fam": "fullU", "V": 17, "U": [0, 1, 2], "h": 3, "b": 7, "law": 18, "max": 12, "deficit": 6, "raised": 0, "nclauses": 991562, "sec": 4.2}
+{"fam": "fullU", "V": 17, "U": [0, 1, 2, 3], "h": 4, "b": 7, "law": 22, "max": 16, "deficit": 6, "raised": 0, "nclauses": 1277042, "sec": 6.8}
+{"fam": "fullU", "V": 17, "U": [0, 1, 2, 3, 4], "h": 5, "b": 7, "law": 25, "max": 17, "deficit": 8, "raised": 0, "nclauses": 1540242, "sec": 165.5}

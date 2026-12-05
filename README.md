@@ -1,5 +1,11 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-04, seventeenth addendum): n = 4, blocks of 3 and 4 consecutive vertices lose b − 1, and far blocks add up.** For the
+> first time the loss against the depth law grows with V: a block of three (resp. four) consecutive vertices loses exactly b − 1 units
+> at every odd V ≥ 9 (resp. 11), the exact maximum of the relaxation. A one-page Gluing Lemma shows that the losses of blocks at least 3
+> apart add up; for example two far 3-blocks lose at least 2b − 13 units and obey the depth law at every odd V ≥ 17. Two independent
+> reviews. Proof, code, checks and reviews are in [n4-blocks-and-gluing/](n4-blocks-and-gluing/README.md).
+
 > **New (2026-12-04, sixteenth addendum): n = 4, any two adjacent pairs cost two units.** For two adjacent pairs with one free vertex
 > between them, the degree change on C(V,4) stays at least two units below the depth-law bound at every odd V ≥ 11 (for every uniform chirotope
 > with the half-space condition). With the fourteenth and fifteenth addenda, at every odd V ≥ 13 any two adjacent pairs now cost at

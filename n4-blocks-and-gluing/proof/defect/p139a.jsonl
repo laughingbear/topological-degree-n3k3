@@ -1,0 +1,42 @@
+{"V": 13, "A": [7], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 5, "max": 11, "alone_B3": 8, "sec": 2.6}
+{"V": 13, "A": [7], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 5, "max": 12, "alone_B3": 8, "sec": 0.4}
+{"V": 15, "A": [8], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 6, "max": 14, "alone_B3": 10, "sec": 7.5}
+{"V": 15, "A": [8], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 6, "max": 15, "alone_B3": 10, "sec": 4.0}
+{"V": 17, "A": [9], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 7, "max": 17, "alone_B3": 12, "sec": 26.3}
+{"V": 17, "A": [9], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 7, "max": 18, "alone_B3": 12, "sec": 12.8}
+{"V": 19, "A": [10], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 8, "max": 20, "alone_B3": 14, "sec": 119.3}
+{"V": 19, "A": [10], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 8, "max": 21, "alone_B3": 14, "sec": 62.8}
+{"V": 21, "A": [11], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 9, "max": 23, "alone_B3": 16, "sec": 243.8}
+{"V": 21, "A": [11], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 9, "max": 24, "alone_B3": 16, "sec": 70.5}
+{"V": 15, "A": [8, 9], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 6, "max": 14, "alone_B3": 10, "sec": 8.8}
+{"V": 15, "A": [8, 9], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 6, "max": 16, "alone_B3": 10, "sec": 1.2}
+{"V": 17, "A": [9, 10], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 7, "max": 17, "alone_B3": 12, "sec": 31.0}
+{"V": 17, "A": [9, 10], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 7, "max": 19, "alone_B3": 12, "sec": 6.5}
+{"V": 19, "A": [10, 11], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 8, "max": 20, "alone_B3": 14, "sec": 98.3}
+{"V": 19, "A": [10, 11], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 8, "max": 22, "alone_B3": 14, "sec": 19.2}
+{"V": 15, "A": [8, 9, 10], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 6, "max": 14, "alone_B3": 10, "sec": 8.6}
+{"V": 15, "A": [8, 9, 10], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 6, "max": 16, "alone_B3": 10, "sec": 1.0}
+{"V": 17, "A": [9, 10, 11], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 7, "max": 17, "alone_B3": 12, "sec": 25.4}
+{"V": 17, "A": [9, 10, 11], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 7, "max": 19, "alone_B3": 12, "sec": 3.6}
+{"V": 19, "A": [10, 11, 12], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 8, "max": 20, "alone_B3": 14, "sec": 56.2}
+{"V": 19, "A": [10, 11, 12], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 8, "max": 22, "alone_B3": 14, "sec": 14.2}
+{"V": 21, "A": [11, 12, 13], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 9, "max": 23, "alone_B3": 16, "sec": 141.4}
+{"V": 21, "A": [11, 12, 13], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 9, "max": 25, "alone_B3": 16, "sec": 26.5}
+{"V": 17, "A": [7, 10, 13], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 7, "max": 17, "alone_B3": 12, "sec": 17.2}
+{"V": 17, "A": [7, 10, 13], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 7, "max": 20, "alone_B3": 12, "sec": 0.9}
+{"V": 19, "A": [7, 10, 13, 16], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 8, "max": 20, "alone_B3": 14, "sec": 57.1}
+{"V": 19, "A": [7, 10, 13, 16], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 8, "max": 24, "alone_B3": 14, "sec": 1.5}
+{"V": 21, "A": [7, 10, 13, 16], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 9, "max": 23, "alone_B3": 16, "sec": 133.0}
+{"V": 21, "A": [7, 10, 13, 16], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 9, "max": 27, "alone_B3": 16, "sec": 4.0}
+{"V": 21, "A": [7, 8, 9, 12, 13, 14], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 9, "max": 23, "alone_B3": 16, "sec": 150.2}
+{"V": 21, "A": [7, 8, 9, 12, 13, 14], "B": [0, 1, 3, 4], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 9, "max": 27, "alone_B3": 16, "sec": 4.7}
+{"V": 17, "A": [6, 7], "B": [0, 1, 2], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 7, "max": 12, "alone_B3": 12, "sec": 0.1}
+{"V": 17, "A": [6, 7], "B": [0, 1, 2], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 7, "max": 12, "alone_B3": 12, "sec": 0.1}
+{"V": 19, "A": [6, 9, 12, 15], "B": [0, 1, 2], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 8, "max": 14, "alone_B3": 14, "sec": 0.4}
+{"V": 19, "A": [6, 9, 12, 15], "B": [0, 1, 2], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 8, "max": 14, "alone_B3": 14, "sec": 0.4}
+{"V": 21, "A": [6, 7, 8, 12, 13, 14], "B": [0, 1, 2], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 9, "max": 16, "alone_B3": 16, "sec": 0.4}
+{"V": 21, "A": [6, 7, 8, 12, 13, 14], "B": [0, 1, 2], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 9, "max": 16, "alone_B3": 16, "sec": 0.3}
+{"V": 19, "A": [7, 10, 13], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 8, "max": 19, "alone_B3": 14, "sec": 1.2}
+{"V": 19, "A": [7, 10, 13], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 8, "max": 19, "alone_B3": 14, "sec": 1.4}
+{"V": 21, "A": [7, 8, 9, 13, 14], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 9, "max": 22, "alone_B3": 16, "sec": 1.1}
+{"V": 21, "A": [7, 8, 9, 13, 14], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 9, "max": 22, "alone_B3": 16, "sec": 1.3}

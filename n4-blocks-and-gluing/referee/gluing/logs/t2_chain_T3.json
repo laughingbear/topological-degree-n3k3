@@ -1,0 +1,71 @@
+{
+ "U": [
+  0,
+  1,
+  2
+ ],
+ "slope": [
+  1,
+  1,
+  1
+ ],
+ "cases": [
+  {
+   "file": "t3_L-1.json",
+   "level": -1,
+   "equal_bundle_RINF_tables": true,
+   "ok": true,
+   "min_slack": 1,
+   "control_minus1_ok": true,
+   "T_tables_differ_from_Tprime": true
+  },
+  {
+   "file": "t3_L0.json",
+   "level": 0,
+   "equal_bundle_RINF_tables": true,
+   "ok": true,
+   "min_slack": 0,
+   "control_minus1_ok": false,
+   "T_tables_differ_from_Tprime": true
+  },
+  {
+   "file": "t3_L0.json",
+   "level": 0,
+   "equal_bundle_RINF_tables": true,
+   "ok": true,
+   "min_slack": 0,
+   "control_minus1_ok": false,
+   "T_tables_differ_from_Tprime": false
+  },
+  {
+   "file": "t3_L1.json",
+   "level": 1,
+   "equal_bundle_RINF_tables": true,
+   "ok": true,
+   "min_slack": 0,
+   "control_minus1_ok": false,
+   "T_tables_differ_from_Tprime": true
+  }
+ ],
+ "summary": {
+  "ncases": 4,
+  "all_equal_bundle": true,
+  "all_ok": true,
+  "control_fails_per_level": {
+   "-1": 0,
+   "0": 2,
+   "1": 1
+  },
+  "cases_per_level": {
+   "-1": 1,
+   "0": 2,
+   "1": 1
+  },
+  "min_slack_per_level": {
+   "-1": 1,
+   "0": 0,
+   "1": 0
+  },
+  "sec": 0.2
+ }
+}

@@ -1,0 +1,10 @@
+level 0 part None resumed 0
+case 1 seed core 5 size 2 bits 4 0.6
+case 2 seed core 5 size 3 bits 3 0.7
+case 3 seed core 5 size 2 bits 3 0.7
+case 4 seed core 4 size 3 bits 3 0.8
+case 5 seed core 4 size 2 bits 3 0.8
+case 6 seed core 4 size 3 bits 3 0.9
+case 7 seed core 5 size 3 bits 3 0.9
+cover found: 7 unresolved 0
+DONE

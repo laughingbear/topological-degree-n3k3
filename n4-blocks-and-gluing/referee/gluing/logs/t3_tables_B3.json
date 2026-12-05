@@ -1,0 +1,492 @@
+{
+ "U": [
+  0,
+  1,
+  2
+ ],
+ "slope": [
+  1,
+  1,
+  0
+ ],
+ "VREF": 23,
+ "rsolver": "minisat22",
+ "cases": [
+  {
+   "file": "res_c0_L-1.json",
+   "level": -1,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 6,
+     "bound": 7,
+     "target": 6
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 5,
+     "target": 4
+    },
+    "0,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L1.json",
+   "level": 1,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 4,
+     "target": 3
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 4,
+     "target": 3
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L1.json",
+   "level": 1,
+   "nbits": 3,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 4,
+     "target": 3
+    },
+    "1,0": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 4,
+     "target": 3
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  },
+  {
+   "file": "res_c0_L1.json",
+   "level": 1,
+   "nbits": 4,
+   "tables_equal_bundle": true,
+   "monotone": true,
+   "checks": {
+    "1,1": {
+     "ok": true,
+     "period_from": {
+      "4": 4
+     },
+     "min_slack": 0
+    },
+    "0,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 4,
+     "target": 3
+    },
+    "1,0": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 4,
+     "target": 3
+    },
+    "0,1": {
+     "ok": false,
+     "fail_n": 4,
+     "bound": 4,
+     "target": 3
+    }
+   },
+   "plain": {
+    "ok": true,
+    "period_from": {
+     "4": 4
+    },
+    "min_slack": 0
+   }
+  }
+ ],
+ "all_tables_equal_bundle": true,
+ "ncases": 11,
+ "nfail_1,1": 0,
+ "nfail_0,0": 7,
+ "nfail_1,0": 5,
+ "nfail_0,1": 5,
+ "nfail_plain": 0,
+ "all_monotone": true,
+ "sec": 0.9
+}

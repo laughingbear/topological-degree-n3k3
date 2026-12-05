@@ -1,0 +1,16 @@
+level 1 part None resumed 0
+case 1 seed core 11 size 1 bits 4 7.4
+case 2 seed core 12 size 2 bits 4 11.2
+case 3 seed core 9 size 2 bits 4 13.1
+case 4 seed core 12 size 3 bits 4 14.6
+case 5 seed core 9 size 3 bits 4 15.5
+case 6 seed core 11 size 5 bits 4 16.6
+case 7 seed core 11 size 2 bits 4 17.3
+case 8 seed core 12 size 4 bits 4 18.3
+case 9 seed core 12 size 3 bits 4 19.5
+case 10 seed core 12 size 3 bits 4 20.6
+case 11 seed core 14 size 4 bits 4 21.8
+case 12 seed core 12 size 3 bits 4 22.7
+case 13 seed core 10 size 3 bits 4 23.6
+cover found: 13 unresolved 0
+DONE

@@ -1,0 +1,79 @@
+19:15 UTC 12-04 P131 (before computing; Opus 5.5, chat session_01EDiT5XiEnrUdaNALMr4QZT successor; Bear's go 11:07 PT "start with both") -- Half B locality stress test.
+     Script p131/e3.py (e2p.py generalised: CYCLIC clusters, any ordering, no start cap). Family 'pair' = (R) on 5-sets meeting U + three-term GP
+     (pair meeting U) on six-sets inside each cluster window and inside the union of every two cluster windows; clusters = cyclic chains of U with
+     gaps <= 3, window = cluster +- 2. Orderings: sorted, rev, r1, r2 (random permutations, seeds 1, 2). V = 15, 17, 19 (four far pairs: V = 21, 23,
+     the least V where they are four clusters with h <= b). Bounded-class shapes only (every gap-<=2 segment holds <= 1 adjacency; slope c = h).
+     Shapes: long chains with one pair L1 {0,2,4,6,7} L2 {0,1,3,5,7} L3 {0,2,4,5,7,9} L4 {0,2,4,6,8,9} L5 {0,2,4,6,8,10,11} (V >= 17)
+             L6 {0,2,5,7,8} L7 {0,3,6,9,10} L8 {0,3,5,6,8,11} L9 {0,2,4,6,8,10,12,13} (h = 8, V = 19 only);
+             far pairs F3 {0,1,5,6,10,11} F3b {0,1,6,7,12,13} (V >= 17) F4 {0,1,5,6,10,11,15,16} (V = 21, 23);
+             mixes M1 {0,1,5,9} M2 {0,1,5,9,13} (V >= 17) M3 {0,1,4,8,11} M4 {0,1,5,6,10} M5 {0,1,5,6,10,14} (V >= 19) M6 {0,2,3,7,11}
+             M7 {0,1,4,6,10} (pair + chain-mate + single) M8 {0,1,3,7,8,12} (two clusters each with a pair, V >= 17).
+     A shape is run only at V where its cluster structure equals the one listed (no cyclic merging) and h <= b.
+     PREDICTIONS: (a) 'pair' gives max <= law (deficit >= 0) for EVERY shape, ordering and V. Belief 60%.
+       (b) the deficit does not depend on V (same value at every V run). Belief 70%.
+       (c) the deficit does not depend on the ordering. Belief 45% (P130b: later pairs see earlier ones in a single ordering).
+       (d) multi-cluster shapes reach A_a (deficit >= a); one-cluster shapes need not. Belief 55%.
+     CONTROLS (must fire, else the test is blind): 'Ronly' on {0,1} V = 15 and M3 V = 15 exceeds the law (P129: {0,1} law + 1);
+       'single' on F3 V = 15 sorted gives law + 3 (P130b). Regression: 'pair' sorted reproduces P130c (F3 V = 15, 17: 18, 24; M3 V = 15, 17: 18, 24).
+     Refuted (as a Half-B theorem target) if any 'pair' run exceeds the law; then the shape, ordering and V are the counterexample to read.
+19:16 UTC P126 check (PC job 023 still RUNNING at 11:11 PT; runner started it 09:41 PT): unchanged since 11:04 -- 20/27 shapes complete at V = 15, 17, 19 on the PC,
+     slope 17 -> 19 = prediction in 20/20 (with the cloud's 6-block 15/19/23: 21/21). Pending: 6-block (15, 19 on the PC), {0,1,3,4,6,7} (V = 15 only),
+     {0,1,3,4,7,8}, {0,1,3,5,6,8}, {0,1,3,5,6,9}, {0,1,3,5,7,8}, {0,2,3,5,6,8} (V = 15, 17). 15 -> 17 slopes: 25/26 = prediction, the one miss {0,2,4,5,7,9}
+     (h = b at V = 15) already corrected at 17 -> 19. FINAL COUNT NOT YET AVAILABLE.
+19:14 UTC P131 controls/regression (p131/controls.jsonl, regress.jsonl): regression = P130c exactly (F3 V = 15, 17: 18, 24; M3: 18, 24). 'single' on F3 V = 15:
+     law + 3 (fires). 'Ronly' on M3 V = 15: law + 2 (fires). 'Ronly' on {0,1} V = 15: law - 1 -- my pre-registered expectation "law + 1" MISREAD P129
+     (P129's D = law - max; {0,1} D = 1). That control does not fire; the M3 one does.
+19:55 UTC P131 INTERIM RESULT (p131/grid.jsonl, 192 of 204 runs; pending L9 V = 19 and F4 V = 21, 23 -- the heavy windows):
+     (a) max <= law in ALL 192 runs (no deficit < 0; no start cap hit, raised = 0). (c) deficit IDENTICAL across the four orderings in every shape and V
+     (believed 45%: CONFIRMED so far). (b) V-independence: holds from V = 17 to 19 in every shape with both; several drop by 1 from V = 15 to 17
+     (L7, M3, M4, M6, M7, L8, M8 17->19 too: 3 -> 2) -- small-V effect, like the slope test. (d) A_a: every multi-cluster shape has deficit >= a except M6
+     {0,2,3,7,11} (deficit 0 at V >= 17, a = 1); one-cluster chains with one pair L1-L5 give deficit 0 (law exactly, not A_a); L6-L8 reach A_a.
+     So the local family (R + GP inside cluster windows and pairs of windows) proves the LAW on every tested bounded shape, but A_a needs more where a pair
+     sits inside a chain (x.x.x.xx) -- matches 12-03: chain units are global.
+20:00 UTC JOB 024 DESIGN (no prediction yet on the result; cloud calibration only). Lemma S7 = levelled U7 for U = (0,1,3,4): FIX = f => ARC <= 3m/2 + 4 - f.
+     Probes: on P118's failing phi, the FULL cube needs only 5 bits (rows + (-1,4,5)) for slope 3/2 (chain bound exactly 3m/2); the P118 stall was the
+     case machinery, not the method. Full point types are 16,168 for that phi (full-type chain infeasible). Slope 7/4 is not easier for the bit search.
+     Bug caught by the FIX range control: "FIX <= f" by asserting a totalizer output TRUE does not bind (FIX = -3 looked feasible); fixed with a
+     totalizer on the positive literals; control then gives FIX in -2..2 exactly (= referee's enumeration).
+     Calibration (cloud, ~0.4 core each, 14 min): L0 part 0/8 11 cases (~1.7% of sampled phi covered), L1 part 0/4 17 cases (~18%), L-1 part 0/4 5 (~13%);
+     bits 4-7, cubes 4-13, 0 unresolved, 0 counterexamples. Smoke test of run.sh/pool: deadline STOP and resume work.
+20:25 UTC P132 (before computing; Fable 5.1, Bear 12:20 "take this as far as you can") -- WHICH RELATIONS MAKE THE DEFICIT GROW? Families on the same slot
+     definitions (tp.Enc, sorted ordering, fan side +1): 'none' = sign patterns only (no (R), no GP); 'Ronly' = (R) on all 5-sets; 'fullU' = (R) + three-term GP
+     on all sets meeting U (= transfer maxima, P127). Shapes: blocks {0..L-1}, L = 2..5, and (0,1,3,4); V = 13, 15, 17 (19 for none/Ronly). Slope = max(V+2) - max(V).
+     Hand analysis (this chat): two alternation lemmas hold with NO relations: (row) a fan cannot take the same nonzero value on edges j and j+1 (r1(j) = r0(j+1));
+     (column) adjacent fans u, u+1 cannot take the same nonzero value on the same edge (fan u's h-bracket is fan u+1's g-bracket with the opposite twist).
+     PREDICTIONS: (a) 'none' slope = h for every shape (checkerboards reach it; no loss without relations). Belief 70%.
+     (b) 'Ronly' slope < h for blocks L >= 3 (the growth is a five-term, (R)-level phenomenon): belief 45%; else GP is needed (55%).
+     (c) 'fullU' slope = h - floor(a/2) (the segment rule) for all five shapes: belief 85% (P124-P127 data).
+     Refuted-if: (a) any 'none' slope < h; (c) any fullU slope off the rule.
+20:32 UTC P132 RESULT (p132/none.jsonl, ronly.jsonl): 'none' and 'Ronly' are IDENTICAL on all 5 shapes x 4 V: (R) adds NOTHING to the sign patterns here.
+     'none' maxima: {0,1}: 8,10,12,14 (slope 2 = h); {0,1,2}: 11,13,16,18 (slope 2.5 on average: patterns alone already lose for a 3-block -- (a) REFUTED);
+     {0,1,2,3}: 14,17,20,24 (~3.3); {0,1,2,3,4}: 17,21,25,29 (slope 4 < h = 5); (0,1,3,4): 15,19,23,27 (slope 4 = h: no loss from patterns at all).
+     Hand reason seen for the 3-block: the middle fan's r-brackets (0,1,2,j) force its value to -1 on every edge where both outer fans are +1.
+     So: (b) answered -- the rule's loss is a GP phenomenon (for (0,1,3,4) entirely; for blocks beyond the pattern loss). fullU (c) still to run.
+20:33 UTC P133 (before computing): which GP six-sets carry the loss? gpcore.py: one selector per six-set meeting U, (R) everywhere; core of "S >= T + 1"
+     (T = fullU max: {0,1,2}: 8, 10 at V = 13, 15 (P127); (0,1,3,4): 11, 14 (P115)), shrunk by deletion. Prediction: every six-set in a minimal core is
+     U-local: its free points lie within a window of spread <= 3 (consecutive or next-to-consecutive arc points): belief 60%. If so, the growth is a LOCAL
+     GP lemma per window and the slope rule has a finite proof scheme (pattern lemmas + one GP window lemma + the chain).
+20:40 UTC P132 (c) RESULT (p132/fullu.jsonl): fullU {0,1,2}: 8,10,12; {0,1,2,3}: 10,13,16; {0,1,2,3,4}: 11,14,17 at V = 13,15,17 -> slopes 2, 3, 3 = rule. CONFIRMED.
+20:40 UTC P133 RESULT (p132/core_*.json): deletion-minimal GP cores at V = 13: 3-block 20 six-sets (14 edge-local), (0,1,3,4) 146 (68 local). Prediction
+     "every six-set in a minimal core is local" REFUTED as stated (minimal cores are not unique); the decisive fact is already in the logs: the edge-local
+     family (transfer: GP inside F u {j,j+1}) gives the SAME maxima as fullU (P115 (0,1,3,4): 11, 14; P124/P127 {0,1,2}: 8, 10). So the loss is edge-local.
+20:42 UTC P134 (before computing) -- Lemma B3, the 3-block growth theorem by the levelled cover (cover3b.py = cover024.py with U, slope, const as parameters):
+     U = (0,1,2), F = {V-1,0,1,2,3} (5 points, 32 phi), FIX = 2 slots (fan 0 on edge 2, fan 2 on edge V-1), ARC = the rest (m = V - 5 free points, even).
+     Claim: FIX = f => ARC <= m + CONST - f for every even m >= 4, levels f = -2..2 => S <= m + CONST, deficit >= b - 1 - CONST (true deficit b - 1).
+     Run CONST = 2 and CONST = 0 at V = 21. Predictions: CONST = 2 closes all five levels with <= 32 cases each and row bits only, in minutes (70%);
+     CONST = 0 (the exact growth) closes too but needs extra bits (40%). No counterexample (95%: the exact maxima are m).
+20:55 UTC P134 RESULT (p134/res_c0_L*.json, verify_B3.json): 3-block: FIX in {-1, 0, 1} (5-point model; CaDiCaL and Glucose 4, V = 21 and 25);
+     levelled cover at SLACK 0 closes in < 1 s per level: 1 + 7 + 3 cases (row bits + at most one extra triple); every chain holds at V = 25 labels with
+     Glucose 4 (ARC <= m - f, +2 per 2 points from m = 4); NEGATIVE CONTROL: target m - f - 1 fails on ALL 11 cases; 44 direct real-instance checks
+     (V = 11..17), 0 violations. => THEOREM B3 (provisional): S <= V - 5 = law - (b - 1) for U = (0,1,2), every odd V >= 9 -- the exact transfer maximum
+     (= 6, 8, 10, 12 at V = 11..17) and equal to the exact OM values (b - 1). Prediction "CONST = 0 needs extra bits" (40%): it needed at most one.
+20:56 UTC P135 (before computing): the 4-block (0,1,2,3): F = {V-1,...,4}, FIX = 4 slots, m = V - 6 ODD, exact max (3m - 1)/2 (= 10, 13, 16 at V = 13..17).
+     Levelled cover with SLACK 2 (target (3n)//2 + 2 - f), levels f = -3..3. Prediction: closes within 30 min for every feasible level (60%).
+21:00 UTC P135 RESULT (p134/b4_*.json, verify_B4_c2.json, verify_B4_c0.json): 4-block FIX in {-2..2} (2 solvers x 2 label sizes). Slack 2: closes in 4 s
+     (1,1,4->2,1,1 cases, row bits, cubes <= 1 bracket), verified. SLACK 0 (exact, (3m-1)/2): 1, 4, 53, 48, 3 cases in ~1 min -> kept 1, 3, 23, 25, 3;
+     all 55 chains hold at V = 25 with Glucose 4; negative control fires on 53/55; 220 direct checks, 0 violations. => THEOREM B4 (provisional): the 4-block
+     has max = 3b - 5 = law - (b - 1), every odd V >= 11. Prediction "closes within 30 min" (60%): 1 min.
+     5-block (0,1,2,3,4), slack 2, 7 levels (FIX in -3..3): started 20:40 UTC, 1-2 cases per level after 1 min; left running (cloud may sleep).
+     P131 grid: the driver died at 192/204 (the 12 heaviest runs); grid.py is resumable (skips done runs).

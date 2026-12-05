@@ -1,0 +1,187 @@
+{
+ "U": [
+  0,
+  1,
+  2
+ ],
+ "KL": 1,
+ "KR": 0,
+ "solver": "cadical195",
+ "slope": [
+  1,
+  1
+ ],
+ "const": 0,
+ "V": 25,
+ "cases": [
+  {
+   "file": "res_c0_L-1.json",
+   "level": -1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 4,
+   "fail_bound": 5,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 4,
+   "fail_bound": 5,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 4,
+   "fail_bound": 5,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": false,
+    "WL": false,
+    "WR": false,
+    "WLR": false
+   }
+  },
+  {
+   "file": "res_c0_L0.json",
+   "level": 0,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 4,
+   "fail_bound": 5,
+   "relaxed_differs": {
+    "L": true,
+    "R": false,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "res_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "res_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": true,
+   "fail_n": null,
+   "fail_bound": null,
+   "relaxed_differs": {
+    "L": false,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  },
+  {
+   "file": "res_c0_L1.json",
+   "level": 1,
+   "ok_plain": true,
+   "ok_defect": false,
+   "fail_n": 4,
+   "fail_bound": 4,
+   "relaxed_differs": {
+    "L": true,
+    "R": true,
+    "WL": true,
+    "WR": true,
+    "WLR": true
+   }
+  }
+ ],
+ "all_ok": false,
+ "ncases": 11,
+ "nfail": 5,
+ "sec": 0.6
+}

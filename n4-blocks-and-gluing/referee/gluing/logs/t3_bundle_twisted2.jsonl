@@ -1,0 +1,9 @@
+{"V": 11, "A": [6, 7], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 4, "max": 7, "alone_B3": 6, "sec": 0.2}
+{"V": 11, "A": [6, 7], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 4, "max": 8, "alone_B3": 6, "sec": 0.1}
+{"V": 11, "A": [6, 7], "B": [0, 1, 2, 3], "mode": "twisted", "noR": false, "noRA": true, "RinF": false, "b": 4, "max": 8, "alone_B3": 6, "sec": 0.1}
+{"V": 13, "A": [6, 7, 9], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 5, "max": 10, "alone_B3": 8, "sec": 0.2}
+{"V": 13, "A": [6, 7, 9], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 5, "max": 11, "alone_B3": 8, "sec": 0.2}
+{"V": 13, "A": [6, 7, 9], "B": [0, 1, 2, 3], "mode": "twisted", "noR": false, "noRA": true, "RinF": false, "b": 5, "max": 11, "alone_B3": 8, "sec": 0.2}
+{"V": 15, "A": [6, 7, 9, 11], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": false, "RinF": false, "b": 6, "max": 13, "alone_B3": 10, "sec": 0.5}
+{"V": 15, "A": [6, 7, 9, 11], "B": [0, 1, 2, 3], "mode": "alone", "noR": false, "noRA": true, "RinF": false, "b": 6, "max": 14, "alone_B3": 10, "sec": 0.3}
+{"V": 15, "A": [6, 7, 9, 11], "B": [0, 1, 2, 3], "mode": "twisted", "noR": false, "noRA": true, "RinF": false, "b": 6, "max": 14, "alone_B3": 10, "sec": 0.5}

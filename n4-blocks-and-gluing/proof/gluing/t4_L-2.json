@@ -1,0 +1,45 @@
+{
+"status": "DONE",
+"V": 21,
+"LEVEL": -2,
+"U": [
+0,
+1,
+2,
+3
+],
+"target": "3/2 m + 1 - LEVEL",
+"seed": 1,
+"resumed": 0,
+"seconds": 5.2,
+"cases": [
+{
+"cube": [],
+"bits": [
+[
+-1,
+0,
+1
+],
+[
+0,
+1,
+2
+],
+[
+1,
+2,
+3
+],
+[
+2,
+3,
+4
+]
+]
+}
+],
+"unresolved": [],
+"counterexample": null,
+"log": []
+}

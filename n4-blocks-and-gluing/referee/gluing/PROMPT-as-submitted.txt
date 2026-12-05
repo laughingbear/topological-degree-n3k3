@@ -1,0 +1,25 @@
+You are a referee doing a cold, adversarial review. You have not seen any of this work before. The attached zip `gluing-review-2026-12-04.zip` holds:
+CLAIMS.md (the claims, with definitions in §0), README.md (exact commands to rerun every result), the scripts, the case files and the logs.
+
+Context in one paragraph: this is part of a project on the maximal topological degree of 4 polynomials in 4 variables (Bihan), studied on the cyclic
+polytope C(V,4) at odd V through a "transfer relaxation": sign assignments to 4-subsets that satisfy a stated family of chirotope relations (five-term (R)
+and three-term Grassmann–Plücker relations inside windows), and a slot sum S. Two earlier theorems from the same setting (B3: 3-block, B4: 4-block) were
+reviewed and confirmed; their scripts are in `reviewed_base/` and are reused.
+
+Your tasks, in this order:
+1. **Gluing Lemma (CLAIMS §1, hand proof).** Check every step as a mathematician. Then check that the code (`tp.py`) implements the objects the proof talks
+   about: the twist as multiplication by (−1)^{|T∩N_u|}, the sorted-label sign convention, reorientation invariance of the three-term GP relations IN THE
+   CODE'S CONVENTION. Test the lemma numerically on small cases (V = 9..15) where you can compute both sides by SAT — try to break it.
+2. **B3′, B4′ (§2).** Rerun the verifications (README, folder gluing/). Check that `RINF=1` implements the family T′ exactly and that every part of the
+   verification (FIX range, coverage, chains, negative control, direct checks) is done in T′.
+3. **T″ gluing and the defect chain (§3).** Check the hand step for T″. Then audit `defect.py` line by line: the charging argument (every point of D charged
+   kL + kR exactly once, adjacent steps sharing a point, chain ends), that every relation dropped by T″ is dropped in a table the chain may use, max-plus
+   distributivity over words of relaxed/normal steps, and that the FIX level, coverage and cubes are unaffected by T″. Rerun (1,1) and the controls with both
+   solvers. Independently compute max_{T″} by direct SAT for a few small (B, D, V) (twisted2.py mode noRA, or your own encoder) and compare with the bounds.
+4. **Code review of job 024 (§4)** — no result is claimed yet. Look for any path that accepts an unchecked case or marks an uncovered configuration as
+   covered: blocking clauses, resume from files, part constraints, the new fork/pipe time cap (child crash, partial data, kill races, state shared across
+   fork), and how UNRESOLVED configurations must be treated in the final verification. Say concretely what the merge/verify step must check.
+
+Rules: be adversarial; a claim you cannot verify is not confirmed. Write your own code where the provided code could share a bug with what it checks.
+Report each claim as CONFIRMED / CONFIRMED WITH FIXES / NOT CONFIRMED / ERROR, with reasons, and list every wording fix. Put your report in a file
+`REPORT-gluing-coldreview-2026-12-04.md` and all code and logs you wrote in a zip `referee-gluing-2026-12-04.zip`, and give me both.

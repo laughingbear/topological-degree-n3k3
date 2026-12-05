@@ -1,0 +1,14 @@
+{"U": [0, 1, 2, 3], "KL": 1, "KR": 1, "solver": "cadical195", "slope": [3, 2], "const": 0, "V": 25, "all_ok": true, "ncases": 109, "nfail": 0, "sec": 29.8}
+{"U": [0, 1, 2, 3], "KL": 1, "KR": 1, "solver": "glucose4", "slope": [3, 2], "const": 0, "V": 25, "all_ok": true, "ncases": 109, "nfail": 0, "sec": 32.0}
+{"U": [0, 1, 2, 3], "KL": 0, "KR": 0, "solver": "cadical195", "slope": [3, 2], "const": 0, "V": 25, "all_ok": false, "ncases": 109, "nfail": 82, "sec": 28.8}
+{"U": [0, 1, 2, 3], "KL": 0, "KR": 0, "solver": "glucose4", "slope": [3, 2], "const": 0, "V": 25, "all_ok": false, "ncases": 109, "nfail": 82, "sec": 30.1}
+{"U": [0, 1, 2, 3], "KL": 1, "KR": 0, "solver": "cadical195", "slope": [3, 2], "const": 0, "V": 25, "all_ok": false, "ncases": 109, "nfail": 74, "sec": 27.7}
+{"U": [0, 1, 2, 3], "KL": 1, "KR": 0, "solver": "glucose4", "slope": [3, 2], "const": 0, "V": 25, "all_ok": false, "ncases": 109, "nfail": 74, "sec": 29.1}
+{"U": [0, 1, 2, 3], "KL": 0, "KR": 1, "solver": "cadical195", "slope": [3, 2], "const": 0, "V": 25, "all_ok": false, "ncases": 109, "nfail": 72, "sec": 27.5}
+{"U": [0, 1, 2, 3], "KL": 0, "KR": 1, "solver": "glucose4", "slope": [3, 2], "const": 0, "V": 25, "all_ok": false, "ncases": 109, "nfail": 72, "sec": 28.7}
+{"U": [0, 1, 2, 3], "KL": 1, "KR": 1, "solver": "glucose4", "slope": [3, 2], "const": 0, "V": 29, "all_ok": true, "ncases": 109, "nfail": 0, "sec": 30.2}
+-2 {'ncases': 1, 'union_covers': True, 'nkept': 1, 'each_needed': True, 'chain_V25_glucose_all_ok': True, 'control_target_minus_1_fails_somewhere': False, 'control_fail_count': 0}
+-1 {'ncases': 4, 'union_covers': True, 'nkept': 3, 'each_needed': True, 'chain_V25_glucose_all_ok': True, 'control_target_minus_1_fails_somewhere': True, 'control_fail_count': 3}
+0 {'ncases': 53, 'union_covers': True, 'nkept': 23, 'each_needed': True, 'chain_V25_glucose_all_ok': True, 'control_target_minus_1_fails_somewhere': True, 'control_fail_count': 23}
+1 {'ncases': 48, 'union_covers': True, 'nkept': 25, 'each_needed': True, 'chain_V25_glucose_all_ok': True, 'control_target_minus_1_fails_somewhere': True, 'control_fail_count': 24}
+2 {'ncases': 3, 'union_covers': True, 'nkept': 3, 'each_needed': True, 'chain_V25_glucose_all_ok': True, 'control_target_minus_1_fails_somewhere': True, 'control_fail_count': 3}

@@ -1,0 +1,9 @@
+A: full-family clause sets tp == referee (V=9): True 20412 20412
+A: 200 random real acyclic chirotopes (V=9) satisfy every (R) and GP clause of tp and of the referee encoder: True
+B: GP clause set invariant under reorienting each single point (code convention): True | (R) clause set invariant: False (must be False)
+B: every single GP relation (16 forbidden patterns) is itself reorientation-invariant, V=9 all six-sets and pairs: True
+C: tp.lit(T, N) == tsign(T) * (-1)^|T&N| * var(sorted T), and tsign == cycle parity (2000 random): True
+C: tp slot sum == referee explicit evaluation of S on random chi (4 shapes incl. wrap-around, 20 chi each): True
+D: clause sets tp == referee for T(U), T'(A) [RINF=1], T''(B;D) [DROP]; gluing/tp.py without RINF == base: True
+E: family(U+1) == shift of family(U) composed with reorientation of the point crossing the seam (T and T'): True
+ALL OK
