@@ -1,0 +1,10 @@
+V=17 z=0 X=(5, 10) (pairs 0): max w(C1)+w(C1^X) = 12; Lemma X value V-3-|X| = 12; with +k: 12
+V=17 z=0 X=(5, 6) (pairs 1): max w(C1)+w(C1^X) = 13; Lemma X value V-3-|X| = 12; with +k: 13
+V=17 z=0 X=(5, 6, 11) (pairs 1): max w(C1)+w(C1^X) = 12; Lemma X value V-3-|X| = 11; with +k: 12
+V=17 z=0 X=(5, 6, 11, 12) (pairs 2): max w(C1)+w(C1^X) = 12; Lemma X value V-3-|X| = 10; with +k: 12
+V=19 z=0 X=(5, 6, 12) (pairs 1): max w(C1)+w(C1^X) = 14; Lemma X value V-3-|X| = 13; with +k: 14
+V=19 z=0 X=(4, 5, 9, 10, 14, 15) (pairs 3): max w(C1)+w(C1^X) = 13; Lemma X value V-3-|X| = 10; with +k: 13
+V=21 z=0 X=(5, 6, 11, 16) (pairs 1): max w(C1)+w(C1^X) = 15; Lemma X value V-3-|X| = 14; with +k: 15
+V=21 z=0 X=(5, 10, 15) (pairs 0): max w(C1)+w(C1^X) = 15; Lemma X value V-3-|X| = 15; with +k: 15
+V=19 z=0 X=(3, 4) (pairs 1): max w(C1)+w(C1^X) = 15; Lemma X value V-3-|X| = 14; with +k: 15
+V=19 z=0 X=(2, 3) (pairs 1): max w(C1)+w(C1^X) = 15; Lemma X value V-3-|X| = 14; with +k: 15

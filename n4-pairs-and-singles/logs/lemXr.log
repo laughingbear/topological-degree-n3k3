@@ -1,0 +1,12 @@
+V=13 z=0 P=(5, 6) fam=none: max w_z(chi)+w_z(chi^P) = 9 (pattern bound V-4 = 9); R sets 0, GP sets 0
+V=13 z=0 P=(5, 6) fam=window: max w_z(chi)+w_z(chi^P) = 9 (pattern bound V-4 = 9); R sets 462, GP sets 462
+V=13 z=0 P=(5, 6) fam=transfer: max w_z(chi)+w_z(chi^P) = 9 (pattern bound V-4 = 9); R sets 371, GP sets 273
+V=15 z=0 P=(6, 7) fam=none: max w_z(chi)+w_z(chi^P) = 11 (pattern bound V-4 = 11); R sets 0, GP sets 0
+V=15 z=0 P=(6, 7) fam=window: max w_z(chi)+w_z(chi^P) = 11 (pattern bound V-4 = 11); R sets 462, GP sets 462
+V=15 z=0 P=(6, 7) fam=transfer: max w_z(chi)+w_z(chi^P) = 11 (pattern bound V-4 = 11); R sets 511, GP sets 385
+V=17 z=0 P=(7, 8) fam=none: max w_z(chi)+w_z(chi^P) = 13 (pattern bound V-4 = 13); R sets 0, GP sets 0
+V=17 z=0 P=(7, 8) fam=window: max w_z(chi)+w_z(chi^P) = 13 (pattern bound V-4 = 13); R sets 462, GP sets 462
+V=17 z=0 P=(7, 8) fam=transfer: max w_z(chi)+w_z(chi^P) = 13 (pattern bound V-4 = 13); R sets 651, GP sets 497
+V=17 z=0 P=(5, 6) fam=none: max w_z(chi)+w_z(chi^P) = 13 (pattern bound V-4 = 13); R sets 0, GP sets 0
+V=17 z=0 P=(5, 6) fam=window: max w_z(chi)+w_z(chi^P) = 13 (pattern bound V-4 = 13); R sets 462, GP sets 462
+V=17 z=0 P=(5, 6) fam=transfer: max w_z(chi)+w_z(chi^P) = 13 (pattern bound V-4 = 13); R sets 651, GP sets 497

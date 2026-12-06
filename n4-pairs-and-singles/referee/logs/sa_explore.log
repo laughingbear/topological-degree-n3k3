@@ -1,0 +1,6 @@
+smallest P-slot subsets whose joint max with the z-part is below the sum of separate maxima:
+(2, [(9, 0), (9, 20)], 18, 16, 4)
+(2, [(10, 0), (10, 20)], 18, 16, 4)
+z-part + middle slots of both fans: max 20 (z alone 16, middle alone 8); outer slots alone: max 16;  sum 36 vs SA = 36
+brackets involved in (z-part + middle slots): 22
+brute force over all 2^22 patterns: max of (z-part + 4 middle slots) = 20 units (claim 20); number of maximisers 1440

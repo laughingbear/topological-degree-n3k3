@@ -1,0 +1,2 @@
+V=17 pieces=((0,), (5, 6), (11, 12)) relations(AA windows)=True: orderings 24, f_b(h) = 25, k = 2; average > f-k possible: False; average = f-k attainable: True  (1325 s)
+V=17 pieces=((0,), (5, 6), (11, 12)) relations(AA windows)=False: orderings 24, f_b(h) = 25, k = 2; average > f-k possible: True; average = f-k attainable: True  (33 s)

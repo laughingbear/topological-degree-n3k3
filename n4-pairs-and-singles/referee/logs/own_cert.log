@@ -1,0 +1,8 @@
+SA: 2*sum >= 37: UNSAT (expected UNSAT); 1824 vars, 25429 clauses
+   own checker: VERIFIED 1457 lemmas, 12598 deletions applied, 1691 unit deletions ignored, all RUP, empty clause derived: True (9.2s)
+SA: 2*sum >= 36: SAT (expected SAT); 1824 vars, 25429 clauses
+   witness re-evaluated by lemmam.py: 2*sum = 36 (per ordering 4.5)
+SS: 2*sum >= 13: UNSAT (expected UNSAT); 502 vars, 3165 clauses
+   own checker: VERIFIED 107 lemmas, 618 deletions applied, 86 unit deletions ignored, all RUP, empty clause derived: True (0.0s)
+SS: 2*sum >= 12: SAT (expected SAT); 502 vars, 3165 clauses
+   witness re-evaluated by lemmam.py: 2*sum = 12 (per ordering 3.0)

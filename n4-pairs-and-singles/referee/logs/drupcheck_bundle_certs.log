@@ -1,0 +1,6 @@
+VERIFIED [deletions: ignore] 1035 lemmas, 0 deletions applied, 0 unit deletions ignored, all RUP, empty clause derived: True (2.8s)
+VERIFIED [deletions: ignore] 142 lemmas, 0 deletions applied, 0 unit deletions ignored, all RUP, empty clause derived: True (0.2s)
+VERIFIED [deletions: unit-safe] 1035 lemmas, 4294 deletions applied, 337 unit deletions ignored, all RUP, empty clause derived: True (2.6s)
+VERIFIED [deletions: unit-safe] 142 lemmas, 143 deletions applied, 2 unit deletions ignored, all RUP, empty clause derived: True (0.1s)
+FAILED [deletions: honour] lemma 351 is NOT RUP: [-7063, -6618, -7556, -6729, -7197, -7589, 6036, -6719]...
+VERIFIED [deletions: honour] 142 lemmas, 145 deletions applied, 0 unit deletions ignored, all RUP, empty clause derived: True (0.1s)

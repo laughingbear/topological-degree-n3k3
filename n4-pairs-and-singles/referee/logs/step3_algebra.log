@@ -1,0 +1,6 @@
+bound     = 2*b*k + b*m - 2*k**2 - 2*k*m - m**2/2 + m/2
+f_b(h) - k = 2*b*k + b*m - 2*k**2 - 2*k*m - m**2/2 + m/2
+difference = 0
+claim form : True
+own(P) printed = (V-4)-5(k-1)-4m-1 equals (#own)/2-1: True
+all slots accounted:  True

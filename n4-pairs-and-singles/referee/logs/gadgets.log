@@ -1,0 +1,12 @@
+--- Lemma F (every slot, both twists, V=13; also reversed potential) ---
+max of 2*(slot + phi(j+1) - phi(j)) over all patterns = 1 (claim: 1);  reversed potential: 3
+--- SS(0,10), V=21 ---
+brute force over 22 brackets: max 2*sum = 12 -> per ordering 3.0  (1.7s)
+MILP: 12 (0.3s)
+CP-SAT: 12 (0.3s)
+--- SA(0,(9,10)), V=21 ---
+brute force: z-part 16 brackets, P-part 22, shared [(0, 8, 9, 20), (0, 1, 8, 9), (0, 9, 10, 20), (0, 1, 9, 10), (0, 10, 11, 20), (0, 1, 10, 11)]: max 2*sum = 36 -> per ordering 4.5  (6.1s)
+MILP: 36 (0.0s)
+CP-SAT: 36 (0.1s)
+  SA part ('z',): MILP 16 -> per ordering 2.0
+  SA part ('P',): MILP 24 -> per ordering 3.0

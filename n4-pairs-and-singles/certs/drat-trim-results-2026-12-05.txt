@@ -1,0 +1,56 @@
+== cert_SA_ge37
+c WARNING: detected and deleted duplicate literal -6067 at position 1 of proof line 16402
+c WARNING: detected and deleted duplicate literal 6062 at position 1 of proof line 16533
+c WARNING: detected and deleted duplicate literal -6061 at position 1 of proof line 16544
+c WARNING: detected and deleted duplicate literal 6060 at position 1 of proof line 16547
+c WARNING: detected and deleted duplicate literal -6055 at position 1 of proof line 16875
+c WARNING: detected and deleted duplicate literal 6052 at position 1 of proof line 16910
+== cert_SS_ge25
+c WARNING: detected and deleted duplicate literal -5498 at position 1 of proof line 7355
+c WARNING: detected and deleted duplicate literal -2706 at position 1 of proof line 7358
+c WARNING: detected and deleted duplicate literal -6017 at position 1 of proof line 7372
+c WARNING: detected and deleted duplicate literal 6016 at position 1 of proof line 7420
+c WARNING: detected and deleted duplicate literal -6015 at position 1 of proof line 7437
+c WARNING: detected and deleted duplicate literal 6014 at position 1 of proof line 7445
+== own_cert_SA_ge37
+c WARNING: detected and deleted duplicate literal 133 at position 1 of proof line 16633
+c WARNING: detected and deleted duplicate literal -132 at position 1 of proof line 16644
+c WARNING: detected and deleted duplicate literal 131 at position 1 of proof line 16647
+c WARNING: detected and deleted duplicate literal -126 at position 1 of proof line 16975
+c WARNING: detected and deleted duplicate literal 123 at position 1 of proof line 17010
+c WARNING: detected and deleted duplicate literal -122 at position 1 of proof line 17021
+== own_cert_SS_ge13
+c WARNING: detected and deleted duplicate literal -50 at position 1 of proof line 2117
+c WARNING: detected and deleted duplicate literal 49 at position 1 of proof line 2256
+c WARNING: detected and deleted duplicate literal -48 at position 1 of proof line 2259
+c WARNING: detected and deleted duplicate literal 47 at position 1 of proof line 2273
+c WARNING: detected and deleted duplicate literal 41 at position 1 of proof line 2346
+c WARNING: detected and deleted duplicate literal -40 at position 1 of proof line 2845
+== cert_SA_ge37
+c detected empty clause; start verification via backward checking
+c 1068 of 25329 clauses in core                            
+c 737 of 1036 lemmas in core using 35190 resolution steps
+c 0 RAT lemmas in core; 273 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.261 seconds
+== cert_SS_ge25
+c detected empty clause; start verification via backward checking
+c 410 of 11497 clauses in core                            
+c 97 of 143 lemmas in core using 3311 resolution steps
+c 0 RAT lemmas in core; 24 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.200 seconds
+== own_cert_SA_ge37
+c detected empty clause; start verification via backward checking
+c 1131 of 25429 clauses in core                            
+c 1026 of 1458 lemmas in core using 50929 resolution steps
+c 0 RAT lemmas in core; 444 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.234 seconds
+== own_cert_SS_ge13
+c detected empty clause; start verification via backward checking
+c 264 of 3165 clauses in core                            
+c 80 of 108 lemmas in core using 1865 resolution steps
+c 0 RAT lemmas in core; 5 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.158 seconds

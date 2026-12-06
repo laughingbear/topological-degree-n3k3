@@ -1,0 +1,6 @@
+SA: OBJ >= 37: UNSAT (expected UNSAT); 7757 vars, 25329 clauses
+   proof cert_SA_ge37.drup: 9 lemmas, all RUP: False, empty clause: False
+SA: OBJ >= 36: SAT (expected SAT); 7757 vars, 25329 clauses
+SS: OBJ >= 25: UNSAT (expected UNSAT); 7057 vars, 11497 clauses
+   proof cert_SS_ge25.drup: 13 lemmas, all RUP: False, empty clause: False
+SS: OBJ >= 24: SAT (expected SAT); 7057 vars, 11497 clauses

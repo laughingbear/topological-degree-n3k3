@@ -1,0 +1,8 @@
+V=11 pieces=((0,), (5, 6)) relations(pair windows)=False: orderings 4, f_b(h) = 9, k = 1, target f-k = 8; average > f-k possible: False (0s); average = f-k attainable: True (0s)
+V=15 pieces=((0,), (5, 6)) relations(pair windows)=False: orderings 4, f_b(h) = 15, k = 1, target f-k = 14; average > f-k possible: False (0s); average = f-k attainable: True (0s)
+V=13 pieces=((0,), (5,), (9,)) relations(pair windows)=False: orderings 6, f_b(h) = 12, k = 0, target f-k = 12; average > f-k possible: False (0s); average = f-k attainable: True (0s)
+V=15 pieces=((0,), (5,), (10,)) relations(pair windows)=False: orderings 6, f_b(h) = 15, k = 0, target f-k = 15; average > f-k possible: False (0s); average = f-k attainable: True (0s)
+V=17 pieces=((0,), (5, 6), (11,)) relations(pair windows)=False: orderings 12, f_b(h) = 22, k = 1, target f-k = 21; average > f-k possible: False (13s); average = f-k attainable: True (2s)
+V=17 pieces=((0,), (5,), (10, 11)) relations(pair windows)=False: orderings 12, f_b(h) = 22, k = 1, target f-k = 21; average > f-k possible: False (9s); average = f-k attainable: True (1s)
+V=13 pieces=((0, 1), (6, 7)) relations(pair windows)=True: orderings 8, f_b(h) = 14, k = 2, target f-k = 12; average > f-k possible: False (2s); average = f-k attainable: True (1s)
+V=13 pieces=((0, 1), (6, 7)) relations(pair windows)=False: orderings 8, f_b(h) = 14, k = 2, target f-k = 12; average > f-k possible: True (0s); average = f-k attainable: True (0s)
