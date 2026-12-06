@@ -1,0 +1,25 @@
+savings s(1..5) = 0, 2, b+1, b+4, 2b+3 : OK
+every k = 3..1999 splits into parts 3,4,5 : OK
+{'b': 3, 'V': 9, 'k_star': 4, 'first_k_failing': 5, '(4b+11)//5': 4, 'ratio': 1.333}
+{'b': 4, 'V': 11, 'k_star': 5, 'first_k_failing': 6, '(4b+11)//5': 5, 'ratio': 1.25}
+{'b': 5, 'V': 13, 'k_star': 5, 'first_k_failing': 6, '(4b+11)//5': 6, 'ratio': 1.0}
+{'b': 6, 'V': 15, 'k_star': 5, 'first_k_failing': 6, '(4b+11)//5': 7, 'ratio': 0.833}
+{'b': 8, 'V': 19, 'k_star': 8, 'first_k_failing': 9, '(4b+11)//5': 8, 'ratio': 1.0}
+{'b': 10, 'V': 23, 'k_star': 10, 'first_k_failing': 11, '(4b+11)//5': 10, 'ratio': 1.0}
+{'b': 12, 'V': 27, 'k_star': 10, 'first_k_failing': 11, '(4b+11)//5': 11, 'ratio': 0.833}
+{'b': 20, 'V': 43, 'k_star': 16, 'first_k_failing': 17, '(4b+11)//5': 18, 'ratio': 0.8}
+{'b': 40, 'V': 83, 'k_star': 33, 'first_k_failing': 34, '(4b+11)//5': 34, 'ratio': 0.825}
+{'b': 100, 'V': 203, 'k_star': 81, 'first_k_failing': 82, '(4b+11)//5': 82, 'ratio': 0.81}
+{'b': 1000, 'V': 2003, 'k_star': 801, 'first_k_failing': 802, '(4b+11)//5': 802, 'ratio': 0.801}
+claimed k*(b) table matches: True
+parts 3,4 only: [{'b': 8, 'k_star_34': 4, 'ratio': 0.5, '2b/3': 5.3}, {'b': 10, 'k_star_34': 4, 'ratio': 0.4, '2b/3': 6.7}, {'b': 12, 'k_star_34': 4, 'ratio': 0.333, '2b/3': 8.0}, {'b': 20, 'k_star_34': 4, 'ratio': 0.2, '2b/3': 13.3}, {'b': 40, 'k_star_34': 4, 'ratio': 0.1, '2b/3': 26.7}, {'b': 100, 'k_star_34': 4, 'ratio': 0.04, '2b/3': 66.7}, {'b': 1000, 'k_star_34': 4, 'ratio': 0.004, '2b/3': 666.7}]
+{
+ "two 3-runs: 2(b+1) >= 15 <=> b >= 7 (V >= 17)": true,
+ "3-run + 2-run (h=5): b+1+2 >= 10 <=> b >= 7": true,
+ "union of 5-runs, h = 5p: p(2b+3) >= h(h-1)/2 <=> h <= (4b+11)/5": true,
+ "all-5 asymptotic: k(2b+3)/5 >= k(k-1)/2 <=> k <= (4b+11)/5": true,
+ "R: 6-run (3+3) bound 4b-2 = f_b(6) - (2b-13)": true,
+ "R: 7-run (3+4) bound 5b-5 = f_b(7) - (2b-16)": true,
+ "R: 5-run bound 3b-3 = f_b(5) - (2b-7)": true,
+ "R: 10-run (5+5) bound 6b-6 = f_b(10) - (4b-39)": true
+}

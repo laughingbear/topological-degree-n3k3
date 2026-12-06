@@ -1,0 +1,63 @@
+{
+ "V13 A(0, 1, 2) t1": {
+  "relations_equal": true,
+  "slot_literals_equal": true,
+  "nGP_clauses": 7248
+ },
+ "V13 A(0, 1, 2) t12": {
+  "relations_equal": true,
+  "slot_literals_equal": true,
+  "nGP_clauses": 7248
+ },
+ "V13 A(0, 1, 2) t5": {
+  "relations_equal": true,
+  "slot_literals_equal": true,
+  "nGP_clauses": 7248
+ },
+ "V15 A(0, 1, 2, 3) t13": {
+  "relations_equal": true,
+  "slot_literals_equal": true,
+  "nGP_clauses": 32160
+ },
+ "V15 A(0, 1, 2, 3, 4) t11": {
+  "relations_equal": true,
+  "slot_literals_equal": true,
+  "nGP_clauses": 81600
+ },
+ "V11 A(0, 1) t10": {
+  "relations_equal": true,
+  "slot_literals_equal": true,
+  "nGP_clauses": 864
+ },
+ "V13 A(0, 1, 2) t11": {
+  "relations_equal": true,
+  "slot_literals_equal": true,
+  "nGP_clauses": 7248
+ },
+ "maxima_rotated": {
+  "V11 A(0, 1, 2)": {
+   "0": 7,
+   "3": 7,
+   "9": 7,
+   "10": 7
+  },
+  "V11 A(0, 1, 2, 3)": {
+   "0": 8,
+   "3": 8,
+   "9": 8,
+   "10": 8
+  },
+  "V13 A(0, 1, 2, 3, 4)": {
+   "0": 12,
+   "3": 12,
+   "11": 12,
+   "12": 12
+  },
+  "V11 A(0, 1)": {
+   "0": 6,
+   "3": 6,
+   "9": 6,
+   "10": 6
+  }
+ }
+}

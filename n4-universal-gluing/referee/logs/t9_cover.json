@@ -1,0 +1,71 @@
+{
+ "G2": {
+  "nF": 4,
+  "n_sign_vectors": 2,
+  "satisfying_GP_inside_F": 2,
+  "FIX_histogram": {
+   "0": 2
+  },
+  "kept_per_level": {
+   "0": 1
+  },
+  "uncovered_per_level": {},
+  "all_covered": true
+ },
+ "G3": {
+  "nF": 5,
+  "n_sign_vectors": 32,
+  "satisfying_GP_inside_F": 32,
+  "FIX_histogram": {
+   "-1": 4,
+   "0": 24,
+   "1": 4
+  },
+  "kept_per_level": {
+   "-1": 1,
+   "0": 2,
+   "1": 2
+  },
+  "uncovered_per_level": {},
+  "all_covered": true
+ },
+ "G4": {
+  "nF": 6,
+  "n_sign_vectors": 32768,
+  "satisfying_GP_inside_F": 3840,
+  "FIX_histogram": {
+   "-2": 6,
+   "-1": 696,
+   "0": 2436,
+   "1": 696,
+   "2": 6
+  },
+  "kept_per_level": {
+   "-2": 1,
+   "-1": 2,
+   "0": 2,
+   "1": 20,
+   "2": 2
+  },
+  "uncovered_per_level": {},
+  "all_covered": true
+ },
+ "G5": {
+  "kept_per_level": {
+   "-3": 2,
+   "-2": 14,
+   "-1": 16,
+   "0": 16,
+   "1": 16,
+   "2": 34,
+   "3": 2
+  },
+  "not_covered": {
+   "V21/cadical195": {},
+   "V21/glucose4": {},
+   "V25/cadical195": {},
+   "V25/glucose4": {}
+  },
+  "all_covered": true
+ }
+}

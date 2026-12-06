@@ -1,0 +1,87 @@
+{
+ "U": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "V21/cadical195": {
+  "nfix_slots": 12,
+  "feasible_FIX": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "nGP": 100
+ },
+ "V21/glucose4": {
+  "nfix_slots": 12,
+  "feasible_FIX": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "nGP": 100
+ },
+ "V21/minisat22": {
+  "nfix_slots": 12,
+  "feasible_FIX": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "nGP": 100
+ },
+ "V25/cadical195": {
+  "nfix_slots": 12,
+  "feasible_FIX": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "nGP": 100
+ },
+ "V25/glucose4": {
+  "nfix_slots": 12,
+  "feasible_FIX": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "nGP": 100
+ },
+ "V25/minisat22": {
+  "nfix_slots": 12,
+  "feasible_FIX": [
+   -3,
+   -2,
+   -1,
+   0,
+   1,
+   2,
+   3
+  ],
+  "nGP": 100
+ }
+}

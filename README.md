@@ -1,5 +1,20 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-05, nineteenth addendum): n = 4, far adjacent pairs mixed with far single points.** If U consists of k adjacent
+> pairs and m single points, every gap at least four free vertices, then the degree change on C(V,4) stays at least k units below the
+> depth-law bound at every odd V (for every uniform chirotope with the half-space condition). The key is a 0/½ *fold-rule potential*
+> along each single's fan: with it, the single–single and pair–single interactions become finite pattern-level lemmas needing no
+> relations (one fully by hand, one with a drat-trim-verified certificate), and only the pair–pair interaction needs the
+> Grassmann–Plücker relations. New is k ≥ 2 pairs with singles. Proof, code, certificates and the independent review are in
+> [n4-pairs-and-singles/](n4-pairs-and-singles/README.md).
+
+> **New (2026-12-05, eighteenth addendum): n = 4, Universal Gluing and the Run Theorem.** Dropping every five-point sign condition
+> (keeping only the Grassmann–Plücker relations) makes the Gluing Lemma hold for ANY partition of U — pieces may touch or interleave.
+> Four finite theorems in that family (the pair and the runs of 3, 4, 5 consecutive points) plus a three-line fan lemma then bound any
+> union of runs of length 1–5 at any spacing, and the depth law follows for every single run of up to ≈ 0.8·b consecutive vertices and
+> for many mixed shapes (e.g. two 3-runs at any gap, every odd V ≥ 17). Independent review. Proof, code, checks and the review are in
+> [n4-universal-gluing/](n4-universal-gluing/README.md).
+
 > **New (2026-12-04, seventeenth addendum): n = 4, blocks of 3 and 4 consecutive vertices lose b − 1, and far blocks add up.** For the
 > first time the loss against the depth law grows with V: a block of three (resp. four) consecutive vertices loses exactly b − 1 units
 > at every odd V ≥ 9 (resp. 11), the exact maximum of the relaxation. A one-page Gluing Lemma shows that the losses of blocks at least 3

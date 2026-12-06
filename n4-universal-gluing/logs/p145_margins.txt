@@ -1,0 +1,24 @@
+pieces (3, 4)
+  b=3 (V=9): every run of k = 3..4 obeys the law (k <= b+1 = 4); ratio 1.333
+  b=4 (V=11): every run of k = 3..4 obeys the law (k <= b+1 = 5); ratio 1.000
+  b=5 (V=13): every run of k = 3..4 obeys the law (k <= b+1 = 6); ratio 0.800
+  b=6 (V=15): every run of k = 3..4 obeys the law (k <= b+1 = 7); ratio 0.667
+  b=8 (V=19): every run of k = 3..4 obeys the law (k <= b+1 = 9); ratio 0.500
+  b=10 (V=23): every run of k = 3..4 obeys the law (k <= b+1 = 11); ratio 0.400
+  b=12 (V=27): every run of k = 3..4 obeys the law (k <= b+1 = 13); ratio 0.333
+  b=20 (V=43): every run of k = 3..4 obeys the law (k <= b+1 = 21); ratio 0.200
+  b=40 (V=83): every run of k = 3..4 obeys the law (k <= b+1 = 41); ratio 0.100
+  b=100 (V=203): every run of k = 3..4 obeys the law (k <= b+1 = 101); ratio 0.040
+  b=1000 (V=2003): every run of k = 3..4 obeys the law (k <= b+1 = 1001); ratio 0.004
+pieces (3, 4, 5)
+  b=3 (V=9): every run of k = 3..4 obeys the law (k <= b+1 = 4); ratio 1.333
+  b=4 (V=11): every run of k = 3..5 obeys the law (k <= b+1 = 5); ratio 1.250
+  b=5 (V=13): every run of k = 3..5 obeys the law (k <= b+1 = 6); ratio 1.000
+  b=6 (V=15): every run of k = 3..5 obeys the law (k <= b+1 = 7); ratio 0.833
+  b=8 (V=19): every run of k = 3..8 obeys the law (k <= b+1 = 9); ratio 1.000
+  b=10 (V=23): every run of k = 3..10 obeys the law (k <= b+1 = 11); ratio 1.000
+  b=12 (V=27): every run of k = 3..10 obeys the law (k <= b+1 = 13); ratio 0.833
+  b=20 (V=43): every run of k = 3..16 obeys the law (k <= b+1 = 21); ratio 0.800
+  b=40 (V=83): every run of k = 3..33 obeys the law (k <= b+1 = 41); ratio 0.825
+  b=100 (V=203): every run of k = 3..81 obeys the law (k <= b+1 = 101); ratio 0.810
+  b=1000 (V=2003): every run of k = 3..801 obeys the law (k <= b+1 = 1001); ratio 0.801

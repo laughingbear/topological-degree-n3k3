@@ -1,0 +1,61 @@
+{
+ "U": [
+  0,
+  1,
+  2
+ ],
+ "V21/cadical195": {
+  "nfix_slots": 2,
+  "feasible_FIX": [
+   -1,
+   0,
+   1
+  ],
+  "nGP": 0
+ },
+ "V21/glucose4": {
+  "nfix_slots": 2,
+  "feasible_FIX": [
+   -1,
+   0,
+   1
+  ],
+  "nGP": 0
+ },
+ "V21/minisat22": {
+  "nfix_slots": 2,
+  "feasible_FIX": [
+   -1,
+   0,
+   1
+  ],
+  "nGP": 0
+ },
+ "V25/cadical195": {
+  "nfix_slots": 2,
+  "feasible_FIX": [
+   -1,
+   0,
+   1
+  ],
+  "nGP": 0
+ },
+ "V25/glucose4": {
+  "nfix_slots": 2,
+  "feasible_FIX": [
+   -1,
+   0,
+   1
+  ],
+  "nGP": 0
+ },
+ "V25/minisat22": {
+  "nfix_slots": 2,
+  "feasible_FIX": [
+   -1,
+   0,
+   1
+  ],
+  "nGP": 0
+ }
+}

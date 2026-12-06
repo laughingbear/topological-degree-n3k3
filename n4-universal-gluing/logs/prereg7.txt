@@ -1,0 +1,28 @@
+# prereg7.txt -- continues prereg6 (last used P139). Opus 5.5, 2026-12-04 evening (Bear: "come up with a new theorem that takes us to the next level").
+P140 (written 18:12 PT, before any run): family G(A) = GP only (pair meets A, six-set inside a window F_A + {j,j+1}), NO (R).
+  Prediction: max_G S for the 3-block (0,1,2) = V - 4 (= T' value, slope 2) at V = 9..17; for the 4-block = 3b - 4 (slope 3).
+  If true: Universal Gluing (any partition into pieces, ordered piece by piece, NO distance hypothesis) gives k-block <= sum of piece maxima.
+P140 result (3-block): G max = V - 4 at V = 9,11,13,15 -- CONFIRMED. T max = V - 5 as B3.
+P141 (18:16 PT, before run): G max of 4-block = 3b - 4 (V = 11, 13, 15); 5-block G max slope 3 (T rule c = 3); adjacent pair G max = 2b - 1 (T: 2b - 2, Theorem A);
+  single G max = b. 6-block T max (true) <= 2 * G(3-block) = 2V - 8 (Universal Gluing numerically).
+P141 result: 4-block G = 3b-4 (V=11,13,15) CONFIRMED; pair G = 2b-2 (pred 2b-1: WRONG, better: G = T for the pair); single G = b.
+P142 (18:22 PT, before run): true T maxima of k-blocks follow c(k) = floor(k/2)+1: 5-block T max = 3b - k5, 6-block = 4b - k6; Universal Gluing bound
+  (3-pieces, G) for the 6-block = 2(V-4) = 4b - 2 >= T max. 5-block: G max slope 3.
+P142 result: 5-block T max 11, 14, 17 at V = 13, 15, 17 (= 3b - 4, slope 3 = c(5) CONFIRMED); 6-block T max 11, 15, 19 (= 4b - 9, slope 4 = c(6) CONFIRMED).
+  Gluing bound (3+3 in G) 4b - 2 >= 4b - 9: consistent, same slope.
+  G-covers (p142/, NOR=1): 3-block levels -1..1 kept 1+2+2, 4-block levels -2..2 kept 1+2+2+20+2; verifyB (Glucose 4 at V = 25, coverage, each needed,
+  direct G instances 20 and 108, 0 violations) ALL OK. => G3: max_G(3-block) <= V - 4 (odd V >= 9); G4: max_G(4-block) <= 3b - 4 (odd V >= 11).
+P143 (18:45 PT, before run): (a) Universal Gluing numerically: for adjacent splits (6-block = 3+3, 7-block = 3+4, 5-block = 3+2 and 2+3) at V = 11..15,
+  max over chi in T(U) of each later piece's twisted sum <= its G max. Predict: holds with equality or slack <= 1 for the second 3-block.
+  (b) 5-block G max = 3b - 3 (one above T) at V = 13, 15, 17. (c) pair G max = 2b - 2 at V = 17 too.
+NOTE 19:20 PT: novelty check -- Theorem B (cold-reviewed 12-01, unpublished) already gives the depth law for ONE block of any length + far singles
+  (real maps, V >= 3k + l + 8). Run Theorem's single-run corollary is therefore NOT new; the new content is several runs at ANY spacing (B*, block-gap-2-block).
+P146 (19:20 PT, before run): sparse pieces in G: max_G of singles spaced 3, U = (0,3,6) at V = 13 and (0,3,6,9) at V = 15, vs f_b(h).
+  Prediction: G loses the cross terms (one ordering, no (R)): max_G = h*b - (small), ABOVE f_b(h) for h = 4.
+P146 result: (0,3,6) V=13: T 12, G 12 = f_5(3) = 12 (law exact); (0,3,6,9) V=15: T 17, G 18 = f_6(4) = 18. Prediction WRONG: G keeps the cross terms of spaced singles (lead: a sparse-piece theorem in G would let singles pay only their cross terms with runs).
+P143 results: (a) glue_test 6 splits (3|3, 2|3, 3|2, 3|gap|3 at V = 11; 3|3 at V = 13; interleaved 0,2,4|1,3 at V = 13): all OK, later piece's twisted max = its G max
+  (tight); 13: 0,1,2|3,4,5,6 timed out (no result). (b) 5-block G = 3b - 3 CONFIRMED. (c) not run.
+G5 cover (p142/, NOR=1, SLOPE=3/2/3): levels -3..3, found 2/61/91/71/147/158/2, kept 2/14/16/16/16/34/2 = 100, all needed, chains OK (Glucose 4, V = 25),
+  control fires at levels 1, 2 (13, 30 cases), slack at the others; direct G instances V = 11..17: 400 checks, 0 violations. FIX range -3..3 (scan -12..12, CaDiCaL, V = 21, 25;
+  verifyB's own scan -6..6 both solvers). => G5: max_G(5-block) <= 3b - 3, every odd V >= 11.
+P147 (19:58 PT, before run): adjacent pair in G: max_G(0,1) = 2b - 2 at every odd V >= 9 (exact at V = 11, 13, 15 above). Cover in G, SLOPE=1/1/-1 (m = V - 4).

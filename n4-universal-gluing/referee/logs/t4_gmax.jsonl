@@ -1,0 +1,29 @@
+{"V": 9, "U": [0, 1], "fam": "G", "max": 4, "b": 3, "nGP": 36, "nR": 0, "nvars": 61, "nclauses": 676, "sec": 0.0, "claimed_bound": 4, "within_bound": true, "sharp": true}
+{"V": 11, "U": [0, 1], "fam": "G", "max": 6, "b": 4, "nGP": 54, "nR": 0, "nvars": 87, "nclauses": 1004, "sec": 0.0, "claimed_bound": 6, "within_bound": true, "sharp": true}
+{"V": 13, "U": [0, 1], "fam": "G", "max": 8, "b": 5, "nGP": 72, "nR": 0, "nvars": 113, "nclauses": 1332, "sec": 0.0, "claimed_bound": 8, "within_bound": true, "sharp": true}
+{"V": 15, "U": [0, 1], "fam": "G", "max": 10, "b": 6, "nGP": 90, "nR": 0, "nvars": 139, "nclauses": 1660, "sec": 0.0, "claimed_bound": 10, "within_bound": true, "sharp": true}
+{"V": 17, "U": [0, 1], "fam": "G", "max": 12, "b": 7, "nGP": 108, "nR": 0, "nvars": 165, "nclauses": 1988, "sec": 0.0, "claimed_bound": 12, "within_bound": true, "sharp": true}
+{"V": 9, "U": [0, 1, 2], "fam": "G", "max": 5, "b": 3, "nGP": 201, "nR": 0, "nvars": 102, "nclauses": 3366, "sec": 0.0, "claimed_bound": 5, "within_bound": true, "sharp": true}
+{"V": 11, "U": [0, 1, 2], "fam": "G", "max": 7, "b": 4, "nGP": 327, "nR": 0, "nvars": 152, "nclauses": 5442, "sec": 0.0, "claimed_bound": 7, "within_bound": true, "sharp": true}
+{"V": 13, "U": [0, 1, 2], "fam": "G", "max": 9, "b": 5, "nGP": 453, "nR": 0, "nvars": 202, "nclauses": 7518, "sec": 0.0, "claimed_bound": 9, "within_bound": true, "sharp": true}
+{"V": 15, "U": [0, 1, 2], "fam": "G", "max": 11, "b": 6, "nGP": 579, "nR": 0, "nvars": 252, "nclauses": 9594, "sec": 0.0, "claimed_bound": 11, "within_bound": true, "sharp": true}
+{"V": 17, "U": [0, 1, 2], "fam": "G", "max": 13, "b": 7, "nGP": 705, "nR": 0, "nvars": 302, "nclauses": 11670, "sec": 0.1, "claimed_bound": 13, "within_bound": true, "sharp": true}
+{"V": 9, "U": [0, 1, 2, 3], "fam": "G", "max": 5, "b": 3, "nGP": 570, "nR": 0, "nvars": 143, "nclauses": 9320, "sec": 0.0, "claimed_bound": 5, "within_bound": true, "sharp": true}
+{"V": 11, "U": [0, 1, 2, 3], "fam": "G", "max": 8, "b": 4, "nGP": 1050, "nR": 0, "nvars": 227, "nclauses": 17080, "sec": 0.1, "claimed_bound": 8, "within_bound": true, "sharp": true}
+{"V": 13, "U": [0, 1, 2, 3], "fam": "G", "max": 11, "b": 5, "nGP": 1530, "nR": 0, "nvars": 311, "nclauses": 24840, "sec": 0.1, "claimed_bound": 11, "within_bound": true, "sharp": true}
+{"V": 15, "U": [0, 1, 2, 3], "fam": "G", "max": 14, "b": 6, "nGP": 2010, "nR": 0, "nvars": 395, "nclauses": 32600, "sec": 0.2, "claimed_bound": 14, "within_bound": true, "sharp": true}
+{"V": 17, "U": [0, 1, 2, 3], "fam": "G", "max": 17, "b": 7, "nGP": 2490, "nR": 0, "nvars": 479, "nclauses": 40360, "sec": 0.3, "claimed_bound": 17, "within_bound": true, "sharp": true}
+{"V": 9, "U": [0, 1, 2, 3, 4], "fam": "G", "max": 5, "b": 3, "nGP": 1050, "nR": 0, "nvars": 175, "nclauses": 17050, "sec": 0.2, "claimed_bound": 6, "within_bound": true, "sharp": false}
+{"V": 11, "U": [0, 1, 2, 3, 4], "fam": "G", "max": 9, "b": 4, "nGP": 2400, "nR": 0, "nvars": 305, "nclauses": 38750, "sec": 0.5, "claimed_bound": 9, "within_bound": true, "sharp": true}
+{"V": 13, "U": [0, 1, 2, 3, 4], "fam": "G", "max": 12, "b": 5, "nGP": 3750, "nR": 0, "nvars": 435, "nclauses": 60450, "sec": 1.5, "claimed_bound": 12, "within_bound": true, "sharp": true}
+{"V": 15, "U": [0, 1, 2, 3, 4], "fam": "G", "max": 15, "b": 6, "nGP": 5100, "nR": 0, "nvars": 565, "nclauses": 82150, "sec": 5.8, "claimed_bound": 15, "within_bound": true, "sharp": true}
+{"V": 17, "U": [0, 1, 2, 3, 4], "fam": "G", "max": 18, "b": 7, "nGP": 6450, "nR": 0, "nvars": 695, "nclauses": 103850, "sec": 13.0, "claimed_bound": 18, "within_bound": true, "sharp": true}
+{"V": 13, "U": [0, 1, 2, 3, 4], "fam": "T", "max": 11, "b": 5, "nGP": 3750, "nR": 406, "nvars": 440, "nclauses": 61262, "sec": 6.2}
+{"V": 15, "U": [0, 1, 2, 3, 4], "fam": "T", "max": 14, "b": 6, "nGP": 5100, "nR": 546, "nvars": 572, "nclauses": 83242, "sec": 20.5}
+{"V": 13, "U": [0, 1, 2, 3, 4, 5], "fam": "T", "max": 11, "b": 5, "nGP": 7455, "nR": 630, "nvars": 570, "nclauses": 121080, "sec": 61.5}
+{"V": 15, "U": [0, 1, 2, 3, 4, 5], "fam": "T", "max": 15, "b": 6, "nGP": 10605, "nR": 882, "nvars": 762, "nclauses": 172104, "sec": 84.6}
+{"V": 19, "U": [0, 1, 2, 3, 4], "fam": "G", "max": 21, "b": 8, "nGP": 7800, "nR": 0, "nvars": 825, "nclauses": 125550, "sec": 237.3, "claimed_bound": 21, "within_bound": true, "sharp": true}
+{"V": 19, "U": [0, 1, 2, 3], "fam": "G", "max": 20, "b": 8, "nGP": 2970, "nR": 0, "nvars": 563, "nclauses": 48120, "sec": 0.8, "claimed_bound": 20, "within_bound": true, "sharp": true}
+{"V": 19, "U": [0, 1, 2], "fam": "G", "max": 15, "b": 8, "nGP": 831, "nR": 0, "nvars": 352, "nclauses": 13746, "sec": 0.1, "claimed_bound": 15, "within_bound": true, "sharp": true}
+{"V": 19, "U": [0, 1], "fam": "G", "max": 14, "b": 8, "nGP": 126, "nR": 0, "nvars": 191, "nclauses": 2316, "sec": 0.0, "claimed_bound": 14, "within_bound": true, "sharp": true}
+T4DONE

@@ -1,0 +1,14 @@
+{"V": 9, "twist": [], "nslots": 5, "max": 3, "b": 3, "no_equal_consecutive": true}
+{"V": 9, "twist": [3, 7], "nslots": 5, "max": 3, "b": 3, "no_equal_consecutive": true}
+{"V": 11, "twist": [], "nslots": 7, "max": 4, "b": 4, "no_equal_consecutive": true}
+{"V": 11, "twist": [3, 9], "nslots": 7, "max": 4, "b": 4, "no_equal_consecutive": true}
+{"V": 13, "twist": [], "nslots": 9, "max": 5, "b": 5, "no_equal_consecutive": true}
+{"V": 13, "twist": [3, 11], "nslots": 9, "max": 5, "b": 5, "no_equal_consecutive": true}
+{"V": 15, "twist": [], "nslots": 11, "max": 6, "b": 6, "no_equal_consecutive": true}
+{"V": 15, "twist": [3, 13], "nslots": 11, "max": 6, "b": 6, "no_equal_consecutive": true}
+{"V": 17, "twist": [], "nslots": 13, "max": 7, "b": 7, "no_equal_consecutive": true}
+{"V": 17, "twist": [3, 15], "nslots": 13, "max": 7, "b": 7, "no_equal_consecutive": true}
+{"V": 19, "twist": [], "nslots": 15, "max": 8, "b": 8, "no_equal_consecutive": true}
+{"V": 19, "twist": [3, 17], "nslots": 15, "max": 8, "b": 8, "no_equal_consecutive": true}
+{"V": 21, "twist": [], "nslots": 17, "max": 9, "b": 9, "no_equal_consecutive": true}
+{"V": 21, "twist": [3, 19], "nslots": 17, "max": 9, "b": 9, "no_equal_consecutive": true}

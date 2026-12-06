@@ -1,0 +1,2 @@
+{"file": "g2_L0.json", "level": 0, "case": 0, "nbits": 2, "cube_size": 0, "tables_equal_chaingen2": true, "period_check": {"5": ["OK", 5]}, "all_ok": true, "control_minus1": {"5": ["FAIL", 5, 4, 3]}, "sec": 0.0}
+{"V": 19, "U": [0, 1], "slope": [1, 1, -1], "ncases": 1, "all_tables_equal": true, "all_chains_ok": true, "control_fails": 1, "sec": 0.0}

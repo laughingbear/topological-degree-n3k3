@@ -1,0 +1,6 @@
+0 {'ncases': 1, 'union_covers': True, 'nkept': 1, 'each_needed': True, 'chain_V25_glucose_all_ok': True, 'control_target_minus_1_fails_somewhere': True, 'control_fail_count': 1}
+{"U": [0, 1], "slope": [1, 1], "const": -1, "fix_range": {"21/cadical195": {"-6": false, "-5": false, "-4": false, "-3": false, "-2": false, "-1": false, "0": true, "1": false, "2": false, "3": false, "4": false, "5": false, "6": false}, "21/glucose4": {"-6": false, "-5": false, "-4": false, "-3": false, "-2": false, "-1": false, "0": true, "1": false, "2": false, "3": false, "4": false, "5": false, "6": false}, "25/cadical195": {"-6": false, "-5": false, "-4": false, "-3": false, "-2": false, "-1": false, "0": true, "1": false, "2": false, "3": false, "4": false, "5": false, "6": false}, "25/glucose4": {"-6": false, "-5": false, "-4": false, "-3": false, "-2": false, "-1": false, "0": true, "1": false, "2": false, "3": false, "4": false, "5": false, "6": false}}, "levels": {"0": {"ncases": 1, "union_covers": true, "nkept": 1, "each_needed": true, "chain_V25_glucose_all_ok": true, "control_target_minus_1_fails_somewhere": true, "control_fail_count": 1}}, "kept_cases": {"0": [{"cube": [], "bits": [[-1, 0, 1], [0, 1, 2]]}]}, "direct": {"checks": 4, "violations": 0}, "sec": 0.0}
+
+real	0m0.134s
+user	0m0.112s
+sys	0m0.022s

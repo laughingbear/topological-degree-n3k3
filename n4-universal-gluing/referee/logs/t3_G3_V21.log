@@ -1,0 +1,7 @@
+{"file": "g3_L-1.json", "level": -1, "case": 0, "nbits": 3, "cube_size": 0, "tables_equal_chaingen2": true, "period_check": {"4": ["OK", 4]}, "all_ok": true, "control_minus1": {"4": ["OK", 4]}, "sec": 0.0}
+{"file": "g3_L0.json", "level": 0, "case": 0, "nbits": 3, "cube_size": 1, "tables_equal_chaingen2": true, "period_check": {"4": ["OK", 4]}, "all_ok": true, "control_minus1": {"4": ["FAIL", 4, 5, 4]}, "sec": 0.0}
+{"file": "g3_L0.json", "level": 0, "case": 1, "nbits": 3, "cube_size": 1, "tables_equal_chaingen2": true, "period_check": {"4": ["OK", 4]}, "all_ok": true, "control_minus1": {"4": ["FAIL", 4, 5, 4]}, "sec": 0.0}
+{"file": "g3_L1.json", "level": 1, "case": 0, "nbits": 3, "cube_size": 1, "tables_equal_chaingen2": true, "period_check": {"4": ["OK", 4]}, "all_ok": true, "control_minus1": {"4": ["FAIL", 4, 4, 3]}, "sec": 0.0}
+{"file": "g3_L1.json", "level": 1, "case": 1, "nbits": 3, "cube_size": 1, "tables_equal_chaingen2": true, "period_check": {"4": ["OK", 4]}, "all_ok": true, "control_minus1": {"4": ["FAIL", 4, 4, 3]}, "sec": 0.0}
+{"file": "g3_L1.json", "level": 1, "case": 2, "nbits": 3, "cube_size": 1, "tables_equal_chaingen2": true, "period_check": {"4": ["OK", 4]}, "all_ok": true, "control_minus1": {"4": ["FAIL", 4, 4, 3]}, "sec": 0.0}
+{"V": 21, "U": [0, 1, 2], "slope": [1, 1, 1], "ncases": 6, "all_tables_equal": true, "all_chains_ok": true, "control_fails": 5, "sec": 0.1}

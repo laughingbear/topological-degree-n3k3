@@ -1,0 +1,11 @@
+13 (0, 1, 2) 1 {'relations_equal': True, 'slot_literals_equal': True, 'nGP_clauses': 7248}
+13 (0, 1, 2) 12 {'relations_equal': True, 'slot_literals_equal': True, 'nGP_clauses': 7248}
+13 (0, 1, 2) 5 {'relations_equal': True, 'slot_literals_equal': True, 'nGP_clauses': 7248}
+15 (0, 1, 2, 3) 13 {'relations_equal': True, 'slot_literals_equal': True, 'nGP_clauses': 32160}
+15 (0, 1, 2, 3, 4) 11 {'relations_equal': True, 'slot_literals_equal': True, 'nGP_clauses': 81600}
+11 (0, 1) 10 {'relations_equal': True, 'slot_literals_equal': True, 'nGP_clauses': 864}
+13 (0, 1, 2) 11 {'relations_equal': True, 'slot_literals_equal': True, 'nGP_clauses': 7248}
+max_G rotated 11 (0, 1, 2) {0: 7, 3: 7, 9: 7, 10: 7}
+max_G rotated 11 (0, 1, 2, 3) {0: 8, 3: 8, 9: 8, 10: 8}
+max_G rotated 13 (0, 1, 2, 3, 4) {0: 12, 3: 12, 11: 12, 12: 12}
+max_G rotated 11 (0, 1) {0: 6, 3: 6, 9: 6, 10: 6}

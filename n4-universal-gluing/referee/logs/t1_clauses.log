@@ -1,0 +1,20 @@
+A/B 9 (0, 1, 2) {'tpT_eq_refT': True, 'tpG_eq_refG': True, 'nT': 3318, 'nG': 3216, 'G_subset_T': True, 'dropped': 102, 'dropped_all_len5': True, 'n_R5_sets': 51, 'expected_dropped': 102, 'tpG_has_no_len5': True}
+A/B 11 (0, 1, 2, 3) {'tpT_eq_refT': True, 'tpG_eq_refG': True, 'nT': 17122, 'nG': 16800, 'G_subset_T': True, 'dropped': 322, 'dropped_all_len5': True, 'n_R5_sets': 161, 'expected_dropped': 322, 'tpG_has_no_len5': True}
+A/B 11 (0, 1, 2, 4, 5) {'tpT_eq_refT': True, 'tpG_eq_refG': True, 'nT': 62352, 'nG': 61600, 'G_subset_T': True, 'dropped': 752, 'dropped_all_len5': True, 'n_R5_sets': 376, 'expected_dropped': 752, 'tpG_has_no_len5': True}
+A/B 13 (12, 0, 1, 3, 4) {'tpT_eq_refT': True, 'tpG_eq_refG': True, 'nT': 107652, 'nG': 106400, 'G_subset_T': True, 'dropped': 1252, 'dropped_all_len5': True, 'n_R5_sets': 626, 'expected_dropped': 1252, 'tpG_has_no_len5': True}
+A/B 11 (0, 2, 4, 1, 3) {'tpT_eq_refT': True, 'tpG_eq_refG': True, 'nT': 38932, 'nG': 38400, 'G_subset_T': True, 'dropped': 532, 'dropped_all_len5': True, 'n_R5_sets': 266, 'expected_dropped': 532, 'tpG_has_no_len5': True}
+A/B 13 (0, 1, 2, 3, 4) {'tpT_eq_refT': True, 'tpG_eq_refG': True, 'nT': 60812, 'nG': 60000, 'G_subset_T': True, 'dropped': 812, 'dropped_all_len5': True, 'n_R5_sets': 406, 'expected_dropped': 812, 'tpG_has_no_len5': True}
+C 11 [(0, 1, 2), (3, 4, 5)] [True, True]
+C 11 [(0, 1), (2, 3), (4, 5)] [True, True, True]
+C 13 [(0, 2, 4), (1, 3)] [True, True]
+C 13 [(12, 0, 1), (2, 3, 4)] [True, True]
+C 13 [(0, 1, 2, 3), (4, 5, 6)] [True, True]
+C 13 [(0, 1, 2), (4, 5, 6)] [True, True]
+C 11 [(2, 1, 0), (3, 4, 5)] [True, True]
+C 13 [(0,), (1, 2, 3), (5,)] [True, True, True]
+D 9 (0, 1, 2) {'GP_invariant_every_single_point': True, 'GP_invariant_50_random_sets': True, 'R_invariant_points': []}
+D 11 (0, 1, 2, 3) {'GP_invariant_every_single_point': True, 'GP_invariant_50_random_sets': True, 'R_invariant_points': []}
+D 13 (0, 1, 2, 3, 4) {'GP_invariant_every_single_point': True, 'GP_invariant_50_random_sets': True, 'R_invariant_points': []}
+D 11 (0, 1) {'GP_invariant_every_single_point': True, 'GP_invariant_50_random_sets': True, 'R_invariant_points': []}
+D 13 (12, 0, 1) {'GP_invariant_every_single_point': True, 'GP_invariant_50_random_sets': True, 'R_invariant_points': []}
+E {'twist_split_exact': True, 'comparisons': 145125}

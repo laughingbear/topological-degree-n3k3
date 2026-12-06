@@ -1,0 +1,143 @@
+{
+ "A_B": {
+  "V9 U(0, 1, 2)": {
+   "tpT_eq_refT": true,
+   "tpG_eq_refG": true,
+   "nT": 3318,
+   "nG": 3216,
+   "G_subset_T": true,
+   "dropped": 102,
+   "dropped_all_len5": true,
+   "n_R5_sets": 51,
+   "expected_dropped": 102,
+   "tpG_has_no_len5": true
+  },
+  "V11 U(0, 1, 2, 3)": {
+   "tpT_eq_refT": true,
+   "tpG_eq_refG": true,
+   "nT": 17122,
+   "nG": 16800,
+   "G_subset_T": true,
+   "dropped": 322,
+   "dropped_all_len5": true,
+   "n_R5_sets": 161,
+   "expected_dropped": 322,
+   "tpG_has_no_len5": true
+  },
+  "V11 U(0, 1, 2, 4, 5)": {
+   "tpT_eq_refT": true,
+   "tpG_eq_refG": true,
+   "nT": 62352,
+   "nG": 61600,
+   "G_subset_T": true,
+   "dropped": 752,
+   "dropped_all_len5": true,
+   "n_R5_sets": 376,
+   "expected_dropped": 752,
+   "tpG_has_no_len5": true
+  },
+  "V13 U(12, 0, 1, 3, 4)": {
+   "tpT_eq_refT": true,
+   "tpG_eq_refG": true,
+   "nT": 107652,
+   "nG": 106400,
+   "G_subset_T": true,
+   "dropped": 1252,
+   "dropped_all_len5": true,
+   "n_R5_sets": 626,
+   "expected_dropped": 1252,
+   "tpG_has_no_len5": true
+  },
+  "V11 U(0, 2, 4, 1, 3)": {
+   "tpT_eq_refT": true,
+   "tpG_eq_refG": true,
+   "nT": 38932,
+   "nG": 38400,
+   "G_subset_T": true,
+   "dropped": 532,
+   "dropped_all_len5": true,
+   "n_R5_sets": 266,
+   "expected_dropped": 532,
+   "tpG_has_no_len5": true
+  },
+  "V13 U(0, 1, 2, 3, 4)": {
+   "tpT_eq_refT": true,
+   "tpG_eq_refG": true,
+   "nT": 60812,
+   "nG": 60000,
+   "G_subset_T": true,
+   "dropped": 812,
+   "dropped_all_len5": true,
+   "n_R5_sets": 406,
+   "expected_dropped": 812,
+   "tpG_has_no_len5": true
+  }
+ },
+ "C": {
+  "V11 [(0, 1, 2), (3, 4, 5)]": [
+   true,
+   true
+  ],
+  "V11 [(0, 1), (2, 3), (4, 5)]": [
+   true,
+   true,
+   true
+  ],
+  "V13 [(0, 2, 4), (1, 3)]": [
+   true,
+   true
+  ],
+  "V13 [(12, 0, 1), (2, 3, 4)]": [
+   true,
+   true
+  ],
+  "V13 [(0, 1, 2, 3), (4, 5, 6)]": [
+   true,
+   true
+  ],
+  "V13 [(0, 1, 2), (4, 5, 6)]": [
+   true,
+   true
+  ],
+  "V11 [(2, 1, 0), (3, 4, 5)]": [
+   true,
+   true
+  ],
+  "V13 [(0,), (1, 2, 3), (5,)]": [
+   true,
+   true,
+   true
+  ]
+ },
+ "D": {
+  "V9 A(0, 1, 2)": {
+   "GP_invariant_every_single_point": true,
+   "GP_invariant_50_random_sets": true,
+   "R_invariant_points": []
+  },
+  "V11 A(0, 1, 2, 3)": {
+   "GP_invariant_every_single_point": true,
+   "GP_invariant_50_random_sets": true,
+   "R_invariant_points": []
+  },
+  "V13 A(0, 1, 2, 3, 4)": {
+   "GP_invariant_every_single_point": true,
+   "GP_invariant_50_random_sets": true,
+   "R_invariant_points": []
+  },
+  "V11 A(0, 1)": {
+   "GP_invariant_every_single_point": true,
+   "GP_invariant_50_random_sets": true,
+   "R_invariant_points": []
+  },
+  "V13 A(12, 0, 1)": {
+   "GP_invariant_every_single_point": true,
+   "GP_invariant_50_random_sets": true,
+   "R_invariant_points": []
+  }
+ },
+ "E": {
+  "twist_split_exact": true,
+  "comparisons": 145125
+ }
+}
