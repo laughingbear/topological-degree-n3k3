@@ -1,0 +1,26 @@
+V=11: facets+GP SAT=True
+   class 0: 44 items SAT=False; minimal item core [((2, 3, 8, 9), 0), ((3, 4, 7, 8), 0)]
+   class 1: 33 items SAT=False; minimal item core [((3, 4, 8, 9), 0), ((4, 5, 7, 8), 0)]
+   class 2: 33 items SAT=False; minimal item core [((2, 3, 7, 8), 0), ((3, 4, 6, 7), 0)]
+V=13: facets+GP SAT=True
+   class 0: 91 items SAT=False; minimal item core [((2, 3, 9, 10), 0), ((3, 4, 8, 9), 0)]
+   class 1: 91 items SAT=False; minimal item core [((2, 3, 7, 8), 0), ((3, 4, 6, 7), 0)]
+   class 2: 91 items SAT=False; minimal item core [((2, 3, 8, 9), 0), ((3, 4, 7, 8), 0)]
+V=14: facets+GP SAT=True
+   class 0: 140 items SAT=False; minimal item core [((2, 3, 8, 9), 0), ((3, 4, 7, 8), 0)]
+   class 1: 126 items SAT=False; minimal item core [((2, 3, 9, 10), 0), ((3, 4, 8, 9), 0)]
+   class 2: 126 items SAT=False; minimal item core [((2, 3, 7, 8), 0), ((3, 4, 6, 7), 0)]
+edge lemma: 228 cases; two opposite sinks possible with all four block facets positive: 0 (claim: 0)
+   SAT counts by signs of the other two block facets: {(1, 1): 0, (1, -1): 228, (-1, 1): 228, (-1, -1): 228} (claim: (1,1) -> 0, others -> 228)
+V=7: king alpha 3  T(floor((V-3)/2)) = 3  cap 3
+V=8: king alpha 3  T(floor((V-3)/2)) = 3  cap 5
+V=9: king alpha 6  T(floor((V-3)/2)) = 6  cap 6
+V=10: king alpha 6  T(floor((V-3)/2)) = 6  cap 8
+V=11: king alpha 10  T(floor((V-3)/2)) = 10  cap 11
+V=12: king alpha 10  T(floor((V-3)/2)) = 10  cap 13
+V=13: king alpha 15  T(floor((V-3)/2)) = 15  cap 16
+V=14: king alpha 15  T(floor((V-3)/2)) = 15  cap 19
+
+real	0m8.035s
+user	0m7.418s
+sys	0m0.330s

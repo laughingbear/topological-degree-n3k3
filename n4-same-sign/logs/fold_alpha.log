@@ -1,0 +1,10 @@
+(a) cyclic polytopes: alpha of the dual graph of C(V,4) - st(0)
+  V=7: facets 14, alpha(D_0) = 3, floor(V(V-3)/8) = 3
+  V=8: facets 20, alpha(D_0) = 4, floor(V(V-3)/8) = 5
+  V=9: facets 27, alpha(D_0) = 7, floor(V(V-3)/8) = 6
+  V=10: facets 35, alpha(D_0) = 9, floor(V(V-3)/8) = 8
+  V=11: facets 44, alpha(D_0) = 13, floor(V(V-3)/8) = 11
+  V=12: facets 54, alpha(D_0) = 16, floor(V(V-3)/8) = 13
+  V=13: facets 65, alpha(D_0) = 21, floor(V(V-3)/8) = 16
+(b) neighbourly 10-vertex 3-spheres: 3540; distribution of min_v alpha: [(8, 3157), (9, 383)]
+    spheres where Lemma 20.1 alone gives |deg| <= 8 = floor(10*7/8): 3157

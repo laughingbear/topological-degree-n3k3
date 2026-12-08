@@ -1,0 +1,26 @@
+Check 1: steps 1-2 at delta=0 (new labels, new eps, all j incl. wrap):
+  violations: 0; smallest |det|/4 among non-degenerate facets: 3.730e-05
+Check 2: Theorem C general position, min |det| over ALL 4-sets (|C_i|^4 = 4):
+  V'=5: min|det| = 2.795e+00;  V'=7: min|det| = 7.788e-01;  V'=9: min|det| = 2.291e-01;  V'=11: min|det| = 7.904e-02;  V'=13: min|det| = 3.141e-02;  V'=15: min|det| = 1.398e-02;  V'=17: min|det| = 6.819e-03;  V'=19: min|det| = 3.580e-03;  V'=21: min|det| = 1.997e-03;  V'=23: min|det| = 1.171e-03;  V'=25: min|det| = 7.172e-04;  V'=27: min|det| = 4.554e-04;  V'=29: min|det| = 2.984e-04;
+Check 3: V'=5 insertion, random g, delta=1e-4:
+  j=0: same-sign found after 2 tries: True; M4 at all vertices = {1} (D(6)=1)
+  j=1: same-sign found after 1 tries: True; M4 at all vertices = {1} (D(6)=1)
+  j=2: same-sign found after 1 tries: True; M4 at all vertices = {1} (D(6)=1)
+  j=3: same-sign found after 1 tries: True; M4 at all vertices = {1} (D(6)=1)
+  j=4: same-sign found after 2 tries: True; M4 at all vertices = {1} (D(6)=1)
+Check 4: eps constant on the D_0 staircase? and eps_V(rows>=3) vs eps_{V-2} relabelled:
+  V=7: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+  V=8: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+  V=9: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+  V=10: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+  V=11: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+  V=12: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+  V=13: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+  V=14: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+  V=15: eps values on staircase [1]; eps_V/eps_(V-2) on rows>=3: [1]
+Check 5: eps(rot G) * eps(G) * perm_sign(rot G) constant = ?
+  V=6: {1};  V=7: {1};  V=8: {1};  V=9: {1};  V=10: {1};  V=11: {1};  V=12: {1};  V=13: {1};  V=14: {1};  V=15: {1};
+
+real	0m0.560s
+user	0m0.541s
+sys	0m0.016s

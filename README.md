@@ -1,5 +1,14 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-07, twentieth addendum): n = 4, maps whose facets all have one sign reach exactly D(V) on cyclic polytopes.**
+> On C(V,4), the largest degree of a vertex map with every facet positively oriented is exactly D(V) = ⌊(V−3)/2⌋·(⌊(V−3)/2⌋+1)/2
+> for every V ≥ 5 — the value conjectured for all maps. The upper bound counts, from one vertex, the facets whose cone contains
+> the antipode of its vector: two of them cannot share a triangle (a fold lemma valid on every 3-sphere), and two opposite ones
+> around an edge cannot both occur when the four facets there are positive (a turning-number argument), so they form an
+> independent set in a king's graph whose independence number is D(V). The lower bound is the cyclic construction at odd V and a
+> same-sign version of the insertion lemma at even V. New: the even-V case (better than the earlier Theorem S from V = 14 on) and
+> the even-V same-sign maps. Proofs, code and four independent reviews are in [n4-same-sign/](n4-same-sign/README.md).
+
 > **New (2026-12-05, nineteenth addendum): n = 4, far adjacent pairs mixed with far single points.** If U consists of k adjacent
 > pairs and m single points, every gap at least four free vertices, then the degree change on C(V,4) stays at least k units below the
 > depth-law bound at every odd V (for every uniform chirotope with the half-space condition). The key is a 0/½ *fold-rule potential*

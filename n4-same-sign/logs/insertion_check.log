@@ -1,0 +1,5 @@
+insertions tested: 216; failures (no same-sign g found in 40 random tries, or degree != D(V)): 0
+
+real	0m10.719s
+user	0m10.587s
+sys	0m0.012s
