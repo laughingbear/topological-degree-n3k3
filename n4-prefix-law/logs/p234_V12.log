@@ -1,0 +1,16 @@
+V=12 b=4 D=10 m=4 shares=[4, 3, 2, 1] sizes=[15, 11, 7, 3]  [setup 1s]
+  prefix j=1: max excess = 3  (law: 3)  [1s]
+  prefix j=2: max excess = 2  (law: 2)  [1s]
+  prefix j=3: max excess = 1  (law: 1)  [2s]
+  prefix j=4: max excess = 0  (law: 0)  [7s]
+  suffix j=2: max excess = 0  (law: 0)  [7s]
+  suffix j=3: max excess = 0  (law: 0)  [7s]
+  suffix j=4: max excess = 0  (law: 0)  [7s]
+  single-strip max excess = [3, 2, 1, 0]  (law: [3, 2, 1, 0])  [7s]
+  law points with sum e = 0: 24; feasible 22; infeasible 2  [8s]
+    infeasible: e = [3, -3, 1, -1]
+    infeasible: e = [3, -2, 0, -1]
+
+real	0m8.003s
+user	0m7.805s
+sys	0m0.086s

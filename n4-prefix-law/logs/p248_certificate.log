@@ -1,0 +1,8 @@
+P248 certificate: first n0 with v_(n0+2) = v_(n0) + 3 on every state: 5; support sizes [7680, 7680, 7680, 7680, 7680, 7680, 7680, 7680]  [15s]
+Value(n): [3, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17, 18, 20, 21, 23, 24, 26, 27, 29, 30, 32, 33, 35, 36, 38, 39, 41, 42, 44, 45, 47, 48, 50, 51, 53, 54, 56, 57, 59, 60, 62]
+=> for all n >= 5: Value(n) = Value(5) + 3*floor((n-5)/2) if n - 5 even, else Value(6) + 3*floor((n-5-1)/2).
+   even V = n + 7 (n odd): Value = (3n+3)/2 = 3b - 3 = law(V) for all even V >= 10: True (checked n = 1..39 odd; n0 covers the rest)
+
+real	0m15.182s
+user	0m14.698s
+sys	0m0.353s

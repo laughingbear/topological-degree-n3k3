@@ -1,5 +1,14 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-07, twenty-first addendum): n = 4, the bound D(V) on cyclic polytopes reduced to one inequality at one vertex,
+> and its first two rungs.** Seen from one vertex, the degree of a map on C(V,4) splits into rows indexed by the next vertices,
+> and the rows from 2j+1 on sum to exactly the degree of the map with those 2j vertices deleted. So |deg| ≤ D(V) for every map
+> follows, by induction, from one inequality (S_V) about the first two rows at one vertex, needed only at even V. We state a
+> graded "prefix law" conjecture and prove its first two rungs: deleting the two vertices next to any vertex changes the degree
+> by at most V − 5 (by hand; sharp for real maps), and deleting four by at most 3b − 3 at even V (computer-assisted:
+> a transfer matrix with a periodicity certificate, valid for every V). Proofs, code and the independent reviews are in
+> [n4-prefix-law/](n4-prefix-law/README.md).
+
 > **New (2026-12-07, twentieth addendum): n = 4, maps whose facets all have one sign reach exactly D(V) on cyclic polytopes.**
 > On C(V,4), the largest degree of a vertex map with every facet positively oriented is exactly D(V) = ⌊(V−3)/2⌋·(⌊(V−3)/2⌋+1)/2
 > for every V ≥ 5 — the value conjectured for all maps. The upper bound counts, from one vertex, the facets whose cone contains

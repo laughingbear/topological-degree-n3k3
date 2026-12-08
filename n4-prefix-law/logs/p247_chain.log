@@ -1,0 +1,18 @@
+P247: 3840 six-point chirotopes  [0s]
+  ... state 500/3840, 454000 extensions so far  [18s]
+  ... state 1000/3840, 908000 extensions so far  [35s]
+  ... state 1500/3840, 1362000 extensions so far  [52s]
+  ... state 2000/3840, 1816000 extensions so far  [70s]
+  ... state 2500/3840, 2270000 extensions so far  [88s]
+  ... state 3000/3840, 2724000 extensions so far  [105s]
+  ... state 3500/3840, 3178000 extensions so far  [125s]
+P247: transitions: 3486720 seven-point chirotopes, 1843200 state-to-state entries  [138s]
+P247: start vector: 7680 reachable states after column 5, max 3  [311s]
+P247: Value(V) for V = 10, 12, 14, 16 (n = V - 7 transitions): [6, 9, 12, 15] law: [6, 9, 12, 15]
+P248: Value(n), n = 0..40: [3, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17, 18, 20, 21, 23, 24, 26, 27, 29, 30, 32, 33, 35, 36, 38, 39, 41, 42, 44, 45, 47, 48, 50, 51, 53, 54, 56, 57, 59, 60, 62]
+P248: floor((3n+3)/2):      [1, 3, 4, 6, 7, 9, 10, 12, 13, 15, 16, 18, 19, 21, 22, 24, 25, 27, 28, 30, 31, 33, 34, 36, 37, 39, 40, 42, 43, 45, 46, 48, 49, 51, 52, 54, 55, 57, 58, 60, 61]
+P248: differences Value(n) - pred: [2, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1]
+
+real	5m22.410s
+user	5m16.300s
+sys	0m2.813s
