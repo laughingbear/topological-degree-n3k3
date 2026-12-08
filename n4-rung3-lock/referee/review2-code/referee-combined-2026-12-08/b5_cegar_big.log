@@ -1,0 +1,5 @@
+case r3-33: rung 3, 33 signs
+  package result: NO POTENTIAL after 11 rounds, 30269 sampled windows, 29489 patterns  [51s]
+  certificate chain: 3 windows, gains [3, 3, 2]; glued on the pattern: True; every window realisable in the referee's encoder: True; replay from E >= 0 forces O >= 4 (bound 2): EXCEEDED - certificate valid
+case r3-A: rung 3, 37 signs
+  package result: UNDECIDED after 30 rounds, 112237 sampled windows, 91512 patterns  [1586s]

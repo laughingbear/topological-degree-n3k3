@@ -1,0 +1,9 @@
+sample: 300 (anchor, state) pairs (240 from closures of 6 anchor vectors, 60 random)
+  50/300 [3s]
+  100/300 [8s]
+  150/300 [9s]
+  200/300 [11s]
+  250/300 [13s]
+  300/300 [21s]
+pairs with mismatching successor sets (own J=9/V=16 vs own J=12/V=20 vs package J=9/V=16): 0
+states with at least one successor: 101/300; successor counts summed: {'13': 12931, '22': 11240, '3': 72, '23': 8}

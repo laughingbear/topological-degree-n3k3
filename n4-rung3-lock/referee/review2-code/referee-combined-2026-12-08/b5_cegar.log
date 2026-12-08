@@ -1,0 +1,12 @@
+case r2-7: rung 2, 7 signs
+  package result: VALID after 6 rounds, 275 sampled windows, 128 patterns  [0s]
+  labels over sampled patterns: {'B': 39, 'D': 25, 'A': 3, 'C': 61}  raw: {(-1, 0): 39, (1, 2): 25, (-3, 0): 3, (1, 0): 61}
+case r2-core: rung 2, 6 signs
+  package result: NO POTENTIAL after 6 rounds, 148 sampled windows, 64 patterns  [0s]
+  certificate chain: 7 windows, gains [2, 2, 1, 2, 1, 2, 2]; glued on the pattern: True; every window realisable in the referee's encoder: True; replay from E >= 0 forces O >= 3 (bound 1): EXCEEDED - certificate valid
+case r3-S9: rung 3, 9 signs
+  package result: NO POTENTIAL after 2 rounds, 1350 sampled windows, 512 patterns  [0s]
+  certificate chain: 3 windows, gains [3, 2, 3]; glued on the pattern: True; every window realisable in the referee's encoder: True; replay from E >= 0 forces O >= 4 (bound 2): EXCEEDED - certificate valid
+case r3-S9-FRonly: rung 3, 9 signs
+  package result: NO POTENTIAL after 2 rounds, 1290 sampled windows, 512 patterns  [0s]
+  certificate chain: 3 windows, gains [3, 2, 3]; glued on the pattern: True; every window realisable in the referee's encoder: True; replay from E >= 0 forces O >= 4 (bound 2): EXCEEDED - certificate valid

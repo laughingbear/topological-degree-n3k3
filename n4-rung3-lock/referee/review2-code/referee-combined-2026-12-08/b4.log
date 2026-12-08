@@ -1,0 +1,48 @@
+states 7680, entries 1843200; in-degree 240..240, out-degree 240..240
+1. free-start chain maxima k = 1..30: [2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19, 20, 22, 23, 25, 26, 28, 29, 31, 32, 34, 35, 37, 38, 40, 41, 43, 44, 46]
+   equal to L_2(k) for k = 1..30: True
+2. registers by paths of length <= 60 == least fixpoint: forward True (6 sweeps), backward True (6 sweeps)
+   forward  (O,E) counts: {(-3, 0): 688, (-1, 0): 4516, (1, 0): 2284, (1, 2): 192}
+   backward (O,E) counts: {(-3, 0): 688, (-1, 0): 4516, (1, 0): 2284, (1, 2): 192}
+   law O <= 1, E <= 2 at every state: True
+3. joint (forward, backward) table:
+      A [0, 106, 506, 76]
+      B [106, 2736, 1558, 116]
+      C [506, 1558, 220, 0]
+      D [76, 116, 0, 0]
+   law-allowed combinations not realised: [('A', 'A')] ; realised but not allowed: []
+   backward pair a function of the forward pair: False
+4. forward profile classes (n = 0..12): 21; each inside one register fibre: True
+4. backward profile classes (n = 0..12): 21; each inside one register fibre: True
+5. seven signs ['012J', '023J', '034J', '045J', '0234', '234J', '024J']: 128 patterns realised
+   labelling 'fibre maximum of the forward registers' is a valid potential on all 1843200 entries: False
+   least quotient potential exists: True ; equals the fibre-maximum labelling: False
+   least quotient potential checked directly on all 1843200 entries (O <= 1, 0 <= E <= 2, both inequalities): True
+   its label counts over the 128 patterns: {'A': 3, 'B': 39, 'C': 61, 'D': 25}
+   minimum slack over all entries (0 = tight somewhere): 0
+   full chirotope on {0,2,3,4,J} + chi(012J) + chi(045J) == the seven-sign set: True
+6. six-sign core ['012J', '023J', '034J', '045J', '0234', '234J'] : least potential exists: False
+   refutation chain: 7 real transitions, glued on the six-sign pattern: True; gains [2, 2, 1, 2, 1, 2, 2]; forced O >= 3 > 1: True
+   consecutive transitions of the chain agree as full states (would be a real path): [False, False, False, False, False, False]
+7. greatest labelling (O odd, E even): valid potential: True; (O,E) counts {(-1, 0): 192, (1, 0): 2284, (1, 2): 5204}; least <= greatest everywhere: True
+   interval test |S| = 0: 0 sets pass []
+   interval test |S| = 1: 0 sets pass []
+   interval test |S| = 2: 0 sets pass []
+   interval test |S| = 3: 0 sets pass []
+   interval test |S| = 4: 0 sets pass []
+   interval test |S| = 5: 0 sets pass []
+   interval test |S| = 6: 1 sets pass [['012J', '0234', '023J', '034J', '234J', '045J']]
+   interval test |S| = 7: 10 sets pass; of these with a potential: 1: [['012J', '0234', '023J', '024J', '034J', '234J', '045J']]
+7. greatest labelling (no parity normalisation): valid potential: True; (O,E) counts {(-1, 0): 192, (1, 0): 2284, (1, 2): 5204}; least <= greatest everywhere: True
+   interval test |S| = 0: 0 sets pass []
+   interval test |S| = 1: 0 sets pass []
+   interval test |S| = 2: 0 sets pass []
+   interval test |S| = 3: 0 sets pass []
+   interval test |S| = 4: 0 sets pass []
+   interval test |S| = 5: 0 sets pass []
+   interval test |S| = 6: 1 sets pass [['012J', '0234', '023J', '034J', '234J', '045J']]
+   interval test |S| = 7: 10 sets pass; of these with a potential: 1: [['012J', '0234', '023J', '024J', '034J', '234J', '045J']]
+8. full 16-sign state carries a potential: True
+   signs whose removal from the full state destroys every potential (so every valid set contains them): ['012J', '0234', '023J', '034J', '234J', '045J']
+   core + one more sign, valid ones: ['024J']
+   smallest sign set that DETERMINES the forward register pair: (16, ['0123', '0124', '012J', '0134', '013J', '014J', '0234', '023J', '024J', '034J', '1234', '123J', '124J', '134J', '234J', '045J'])  [37s]

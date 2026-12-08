@@ -1,0 +1,7 @@
+1. real determinant signs, V=9, 20 maps, 20160 GP clauses (1260 relations): violated clauses = 0
+   random sign vectors violating some clause: 20/20
+2. six-point chirotopes (3-term GP), brute force: 3840 (expected 3840)
+   same count from the encoder's clauses by SAT enumeration: 3840
+3. V=12: staircase cells with orientation different from (0,1,2,3): 0 of 36
+3. V=17: staircase cells with orientation different from (0,1,2,3): 0 of 91
+4. sink encoding, 400 random columns (R=6): 'gain >= w' SAT and 'gain >= w+1' UNSAT mismatches = 0

@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-08, twenty-second addendum): n = 4, two families of rung-3 "lock" words are impossible at every length.**
+> In the setting of the twenty-first addendum (rows 1–6 at one vertex, the third rung of the prefix law), the gain words
+> 2 3 B₁…B_t 3 and 2 3 B₁…B_t 2 3 with blocks B_k ∈ {1 3, 2 2}, and their reversals, are forbidden for every t ≥ 0 — proved in a
+> six-shape relaxation of the Grassmann–Plücker relations (64 anchor sign vectors, 54,630 start states, 109,434 closure states), so
+> for every chirotope. For chirotopes the short words are already excluded by computed window maxima; the long ones are proved
+> special cases of a conjectured window bound L₃. Rung 3 itself is not proved (computed at V = 10, …, 18). Certificate, code and
+> both independent reviews are in [n4-rung3-lock/](n4-rung3-lock/README.md).
+
 > **New (2026-12-07, twenty-first addendum): n = 4, the bound D(V) on cyclic polytopes reduced to one inequality at one vertex,
 > and its first two rungs.** Seen from one vertex, the degree of a map on C(V,4) splits into rows indexed by the next vertices,
 > and the rows from 2j+1 on sum to exactly the degree of the map with those 2j vertices deleted. So |deg| ≤ D(V) for every map

@@ -1,0 +1,23 @@
+F6  word 233      J=9 V=16: UNSAT  (5121 clauses, 0.0s)
+F6  word 23133    J=9 V=18: UNSAT  (8535 clauses, 0.0s)
+F6  word 2322223  J=9 V=20: UNSAT  (11949 clauses, 0.1s)
+F6  word 33       J=9 V=15: SAT  (3414 clauses, 0.0s)
+F6  word 333      J=9 V=16: UNSAT  (5121 clauses, 0.0s)
+F6  word 32       J=9 V=15: SAT  (3414 clauses, 0.0s)
+F6  word 23       J=9 V=15: SAT  (3414 clauses, 0.0s)
+F6  word 3        J=9 V=14: SAT  (1707 clauses, 0.0s)
+F6  word 22       J=9 V=15: SAT  (3414 clauses, 0.0s)
+F6  word 323      J=9 V=16: SAT  (5121 clauses, 0.0s)
+F6  word 332      J=9 V=16: UNSAT  (5121 clauses, 0.0s)
+--- sharpened range: J = 8, V = J + len + 1
+F6  word 233      J=8 V=12: UNSAT  (0.0s)
+F6  word 23133    J=8 V=14: UNSAT  (0.0s)
+F6  word 2322223  J=8 V=16: UNSAT  (0.1s)
+F6  word 33       J=8 V=11: SAT  (0.0s)
+--- mirror words (reversals), J = 9
+F6  word 332      J=9 V=16: UNSAT  (0.0s)
+F6  word 33132    J=9 V=18: UNSAT  (0.0s)
+F6  word 3222232  J=9 V=20: UNSAT  (0.1s)
+--- all 3-term GP relations on C(V,4) (superset of F6's clauses): 233 and 33 at V = 12, J = 8
+ALL word 233      J=8 V=12: UNSAT  (222561 clauses, 0.2s)
+ALL word 33       J=8 V=12: SAT  (222294 clauses, 0.1s)

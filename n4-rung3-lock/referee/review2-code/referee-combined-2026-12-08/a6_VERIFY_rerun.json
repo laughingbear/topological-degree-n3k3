@@ -1,0 +1,578 @@
+{
+ "(1, 0, 1, 0, 1, 1)": {
+  "closure": 311,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 0, 1, 0, 0)": {
+  "closure": 310,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 0, 1, 1, 0)": {
+  "closure": 308,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 0, 1, 0, 0)": {
+  "closure": 376,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 1, 1, 1, 0)": {
+  "closure": 471,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 1, 0, 1, 0)": {
+  "closure": 522,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 0, 1, 0, 1)": {
+  "closure": 474,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 1, 1, 0, 0)": {
+  "closure": 330,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 1, 1, 1, 0)": {
+  "closure": 358,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 0, 1, 1, 1)": {
+  "closure": 467,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 1, 0, 1, 1)": {
+  "closure": 1026,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 1, 0, 0, 1)": {
+  "closure": 609,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 1, 1, 1, 1)": {
+  "closure": 378,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 1, 1, 0, 1)": {
+  "closure": 392,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 1, 0, 0, 0)": {
+  "closure": 785,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 0, 1, 1, 0)": {
+  "closure": 543,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 0, 1, 0, 1)": {
+  "closure": 717,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 0, 1, 0, 0)": {
+  "closure": 626,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 1, 0, 0, 1)": {
+  "closure": 785,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 1, 1, 1, 1)": {
+  "closure": 724,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 0, 1, 1, 1)": {
+  "closure": 713,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 1, 1, 0, 0)": {
+  "closure": 799,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 1, 0, 0, 0)": {
+  "closure": 1367,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 0, 1, 1, 1)": {
+  "closure": 553,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 0, 1, 1, 0)": {
+  "closure": 693,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 1, 1, 1, 0)": {
+  "closure": 572,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 1, 0, 0, 0)": {
+  "closure": 932,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 1, 0, 0, 1)": {
+  "closure": 806,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 1, 0, 1, 1)": {
+  "closure": 806,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 0, 0, 0, 1)": {
+  "closure": 943,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 1, 1, 0, 0)": {
+  "closure": 643,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 0, 1, 0, 1)": {
+  "closure": 735,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 1, 0, 1, 1)": {
+  "closure": 1188,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 1, 0, 1, 0)": {
+  "closure": 1060,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 1, 1, 1, 1)": {
+  "closure": 774,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 0, 0, 0, 0)": {
+  "closure": 1146,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 1, 1, 0, 1)": {
+  "closure": 1016,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 1, 0, 1, 0)": {
+  "closure": 2106,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 1, 1, 0, 1)": {
+  "closure": 873,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 0, 0, 1, 0)": {
+  "closure": 1178,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 0, 0, 0, 1)": {
+  "closure": 1239,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 1, 0, 0, 1, 1)": {
+  "closure": 1089,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 0, 1, 0, 0)": {
+  "closure": 1602,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 0, 0, 0, 1)": {
+  "closure": 1311,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 0, 1, 1, 0)": {
+  "closure": 1614,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 1, 0, 0, 1)": {
+  "closure": 1835,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 1, 1, 0, 0)": {
+  "closure": 3446,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 1, 0, 1, 0)": {
+  "closure": 3717,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 0, 0, 1, 1)": {
+  "closure": 1561,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 1, 1, 1, 1)": {
+  "closure": 3531,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 0, 0, 1, 0)": {
+  "closure": 1725,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 0, 1, 1, 1)": {
+  "closure": 2239,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 0, 1, 0, 1)": {
+  "closure": 1661,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 0, 0, 0, 0)": {
+  "closure": 1665,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 1, 1, 1, 0)": {
+  "closure": 3478,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 1, 1, 0, 0, 0)": {
+  "closure": 3956,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 1, 1, 0, 1)": {
+  "closure": 5163,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 0, 0, 0, 0)": {
+  "closure": 5045,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 0, 0, 1, 1)": {
+  "closure": 6481,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(1, 0, 0, 0, 1, 0)": {
+  "closure": 7821,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 0, 0, 1, 0)": {
+  "closure": 4773,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 0, 0, 0, 0)": {
+  "closure": 3730,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 0, 0, 0, 1)": {
+  "closure": 4776,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "(0, 0, 0, 0, 1, 1)": {
+  "closure": 6561,
+  "start_in": true,
+  "T13_closed": true,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ }
+}

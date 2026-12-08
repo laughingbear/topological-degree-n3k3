@@ -1,0 +1,20 @@
+least seven-sign potential: valid True Counter({'C': 61, 'B': 39, 'D': 25, 'A': 3})
+greatest seven-sign potential: valid True Counter({'C': 61, 'D': 42, 'B': 25})
+patterns where least and greatest differ: 33
+least potential by row bits (r1 r2 r3 r4 as +/-) -> labels over the 8 values of (0234, 234J, 024J):
+    ++++ ABBBBBBB
+    +++- BBCCCCBB
+    ++-+ ABBBCCCC
+    ++-- BBCBCCCC
+    +-++ ABBBCCCC
+    +-+- BBCCCCDD
+    +--+ BBBBCCCC
+    +--- DBCBCCDC
+    -+++ BBCCCCBB
+    -++- CCCCDDDD
+    -+-+ BBCCCCDD
+    -+-- CCCCDDDD
+    --++ BBCBCCCC
+    --+- CCCCDDDD
+    ---+ DBCBCCDC
+    ---- DCCCDDDD

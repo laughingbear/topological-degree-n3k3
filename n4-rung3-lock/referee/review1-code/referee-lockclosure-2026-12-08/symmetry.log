@@ -1,0 +1,6 @@
+start totals: 54630 54630
+mstart(a) == complement(start(~a)) for all 64: True
+mclosure(a) == complement(closure(~a)) as sets: 64 / 64
+sizes: mirror(a) == forward(~a) for all 64: True
+forward rounds recorded for 52 vectors, max 6; mirror rounds max 8
+rounds mirror(~a) == rounds forward(a) on the recorded vectors: True

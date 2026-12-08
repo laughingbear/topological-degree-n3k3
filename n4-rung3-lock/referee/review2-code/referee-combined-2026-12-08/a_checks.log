@@ -1,0 +1,43 @@
+1. F6 controls (first column 8, V = 8 + len + 1; and first column 11)
+   233        F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   2323       F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   23133      F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   23223      F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   231323     F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   232223     F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   2313223    F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   2322133    F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   231313223  F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   33         F6: column 8 SAT, column 11 SAT   expected SAT: ok
+   23         F6: column 8 SAT, column 11 SAT   expected SAT: ok
+   323        F6: column 8 SAT, column 11 SAT   expected SAT: ok
+   2313       F6: column 8 SAT, column 11 SAT   expected SAT: ok
+   2322       F6: column 8 SAT, column 11 SAT   expected SAT: ok
+   231322     F6: column 8 SAT, column 11 SAT   expected SAT: ok
+   332        F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   3232       F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   33132      F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+   32232      F6: column 8 UNSAT, column 11 UNSAT   expected UNSAT: ok
+2. rung-3 window maxima, k = 1..7 columns from column 8
+   F6: [3, 6, 8, 10, 12, 14, 16]
+   FR: [3, 6, 8, 10, 12, 14, 16]
+   all GP (V = 8 + k + 1), k = 1..5: [3, 6, 7, 10, 11];   L_3(k), k = 1..7: [3, 6, 7, 10, 11, 14, 15]
+3. Lemma 22.2 on explicit models
+   F6    23     : Phi(model) satisfies the GP clauses: True; gains [3, 3] -> [3, 3] reversed: True; anchor signs complemented: True
+   F6    2313   : Phi(model) satisfies the GP clauses: True; gains [2, 3, 1, 3] -> [3, 1, 3, 2] reversed: True; anchor signs complemented: True
+   F6    232213 : Phi(model) satisfies the GP clauses: True; gains [2, 3, 2, 2, 1, 3] -> [3, 1, 2, 2, 3, 2] reversed: True; anchor signs complemented: True
+   F6    3132   : Phi(model) satisfies the GP clauses: True; gains [3, 1, 3, 2] -> [2, 3, 1, 3] reversed: True; anchor signs complemented: True
+   F6    313    : Phi(model) satisfies the GP clauses: True; gains [3, 1, 3] -> [3, 1, 3] reversed: True; anchor signs complemented: True
+   F6    33113  : Phi(model) satisfies the GP clauses: True; gains [3, 3, 1, 1, 3] -> [3, 1, 1, 3, 3] reversed: True; anchor signs complemented: True
+   allGP 23     : Phi(model) satisfies the GP clauses: True; gains [2, 3] -> [3, 2] reversed: True; anchor signs complemented: True
+   allGP 2313   : Phi(model) satisfies the GP clauses: True; gains [2, 3, 1, 3] -> [3, 1, 3, 2] reversed: True; anchor signs complemented: True
+   allGP 232213 : Phi(model) satisfies the GP clauses: True; gains [2, 3, 2, 2, 1, 3] -> [3, 1, 2, 2, 3, 2] reversed: True; anchor signs complemented: True
+   allGP 3132   : Phi(model) satisfies the GP clauses: True; gains [3, 1, 3, 3] -> [3, 3, 1, 3] reversed: True; anchor signs complemented: True
+   allGP 313    : Phi(model) satisfies the GP clauses: True; gains [3, 1, 3] -> [3, 1, 3] reversed: True; anchor signs complemented: True
+   allGP 33113  : Phi(model) satisfies the GP clauses: True; gains [3, 3, 1, 1, 3] -> [3, 1, 1, 3, 3] reversed: True; anchor signs complemented: True
+   F6: SAT(w) == SAT(reverse w) on 25 words: mismatches []
+   allGP: SAT(w) == SAT(reverse w) on 25 words: mismatches []
+   status under all GP (V = 8 + len + 1): {'323': 'UNSAT', '313': 'SAT', '232': 'SAT', '233': 'UNSAT', '2313': 'SAT', '2322': 'SAT', '23033': 'UNSAT', '33032': 'UNSAT', '331133': 'SAT', '33x32': 'SAT'}
+4. lock words against L_3 (arithmetic): shortest window whose letter sum exceeds L_3(length)
+   every word of both families, t = 0..6, has a window above L_3: True
+   lengths of the shortest violating window, by family and t: {('23B^t23', 0): [3], ('23B^t23', 1): [3, 5], ('23B^t23', 2): [3, 5, 7], ('23B^t23', 3): [3, 5, 7, 9], ('23B^t23', 4): [3, 5, 7, 9, 11], ('23B^t23', 5): [3, 5, 7, 9, 11, 13], ('23B^t23', 6): [3, 5, 7, 9, 11, 13, 15], ('23B^t3', 0): [3], ('23B^t3', 1): [5], ('23B^t3', 2): [7], ('23B^t3', 3): [9], ('23B^t3', 4): [11], ('23B^t3', 5): [13], ('23B^t3', 6): [15]}

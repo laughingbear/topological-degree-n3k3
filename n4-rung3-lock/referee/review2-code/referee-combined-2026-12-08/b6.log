@@ -1,0 +1,16 @@
+letters 0..3: 33 words at the law with every window legal (3 of length 4, 30 of length 5)
+letters -3..3: 34 words at the law with every window legal (3 of length 4, 31 of length 5)
+tested 34: allowed 31, forbidden 3: ['23033', '(3, 3, -1, 3, 3)', '33032']
+33x33 ['SAT', 'SAT']
+33(-3)33 ['SAT', 'SAT']
+33(-2)33 ['SAT', 'SAT']
+33(-1)33 ['UNSAT', 'UNSAT']
+33033 ['UNSAT', 'UNSAT']
+33x32 ['SAT', 'SAT']
+33(-1)32 ['SAT', 'SAT']
+33032 ['UNSAT', 'UNSAT']
+23033 ['UNSAT', 'UNSAT']
+33031 ['SAT', 'SAT']
+33131 ['SAT', 'SAT']
+33132 ['UNSAT', 'UNSAT']
+331133 ['SAT', 'SAT']

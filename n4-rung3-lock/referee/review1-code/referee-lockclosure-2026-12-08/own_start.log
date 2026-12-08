@@ -1,0 +1,2 @@
+own encoder: start states after 23: 54630 over 64 anchor vectors; per vector min 126 max 3030 [32s]
+identical to package p287g_start.pkl (anchor by anchor, as state sets): True

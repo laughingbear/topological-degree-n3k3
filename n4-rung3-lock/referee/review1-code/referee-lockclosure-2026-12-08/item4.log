@@ -1,0 +1,4 @@
+cell (1, 2, 9, 10): encoded 'p - n >= g' vs actual sink >= g, g in -1..1, all 32 sign patterns: mismatches 0
+cell (6, 7, 9, 10): encoded 'p - n >= g' vs actual sink >= g, g in -1..1, all 32 sign patterns: mismatches 0
+column 9: 25 chirotope signs in the sink definitions
+column, g = 0..3, 4000 random sign patterns each: mismatches own(totalizer) 0, package(seqcounter) 0

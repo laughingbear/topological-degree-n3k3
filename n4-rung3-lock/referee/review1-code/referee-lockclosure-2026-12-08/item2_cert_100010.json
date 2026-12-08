@@ -1,0 +1,98 @@
+{
+ "100010": {
+  "closure": 7821,
+  "start": 1878,
+  "start_in": true,
+  "T13_succ": 3069,
+  "T13_closed": true,
+  "T22_succ": 6549,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "000011": {
+  "closure": 6561,
+  "start": 3030,
+  "start_in": true,
+  "T13_succ": 3348,
+  "T13_closed": true,
+  "T22_succ": 5066,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "100011": {
+  "closure": 6481,
+  "start": 1521,
+  "start_in": true,
+  "T13_succ": 2008,
+  "T13_closed": true,
+  "T22_succ": 5292,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "001101": {
+  "closure": 5163,
+  "start": 1351,
+  "start_in": true,
+  "T13_succ": 2149,
+  "T13_closed": true,
+  "T22_succ": 4582,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "101011": {
+  "closure": 311,
+  "start": 126,
+  "start_in": true,
+  "T13_succ": 291,
+  "T13_closed": true,
+  "T22_succ": 0,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "010100": {
+  "closure": 310,
+  "start": 208,
+  "start_in": true,
+  "T13_succ": 188,
+  "T13_closed": true,
+  "T22_succ": 0,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "110000": {
+  "closure": 1665,
+  "start": 1253,
+  "start_in": true,
+  "T13_succ": 1402,
+  "T13_closed": true,
+  "T22_succ": 928,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ },
+ "111111": {
+  "closure": 774,
+  "start": 766,
+  "start_in": true,
+  "T13_succ": 731,
+  "T13_closed": true,
+  "T22_succ": 0,
+  "T22_closed": true,
+  "T3": 0,
+  "T23": 0,
+  "certificate": true
+ }
+}

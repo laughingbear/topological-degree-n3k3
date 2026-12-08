@@ -1,0 +1,33 @@
+P247: 3840 six-point chirotopes  [0s]
+  ... state 500/3840, 454000 extensions so far  [22s]
+  ... state 1000/3840, 908000 extensions so far  [44s]
+  ... state 1500/3840, 1362000 extensions so far  [66s]
+  ... state 2000/3840, 1816000 extensions so far  [87s]
+  ... state 2500/3840, 2270000 extensions so far  [108s]
+  ... state 3000/3840, 2724000 extensions so far  [129s]
+  ... state 3500/3840, 3178000 extensions so far  [150s]
+P247: transitions: 3486720 seven-point chirotopes, 1843200 state-to-state entries  [164s]
+P247: start vector: 7680 reachable states after column 5, max 3  [364s]
+L_2(k) free start, k=1..8: [2, 4, 5, 7, 8, 10, 11, 13]
+joint (forward pair, backward pair) counts:
+   ((np.int64(-3), np.int64(0)), (np.int64(-1), np.int64(0))) 106
+   ((np.int64(-3), np.int64(0)), (np.int64(1), np.int64(0))) 506
+   ((np.int64(-3), np.int64(0)), (np.int64(1), np.int64(2))) 76
+   ((np.int64(-1), np.int64(0)), (np.int64(-3), np.int64(0))) 106
+   ((np.int64(-1), np.int64(0)), (np.int64(-1), np.int64(0))) 2736
+   ((np.int64(-1), np.int64(0)), (np.int64(1), np.int64(0))) 1558
+   ((np.int64(-1), np.int64(0)), (np.int64(1), np.int64(2))) 116
+   ((np.int64(1), np.int64(0)), (np.int64(-3), np.int64(0))) 506
+   ((np.int64(1), np.int64(0)), (np.int64(-1), np.int64(0))) 1558
+   ((np.int64(1), np.int64(0)), (np.int64(1), np.int64(0))) 220
+   ((np.int64(1), np.int64(2)), (np.int64(-3), np.int64(0))) 76
+   ((np.int64(1), np.int64(2)), (np.int64(-1), np.int64(0))) 116
+7-sign potential exists: True
+6-sign core alone: False
+interval test, |S| = 0: 0 sets pass []
+interval test, |S| = 1: 0 sets pass []
+interval test, |S| = 2: 0 sets pass []
+interval test, |S| = 3: 0 sets pass []
+interval test, |S| = 4: 0 sets pass []
+interval test, |S| = 5: 0 sets pass []
+interval test, |S| = 6: 1 sets pass [['012J', '0234', '023J', '034J', '234J', 'beta(045J)']]
