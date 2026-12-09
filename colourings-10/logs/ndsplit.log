@@ -1,0 +1,4 @@
+spheres: 247882 | max |deg| over proper colourings agrees with census.c bestND on all: True []
+all spheres: 247882 spheres | no non-degenerate map: 247129 (no proper 5-colouring 247092, proper but none onto 37) | non-degenerate maps exist, max |deg| 0: 222 | max |deg| > 0: [(1, 324), (2, 158), (3, 37), (4, 10), (5, 1), (6, 1)]
+polytopal: 162004 spheres | no non-degenerate map: 161256 (no proper 5-colouring 161219, proper but none onto 37) | non-degenerate maps exist, max |deg| 0: 220 | max |deg| > 0: [(1, 324), (2, 156), (3, 37), (4, 9), (5, 1), (6, 1)]
+non-polytopal: 85878 spheres | no non-degenerate map: 85873 (no proper 5-colouring 85873, proper but none onto 0) | non-degenerate maps exist, max |deg| 0: 2 | max |deg| > 0: [(2, 2), (4, 1)]

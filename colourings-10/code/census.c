@@ -2,8 +2,8 @@
 // For every sphere: every 5-colouring up to permutation of the colours (restricted growth strings), i.e. every simplicial
 // map K -> boundary of the 4-simplex up to its symmetries (which change the degree only by a sign).
 // Degree = signed number of facets coloured {0,1,2,3}: eps_F * sign(permutation sorting the colours along F sorted).
-// Output per sphere: index, max |deg| over all colourings, max |deg| over non-degenerate colourings (every facet gets 4
-// distinct colours), and the bitmask of all |deg| values attained (all colourings).  Usage: census FILE from to
+// Output per sphere: index, max |deg| over all colourings, bestND = max |deg| over facet-injective colourings (every facet gets 4
+// distinct colours; 0 also when there are none -- code/ndsplit.py separates those cases), and the bitmask of all |deg| values attained (all colourings).  Usage: census FILE from to
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

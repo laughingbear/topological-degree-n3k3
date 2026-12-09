@@ -1,7 +1,9 @@
 # Independent verification of colouring examples: (1) the complex is a closed oriented 3-manifold with 2-sphere links and
 # chi = 0; (2) the degree from a GEOMETRIC count: colour i -> vertex a_i of a 4-simplex around 0, perturbed by small random
 # integers, degree = signed number of facet cones containing a random direction u (exact rational arithmetic), 3 directions;
-# (3) the combinatorial degree on all five targets; (4) non-degeneracy.  Self-contained (no project imports).
+# (3) the combinatorial degree on all five targets; (4) injectivity on every facet (facet-injective; with nonzero degree this
+# means non-degenerate).  Exits with a nonzero status if (1) fails for any example, or the five combinatorial degrees and the
+# three geometric degrees of an example are not all equal.  Self-contained (no project imports).
 import json, sys, random, itertools
 from fractions import Fraction
 def det(M):
@@ -45,6 +47,7 @@ def psign(s):
         for j in range(i + 1, 4):
             if s[i] > s[j]: r = -r
     return r
+failed = []
 for e in json.load(open(sys.argv[1])):
     F = [tuple(sorted(f)) for f in e['facets']]; col = e['colouring']; V = e['V']
     eps = orientation(F); ok = sphere_checks(F, V)
@@ -64,5 +67,8 @@ for e in json.load(open(sys.argv[1])):
                 xs.append(det(Mk) / D)
             if all(x > 0 for x in xs): d += eps[f] * (1 if D > 0 else -1)
         geo.append(d)
-    nondeg = all(len({col[v] for v in f}) == 4 for f in F)
-    print(f"{e['name']:32s} V={V:2d} F={len(F):3d} manifold/links ok={ok} non-degenerate={nondeg} combinatorial deg per target={comb} geometric deg={geo}")
+    finj = all(len({col[v] for v in f}) == 4 for f in F)
+    print(f"{e['name']:32s} V={V:2d} F={len(F):3d} manifold/links ok={ok} facet-injective={finj} combinatorial deg per target={comb} geometric deg={geo}")
+    if not ok or len(set(comb) | set(geo)) != 1: failed.append(e['name'])
+if failed:
+    sys.exit(f'FAIL: link check or degree agreement failed for {failed}')

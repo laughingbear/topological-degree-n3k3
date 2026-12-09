@@ -1,0 +1,10 @@
+(A) suspension construction
+  S_1 (nonpolytopal_nd_seed107236_V10): d=2, f_3=30; suspension: 12 vertices, 60 facets, injective, degree 0, 30 negative facets; subdividing k negative facets (first k, and two random k-subsets) gives a complex passing the manifold/Euler checks with an injective-on-facets map of signed degree +k on all six targets (orientation inherited from the suspension) and 12+k vertices, for every k=1..30: OK
+  S_2 (nonpolytopal_nd_seed107427_V10): d=2, f_3=30; suspension: 12 vertices, 60 facets, injective, degree 0, 30 negative facets; subdividing k negative facets (first k, and two random k-subsets) gives a complex passing the manifold/Euler checks with an injective-on-facets map of signed degree +k on all six targets (orientation inherited from the suspension) and 12+k vertices, for every k=1..30: OK
+  S_3 (nonpolytopal_nd_seed101272_V10): d=4, f_3=30; suspension: 12 vertices, 60 facets, injective, degree 0, 30 negative facets; subdividing k negative facets (first k, and two random k-subsets) gives a complex passing the manifold/Euler checks with an injective-on-facets map of signed degree +k on all six targets (orientation inherited from the suspension) and 12+k vertices, for every k=1..30: OK
+(C) K_7 from K_5 (added in v4, observation of Q. Wang): subdivide the two minority facets of K_5
+  minority facets of K_5 (degree +5): [(0, 2, 3, 4), (1, 2, 3, 4)]; after subdividing both: 12 vertices, 35 facets, |degree| 7; the relabelling (0..9,a,b) -> [2, 1, 10, 8, 9, 6, 4, 5, 3, 7, 0, 11] maps it onto K_7, facets equal, colour permutation {0: 1, 1: 0, 2: 2, 3: 3, 4: 4}: OK
+(B) uniqueness of the proper 5-colourings of K_6 and K_5
+  K_6 (census10_128691): non-edges [(0, 1), (2, 6), (3, 7), (4, 8), (5, 9)]; triangle-free: True; perfect matchings: 1; proper 5-colourings: 120, distinct partitions into colour classes: 1 (= the stored colouring): OK
+  K_5 (census10_57765): non-edges [(0, 1), (0, 9), (1, 8), (2, 6), (3, 7), (4, 5)]; triangle-free: True; perfect matchings: 1; proper 5-colourings: 120, distinct partitions into colour classes: 1 (= the stored colouring): OK
+ALL CHECKS PASSED
