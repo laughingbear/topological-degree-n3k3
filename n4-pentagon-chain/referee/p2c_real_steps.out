@@ -1,0 +1,9 @@
+gauss: 60000 steps, non-GP real states 0, transitions missing 0, gain > weight 0 [1s]
+clustered: 60000 steps, non-GP real states 0, transitions missing 0, gain > weight 0 [2s]
+flat: 60000 steps, non-GP real states 0, transitions missing 0, gain > weight 0 [3s]
+mixed: 60000 steps, non-GP real states 0, transitions missing 0, gain > weight 0 [4s]
+colsnear: 60000 steps, non-GP real states 0, transitions missing 0, gain > weight 0 [5s]
+TOTAL 300000 real steps: missing transitions 0, real gain > chain weight 0, potential violations 0
+real gain histogram {-2: 53, -1: 8210, 0: 283652, 1: 8040, 2: 45} ; (chain weight - real gain) histogram {0: 279354, 1: 19768, 2: 878}
+real walks: 12000 walks, chaining mismatches 0, totals above k+1: 0; largest real totals by k: {2: 1, 3: 2, 5: 3, 8: 3, 13: 3, 21: 4} (bound k+1)
+done [11s]

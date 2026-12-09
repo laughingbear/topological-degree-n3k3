@@ -1,0 +1,1 @@
+octagon splitting: 100000 columns, 0 mismatches; hexagon splitting: 100000 columns, 0 mismatches; skipped (not GP at 1e-12): 0; octagon column-gain histogram {-3: 1, -2: 358, -1: 7965, 0: 83494, 1: 7828, 2: 352, 3: 2}  [91s]

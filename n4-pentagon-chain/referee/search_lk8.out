@@ -1,0 +1,6 @@
+8-gon vs closed 3-gon: largest |sink sum| found 3; best config re-checked by crossing count: lk(A,-B) = 3.0 (frames consistent True), sink sum -3; bound 6
+8-gon vs closed 4-gon: largest |sink sum| found 6; best config re-checked by crossing count: lk(A,-B) = -6.0 (frames consistent True), sink sum 6; bound 8
+8-gon vs closed 5-gon: largest |sink sum| found 6; best config re-checked by crossing count: lk(A,-B) = 6.0 (frames consistent True), sink sum -6; bound 10
+8-gon vs closed 6-gon: largest |sink sum| found 8; best config re-checked by crossing count: lk(A,-B) = -8.0 (frames consistent True), sink sum 8; bound 12
+8-gon vs closed 7-gon: largest |sink sum| found 9; best config re-checked by crossing count: lk(A,-B) = -9.0 (frames consistent True), sink sum 9; bound 14
+8-gon vs closed 8-gon: largest |sink sum| found 11; best config re-checked by crossing count: lk(A,-B) = -11.0 (frames consistent True), sink sum 11; bound 16

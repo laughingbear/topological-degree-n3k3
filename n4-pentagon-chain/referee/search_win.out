@@ -1,0 +1,7 @@
+octagon window k=2: largest real total gain found 5 (bound 2k+2 = 6, sign-map maximum L_3(k) = 6)
+octagon window k=3: largest real total gain found 6 (bound 2k+2 = 8, sign-map maximum L_3(k) = 7)
+octagon window k=4: largest real total gain found 7 (bound 2k+2 = 10, sign-map maximum L_3(k) = 10)
+octagon window k=5: largest real total gain found 8 (bound 2k+2 = 12, sign-map maximum L_3(k) = 11)
+octagon window k=6: largest real total gain found 10 (bound 2k+2 = 14, sign-map maximum L_3(k) = 14)
+octagon window k=7: largest real total gain found 9 (bound 2k+2 = 16, sign-map maximum L_3(k) = 15)
+octagon window k=8: largest real total gain found 12 (bound 2k+2 = 18, sign-map maximum L_3(k) = 18)

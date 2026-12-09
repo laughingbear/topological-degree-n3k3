@@ -1,5 +1,14 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-09, twenty-sixth addendum): the pentagon chain — the third rung gains at most 2k + 2 for every k, and an octagon and
+> an m-gon link at most 2m times.** Seen from A₀, the six rows of the third rung are the fans of two pentagons, and a pentagon's column
+> chain is small (3,840 states): k consecutive columns of a pentagon gain at most k + 1, for every k. Hence, for real configurations
+> and for sign maps satisfying the Grassmann–Plücker relations of the two pentagons, k consecutive columns of the third rung gain at
+> most 2k + 2 for every k (the exact value for even k ≤ 8, one above it for odd k ≤ 9); |lk| ≤ 2m for an octagon and any m-gon,
+> |lk| ≤ m for a pentagon; so mn/4 holds for n = 4, 6, 8. Computer-assisted; the chain was rebuilt from scratch by an independent
+> reviewer, and the write-up audited by a second. No novelty is claimed. Code and both reviews are in
+> [n4-pentagon-chain/](n4-pentagon-chain/README.md).
+
 > **New (2026-12-09, twenty-fifth addendum): the rung laws are linking-number bounds — a hexagon and an m-gon link at most ⌊3m/2⌋
 > times.** A sink is a piercing of a triangle by an arc on S³, the gain of a column is the number of piercings of a fan, and the total
 > gain of a closed chain of columns is the linking number of two polygons. Hence the rung-2 law gives |lk| ≤ ⌊3m/2⌋ for a hexagon and

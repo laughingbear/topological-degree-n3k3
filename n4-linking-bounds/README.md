@@ -138,6 +138,8 @@ maxima, i.e. lower bounds for the true maxima), equals
   flat model of section 3.
 - *What the uniform law would give.* If L_j(k) holds for all k (it is proved for j = 2; for j = 3 up to k = 9, Addendum 24), the
   argument of Theorem 25.6 gives |lk| ≤ mn/4 for an n-gon with n = 2j + 2 and any m-gon. The octagon case, |lk| ≤ 2m, is open.
+  *(Note added 2026-12-09, after publication: the octagon case is now proved — Theorem 26.4(a) of the twenty-sixth addendum,
+  [n4-pentagon-chain/](../n4-pentagon-chain/README.md), which also restricts the conjecture of section 5 to real polygons.)*
 
 ## 7. Literature (as far as we could check)
 
@@ -159,6 +161,7 @@ them, were seen only as abstracts or through a reading tool), so we do not claim
 
 ## 8. Not claimed
 
+*(Note added 2026-12-09: the first item below was proved afterwards as an upper bound, see the note in section 6.)*
 The octagon bound |lk| ≤ 2m (rung 3 for all k); the conjectured formula of section 5 beyond the listed cases; Theorem 25.7 for
 m ≥ 12; attainment of ⌊3m/2⌋ − 1 for m = 9, 10, 11; identities 25.1, 25.3, 25.5 for non-realizable sign maps; the link types of
 section 6 beyond what the census identification says; novelty.

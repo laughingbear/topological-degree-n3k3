@@ -1,0 +1,6 @@
+  n=8 m=7 win gain>=15: SAT [build 5s solve 1s vars 3443 clauses 1925532 rel 120120]
+  n=8 m=7 win gain>=16: UNSAT [build 6s solve 13s vars 3412 clauses 1925472 rel 120120]
+  n=8 m=8 win gain>=17: SAT [build 9s solve 2s vars 4491 clauses 2974880 rel 185640]
+  n=8 m=8 win gain>=18: SAT [build 12s solve 1s vars 4456 clauses 2974812 rel 185640]
+  n=8 m=8 win gain>=19: UNSAT [build 7s solve 6s vars 4419 clauses 2974740 rel 185640]
+RUNG3 k=7,8: {7: 15, 8: 18}

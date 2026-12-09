@@ -1,0 +1,4 @@
+model 0: restart 80: best signs matched 324/330 [90s]
+model 1: restart 100: best signs matched 324/330 [98s]
+model 2: restart 100: best signs matched 324/330 [93s]
+model 3: restart 80: best signs matched 326/330 [86s]

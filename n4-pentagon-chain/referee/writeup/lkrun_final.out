@@ -1,0 +1,14 @@
+Hopf (expect same +-1 all four): [np.float64(-1.0), np.float64(-1.0), np.float64(-1.0), np.float64(-1.0)]
+lk8_m3: S= -3  my lk(A,-B)=[np.float64(3.0), np.float64(3.0), np.float64(3.0), np.float64(3.0)]  consistent=True  |lk|=|S|:True  <=bound(6):True
+lk8_m4: S=  6  my lk(A,-B)=[np.float64(-6.0), np.float64(-6.0), np.float64(-6.0), np.float64(-6.0)]  consistent=True  |lk|=|S|:True  <=bound(8):True
+lk8_m5: S= -6  my lk(A,-B)=[np.float64(6.0), np.float64(6.0), np.float64(6.0), np.float64(6.0)]  consistent=True  |lk|=|S|:True  <=bound(10):True
+lk8_m6: S=  8  my lk(A,-B)=[np.float64(-8.0), np.float64(-8.0), np.float64(-8.0), np.float64(-8.0)]  consistent=True  |lk|=|S|:True  <=bound(12):True
+lk8_m7: S=  9  my lk(A,-B)=[np.float64(-9.0), np.float64(-9.0), np.float64(-9.0), np.float64(-9.0)]  consistent=True  |lk|=|S|:True  <=bound(14):True
+lk8_m8: S= 11  my lk(A,-B)=[np.float64(-11.0), np.float64(-11.0), np.float64(-11.0), np.float64(-11.0)]  consistent=True  |lk|=|S|:True  <=bound(16):True
+lk5_m3: S=  2  my lk(A,-B)=[np.float64(-2.0), np.float64(-2.0), np.float64(-2.0), np.float64(-2.0)]  consistent=True  |lk|=|S|:True  <=bound(3):True
+lk5_m4: S= -4  my lk(A,-B)=[np.float64(4.0), np.float64(4.0), np.float64(4.0), np.float64(4.0)]  consistent=True  |lk|=|S|:True  <=bound(4):True
+lk5_m5: S= -4  my lk(A,-B)=[np.float64(4.0), np.float64(4.0), np.float64(4.0), np.float64(4.0)]  consistent=True  |lk|=|S|:True  <=bound(5):True
+lk5_m6: S=  5  my lk(A,-B)=[np.float64(-5.0), np.float64(-5.0), np.float64(-5.0), np.float64(-5.0)]  consistent=True  |lk|=|S|:True  <=bound(6):True
+lk5_m7: S=  6  my lk(A,-B)=[np.float64(-6.0), np.float64(-6.0), np.float64(-6.0), np.float64(-6.0)]  consistent=True  |lk|=|S|:True  <=bound(7):True
+lk5_m8: S=  6  my lk(A,-B)=[np.float64(-6.0), np.float64(-6.0), np.float64(-6.0), np.float64(-6.0)]  consistent=True  |lk|=|S|:True  <=bound(8):True
+ALL OK: True

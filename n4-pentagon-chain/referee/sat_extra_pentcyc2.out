@@ -1,0 +1,6 @@
+  n=5 m=10 cyc gain>=10: SAT [build 3s solve 1s vars 2225 clauses 1203180 rel 75075]
+  n=5 m=10 cyc gain>=11: UNSAT [build 3s solve 3s vars 2204 clauses 1203140 rel 75075]
+  n=5 m=11 cyc gain>=10: SAT [build 6s solve 1s vars 2875 clauses 1924314 rel 120120]
+  n=5 m=11 cyc gain>=11: SAT [build 6s solve 3s vars 2854 clauses 1924274 rel 120120]
+  n=5 m=11 cyc gain>=12: UNSAT [build 6s solve 5s vars 2831 clauses 1924230 rel 120120]
+PENTAGON CLOSED m=10,11: {10: 10, 11: 11}
