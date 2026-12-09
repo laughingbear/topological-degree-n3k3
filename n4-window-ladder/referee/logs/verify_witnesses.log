@@ -1,0 +1,4 @@
+witnesses/witness_allgp_1313133.json: word 1313133, GP violations 0, gains [1, 3, 1, 3, 1, 3, 3], total 15, OK True
+witnesses/witness_allgp_31313133.json: word 31313133, GP violations 0, gains [3, 1, 3, 1, 3, 1, 3, 3], total 18, OK True
+witnesses/witness_allgp_313213132.json: word 313213132, GP violations 0, gains [3, 1, 3, 2, 1, 3, 1, 3, 2], total 19, OK True
+witnesses/witness_allgp_3313131.json: word 3313131, GP violations 0, gains [3, 3, 1, 3, 1, 3, 1], total 15, OK True

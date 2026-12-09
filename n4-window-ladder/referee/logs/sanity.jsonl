@@ -1,0 +1,8 @@
+{"word": "3", "vars": 4141, "clauses": 18253, "result": "SAT", "model_bad_relations": 0, "relations": 1290, "model_gains": [3], "model_ok": true, "s": 0.1}
+{"word": "4", "vars": 4141, "clauses": 18253, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.1}
+{"word": "33", "vars": 6932, "clauses": 30626, "result": "SAT", "model_bad_relations": 0, "relations": 2580, "model_gains": [3, 3], "model_ok": true, "s": 0.1}
+{"word": "34", "vars": 6932, "clauses": 30626, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.2}
+{"word": "331", "vars": 9768, "clauses": 42999, "result": "SAT", "model_bad_relations": 0, "relations": 3870, "model_gains": [3, 3, 1], "model_ok": true, "s": 0.1}
+{"word": "332", "vars": 9768, "clauses": 42999, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.2}
+{"word": "3,3,-2,3,3", "vars": 15616, "clauses": 67745, "result": "SAT", "model_bad_relations": 0, "relations": 6450, "model_gains": [3, 3, -2, 3, 3], "model_ok": true, "s": 0.2}
+{"word": "3,3,-1,3,3", "vars": 15616, "clauses": 67745, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.3}

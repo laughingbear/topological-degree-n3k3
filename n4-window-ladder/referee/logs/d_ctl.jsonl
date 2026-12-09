@@ -1,0 +1,302 @@
+{"word": "1313133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 1, 3, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "1313223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 1, 3, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "1313313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "1322133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 2, 2, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "1322223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 2, 2, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "1322313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "1331133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "1331223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 3, 1, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "1331313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [1, 3, 3, 1, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2213133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 1, 3, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "2213223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 1, 3, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "2213313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2222133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 2, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "2222223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 2, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "2222232", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 2, 2, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "2222313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2222322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 2, 3, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "2223033", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "2223123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 3, 1, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "2223132", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 3, 1, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "2223213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 3, 2, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2223222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 2, 3, 2, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "2231133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "2231223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 1, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "2231232", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 1, 2, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "2231313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 1, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2231322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 1, 3, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "2232033", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "2232123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 2, 1, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "2232132", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 2, 1, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "2232213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 2, 2, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2232222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 2, 3, 2, 2, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "2303133", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "2303223", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "2303313", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "2312133", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "2312223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 1, 2, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "2312232", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 1, 2, 2, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "2312313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 1, 2, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2312322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 1, 2, 3, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "2313033", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "2313123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 1, 3, 1, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "2313132", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 1, 3, 1, 3, 2], "model_ok": true, "s": 0.4}
+{"word": "2313213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 1, 3, 2, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2313222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 1, 3, 2, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "2321133", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "2321223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 2, 1, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "2321232", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 2, 1, 2, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "2321313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 2, 1, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2321322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 2, 1, 3, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "2322033", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "2322123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 2, 2, 1, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "2322132", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 2, 2, 1, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "2322213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 2, 2, 2, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "2322222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [2, 3, 2, 2, 2, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "3113133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 1, 3, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "3113223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 1, 3, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "3113313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "3122133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 2, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "3122223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 2, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "3122232", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 2, 2, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "3122313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "3122322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 2, 3, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "3123033", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3123123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 3, 1, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "3123132", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 3, 1, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "3123213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 3, 2, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "3123222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 2, 3, 2, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "3131133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "3131223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 1, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "3131232", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 1, 2, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "3131313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 1, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "3131322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 1, 3, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "3131331", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 1, 3, 3, 1], "model_ok": true, "s": 0.4}
+{"word": "3132033", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 2, 0, 3, 3], "model_ok": true, "s": 0.4}
+{"word": "3132123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 2, 1, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "3132132", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 2, 1, 3, 2], "model_ok": true, "s": 0.5}
+{"word": "3132213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 2, 2, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "3132222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 2, 2, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "3132231", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 2, 2, 3, 1], "model_ok": true, "s": 0.4}
+{"word": "3,1,3,3,-1,3,3", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3133023", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 3, 0, 2, 3], "model_ok": true, "s": 0.5}
+{"word": "3133032", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3133113", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 3, 1, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "3133122", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 3, 1, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "3133131", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 1, 3, 3, 1, 3, 1], "model_ok": true, "s": 0.6}
+{"word": "3203133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 0, 3, 1, 3, 3], "model_ok": true, "s": 0.5}
+{"word": "3203223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 0, 3, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "3203313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 0, 3, 3, 1, 3], "model_ok": true, "s": 0.7}
+{"word": "3212133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 2, 1, 3, 3], "model_ok": true, "s": 0.6}
+{"word": "3212223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 2, 2, 2, 3], "model_ok": true, "s": 0.7}
+{"word": "3212232", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 2, 2, 3, 2], "model_ok": true, "s": 0.5}
+{"word": "3212313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 2, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "3212322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 2, 3, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "3213033", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.7}
+{"word": "3213123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 3, 1, 2, 3], "model_ok": true, "s": 0.5}
+{"word": "3213132", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 3, 1, 3, 2], "model_ok": true, "s": 0.3}
+{"word": "3213213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 3, 2, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "3213222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 1, 3, 2, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "3221133", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 1, 1, 3, 3], "model_ok": true, "s": 0.5}
+{"word": "3221223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 1, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "3221232", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 1, 2, 3, 2], "model_ok": true, "s": 0.4}
+{"word": "3221313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 1, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "3221322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 1, 3, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "3221331", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 1, 3, 3, 1], "model_ok": true, "s": 0.4}
+{"word": "3222033", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 2, 0, 3, 3], "model_ok": true, "s": 0.4}
+{"word": "3222123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 2, 1, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "3222132", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 2, 1, 3, 2], "model_ok": true, "s": 0.4}
+{"word": "3222213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 2, 2, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "3222222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 2, 2, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "3222231", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 2, 2, 3, 1], "model_ok": true, "s": 0.4}
+{"word": "3,2,2,3,-1,3,3", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3223023", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 3, 0, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "3223032", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3223113", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 3, 1, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "3223122", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 3, 1, 2, 2], "model_ok": true, "s": 0.3}
+{"word": "3223131", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 2, 2, 3, 1, 3, 1], "model_ok": true, "s": 0.3}
+{"word": "3,3,-1,3,1,3,3", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,3,-1,3,2,2,3", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,3,-1,3,3,1,3", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.3}
+{"word": "3302133", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3302223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 0, 2, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "3302232", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.3}
+{"word": "3302313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 0, 2, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "3302322", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3303033", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3303123", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3303132", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3303213", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.3}
+{"word": "3303222", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.3}
+{"word": "3311133", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3311223", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 1, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "3311232", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3311313", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 1, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "3311322", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 1, 3, 2, 2], "model_ok": true, "s": 0.5}
+{"word": "3311331", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 1, 3, 3, 1], "model_ok": true, "s": 0.5}
+{"word": "3312033", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3312123", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 2, 1, 2, 3], "model_ok": true, "s": 0.5}
+{"word": "3312132", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 1.0}
+{"word": "3312213", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 2, 2, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "3312222", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 2, 2, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "3312231", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 2, 2, 3, 1], "model_ok": true, "s": 0.4}
+{"word": "3,3,1,3,-1,3,3", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3313023", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 3, 0, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "3313032", "vars": 21777, "clauses": 92491, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.8}
+{"word": "3313113", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 3, 1, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "3313122", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 3, 1, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "3313131", "vars": 21777, "clauses": 92491, "result": "SAT", "model_bad_relations": 0, "relations": 9030, "model_gains": [3, 3, 1, 3, 1, 3, 1], "model_ok": true, "s": 0.5}
+{"word": "31313133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 1, 3, 1, 3, 3], "model_ok": true, "s": 0.5}
+{"word": "31313223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 1, 3, 2, 2, 3], "model_ok": true, "s": 0.5}
+{"word": "31313313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "31322133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 2, 2, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "31322223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 2, 2, 2, 2, 3], "model_ok": true, "s": 0.6}
+{"word": "31322313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "31331133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.4}
+{"word": "31331223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 3, 1, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "31331313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 1, 3, 3, 1, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "32213133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 1, 3, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "32213223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 1, 3, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "32213313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "32222133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 2, 2, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "32222223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 2, 2, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "32222313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "32231133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "32231223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 3, 1, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "32231313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 2, 2, 3, 1, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "33113133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 1, 3, 1, 3, 3], "model_ok": true, "s": 0.4}
+{"word": "33113223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 1, 3, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "33113313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "33122133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 2, 2, 1, 3, 3], "model_ok": true, "s": 0.4}
+{"word": "33122223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 2, 2, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "33122313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "33131133", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "33131223", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 3, 1, 2, 2, 3], "model_ok": true, "s": 0.3}
+{"word": "33131313", "vars": 25008, "clauses": 104864, "result": "SAT", "model_bad_relations": 0, "relations": 10320, "model_gains": [3, 3, 1, 3, 1, 3, 1, 3], "model_ok": true, "s": 0.3}
+{"word": "330223132", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "231313213", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 3, 1, 3, 2, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "221322313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 1, 3, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "330313222", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "320313313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 0, 3, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "313213132", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 2, 1, 3, 1, 3, 2], "model_ok": true, "s": 0.4}
+{"word": "223221232", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 3, 2, 2, 1, 2, 3, 2], "model_ok": true, "s": 0.5}
+{"word": "331311232", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.7}
+{"word": "322203313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 2, 2, 0, 3, 3, 1, 3], "model_ok": true, "s": 0.8}
+{"word": "312213223", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 2, 2, 1, 3, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "331223032", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 1.2}
+{"word": "330231322", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.8}
+{"word": "330312223", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 3.1}
+{"word": "331222231", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 3, 1, 2, 2, 2, 2, 3, 1], "model_ok": true, "s": 0.6}
+{"word": "312313123", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 2, 3, 1, 3, 1, 2, 3], "model_ok": true, "s": 0.8}
+{"word": "331133023", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 3, 1, 1, 3, 3, 0, 2, 3], "model_ok": true, "s": 0.7}
+{"word": "322132213", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 2, 1, 3, 2, 2, 1, 3], "model_ok": true, "s": 0.9}
+{"word": "331221331", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 3, 1, 2, 2, 1, 3, 3, 1], "model_ok": true, "s": 0.7}
+{"word": "321232213", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 1, 2, 3, 2, 2, 1, 3], "model_ok": true, "s": 0.9}
+{"word": "320331223", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 0, 3, 3, 1, 2, 2, 3], "model_ok": true, "s": 0.7}
+{"word": "222313123", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 2, 3, 1, 3, 1, 2, 3], "model_ok": true, "s": 0.7}
+{"word": "222232222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 2, 2, 3, 2, 2, 2, 2], "model_ok": true, "s": 0.7}
+{"word": "331311331", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 3, 1, 3, 1, 1, 3, 3, 1], "model_ok": true, "s": 0.6}
+{"word": "232212232", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 2, 2, 1, 2, 2, 3, 2], "model_ok": true, "s": 0.6}
+{"word": "322302313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 2, 3, 0, 2, 3, 1, 3], "model_ok": true, "s": 0.6}
+{"word": "230322133", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.8}
+{"word": "313222222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 2, 2, 2, 2, 2, 2], "model_ok": true, "s": 0.6}
+{"word": "223123213", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 3, 1, 2, 3, 2, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "222313222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 2, 3, 1, 3, 2, 2, 2], "model_ok": true, "s": 0.6}
+{"word": "322203223", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 2, 2, 0, 3, 2, 2, 3], "model_ok": true, "s": 0.6}
+{"word": "313213213", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 2, 1, 3, 2, 1, 3], "model_ok": true, "s": 0.6}
+{"word": "331303222", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.7}
+{"word": "231232222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 2, 3, 2, 2, 2, 2], "model_ok": true, "s": 0.5}
+{"word": "222232213", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 2, 2, 3, 2, 2, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "231322033", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.7}
+{"word": "221313313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 1, 3, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "231321313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 3, 2, 1, 3, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "313302313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 3, 0, 2, 3, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "232221232", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 2, 2, 2, 1, 2, 3, 2], "model_ok": true, "s": 0.6}
+{"word": "231232123", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 2, 3, 2, 1, 2, 3], "model_ok": true, "s": 0.6}
+{"word": "232123123", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 2, 1, 2, 3, 1, 2, 3], "model_ok": true, "s": 0.6}
+{"word": "223122313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 3, 1, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.6}
+{"word": "231321223", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 3, 2, 1, 2, 2, 3], "model_ok": true, "s": 0.6}
+{"word": "221322223", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 1, 3, 2, 2, 2, 2, 3], "model_ok": true, "s": 0.6}
+{"word": "321322033", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.7}
+{"word": "312303133", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "312231223", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 2, 2, 3, 1, 2, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "131331133", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [1, 3, 1, 3, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.4}
+{"word": "312321313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 2, 3, 2, 1, 3, 1, 3], "model_ok": true, "s": 0.6}
+{"word": "313221313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 2, 2, 1, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "321321313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 1, 3, 2, 1, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "313222132", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 2, 2, 2, 1, 3, 2], "model_ok": true, "s": 0.5}
+{"word": "313132132", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 1, 3, 2, 1, 3, 2], "model_ok": true, "s": 0.7}
+{"word": "322311232", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 1.1}
+{"word": "231223213", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 2, 2, 3, 2, 1, 3], "model_ok": true, "s": 0.7}
+{"word": "321222223", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 1, 2, 2, 2, 2, 2, 3], "model_ok": true, "s": 0.9}
+{"word": "313113223", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 1, 1, 3, 2, 2, 3], "model_ok": true, "s": 0.6}
+{"word": "222303313", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 1.0}
+{"word": "133113133", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [1, 3, 3, 1, 1, 3, 1, 3, 3], "model_ok": true, "s": 0.7}
+{"word": "313212313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 2, 1, 2, 3, 1, 3], "model_ok": true, "s": 0.7}
+{"word": "331213213", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.9}
+{"word": "232203313", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "222321322", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 2, 3, 2, 1, 3, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "231313132", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 3, 1, 3, 1, 3, 2], "model_ok": true, "s": 0.6}
+{"word": "321322132", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 1, 3, 2, 2, 1, 3, 2], "model_ok": true, "s": 0.5}
+{"word": "312321232", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 2, 3, 2, 1, 2, 3, 2], "model_ok": true, "s": 0.5}
+{"word": "230313313", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.7}
+{"word": "322113313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 2, 1, 1, 3, 3, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "232222222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 2, 2, 2, 2, 2, 2, 2], "model_ok": true, "s": 0.5}
+{"word": "232113313", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.8}
+{"word": "322303132", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 1.7}
+{"word": "313303213", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "313313131", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 3, 1, 3, 1, 3, 1], "model_ok": true, "s": 0.4}
+{"word": "231223222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 2, 2, 3, 2, 2, 2], "model_ok": true, "s": 0.5}
+{"word": "321321322", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 1, 3, 2, 1, 3, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "322213222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 2, 2, 1, 3, 2, 2, 2], "model_ok": true, "s": 0.7}
+{"word": "330213223", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.9}
+{"word": "322213213", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 2, 2, 1, 3, 2, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "322312222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 2, 3, 1, 2, 2, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "313123222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 1, 2, 3, 2, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "132231133", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [1, 3, 2, 2, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "330232213", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "231223132", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 2, 2, 3, 1, 3, 2], "model_ok": true, "s": 0.4}
+{"word": "231213223", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 1.2}
+{"word": "231222232", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 1, 2, 2, 2, 2, 3, 2], "model_ok": true, "s": 0.4}
+{"word": "232222132", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 3, 2, 2, 2, 2, 1, 3, 2], "model_ok": true, "s": 0.4}
+{"word": "223131133", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 3, 1, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.4}
+{"word": "131313133", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [1, 3, 1, 3, 1, 3, 1, 3, 3], "model_ok": true, "s": 0.3}
+{"word": "223222222", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 3, 2, 2, 2, 2, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "321231133", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 1, 2, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.5}
+{"word": "313222123", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 2, 2, 2, 1, 2, 3], "model_ok": true, "s": 0.5}
+{"word": "222303223", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "331131313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 3, 1, 1, 3, 1, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "320331313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 2, 0, 3, 3, 1, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "133122313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [1, 3, 3, 1, 2, 2, 3, 1, 3], "model_ok": true, "s": 0.4}
+{"word": "311331133", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 1, 3, 3, 1, 1, 3, 3], "model_ok": true, "s": 0.4}
+{"word": "222322123", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 2, 3, 2, 2, 1, 2, 3], "model_ok": true, "s": 0.4}
+{"word": "313122322", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 1, 2, 2, 3, 2, 2], "model_ok": true, "s": 0.4}
+{"word": "313221133", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [3, 1, 3, 2, 2, 1, 1, 3, 3], "model_ok": true, "s": 0.6}
+{"word": "223221313", "vars": 28359, "clauses": 117237, "result": "SAT", "model_bad_relations": 0, "relations": 11610, "model_gains": [2, 2, 3, 2, 2, 1, 3, 1, 3], "model_ok": true, "s": 0.5}
+{"word": "3,1,3,1,3,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,1,3,2,2,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,1,3,3,-1,3,1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3,1,3,3,-1,3,2,2,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,1,3,3,-1,3,3,1,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,1,3,3,1,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,2,2,1,3,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,2,2,2,2,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.8}
+{"word": "3,2,2,3,-1,3,1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.7}
+{"word": "3,2,2,3,-1,3,2,2,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3,2,2,3,-1,3,3,1,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,2,2,3,1,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3,3,-1,3,1,3,1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,3,-1,3,1,3,2,2,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.7}
+{"word": "3,3,-1,3,1,3,3,1,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,3,-1,3,2,2,1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,3,-1,3,2,2,2,2,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3,3,-1,3,2,2,3,1,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}
+{"word": "3,3,-1,3,3,1,1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,3,-1,3,3,1,2,2,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,3,-1,3,3,1,3,1,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,3,1,1,3,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,3,1,2,2,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3,3,1,3,-1,3,1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3,3,1,3,-1,3,2,2,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.6}
+{"word": "3,3,1,3,-1,3,3,1,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.4}
+{"word": "3,3,1,3,1,3,-1,3,3", "vars": 28359, "clauses": 117237, "result": "UNSAT", "drat": "s VERIFIED", "drat_exit": 0, "s": 0.5}

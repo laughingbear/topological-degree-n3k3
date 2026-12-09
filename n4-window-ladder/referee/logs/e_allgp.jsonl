@@ -1,0 +1,4 @@
+{"word": "3313131", "vars": 362607, "clauses": 1683031, "kissat_exit": 10, "s": 3.0, "result": "SAT", "allgp_violations": 0, "allgp_relations": 120120, "gains": [3, 3, 1, 3, 1, 3, 1], "ok": true}
+{"word": "1313133", "vars": 362607, "clauses": 1683031, "kissat_exit": 10, "s": 2.2, "result": "SAT", "allgp_violations": 0, "allgp_relations": 120120, "gains": [1, 3, 1, 3, 1, 3, 3], "ok": true}
+{"word": "31313133", "vars": 559788, "clauses": 2600504, "kissat_exit": 10, "s": 3.6, "result": "SAT", "allgp_violations": 0, "allgp_relations": 185640, "gains": [3, 1, 3, 1, 3, 1, 3, 3], "ok": true}
+{"word": "313213132", "vars": 838989, "clauses": 3900177, "kissat_exit": 10, "s": 9.1, "result": "SAT", "allgp_violations": 0, "allgp_relations": 278460, "gains": [3, 1, 3, 2, 1, 3, 1, 3, 2], "ok": true}

@@ -1,5 +1,12 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-08, twenty-fourth addendum): n = 4, the third rung's window law for seven, eight and nine columns.** At the third
+> rung, k consecutive columns gain at most 15, 18, 19 for k = 7, 8, 9, continuing 3, 6, 7, 10, 11, 14 (the pattern +3, +1, …). The
+> bounds reduce to 21 and 49 explicit gain words for k = 7 and 9 (k = 8 follows by arithmetic); each is refuted by a SAT certificate
+> with a drat-trim-verified DRAT proof, and an independent reviewer re-derived everything with an encoder and solver of his own. The
+> values are attained under every Grassmann–Plücker relation on the whole point set. Certificates, code and the review are in
+> [n4-window-ladder/](n4-window-ladder/README.md).
+
 > **New (2026-12-08, twenty-third addendum): n = 4, after two full columns the next column carries at most one unit, at every
 > rung; and the third rung's window law for up to six columns.** At one vertex, rung j of the prefix law concerns rows 1–2j; a column
 > of those rows gains at most j. If two consecutive columns gain j, the next gains at most 1 — for every j, by a planar argument and an

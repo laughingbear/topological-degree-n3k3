@@ -1,0 +1,11 @@
+(b) CNF audit: 70 files, all checks pass: 70
+package B logs: c15 142 agree with A: True | c9 sample 60 SAT 40 agree with A: True
+   (7, 15, '0..3', 'SAT') 116
+   (7, 15, '0..3', 'UNSAT') 26
+   (7, 15, 'neg', 'UNSAT') 6
+   (8, 18, '0..3', 'SAT') 27
+   (9, 19, '0..3', 'SAT') 77
+   (9, 19, '0..3', 'UNSAT') 23
+   (9, 19, 'neg', 'UNSAT') 27
+own-vs-A disagreements: [] | SAT models failing solver-free check: [] | UNSAT without verified DRAT: []
+words compared with A: 269

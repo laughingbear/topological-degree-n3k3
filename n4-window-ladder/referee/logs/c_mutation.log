@@ -1,0 +1,39 @@
+== M1: UNSAT proofs on CNFs of SAT control words (built by the package's own p308_indep.build)
+M1 proof w2313133 on SAT cnf w1313133: s NOT VERIFIED
+M1 proof w2322223 on SAT cnf w1322223: s NOT VERIFIED
+M1 proof w3213133 on SAT cnf w2213133: s NOT VERIFIED
+   deleted core clause (-1837, -1835, -1830, -1828, -1826, -1822)
+M2 w2313133 (core clause deleted): s NOT VERIFIED
+M3 w2313133 (proof truncated to 853 of 1706 lines): s NOT VERIFIED
+   flipped lemma line 1705
+M4 w2313133 (one lemma literal flipped): s VERIFIED
+   deleted core clause (-1856, -1852, -1848, -1846, -1844, -1839)
+M2 w3313133 (core clause deleted): s NOT VERIFIED
+M3 w3313133 (proof truncated to 647 of 1295 lines): s NOT VERIFIED
+   flipped lemma line 1294
+M4 w3313133 (one lemma literal flipped): s VERIFIED
+   deleted core clause (-938, -893, -288, 112, 243, 1368)
+M2 w3222223 (core clause deleted): s VERIFIED
+M3 w3222223 (proof truncated to 6169 of 12339 lines): s NOT VERIFIED
+   flipped lemma line 12338
+M4 w3222223 (one lemma literal flipped): s VERIFIED
+== M5 (information only): proof of 2313133 on CNF of 2313223: s NOT VERIFIED
+== unmutated control: s VERIFIED
+w2313133 core-lemma proof (1214 lemma lines) alone: s VERIFIED
+   M4b flip in core lemma at 10%: s NOT VERIFIED
+   M4b flip in core lemma at 20%: s NOT VERIFIED
+   M4b flip in core lemma at 30%: s NOT VERIFIED
+   M4b flip in core lemma at 50%: s NOT VERIFIED
+   M4b flip in core lemma at 80%: s NOT VERIFIED
+w3313133 core-lemma proof (908 lemma lines) alone: s VERIFIED
+   M4b flip in core lemma at 10%: s NOT VERIFIED
+   M4b flip in core lemma at 20%: s NOT VERIFIED
+   M4b flip in core lemma at 30%: s NOT VERIFIED
+   M4b flip in core lemma at 50%: s NOT VERIFIED
+   M4b flip in core lemma at 80%: s NOT VERIFIED
+w3222223 core-lemma proof (5980 lemma lines) alone: s VERIFIED
+   M4b flip in core lemma at 10%: s NOT VERIFIED
+   M4b flip in core lemma at 20%: s NOT VERIFIED
+   M4b flip in core lemma at 30%: s NOT VERIFIED
+   M4b flip in core lemma at 50%: s NOT VERIFIED
+   M4b flip in core lemma at 80%: s NOT VERIFIED
