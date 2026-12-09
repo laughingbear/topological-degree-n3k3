@@ -1,0 +1,8 @@
+/home/claude/pkg/n4-linking-bounds/referee/scripts/c6_chain_own.py:29: SyntaxWarning: invalid escape sequence '\{'
+  """for the 6-subset Q = {0..4}\{i} + {J,K}: standard 15-bit code as a sum of a part from s (sets without K), from s' (K, no J), from the JK bits"""
+six-point GP sign maps: 3840
+seven-point GP sign maps (extensions): 3486720 ; state pairs with at least one extension: 460800 [19s]
+chain entries: 1843200 ; weights: {-2: 84, -1: 47634, 0: 1301874, 1: 467874, 2: 25734}
+free-start maximum gain of k columns, k = 1..12: [2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19]
+floor((3k+2)/2):                               [2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 19]
+registers (units 2w-3), fixed point after 6 sweeps: max O = 1, max E = 2; value counts O {-3: 688, -1: 4516, 1: 2476}, E {0: 7488, 2: 192}  [25s]

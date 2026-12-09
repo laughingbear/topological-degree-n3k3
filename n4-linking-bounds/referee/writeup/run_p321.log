@@ -1,0 +1,6 @@
+hexagon + 3-gon, projection 0: 12 crossings, lk 3, Alexander (up to +-t^k) t**5*(t - 1)*(2*t**2 - t + 2); hexagon alone t, 3-gon alone 1
+hexagon + 3-gon, projection 1: 9 crossings, lk 3, Alexander (up to +-t^k) t**3*(t - 1)*(2*t**2 - t + 2); hexagon alone t, 3-gon alone 1
+hexagon + 4-gon, projection 0: 23 crossings, lk 5, Alexander (up to +-t^k) -t**10*(t - 1)*(t**2 - t + 1)*(t**2 + 3*t + 1); hexagon alone -t**3, 4-gon alone 1
+hexagon + 4-gon, projection 1: 29 crossings, lk 5, Alexander (up to +-t^k) t**11*(t - 1)*(t**2 - t + 1)*(t**2 + 3*t + 1); hexagon alone -t, 4-gon alone 1
+hexagon + 5-gon, projection 0: 27 crossings, lk 6, Alexander (up to +-t^k) -t**7*(t - 1)*(t**4 + 1)*(t**6 + t**3 + 1); hexagon alone t**2, 5-gon alone t**2
+hexagon + 5-gon, projection 1: 21 crossings, lk 6, Alexander (up to +-t^k) t**6*(t - 1)*(t**4 + 1)*(t**6 + t**3 + 1); hexagon alone t, 5-gon alone t**2

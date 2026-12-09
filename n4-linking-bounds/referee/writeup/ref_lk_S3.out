@@ -1,0 +1,6 @@
+3 joindeg(A,Bprime)=lk(A,-Bprime): [3, 3, 3]  lifted R3 pair: joindeg(A3,-B3)=lk(A3,B3): [-3, -3, -3] | Gram diffs (A vs lift A) 5.6e-16 (Bprime vs -lift B) 3.3e-16 (cross) 3.3e-16
+4 joindeg(A,Bprime)=lk(A,-Bprime): [5, 5, 5]  lifted R3 pair: joindeg(A3,-B3)=lk(A3,B3): [-5, -5, -5] | Gram diffs (A vs lift A) 3.3e-16 (Bprime vs -lift B) 4.4e-16 (cross) 2.2e-16
+5 joindeg(A,Bprime)=lk(A,-Bprime): [6, 6, 6]  lifted R3 pair: joindeg(A3,-B3)=lk(A3,B3): [-6, -6, -6] | Gram diffs (A vs lift A) 2.2e-16 (Bprime vs -lift B) 2.2e-16 (cross) 2.2e-16
+6 joindeg(A,Bprime)=lk(A,-Bprime): [8, 8, 8]  lifted R3 pair: joindeg(A3,-B3)=lk(A3,B3): [-8, -8, -8] | Gram diffs (A vs lift A) 4.4e-16 (Bprime vs -lift B) 4.4e-16 (cross) 2.2e-16
+7 joindeg(A,Bprime)=lk(A,-Bprime): [9, 9, 9]  lifted R3 pair: joindeg(A3,-B3)=lk(A3,B3): [-9, -9, -9] | Gram diffs (A vs lift A) 4.4e-16 (Bprime vs -lift B) 6.7e-16 (cross) 3.3e-16
+8 joindeg(A,Bprime)=lk(A,-Bprime): [11, 11, 11]  lifted R3 pair: joindeg(A3,-B3)=lk(A3,B3): [-11, -11, -11] | Gram diffs (A vs lift A) 3.3e-16 (Bprime vs -lift B) 5.6e-16 (cross) 3.3e-16

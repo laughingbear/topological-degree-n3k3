@@ -1,0 +1,6 @@
+m=3: sticks 6+3, stored best 3; own lk in R^3: projections [3, 3, 3, 3, 3], fan(A) 3, fan(B) 3; S^3 join degree lk(A,-B') [0, 0, 0]; join degree of the R^3 pair lifted to S^3 [0, 0, 0]
+m=4: sticks 6+4, stored best 5; own lk in R^3: projections [5, 5, 5, 5, 5], fan(A) 5, fan(B) 5; S^3 join degree lk(A,-B') [0, 0, 0]; join degree of the R^3 pair lifted to S^3 [0, 0, 0]
+m=5: sticks 6+5, stored best 6; own lk in R^3: projections [6, 6, 6, 6, 6], fan(A) 6, fan(B) 6; S^3 join degree lk(A,-B') [0, 0, 0]; join degree of the R^3 pair lifted to S^3 [0, 0, 0]
+m=6: sticks 6+6, stored best 8; own lk in R^3: projections [8, 8, 8, 8, 8], fan(A) 8, fan(B) 8; S^3 join degree lk(A,-B') [0, 0, 0]; join degree of the R^3 pair lifted to S^3 [0, 0, 0]
+m=7: sticks 6+7, stored best 9; own lk in R^3: projections [9, 9, 9, 9, 9], fan(A) 9, fan(B) 9; S^3 join degree lk(A,-B') [0, 0, 0]; join degree of the R^3 pair lifted to S^3 [0, 0, 0]
+m=8: sticks 6+8, stored best 11; own lk in R^3: projections [11, 11, 11, 11, 11], fan(A) 11, fan(B) 11; S^3 join degree lk(A,-B') [0, 0, 0]; join degree of the R^3 pair lifted to S^3 [0, 0, 0]

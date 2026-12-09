@@ -1,0 +1,10 @@
++.+.+.|.+-+-+|+.+.+.: own patterns ['+.+.+.', '.+-+-+', '+.+.+.'] total 7 | stored ['+.+.+.', '.+-+-+', '+.+.+.'] total 7 match True | min|det| own 8.04e-04 stored 0.0008038848748332931
+   base singular values [1.904 1.559 1.375 0.235]; |base heights| max 0.149; column heights along nu [ 0.643 -0.736  0.907 -0.704] -> signs +-+-; alternate: True; pattern kept in 200/200 perturbations at 1e-4: 200
++.+.+.|...+-+|+.+.+.: own patterns ['+.+.+.', '...+-+', '+.+.+.'] total 7 | stored ['+.+.+.', '...+-+', '+.+.+.'] total 7 match True | min|det| own 4.96e-04 stored 0.0004957027971685129
+   base singular values [2.157 1.512 0.979 0.322]; |base heights| max 0.192; column heights along nu [-0.454  0.726 -0.842  0.445] -> signs -+-+; alternate: True; pattern kept in 200/200 perturbations at 1e-4: 200
++.+.+.|.....+|+.+.+.: own patterns ['+.+.+.', '.....+', '+.+.+.'] total 7 | stored ['+.+.+.', '.....+', '+.+.+.'] total 7 match True | min|det| own 2.08e-03 stored 0.0020796065632840604
+   base singular values [2.114 1.447 1.151 0.338]; |base heights| max 0.175; column heights along nu [ 0.56  -0.748  0.785 -0.714] -> signs +-+-; alternate: True; pattern kept in 200/200 perturbations at 1e-4: 200
+3-3: own patterns ['.+.+.+', '+.+.+.'] total 6 | stored ['.+.+.+', '+.+.+.'] total 6 match True | min|det| own 1.05e-03 stored 0.0010486641866034219
+   base singular values [1.922 1.556 1.208 0.652]; |base heights| max 0.427; column heights along nu [ 0.867 -0.437  0.724] -> signs +-+; alternate: True; pattern kept in 200/200 perturbations at 1e-4: 200
+k5|.+-+-+: own patterns ['+.+.+.', '.+-+-+', '+.+.+.', '.+-+-+', '+.+.+.'] total 11 | stored ['+.+.+.', '.+-+-+', '+.+.+.', '.+-+-+', '+.+.+.'] total 11 match True | min|det| own 1.64e-04 stored None
+   base singular values [2.161 1.399 1.159 0.176]; |base heights| max 0.104; column heights along nu [ 0.471 -0.759  0.853 -0.904  0.704 -0.342] -> signs +-+-+-; alternate: True; pattern kept in 200/200 perturbations at 1e-4: 200

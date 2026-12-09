@@ -1,0 +1,3 @@
+base 4-gon rows 1..2: mismatches 0/1500; largest |lk| by m {3: 1, 4: 2, 5: 2, 6: 2, 7: 2}
+base 6-gon rows 1..4: mismatches 0/1500; largest |lk| by m {3: 2, 4: 2, 5: 2, 6: 3, 7: 4}
+base 8-gon rows 1..6: mismatches 0/1500; largest |lk| by m {3: 2, 4: 2, 5: 3, 6: 3, 7: 5}

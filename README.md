@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-09, twenty-fifth addendum): the rung laws are linking-number bounds — a hexagon and an m-gon link at most ⌊3m/2⌋
+> times.** A sink is a piercing of a triangle by an arc on S³, the gain of a column is the number of piercings of a fan, and the total
+> gain of a closed chain of columns is the linking number of two polygons. Hence the rung-2 law gives |lk| ≤ ⌊3m/2⌋ for a hexagon and
+> any m-gon, on S³ or in R³ (the best general bound we found in print is mn/2); for 3 ≤ m ≤ 11 the bound is ⌊3m/2⌋ − 1, exact for
+> m ≤ 8; and |lk| ≤ ⌊m/2⌋⌊n/2⌋ whenever one of the two polygons is planar. Computer-assisted where stated; checked in two independent
+> reviews (three SAT encoders, own recounts of every witness). No novelty is claimed. Code, witnesses and both reviews are in
+> [n4-linking-bounds/](n4-linking-bounds/README.md).
+
 > **New (2026-12-08, twenty-fourth addendum): n = 4, the third rung's window law for seven, eight and nine columns.** At the third
 > rung, k consecutive columns gain at most 15, 18, 19 for k = 7, 8, 9, continuing 3, 6, 7, 10, 11, 14 (the pattern +3, +1, …). The
 > bounds reduce to 21 and 49 explicit gain words for k = 7 and 9 (k = 8 follows by arithmetic); each is refuted by a SAT certificate
