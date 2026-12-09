@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-08, twenty-third addendum): n = 4, after two full columns the next column carries at most one unit, at every
+> rung; and the third rung's window law for up to six columns.** At one vertex, rung j of the prefix law concerns rows 1–2j; a column
+> of those rows gains at most j. If two consecutive columns gain j, the next gains at most 1 — for every j, by a planar argument and an
+> induction along the rows whose machine-checked blocks transfer to every rung. At the third rung, k consecutive columns gain at most
+> 3, 6, 7, 10, 11, 14 for k = 1, …, 6, the exact values under all Grassmann–Plücker relations: 1,840 refuted sink patterns, each with
+> a short propagation proof, checked without a SAT solver by our checker and by an independent reviewer's own. Certificates, code and
+> both independent reviews are in [n4-window-law/](n4-window-law/README.md).
+
 > **New (2026-12-08, twenty-second addendum): n = 4, two families of rung-3 "lock" words are impossible at every length.**
 > In the setting of the twenty-first addendum (rows 1–6 at one vertex, the third rung of the prefix law), the gain words
 > 2 3 B₁…B_t 3 and 2 3 B₁…B_t 2 3 with blocks B_k ∈ {1 3, 2 2}, and their reversals, are forbidden for every t ≥ 0 — proved in a

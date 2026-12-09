@@ -1,0 +1,24 @@
+AB BOTTOM (b < p-1): 1 fingerprint class(es)
+   class 246ef0fb59f4: 28 instances, e.g. R=8 i=2 BOTTOM; labels used [2, 3, 4, 6, 7, 8, 9]; active full-column sink rows (col,row) [(0, 2), (0, 4), (0, 6), (0, 8), (1, 1), (1, 3), (1, 5), (1, 7)]
+AB BOTTOM (b = p-1): 1 fingerprint class(es)
+   class c999b5e82d35: 8 instances, e.g. R=6 i=2 BOTTOM; labels used [2, 3, 4, 5, 6, 7]; active full-column sink rows (col,row) [(0, 2), (0, 4), (0, 6), (1, 1), (1, 3), (1, 5)]
+AB PLUS: 1 fingerprint class(es)
+   class b72b9fb10c3c: 36 instances, e.g. R=6 i=2 PLUS; labels used [2, 3, 4, 6, 7]; active full-column sink rows (col,row) [(0, 2), (0, 4), (0, 6), (1, 1), (1, 3), (1, 5)]
+AB TOP: 1 fingerprint class(es)
+   class ce498053d143: 36 instances, e.g. R=6 i=2 TOP; labels used [2, 3, 4, 5]; active full-column sink rows (col,row) [(0, 2), (0, 4), (1, 1), (1, 3), (1, 5)]
+AB WALK first (b = x): 1 fingerprint class(es)
+   class 0e50126a0b01: 28 instances, e.g. R=8 i=2 WALK4; labels used [4, 5, 6, 7]; active full-column sink rows (col,row) [(0, 4), (0, 6), (1, 3), (1, 5), (1, 7)]
+AB WALK later (b < x): 1 fingerprint class(es)
+   class fcca28f0db9f: 56 instances, e.g. R=10 i=2 WALK6; labels used [4, 6, 7, 8, 9]; active full-column sink rows (col,row) [(0, 4), (0, 6), (0, 8), (1, 3), (1, 5), (1, 7), (1, 9)]
+BA BOTTOM (b < p-1): 1 fingerprint class(es)
+   class 576271779d41: 28 instances, e.g. R=8 i=2 BOTTOM; labels used [1, 2, 3, 4, 6, 7, 8]; active full-column sink rows (col,row) [(0, 1), (0, 3), (0, 5), (0, 7), (1, 2), (1, 4), (1, 6), (1, 8)]
+BA BOTTOM (b = p-1): 1 fingerprint class(es)
+   class c083a418b1cd: 8 instances, e.g. R=6 i=2 BOTTOM; labels used [1, 2, 3, 4, 5, 6]; active full-column sink rows (col,row) [(0, 1), (0, 3), (0, 5), (1, 2), (1, 4), (1, 6)]
+BA PLUS: 1 fingerprint class(es)
+   class f5894bb21630: 36 instances, e.g. R=6 i=2 PLUS; labels used [1, 2, 4, 5, 6]; active full-column sink rows (col,row) [(0, 1), (0, 3), (0, 5), (1, 2), (1, 4), (1, 6)]
+BA TOP: 1 fingerprint class(es)
+   class 094f0476f03b: 36 instances, e.g. R=6 i=2 TOP; labels used [3, 4, 5, 6]; active full-column sink rows (col,row) [(0, 3), (0, 5), (1, 2), (1, 4), (1, 6)]
+BA WALK first (b = x): 1 fingerprint class(es)
+   class d54e7d8c73d4: 28 instances, e.g. R=8 i=2 WALK4; labels used [3, 4, 5, 6]; active full-column sink rows (col,row) [(0, 3), (0, 5), (1, 2), (1, 4), (1, 6)]
+BA WALK later (b < x): 1 fingerprint class(es)
+   class 001f3414aa59: 56 instances, e.g. R=10 i=2 WALK6; labels used [3, 4, 5, 6, 8]; active full-column sink rows (col,row) [(0, 3), (0, 5), (0, 7), (1, 2), (1, 4), (1, 6), (1, 8)]

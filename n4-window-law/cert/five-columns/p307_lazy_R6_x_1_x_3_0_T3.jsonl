@@ -1,0 +1,11 @@
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[0, 1, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 0, 1], ["sink", 1, 1]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[0, 4, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 0, 4], ["sink", 1, 4]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[0, 6, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 0, 6], ["sink", 1, 6]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[2, 1, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 2, 1], ["sink", 3, 1]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[2, 3, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 2, 3], ["sink", 3, 3]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[2, 4, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 1, 4], ["sink", 2, 4]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[2, 5, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 2, 5], ["sink", 3, 5]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[2, 6, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 1, 6], ["sink", 2, 6]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[0, 2, "+"], [0, 3, "+"]], "lemmas": [], "steps": [{"relations": 0, "uses": [["sink", 0, 2], ["sink", 0, 3]]}]}
+{"R": 6, "cols": [null, 1, null, 3, 0], "partial": [[2, 2, "+"], [2, 3, "."]], "lemmas": [], "steps": [{"relations": 9, "uses": [["nonneg", 4, 3], ["nonneg", 2, 3], ["GP", [0, 3], [2, 4, 10, 11]], ["sink", 4, 2], ["GP", [0, 4], [3, 5, 10, 11]], ["sink", 3, 3], ["nonneg", 3, 2], ["GP", [0, 4], [3, 5, 11, 12]], ["GP", [3, 11], [0, 2, 4, 10]], ["sink", 4, 4], ["sink", 3, 1], ["GP", [3, 11], [0, 2, 4, 12]], ["GP", [3, 12], [0, 2, 4, 11]], ["GP", [3, 12], [0, 2, 4, 13]], ["GP", [0, 4], [3, 5, 12, 13]], ["GP", [0, 3], [2, 4, 12, 13]], ["sink", 2, 2], ["sink", 1, 4]]}]}
+{"done": true, "count": 10}

@@ -1,0 +1,14 @@
+full state (126 signs) glued, k = 3 (7, 7)
+full state (126 signs) glued, k = 5 (11, 11)
+rung 2 control (no special sets), 7-set, k = 3 (5, 5)
+rung 2 control (no special sets), 7-set, k = 5 (8, 8)
+rung 2 control (no special sets), 7-set, k = 7 (11, 11)
+core13 (|S|=13) k=3: (law, glued max) = (7, 9) [2s]
+core13 (|S|=13) k=5: (law, glued max) = (11, 14) [5s]
+core13 (|S|=13) k=7: (law, glued max) = (15, 20) [9s]
+A37 (|S|=37) k=3: (law, glued max) = (7, 8) [1s]
+A37 (|S|=37) k=5: (law, glued max) = (11, 12) [3s]
+A37 (|S|=37) k=7: (law, glued max) = (15, 16) [4s]
+S23a (|S|=23) k=3: (law, glued max) = (7, 7) [1s]
+S23a (|S|=23) k=5: (law, glued max) = (11, 11) [2s]
+S23a (|S|=23) k=7: (law, glued max) = (15, 15) [5s]

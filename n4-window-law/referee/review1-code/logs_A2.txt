@@ -1,0 +1,56 @@
+(1) words: 9 admissible 5-words (letters -6..3, sum>=12, 3-windows<=7)
+    full-column sets occurring: [(1, 2, 4), (1, 2, 4, 5), (1, 2, 5), (1, 4), (1, 4, 5), (1, 5), (2, 4, 5), (2, 5)]
+    minimal families (S, T): [((1, 4), 6), ((1, 5), 6), ((2, 5), 6)]
+    words not in any minimal family: []
+    distinct words: ['23133', '23223', '32133', '32223', '32232', '33033', '33123', '33132', '33133']
+(2) configurations (admissible full-pattern choices): 48
+  cols [0, None, None, 0, None] T=6: 17 statements (0 tree), done-marker True, cover OK nodes=46158: OK
+  cols [0, None, None, 1, None] T=6: 14 statements (0 tree), done-marker True, cover OK nodes=43203: OK
+  cols [0, None, None, 2, None] T=6: 18 statements (0 tree), done-marker True, cover OK nodes=56829: OK
+  cols [0, None, None, 3, None] T=6: 53 statements (0 tree), done-marker True, cover OK nodes=81444: OK
+  cols [1, None, None, 0, None] T=6: 20 statements (0 tree), done-marker True, cover OK nodes=51312: OK
+  cols [1, None, None, 1, None] T=6: 15 statements (0 tree), done-marker True, cover OK nodes=29148: OK
+  cols [1, None, None, 2, None] T=6: 18 statements (0 tree), done-marker True, cover OK nodes=32298: OK
+  cols [1, None, None, 3, None] T=6: 28 statements (0 tree), done-marker True, cover OK nodes=43176: OK
+  cols [2, None, None, 0, None] T=6: 25 statements (0 tree), done-marker True, cover OK nodes=68730: OK
+  cols [2, None, None, 1, None] T=6: 16 statements (0 tree), done-marker True, cover OK nodes=32283: OK
+  cols [2, None, None, 2, None] T=6: 15 statements (0 tree), done-marker True, cover OK nodes=32403: OK
+  cols [2, None, None, 3, None] T=6: 18 statements (0 tree), done-marker True, cover OK nodes=31344: OK
+  cols [3, None, None, 0, None] T=6: 46 statements (0 tree), done-marker True, cover OK nodes=132141: OK
+  cols [3, None, None, 1, None] T=6: 19 statements (0 tree), done-marker True, cover OK nodes=56454: OK
+  cols [3, None, None, 2, None] T=6: 15 statements (0 tree), done-marker True, cover OK nodes=39945: OK
+  cols [3, None, None, 3, None] T=6: 16 statements (0 tree), done-marker True, cover OK nodes=33087: OK
+  cols [0, None, None, None, 0] T=6: 59 statements (3 tree), done-marker True, cover OK nodes=171816: OK
+  cols [0, None, None, None, 1] T=6: 40 statements (0 tree), done-marker True, cover OK nodes=132411: OK
+  cols [0, None, None, None, 2] T=6: 34 statements (1 tree), done-marker True, cover OK nodes=124026: OK
+  cols [0, None, None, None, 3] T=6: 27 statements (0 tree), done-marker True, cover OK nodes=129432: OK
+  cols [1, None, None, None, 0] T=6: 42 statements (0 tree), done-marker True, cover OK nodes=124332: OK
+  cols [1, None, None, None, 1] T=6: 40 statements (1 tree), done-marker True, cover OK nodes=111588: OK
+  cols [1, None, None, None, 2] T=6: 39 statements (1 tree), done-marker True, cover OK nodes=108726: OK
+  cols [1, None, None, None, 3] T=6: 33 statements (0 tree), done-marker True, cover OK nodes=108381: OK
+  cols [2, None, None, None, 0] T=6: 29 statements (1 tree), done-marker True, cover OK nodes=123240: OK
+  cols [2, None, None, None, 1] T=6: 37 statements (0 tree), done-marker True, cover OK nodes=129894: OK
+  cols [2, None, None, None, 2] T=6: 31 statements (0 tree), done-marker True, cover OK nodes=124011: OK
+  cols [2, None, None, None, 3] T=6: 33 statements (0 tree), done-marker True, cover OK nodes=123753: OK
+  cols [3, None, None, None, 0] T=6: 24 statements (0 tree), done-marker True, cover OK nodes=155541: OK
+  cols [3, None, None, None, 1] T=6: 30 statements (0 tree), done-marker True, cover OK nodes=162630: OK
+  cols [3, None, None, None, 2] T=6: 33 statements (0 tree), done-marker True, cover OK nodes=159396: OK
+  cols [3, None, None, None, 3] T=6: 67 statements (0 tree), done-marker True, cover OK nodes=141375: OK
+  cols [None, 0, None, None, 0] T=6: 16 statements (0 tree), done-marker True, cover OK nodes=108009: OK
+  cols [None, 0, None, None, 1] T=6: 21 statements (0 tree), done-marker True, cover OK nodes=102369: OK
+  cols [None, 0, None, None, 2] T=6: 27 statements (0 tree), done-marker True, cover OK nodes=102495: OK
+  cols [None, 0, None, None, 3] T=6: 61 statements (1 tree), done-marker True, cover OK nodes=99972: OK
+  cols [None, 1, None, None, 0] T=6: 15 statements (0 tree), done-marker True, cover OK nodes=62304: OK
+  cols [None, 1, None, None, 1] T=6: 15 statements (0 tree), done-marker True, cover OK nodes=51096: OK
+  cols [None, 1, None, None, 2] T=6: 17 statements (0 tree), done-marker True, cover OK nodes=48468: OK
+  cols [None, 1, None, None, 3] T=6: 21 statements (0 tree), done-marker True, cover OK nodes=47727: OK
+  cols [None, 2, None, None, 0] T=6: 17 statements (0 tree), done-marker True, cover OK nodes=63177: OK
+  cols [None, 2, None, None, 1] T=6: 16 statements (0 tree), done-marker True, cover OK nodes=47994: OK
+  cols [None, 2, None, None, 2] T=6: 14 statements (0 tree), done-marker True, cover OK nodes=48426: OK
+  cols [None, 2, None, None, 3] T=6: 14 statements (0 tree), done-marker True, cover OK nodes=48402: OK
+  cols [None, 3, None, None, 0] T=6: 47 statements (1 tree), done-marker True, cover OK nodes=118467: OK
+  cols [None, 3, None, None, 1] T=6: 25 statements (0 tree), done-marker True, cover OK nodes=79536: OK
+  cols [None, 3, None, None, 2] T=6: 18 statements (0 tree), done-marker True, cover OK nodes=77235: OK
+  cols [None, 3, None, None, 3] T=6: 15 statements (0 tree), done-marker True, cover OK nodes=82008: OK
+statements 1310, steps 2204, nested lemma nodes 43, tree statements 9
+A2 RESULT: CERTIFIED (given A1 and H1/H2: five consecutive columns gain <= 11 at R=6)

@@ -1,0 +1,12 @@
+R=6 AB: a2:yes b2:NO a4:yes b4:yes b6:NO
+R=6 BA: a1:NO a3:yes b3:yes a5:NO b5:yes
+R=8 AB: a2:yes b2:NO a4:yes b4:yes a6:yes b6:yes b8:NO
+R=8 BA: a1:NO a3:yes b3:yes a5:yes b5:yes a7:NO b7:yes
+R=10 AB: a2:yes b2:NO a4:yes b4:yes a6:yes b6:yes a8:yes b8:yes b10:NO
+R=10 BA: a1:NO a3:yes b3:yes a5:yes b5:yes a7:yes b7:yes a9:NO b9:yes
+R=12 AB: a2:yes b2:NO a4:yes b4:yes a6:yes b6:yes a8:yes b8:yes a10:yes b10:yes b12:NO
+R=12 BA: a1:NO a3:yes b3:yes a5:yes b5:yes a7:yes b7:yes a9:yes b9:yes a11:NO b11:yes
+R=14 AB: a2:yes b2:NO a4:yes b4:yes a6:yes b6:yes a8:yes b8:yes a10:yes b10:yes a12:yes b12:yes b14:NO
+R=14 BA: a1:NO a3:yes b3:yes a5:yes b5:yes a7:yes b7:yes a9:yes b9:yes a11:yes b11:yes a13:NO b13:yes
+R=16 AB: a2:yes b2:NO a4:yes b4:yes a6:yes b6:yes a8:yes b8:yes a10:yes b10:yes a12:yes b12:yes a14:yes b14:yes b16:NO
+R=16 BA: a1:NO a3:yes b3:yes a5:yes b5:yes a7:yes b7:yes a9:yes b9:yes a11:yes b11:yes a13:yes b13:yes a15:NO b15:yes

@@ -1,0 +1,99 @@
+
+=== Case chi(0,2,7,8) = +1, chi(0,4,7,8) = +1: CONFLICT
+  derived: chi0278, chi0478, -P(1,7), -P(3,7), -N(2,7), -N(4,7), -N(3,7), P(4,7), chi4578, -chi0578, -chi0458, chi0457, -P(4,8), P(2,7), chi2378, -chi0378, -chi0238, chi0237, -N(1,7), -P(2,8), P(3,8), -N(3,8), -N(4,8), chi3489, -chi0489, chi0389, -chi0349, chi0348, -N(2,8), -P(3,9), -N(1,8), P(1,8), chi1289, -chi0289, chi0189, -chi0129, chi0128, -P(1,9), -N(1,9), P(2,9), -N(2,9), -N(3,9), P(4,9), -N(4,9), chi239(10), -chi039(10), chi029(10), -chi023(10), chi0239, chi459(10), -chi059(10), chi049(10), -chi045(10), chi0459, chi2389, chi2348, -chi3478, chi0347, -chi2347, -chi0234, -chi2349, chi034(10), -chi349(10)
+  conflict clause [sink definition, column 9]: N(3,9) v chi349(10) v -chi049(10) v chi039(10) v -chi034(10) v chi0349
+
+=== Case chi(0,2,7,8) = +1, chi(0,4,7,8) = -1: CONFLICT
+  derived: chi0278, -chi0478, -P(1,7), -P(4,7), -N(2,7), -N(3,7), -N(4,7), P(3,7), chi3478, chi0378, -chi0348, chi0347, -P(3,8), -P(2,7)
+  conflict clause [gain >= 2 in column 7 (cardinality encoding)]: P(2,7) v -v1021 v v1023
+
+=== Case chi(0,2,7,8) = -1, chi(0,4,7,8) = +1: CONFLICT
+  derived: -chi0278, chi0478, -P(2,7), -P(3,7), -N(1,7), -N(4,7), -N(3,7), P(4,7), chi4578, -chi0578, -chi0458, chi0457, -N(2,7), -P(4,8), P(1,7), chi1278, chi0178, -chi0128, chi0127, -P(1,8), P(2,8), -N(2,8), P(3,8), -N(3,8), -N(4,8), chi2389, -chi0389, chi0289, -chi0239, chi0238, chi3489, -chi0489
+  conflict clause [sink definition, column 8]: -P(3,8) v chi0389
+
+=== Case chi(0,2,7,8) = -1, chi(0,4,7,8) = -1: CONFLICT
+  derived: -chi0278, -chi0478, -P(2,7), -P(4,7), -N(1,7), -N(3,7), -N(4,7), P(3,7), chi3478, chi0378, -chi0348, chi0347, -N(2,7), -P(3,8), P(1,7), chi1278, chi0178, -chi0128, chi0127, -P(1,8), -N(1,8), P(2,8), -N(2,8), -N(3,8), P(4,8), -N(4,8), chi2389, -chi0389, chi0289, -chi0239, chi0238, chi4589, -chi0589, chi0489, -chi0459, chi0458, -P(2,9), -P(4,9), -N(4,9), -N(3,9), P(3,9), chi349(10), -chi049(10), chi039(10), -chi034(10), chi0349, -N(2,9), chi3489, chi2348, -N(1,9), -chi2378, chi0237, P(1,9), -chi2347, chi129(10), -chi029(10), chi019(10), -chi012(10), chi0129, -chi0234, -chi2349, chi023(10), -chi239(10)
+  conflict clause [sink definition, column 9]: N(2,9) v chi239(10) v -chi039(10) v chi029(10) v -chi023(10) v chi0239
+
+
+===== REASON CHAINS for the chi literals in the two checkerboard cases =====
+
+--- case chi(0,2,7,8) = +1, chi(0,4,7,8) = +1
+  chi4578      <= sink definition
+  -chi0578     <= sink definition
+  -chi0458     <= sink definition
+  chi0457      <= sink definition
+  chi2378      <= sink definition
+  -chi0378     <= sink definition
+  -chi0238     <= sink definition
+  chi0237      <= sink definition
+  chi3489      <= sink definition
+  -chi0489     <= sink definition
+  chi0389      <= sink definition
+  -chi0349     <= sink definition
+  chi0348      <= sink definition
+  chi1289      <= sink definition
+  -chi0289     <= sink definition
+  chi0189      <= sink definition
+  -chi0129     <= sink definition
+  chi0128      <= sink definition
+  chi239(10)   <= sink definition
+  -chi039(10)  <= sink definition
+  chi029(10)   <= sink definition
+  -chi023(10)  <= sink definition
+  chi0239      <= sink definition
+  chi459(10)   <= sink definition
+  -chi059(10)  <= sink definition
+  chi049(10)   <= sink definition
+  -chi045(10)  <= sink definition
+  chi0459      <= sink definition
+  chi2389      <= sink definition
+  chi2348      <= GP sigma=(3, 8) on (0, 2, 3, 4, 8, 9): from -chi0238, chi3489, chi0348, chi2389, chi0389
+  -chi3478     <= GP sigma=(3, 8) on (0, 2, 3, 4, 7, 8): from -chi0238, chi0348, chi2378, -chi0378, chi2348
+  chi0347      <= sink definition
+  -chi2347     <= GP sigma=(3, 7) on (0, 2, 3, 4, 7, 8): from chi0237, -chi3478, chi0347, chi2378, -chi0378
+  -chi0234     <= GP sigma=(3, 4) on (0, 2, 3, 4, 7, 8): from -chi3478, chi0347, chi2348, chi0348, -chi2347
+  -chi2349     <= GP sigma=(3, 4) on (0, 2, 3, 4, 8, 9): from -chi0234, chi3489, chi0348, -chi0349, chi2348
+  chi034(10)   <= GP sigma=(0, 3) on (0, 2, 3, 4, 9, 10): from -chi0234, -chi039(10), chi0239, -chi023(10), -chi0349
+  -chi349(10)  <= GP sigma=(3, 9) on (0, 2, 3, 4, 9, 10): from chi0239, -chi0349, chi239(10), -chi039(10), -chi2349
+  CONFLICT [sink definition, column 9]: N(3,9) v chi349(10) v -chi049(10) v chi039(10) v -chi034(10) v chi0349
+
+--- case chi(0,2,7,8) = -1, chi(0,4,7,8) = -1
+  chi3478      <= sink definition
+  chi0378      <= sink definition
+  -chi0348     <= sink definition
+  chi0347      <= sink definition
+  chi1278      <= sink definition
+  chi0178      <= sink definition
+  -chi0128     <= sink definition
+  chi0127      <= sink definition
+  chi2389      <= sink definition
+  -chi0389     <= sink definition
+  chi0289      <= sink definition
+  -chi0239     <= sink definition
+  chi0238      <= sink definition
+  chi4589      <= sink definition
+  -chi0589     <= sink definition
+  chi0489      <= sink definition
+  -chi0459     <= sink definition
+  chi0458      <= sink definition
+  chi349(10)   <= sink definition
+  -chi049(10)  <= sink definition
+  chi039(10)   <= sink definition
+  -chi034(10)  <= sink definition
+  chi0349      <= sink definition
+  chi3489      <= sink definition
+  chi2348      <= GP sigma=(3, 8) on (0, 2, 3, 4, 8, 9): from chi0238, chi3489, -chi0348, chi2389, -chi0389
+  -chi2378     <= GP sigma=(3, 8) on (0, 2, 3, 4, 7, 8): from chi0238, chi3478, -chi0348, chi0378, chi2348
+  chi0237      <= sink definition
+  -chi2347     <= GP sigma=(3, 7) on (0, 2, 3, 4, 7, 8): from chi0237, chi3478, chi0347, -chi2378, chi0378
+  chi129(10)   <= sink definition
+  -chi029(10)  <= sink definition
+  chi019(10)   <= sink definition
+  -chi012(10)  <= sink definition
+  chi0129      <= sink definition
+  -chi0234     <= GP sigma=(2, 3) on (0, 2, 3, 4, 7, 8): from -chi2378, chi0237, chi2348, chi0238, -chi2347
+  -chi2349     <= GP sigma=(2, 3) on (0, 2, 3, 4, 8, 9): from -chi0234, chi2389, chi0238, -chi0239, chi2348
+  chi023(10)   <= GP sigma=(0, 3) on (0, 2, 3, 4, 9, 10): from -chi0234, chi039(10), -chi0239, -chi034(10), chi0349
+  -chi239(10)  <= GP sigma=(3, 9) on (0, 2, 3, 4, 9, 10): from -chi0239, chi349(10), chi0349, chi039(10), -chi2349
+  CONFLICT [sink definition, column 9]: N(2,9) v chi239(10) v -chi039(10) v chi029(10) v -chi023(10) v chi0239

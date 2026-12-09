@@ -1,0 +1,6 @@
+p306_certs_all_R6.json: 28 certificates, 553 relation uses in total, all accepted: True
+wrapper at 2j = 6: 20 configurations; free-column patterns of gain >= 2 not excluded: 0
+RESULT: at 2j = 6: two full columns => the third column of the window has gain <= 1: CERTIFIED
+  columns [None, 3, None, None, 3] free gain >= 6: 15 statements, cover search 82008 nodes: OK [6s]
+files 80 of 80, statements 1812
+RESULT: at 2j = 6, given the three-column law: five consecutive columns gain at most 11: CERTIFIED

@@ -1,0 +1,31 @@
+  columns [0, None, 0] pair (1,3) form A: 0 lemmas, 6 relation uses: OK
+  columns [0, None, 0] pair (1,5) form A: 4 lemmas, 58 relation uses: OK
+  columns [0, None, 0] pair (3,5) form A: 0 lemmas, 6 relation uses: OK
+  columns [0, None, 1] pair (3,5) form A: 0 lemmas, 6 relation uses: OK
+  columns [1, None, 0] pair (3,5) form A: 0 lemmas, 6 relation uses: OK
+  columns [1, None, 1] pair (2,5) form A: 3 lemmas, 50 relation uses: OK
+  columns [1, None, 1] pair (3,5) form A: 0 lemmas, 6 relation uses: OK
+  columns [1, None, 2] pair (2,5) form W: 2 lemmas, 41 relation uses: OK
+  columns [2, None, 1] pair (2,5) form W: 2 lemmas, 41 relation uses: OK
+  columns [2, None, 2] pair (2,4) form A: 0 lemmas, 6 relation uses: OK
+  columns [2, None, 2] pair (2,5) form A: 3 lemmas, 60 relation uses: OK
+  columns [2, None, 3] pair (2,4) form A: 0 lemmas, 6 relation uses: OK
+  columns [3, None, 2] pair (2,4) form A: 0 lemmas, 6 relation uses: OK
+  columns [3, None, 3] pair (2,4) form A: 0 lemmas, 6 relation uses: OK
+  columns [3, None, 3] pair (2,6) form A: 3 lemmas, 39 relation uses: OK
+  columns [3, None, 3] pair (4,6) form A: 0 lemmas, 6 relation uses: OK
+  columns [0, 3, None] pair (2,4) form A: 0 lemmas, 6 relation uses: OK
+  columns [0, 3, None] pair (2,6) form A: 1 lemmas, 42 relation uses: OK
+  columns [0, 3, None] pair (4,6) form A: 0 lemmas, 6 relation uses: OK
+  columns [3, 0, None] pair (1,3) form A: 0 lemmas, 6 relation uses: OK
+  columns [3, 0, None] pair (1,5) form A: 1 lemmas, 37 relation uses: OK
+  columns [3, 0, None] pair (3,5) form A: 0 lemmas, 6 relation uses: OK
+  columns [None, 0, 3] pair (1,3) form A: 0 lemmas, 6 relation uses: OK
+  columns [None, 0, 3] pair (1,5) form A: 1 lemmas, 35 relation uses: OK
+  columns [None, 0, 3] pair (3,5) form A: 0 lemmas, 6 relation uses: OK
+  columns [None, 3, 0] pair (2,4) form A: 0 lemmas, 6 relation uses: OK
+  columns [None, 3, 0] pair (2,6) form A: 1 lemmas, 42 relation uses: OK
+  columns [None, 3, 0] pair (4,6) form A: 0 lemmas, 6 relation uses: OK
+../cert/three-columns/p306_certs_all_R6.json: 28 certificates, 553 relation uses in total, all accepted: True
+wrapper at 2j = 6: 20 configurations; free-column patterns of gain >= 2 not excluded: 0
+RESULT: at 2j = 6: two full columns => the third column of the window has gain <= 1: CERTIFIED

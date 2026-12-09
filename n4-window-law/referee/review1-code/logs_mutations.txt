@@ -1,0 +1,3 @@
+A1 mutations: 150 of 150 rejected
+A2 mutations: 6674 of 6674 rejected
+  accepted by kind: Counter()

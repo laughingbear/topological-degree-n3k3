@@ -1,0 +1,6 @@
+R=8 AB gap (2,6): 141 allowed relations; UNSAT=True; propagation alone=False; one split on chi(0,4,6,c2)=True
+R=10 AB gap (2,8): 141 allowed relations; UNSAT=True; propagation alone=False; one split on chi(0,4,8,c2)=True
+R=10 AB gap (4,8): 141 allowed relations; UNSAT=True; propagation alone=False; one split on chi(0,6,8,c2)=True
+R=10 BA gap (3,7): 141 allowed relations; UNSAT=True; propagation alone=False; one split on chi(0,5,7,c2)=True
+R=10 BA gap (3,9): 141 allowed relations; UNSAT=True; propagation alone=False; one split on chi(0,5,9,c2)=True
+R=10 BA gap (5,9): 141 allowed relations; UNSAT=True; propagation alone=False; one split on chi(0,7,9,c2)=True

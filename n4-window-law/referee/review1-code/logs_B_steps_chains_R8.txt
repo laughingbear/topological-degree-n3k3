@@ -1,0 +1,67 @@
+R=8 AB step (a) at row 2: goal chi(0,4,c2,c3) = -1: DERIVED (negation refuted)
+     chi(2,3,c1,c2) = +1   by clause 
+     chi(2,3,4,c1) = +1   by GP (3,c1)(0,2,4,c2)
+     chi(2,3,4,c2) = -1   by GP (3,c2)(0,2,4,c1)
+     chi(3,4,c2,c3) = -1   by GP (3,c2)(0,2,4,c3)
+     chi(0,3,4,c3) = -1   by clause 
+     chi(3,4,c0,c1) = -1   by GP (3,c1)(0,2,4,c0)
+     chi(0,2,3,4) = +1   by GP (0,3)(2,4,c2,c3)
+     chi(2,3,4,c3) = +1   by GP (2,3)(0,4,c2,c3)
+     chi(0,3,4,c0) = +1   by clause 
+     CONTRADICTION: (('relation all equal', (0, 3), (2, 4, 10, 11)),)
+R=8 AB step (b) at row 2: goal chi(0,1,c2,c3) = +1: NOT derived
+R=8 AB step (a) at row 6: goal chi(0,8,c2,c3) = -1: DERIVED (negation refuted)
+     chi(6,7,c1,c2) = +1   by clause 
+     chi(6,7,8,c1) = +1   by GP (7,c1)(0,6,8,c2)
+     chi(6,7,8,c2) = -1   by GP (7,c2)(0,6,8,c1)
+     chi(7,8,c2,c3) = -1   by GP (7,c2)(0,6,8,c3)
+     chi(0,7,8,c3) = -1   by clause 
+     chi(7,8,c0,c1) = -1   by GP (7,c1)(0,6,8,c0)
+     chi(0,6,7,8) = +1   by GP (0,7)(6,8,c2,c3)
+     chi(6,7,8,c3) = +1   by GP (6,7)(0,8,c2,c3)
+     chi(0,7,8,c0) = +1   by clause 
+     CONTRADICTION: (('relation all equal', (0, 7), (6, 8, 10, 11)),)
+R=8 AB step (b) at row 6: goal chi(0,5,c2,c3) = +1: DERIVED (negation refuted)
+     chi(6,7,c1,c2) = +1   by clause 
+     chi(5,6,7,c1) = +1   by GP (6,c1)(0,5,7,c2)
+     chi(5,6,7,c2) = -1   by GP (6,c2)(0,5,7,c1)
+     chi(5,6,c2,c3) = -1   by GP (6,c2)(0,5,7,c3)
+     chi(0,5,6,c3) = -1   by clause 
+     chi(5,6,c0,c1) = -1   by GP (6,c1)(0,5,7,c0)
+     chi(0,5,6,7) = +1   by GP (0,6)(5,7,c2,c3)
+     chi(5,6,7,c3) = +1   by GP (6,7)(0,5,c2,c3)
+     chi(0,5,6,c0) = +1   by clause 
+     CONTRADICTION: (('relation all equal', (0, 6), (5, 7, 10, 11)),)
+R=8 BA step (a) at row 3: goal chi(0,5,c2,c3) = -1: DERIVED (negation refuted)
+     chi(3,4,c1,c2) = +1   by clause 
+     chi(3,4,5,c1) = +1   by GP (4,c1)(0,3,5,c2)
+     chi(3,4,5,c2) = -1   by GP (4,c2)(0,3,5,c1)
+     chi(4,5,c2,c3) = -1   by GP (4,c2)(0,3,5,c3)
+     chi(0,4,5,c3) = -1   by clause 
+     chi(4,5,c0,c1) = -1   by GP (4,c1)(0,3,5,c0)
+     chi(0,3,4,5) = +1   by GP (0,4)(3,5,c2,c3)
+     chi(3,4,5,c3) = +1   by GP (3,4)(0,5,c2,c3)
+     chi(0,4,5,c0) = +1   by clause 
+     CONTRADICTION: (('relation all equal', (0, 4), (3, 5, 10, 11)),)
+R=8 BA step (b) at row 3: goal chi(0,2,c2,c3) = +1: DERIVED (negation refuted)
+     chi(3,4,c1,c2) = +1   by clause 
+     chi(2,3,4,c1) = +1   by GP (3,c1)(0,2,4,c2)
+     chi(2,3,4,c2) = -1   by GP (3,c2)(0,2,4,c1)
+     chi(2,3,c2,c3) = -1   by GP (3,c2)(0,2,4,c3)
+     chi(0,2,3,c3) = -1   by clause 
+     chi(2,3,c0,c1) = -1   by GP (3,c1)(0,2,4,c0)
+     chi(0,2,3,4) = +1   by GP (0,3)(2,4,c2,c3)
+     chi(2,3,4,c3) = +1   by GP (3,4)(0,2,c2,c3)
+     chi(0,2,3,c0) = +1   by clause 
+     CONTRADICTION: (('relation all equal', (0, 3), (2, 4, 10, 11)),)
+R=8 BA step (b) at row 7: goal chi(0,6,c2,c3) = +1: DERIVED (negation refuted)
+     chi(7,8,c1,c2) = +1   by clause 
+     chi(6,7,8,c1) = +1   by GP (7,c1)(0,6,8,c2)
+     chi(6,7,8,c2) = -1   by GP (7,c2)(0,6,8,c1)
+     chi(6,7,c2,c3) = -1   by GP (7,c2)(0,6,8,c3)
+     chi(0,6,7,c3) = -1   by clause 
+     chi(6,7,c0,c1) = -1   by GP (7,c1)(0,6,8,c0)
+     chi(0,6,7,8) = +1   by GP (0,7)(6,8,c2,c3)
+     chi(6,7,8,c3) = +1   by GP (7,8)(0,6,c2,c3)
+     chi(0,6,7,c0) = +1   by clause 
+     CONTRADICTION: (('relation all equal', (0, 7), (6, 8, 10, 11)),)
