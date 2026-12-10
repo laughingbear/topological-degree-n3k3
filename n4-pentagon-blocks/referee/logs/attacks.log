@@ -1,0 +1,20 @@
+B1 attack V=9: largest |deg| found 6; known max 6; U(V) = 8; exceeds U? False
+B1 attack V=10: largest |deg| found 6; known max 6; U(V) = 11; exceeds U? False
+B1 attack V=11: largest |deg| found 8; known max 10; U(V) = 14; exceeds U? False
+B1 attack V=12: largest |deg| found 10; known max 10; U(V) = 17; exceeds U? False
+B1 attack V=13: largest |deg| found 12; known max 15; U(V) = 21; exceeds U? False
+B1 attack V=14: largest |deg| found 14; known max 15; U(V) = 25; exceeds U? False
+B1 attack V=15: largest |deg| found 16; known max 21; U(V) = 29; exceeds U? False
+block attack V=8 (block 0, rows 1..3): largest block total found 3; proof bound V-3 = 5; exceeds? False
+block attack V=9 (block 0, rows 1..3): largest block total found 5; proof bound V-3 = 6; exceeds? False
+block attack V=10 (block 0, rows 1..3): largest block total found 5; proof bound V-3 = 7; exceeds? False
+block attack V=11 (block 0, rows 1..3): largest block total found 7; proof bound V-3 = 8; exceeds? False
+block attack V=12 (block 0, rows 1..3): largest block total found 7; proof bound V-3 = 9; exceeds? False
+block attack V=13 (block 0, rows 1..3): largest block total found 8; proof bound V-3 = 10; exceeds? False
+block attack V=14 (block 0, rows 1..3): largest block total found 9; proof bound V-3 = 11; exceeds? False
+B3 real attack k=2: largest gain found 5; L_7(2) = 5; exceeds? False
+B3 real attack k=3: largest gain found 6; L_7(3) = 6; exceeds? False
+B3 real attack k=4: largest gain found 8; L_7(4) = 8; exceeds? False
+B3 real attack k=5: largest gain found 9; L_7(5) = 9; exceeds? False
+B3 real attack k=6: largest gain found 11; L_7(6) = 11; exceeds? False
+ATTACKDONE

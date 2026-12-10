@@ -1,0 +1,7 @@
+six-point GP sign maps: 3840
+seven-point GP sign maps (extensions): 3486720 ; state pairs with at least one extension: 460800 [13s]
+future excess values {0: 3270, 1: 570} -> greatest potential psi values {0: 570, 1: 3270}
+psi violations 0  states with phi=1 and psi=0 (neither forced): 0  phi==psi: False
+phi not determined by any 7 signs
+psi not determined by any 7 signs
+states that are targets of a gain-2 column: 232  sources: 232  targets with phi=1: 232

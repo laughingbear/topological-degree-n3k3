@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-09, twenty-seventh addendum): on a cyclic 4-polytope with V vertices the degree is at most ⌊(V−4)(V+1)/6⌋.**
+> Seen from one vertex, the degree is a signed count over a staircase of facets; cutting the staircase into blocks of three rows —
+> the fans of pentagons — and applying the pentagon chain (k columns gain at most k + 1, for every k) to each block gives
+> |deg| ≤ ⌊(V−4)(V+1)/6⌋: 21 at V = 13, 62 at V = 21, 1649 at V = 101, i.e. V²/6 + O(V). This is the first proved bound on cyclic
+> polytopes with a constant below the 3/16 of Theorem M (the conjectured truth is 1/8). On paper; cold-reviewed (the reviewer's
+> own degree computations, certificates and counterexample searches are included). Cyclic polytopes only. No novelty is claimed.
+> See [n4-pentagon-blocks/](n4-pentagon-blocks/README.md).
+
 > **New (2026-12-09, twenty-sixth addendum): the pentagon chain — the third rung gains at most 2k + 2 for every k, and an octagon and
 > an m-gon link at most 2m times.** Seen from A₀, the six rows of the third rung are the fans of two pentagons, and a pentagon's column
 > chain is small (3,840 states): k consecutive columns of a pentagon gain at most k + 1, for every k. Hence, for real configurations

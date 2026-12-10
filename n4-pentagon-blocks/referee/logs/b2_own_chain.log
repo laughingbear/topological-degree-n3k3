@@ -1,0 +1,35 @@
+6-point GP sign maps: 3840
+7-point GP sign maps: 3486720 ; transitions: 460800 ; weights: {-2: 28, -1: 14940, 0: 385680, 1: 59188, 2: 964} [831s]
+L_5(k), k=1..12 (free start): [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+(a) least potential phi: ones = 570, values [0, 1], violations 0, sweeps 12
+    greatest potential psi: zeros = 570, values [0, 1], violations 0; disjoint (phi=1 & psi=0): 0
+    weight-2 transitions: 964, distinct targets: 232, distinct sources: 232
+    closure of weight-2 targets under weight-1 edges: 570 states; equals phi==1: True
+(b) phi a function of <= 7 signs? NO [835s]
+(b) psi a function of <= 7 signs? NO [838s]
+(c) sign sets of size 1 carrying a valid potential: 0 [838s]
+(c) sign sets of size 2 carrying a valid potential: 0 [838s]
+(c) sign sets of size 3 carrying a valid potential: 0 [838s]
+(c) sign sets of size 4 carrying a valid potential: 0 [838s]
+(c) sign sets of size 5 carrying a valid potential: 0 [840s]
+(c) sign sets of size 6 carrying a valid potential: 0 [843s]
+(c) sign sets of size 7 carrying a valid potential: 0 [849s]
+(c) sign sets of size 8 carrying a valid potential: 0 [854s]
+(c) sign sets of size 9 carrying a valid potential: 0 [860s]
+(c) sign sets of size 10 carrying a valid potential: 7 [864s]
+      ['0123', '0124', '012J', '0134', '014J', '0234', '023J', '034J', '123J', '234J'] potential ones: 180 of 1024
+      ['0123', '0124', '012J', '013J', '014J', '0234', '023J', '034J', '123J', '234J'] potential ones: 212 of 1024
+      ['0123', '0124', '012J', '014J', '0234', '023J', '024J', '034J', '123J', '234J'] potential ones: 185 of 1024
+      ['0123', '012J', '0134', '013J', '014J', '0234', '023J', '034J', '123J', '234J'] potential ones: 185 of 1024
+      ['0123', '012J', '0134', '013J', '014J', '023J', '034J', '1234', '123J', '234J'] potential ones: 285 of 1024
+      ['0123', '012J', '0134', '014J', '0234', '023J', '024J', '034J', '123J', '234J'] potential ones: 212 of 1024
+      ['0124', '012J', '014J', '0234', '023J', '024J', '034J', '1234', '123J', '234J'] potential ones: 285 of 1024
+      common to all: ['012J', '014J', '023J', '034J', '123J', '234J']
+(d) tau_(0, 1, 2, 3): true on 240 states
+(d) tau_(0, 1, 2, 4): true on 240 states
+(d) tau_(0, 1, 3, 4): true on 240 states
+(d) tau_(0, 2, 3, 4): true on 240 states
+(d) tau_(1, 2, 3, 4): true on 240 states
+(d) phi a function of the 5 taus: False; of taus + 5 base signs: False
+(d+) any valid potential a function of the 5 taus: False; of taus + base signs: False
+done [864s]

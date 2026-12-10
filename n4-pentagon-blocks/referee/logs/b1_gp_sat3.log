@@ -1,0 +1,3 @@
+C(14,4) staircase sum>=15: SAT [build 1s solve 13s vars 136998 clauses 638038]
+C(14,4) staircase sum>=16: UNSAT [build 1s solve 127s vars 136998 clauses 638038]
+C(14,4) staircase sum>=17: UNSAT [build 1s solve 25s vars 136998 clauses 638038]

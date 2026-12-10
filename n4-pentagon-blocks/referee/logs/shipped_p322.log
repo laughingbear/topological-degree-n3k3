@@ -1,0 +1,7 @@
+six-point GP sign maps: 3840
+seven-point GP sign maps (extensions): 3486720 ; state pairs with at least one extension: 460800 [14s]
+pentagon chain: states 3840 transitions 460800 weights {-2: 28, -1: 14940, 0: 385680, 1: 59188, 2: 964} [14s]
+L_5(k), k = 1..40: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+L_5(k) - k: [1]
+potential for (w - 1), free start: FIXED POINT after 12 sweeps; values {0: 3270, 1: 570}
+potential inequality violated on 0 transitions; max phi = 1 => L_5(k) <= k + 1 for every k

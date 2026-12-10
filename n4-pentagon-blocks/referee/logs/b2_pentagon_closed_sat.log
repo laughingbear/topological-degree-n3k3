@@ -1,0 +1,27 @@
+n=5 m=3 cyc gain>=3: UNSAT [build 0s solve 0s vars 1424 clauses 6218]
+n=5 m=3 cyc gain>=4: UNSAT [build 0s solve 0s vars 1424 clauses 6218]
+n=5 m=4 cyc gain>=4: SAT [build 0s solve 0s vars 4042 clauses 18173]
+Traceback (most recent call last):
+  File "/home/claude/review/gpsat.py", line 98, in <module>
+    print(f'   model verified independently: GP violations {bad}, recounted gain {gain}', flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+n=5 m=4 cyc gain>=5: UNSAT [build 0s solve 0s vars 4042 clauses 18173]
+n=5 m=5 cyc gain>=5: UNSAT [build 0s solve 1s vars 9838 clauses 44864]
+n=5 m=5 cyc gain>=6: UNSAT [build 0s solve 0s vars 9838 clauses 44864]
+n=5 m=6 cyc gain>=6: SAT [build 0s solve 0s vars 21344 clauses 98055]
+Traceback (most recent call last):
+  File "/home/claude/review/gpsat.py", line 98, in <module>
+    print(f'   model verified independently: GP violations {bad}, recounted gain {gain}', flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+n=5 m=6 cyc gain>=7: UNSAT [build 0s solve 0s vars 21344 clauses 98055]
+n=5 m=7 cyc gain>=7: UNSAT [build 0s solve 8s vars 42347 clauses 195384]
+n=5 m=7 cyc gain>=8: UNSAT [build 0s solve 0s vars 42347 clauses 195384]
+n=5 m=8 cyc gain>=8: SAT [build 1s solve 0s vars 78255 clauses 362049]
+Traceback (most recent call last):
+  File "/home/claude/review/gpsat.py", line 98, in <module>
+    print(f'   model verified independently: GP violations {bad}, recounted gain {gain}', flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+n=5 m=8 cyc gain>=9: UNSAT [build 1s solve 1s vars 78255 clauses 362049]

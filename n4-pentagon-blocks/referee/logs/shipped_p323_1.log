@@ -1,0 +1,26 @@
+six-point GP sign maps: 3840
+seven-point GP sign maps (extensions): 3486720 ; state pairs with at least one extension: 460800 [13s]
+phi values {0: 3270, 1: 570} [14s]
+no determining set of size <= 4
+  0123: mean phi | + = 0.064, | - = 0.233
+  0124: mean phi | + = 0.193, | - = 0.104
+  012J: mean phi | + = 0.091, | - = 0.206
+  0134: mean phi | + = 0.193, | - = 0.104
+  013J: mean phi | + = 0.172, | - = 0.124
+  014J: mean phi | + = 0.110, | - = 0.186
+  0234: mean phi | + = 0.064, | - = 0.233
+  023J: mean phi | + = 0.139, | - = 0.158
+  024J: mean phi | + = 0.172, | - = 0.124
+  034J: mean phi | + = 0.091, | - = 0.206
+  1234: mean phi | + = 0.148, | - = 0.148
+  123J: mean phi | + = 0.119, | - = 0.178
+  124J: mean phi | + = 0.159, | - = 0.138
+  134J: mean phi | + = 0.159, | - = 0.138
+  234J: mean phi | + = 0.119, | - = 0.178
+tau (0, 1, 2, 3) count 240
+tau (0, 1, 2, 4) count 240
+tau (0, 1, 3, 4) count 240
+tau (0, 2, 3, 4) count 240
+tau (1, 2, 3, 4) count 240
+phi a function of the 5 tau indicators: False
+phi a function of 5 taus + 5 base signs: False
