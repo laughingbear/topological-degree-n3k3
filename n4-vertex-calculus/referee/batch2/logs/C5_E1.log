@@ -1,0 +1,19 @@
+=== C5: sup of mu(t)+mu(t') over same-sign pairs (5 restarts x 600 steps, 100k samples) ===
+  restart 0: mu+mu' = 0.9910 (mu=0.496, mu'=0.495); |a.b|=0.52 |c.d|=0.30 |d.e|=0.22 c.e=0.82
+  restart 1: mu+mu' = 0.9907 (mu=0.498, mu'=0.492); |a.b|=0.38 |c.d|=0.33 |d.e|=0.28 c.e=0.39
+  restart 2: mu+mu' = 0.9895 (mu=0.492, mu'=0.498); |a.b|=0.75 |c.d|=0.28 |d.e|=0.63 c.e=0.91
+  restart 3: mu+mu' = 0.9768 (mu=0.493, mu'=0.484); |a.b|=0.84 |c.d|=0.96 |d.e|=0.33 c.e=0.46
+  restart 4: mu+mu' = 0.9759 (mu=0.501, mu'=0.475); |a.b|=0.45 |c.d|=0.80 |d.e|=0.53 c.e=0.07
+  SUP estimate 0.9910
+
+=== C3: exact excess formula ex = max(0, 1/2 - mu(bcde) - mu(acde) - mu(abce)) on unanimous 5-sets ===
+  5-set 1: ex (direct) 0.0000, formula 0.0000, sum of the 5 cone measures 1.0000 (should be 1)
+  5-set 2: ex (direct) 0.0523, formula 0.0523, sum of the 5 cone measures 1.0000 (should be 1)
+  5-set 3: ex (direct) 0.0000, formula 0.0000, sum of the 5 cone measures 1.0000 (should be 1)
+  max |direct - formula| over 40 unanimous 5-sets: 0.0000 (MC noise ~0.005)
+
+=== E1: for delta in 0.05,0.1,0.2,0.3: maximise sigma_min(5x4) subject to excess >= delta ===
+  delta=0.05: max sigma_min = 1.023 (regular simplex: 1.118); excess 0.061; mu,mu' = 0.260,0.300; the five cones S\x: [0.173, 0.131, 0.3, 0.135, 0.26]
+  delta=0.1: max sigma_min = 1.016 (regular simplex: 1.118); excess 0.100; mu,mu' = 0.289,0.312; the five cones S\x: [0.146, 0.101, 0.312, 0.153, 0.289]
+  delta=0.2: max sigma_min = 0.993 (regular simplex: 1.118); excess 0.208; mu,mu' = 0.263,0.445; the five cones S\x: [0.131, 0.081, 0.445, 0.079, 0.263]
+  delta=0.3: max sigma_min = 0.725 (regular simplex: 1.118); excess 0.301; mu,mu' = 0.390,0.410; the five cones S\x: [0.071, 0.068, 0.41, 0.06, 0.39]

@@ -1,0 +1,37 @@
+/home/claude/ref/exact_enum.py:10: SyntaxWarning: invalid escape sequence '\E'
+  signs of D\E on u are exact and nonzero; the hyperplanes in E are lines in the oriented 2-plane P = L^perp, sorted by
+== /home/claude/pkg/batch2-review-2026-12-10/code/p331/coreadv2_V13_s33.npy: V=13 ==
+  V=13: 130 hyperplanes, 229359 rays (from 357760 triples) [5s]
+  incidence: 706550 exact checks, smallest float-decided relative dot 1.31e-08 [8s]
+    ray 20000/229359: 92272 cells so far [17s]
+    ray 40000/229359: 174660 cells so far [24s]
+    ray 60000/229359: 243404 cells so far [30s]
+    ray 80000/229359: 297068 cells so far [37s]
+    ray 100000/229359: 351496 cells so far [43s]
+    ray 120000/229359: 400234 cells so far [49s]
+    ray 140000/229359: 426192 cells so far [56s]
+    ray 160000/229359: 455366 cells so far [62s]
+    ray 180000/229359: 478962 cells so far [67s]
+    ray 200000/229359: 491450 cells so far [73s]
+    ray 220000/229359: 500848 cells so far [79s]
+  cells enumerated: 502736; Zaslavsky count: 502736 (m=130, 2-flats=7397, sum(k_L-1)=7631, sum|mu_v|=251238, |mu_top|=243736); per-ray local-count mismatches: 0 [82s]
+  exact check of facet signs and face patterns: OK
+  deg=6, q=26, F=65; min N(package)=0 in 4146 cells; min N_fix=1 in 3432 cells; min N'=0 in 42240 cells
+  hist N: {0: 4146, 1: 19484, 2: 70326, 3: 143890, 4: 101608, 5: 89508, 6: 57424, 7: 16350}
+  hist N_fix: {1: 3432, 2: 17460, 3: 38362, 4: 110684, 5: 115720, 6: 99074, 7: 80102, 8: 25396, 9: 9680, 10: 2826}
+  hist N': {0: 42240, 1: 87678, 2: 223742, 3: 139580, 4: 9496}
+  witness for min N=0 (cell 17576): n = [0.878413, -0.027075, -0.444415, -0.173644]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=0, N_fix=3, N'=0
+  witness for min N=0 (cell 17577): n = [-0.878413, 0.027075, 0.444415, 0.173644]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=0, N_fix=3, N'=0
+  witness for min N=0 (cell 17578): n = [0.878413, -0.027075, -0.444415, -0.173644]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=0, N_fix=3, N'=0
+  witness for min N=0 (cell 17579): n = [-0.878413, 0.027075, 0.444415, 0.173644]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=0, N_fix=3, N'=0
+  witness for min N=0 (cell 17582): n = [0.878413, -0.027075, -0.444415, -0.173644]; sign-vector match True, min rel. margin 1.2e-11; direct recomputation at n: N=0, N_fix=3, N'=0
+  witness for min N_fix=1 (cell 23066): n = [0.87912, -0.018884, -0.442807, -0.17525]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=0, N_fix=1, N'=0
+  witness for min N_fix=1 (cell 23067): n = [-0.87912, 0.018884, 0.442807, 0.17525]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=0, N_fix=1, N'=0
+  witness for min N_fix=1 (cell 23070): n = [0.879116, -0.018717, -0.44278, -0.175356]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=0, N_fix=1, N'=0
+  witness for min N_fix=1 (cell 23071): n = [-0.879116, 0.018717, 0.44278, 0.175356]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=0, N_fix=1, N'=0
+  witness for min N_fix=1 (cell 23072): n = [0.87912, -0.018884, -0.442807, -0.17525]; sign-vector match True, min rel. margin 1.2e-11; direct recomputation at n: N=0, N_fix=1, N'=0
+  witness for min N'=0 (cell 5466): n = [0.876576, -0.027641, -0.445136, -0.180845]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=1, N_fix=3, N'=0
+  witness for min N'=0 (cell 5467): n = [-0.876576, 0.027641, 0.445136, 0.180845]; sign-vector match True, min rel. margin 1.3e-11; direct recomputation at n: N=1, N_fix=3, N'=0
+  witness for min N'=0 (cell 5470): n = [0.876573, -0.027474, -0.445109, -0.180951]; sign-vector match False, min rel. margin 1.3e-11; direct recomputation at n: N=1, N_fix=3, N'=0
+  witness for min N'=0 (cell 5471): n = [-0.876573, 0.027474, 0.445109, 0.180951]; sign-vector match False, min rel. margin 1.3e-11; direct recomputation at n: N=1, N_fix=3, N'=0
+  witness for min N'=0 (cell 5474): n = [0.876576, -0.027641, -0.445136, -0.180845]; sign-vector match True, min rel. margin 1.6e-11; direct recomputation at n: N=1, N_fix=3, N'=0

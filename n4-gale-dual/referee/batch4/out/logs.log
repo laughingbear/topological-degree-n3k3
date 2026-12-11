@@ -1,0 +1,46 @@
+=== E1 (record 1): 36 runs x 90 s, V = 9, 11, 13; 12,752,247 states; max excess <= 0; deg = D states min w = k; 390,391 / 121,174 / 42,861 atD states
+runs: 36  modes x starts: [((9, 'near1', 'random'), 1)] (each once?) True
+sum nvalid = 12752282  sum nevals = 12752247 (note nvalid = nevals + 1: the start state is counted)
+max of max_excess = 0  by V: {9: 0, 11: 0, 13: 0}
+V=9: atD states 390391, wmin histogram {3: 390391} (k=3), max x by level {0: 3, 1: 5, 2: 7, 3: 9, 4: 9, 5: 9, 6: 9}  [record: V9 {3:9,4:9,5:9,6:9}, V11 {8:15,9:16,10:16}, V13 {13:24,14:25,15:25}]
+V=11: atD states 121174, wmin histogram {4: 121174} (k=4), max x by level {0: 4, 1: 6, 2: 8, 3: 10, 4: 11, 5: 13, 6: 15, 7: 14, 8: 15, 9: 16, 10: 16}  [record: V9 {3:9,4:9,5:9,6:9}, V11 {8:15,9:16,10:16}, V13 {13:24,14:25,15:25}]
+V=13: atD states 42861, wmin histogram {5: 42861} (k=5), max x by level {0: 4, 1: 6, 2: 8, 3: 10, 4: 12, 5: 15, 6: 16, 7: 18, 8: 19, 9: 21, 10: 22, 11: 22, 12: 23, 13: 24, 14: 25, 15: 25}  [record: V9 {3:9,4:9,5:9,6:9}, V11 {8:15,9:16,10:16}, V13 {13:24,14:25,15:25}]
+free-mode runs reaching x = k^2 (max_excess 0): [(9, 'thmc'), (11, 'thmc'), (13, 'thmc')]  <- record 1 says free mode "never reached x = k^2 from random or stored starts"; from thmc starts it did
+climb times (s) for constrained modes: [0.0, 2.3, 3.0, 3.3, 4.4, 9.2, 11.0, 11.4, 11.9, 20.4, 21.0, 25.4, 33.1, 73.1, 82.1, 85.4]
+runs that never reached the constraint (atD only?): [(11, 'atD', 'random'), (11, 'atD', 'stored'), (13, 'atD', 'random')]
+
+=== P347b probe (record 1 section 2): deg = D states all q = 0: 9,854 / 2,797 / 1,060; D-1 states q in 1..5; tight D-1 at V = 9 with q = 5
+   {'V': 9, 'deg': 6, 'D': 6, 'k2': 9, 'n': 9854, 'max_x': 9, 'q_hist': {'0': 9854}, 'q_hist_tight': {'0': 9854}}
+   {'V': 9, 'deg': 5, 'D': 6, 'k2': 9, 'n': 26392, 'max_x': 9, 'q_hist': {'1': 2642, '2': 9273, '3': 7530, '4': 5049, '5': 1898}, 'q_hist_tight': {'5': 30}}
+   {'V': 11, 'deg': 10, 'D': 10, 'k2': 16, 'n': 2797, 'max_x': 16, 'q_hist': {'0': 2797}, 'q_hist_tight': {'0': 2797}}
+   {'V': 11, 'deg': 9, 'D': 10, 'k2': 16, 'n': 7452, 'max_x': 15, 'q_hist': {'1': 946, '2': 3125, '3': 2213, '4': 810, '5': 358}, 'q_hist_tight': {}}
+   {'V': 13, 'deg': 15, 'D': 15, 'k2': 25, 'n': 1060, 'max_x': 25, 'q_hist': {'0': 1060}, 'q_hist_tight': {'0': 1060}}
+   {'V': 13, 'deg': 14, 'D': 15, 'k2': 25, 'n': 2398, 'max_x': 24, 'q_hist': {'1': 270, '2': 1141, '3': 813, '4': 127, '5': 47}, 'q_hist_tight': {}}
+
+=== E2 (record 2 section 1): V = 13, 15, 17, 180 s, 4,329,685 states; best min fx 2 / 2 / 4; 10,358 states with min fx >= 3; control TH=2: 38,448 states
+fx runs: 11  sum nvalid (all fx runs incl. TH=2 controls) = 4329685 ; TH=3 only: 3373394 ; TH=3 at V=13,15,17 by V: {13: 1447347, 15: 1085598, 17: 840449}
+   V=13 TH=3 start=random    nvalid=484044 n_ok=39187 n_hit=0 best_minfx=0 best_deg=11 best_q=21 best_fx=[3, 3, 4, 4, 2, 1, 3, 3, 0, 0, 7, 3, 4]
+   V=13 TH=3 start=thmc      nvalid=481337 n_ok=60428 n_hit=0 best_minfx=2 best_deg=11 best_q=15 best_fx=[4, 3, 3, 3, 4, 4, 2, 7, 2, 3, 3, 2, 3]
+   V=13 TH=3 start=ref13     nvalid=481966 n_ok=59972 n_hit=0 best_minfx=2 best_deg=11 best_q=16 best_fx=[2, 4, 4, 3, 3, 3, 4, 3, 2, 3, 3, 2, 7]
+   V=15 TH=3 start=random    nvalid=367359 n_ok=37132 n_hit=0 best_minfx=0 best_deg=16 best_q=8 best_fx=[0, 1, 0, 3, 0, 1, 0, 0, 4, 1, 4, 2, 1, 3, 0]
+   V=15 TH=3 start=ref15     nvalid=358085 n_ok=23296 n_hit=0 best_minfx=2 best_deg=16 best_q=25 best_fx=[3, 3, 2, 4, 4, 4, 4, 6, 5, 4, 3, 3, 5, 2, 2]
+   V=15 TH=3 start=thmc      nvalid=360154 n_ok=26218 n_hit=0 best_minfx=1 best_deg=16 best_q=14 best_fx=[2, 4, 3, 1, 1, 3, 4, 2, 2, 3, 2, 4, 2, 3, 2]
+   V=17 TH=3 start=random    nvalid=271785 n_ok=0 n_hit=0 best_minfx=-1 best_deg=None best_q=None best_fx=None
+   V=17 TH=3 start=thmc      nvalid=287951 n_ok=22632 n_hit=10358 best_minfx=4 best_deg=23 best_q=16 best_fx=[7, 5, 7, 4, 10, 4, 7, 4, 7, 6, 4, 4, 4, 5, 4, 4, 4]
+   V=13 TH=2 start=random    nvalid=478650 n_ok=45238 n_hit=0 best_minfx=1 best_deg=11 best_q=14 best_fx=[2, 2, 1, 2, 1, 1, 1, 1, 1, 2, 1, 1, 2]
+   V=17 TH=3 start=p344_V17  nvalid=280713 n_ok=17809 n_hit=0 best_minfx=2 best_deg=22 best_q=33 best_fx=[3, 5, 4, 3, 5, 5, 3, 3, 3, 11, 4, 5, 3, 3, 3, 4, 2]
+   V=13 TH=2 start=thmc      nvalid=477641 n_ok=67196 n_hit=38448 best_minfx=2 best_deg=11 best_q=17 best_fx=[2, 2, 4, 4, 5, 4, 2, 7, 2, 4, 3, 2, 2]
+
+=== E3 (record 2 section 2 / CLAIMS): V = 15, 9 x 180 s, 3,609,268 states; 30,960 deg = D states all min w = 6; max x by level {18:34,19:35,20:36,21:36}; three runs never reached deg = D
+runs: 9  sum nvalid = 3609277  sum n_atD = 30960
+wmin hist {6: 30960}  max x by level (18..21): {18: 34, 19: 35, 20: 36, 21: 36}  max excess 0
+runs with n_atD = 0: [('atD', 'stored'), ('atDsum', 'stored'), ('atDsum', 'random')]
+
+=== E4 (record 2 section 3): q >= 1 hard, V = 9, 11, 13 x 2 seeds x 120 s, 2,624,611 states; deg = D never reached; max excess 0 with equality at D-1 for V = 9 and 13
+runs: 6  sum n_valid_q = 2624611  sum nevals = 2625060
+   V=9 seed=349010 start (deg,q)=(5,2) n_topmixed=0 max_deg_q1=5 (D-1=5) max_excess=0 bylevel top={'4': 8, '5': 9}
+   V=9 seed=349011 start (deg,q)=(5,1) n_topmixed=0 max_deg_q1=5 (D-1=5) max_excess=0 bylevel top={'4': 8, '5': 9}
+   V=11 seed=349012 start (deg,q)=(9,1) n_topmixed=0 max_deg_q1=9 (D-1=9) max_excess=-1 bylevel top={'8': 15, '9': 15}
+   V=11 seed=349013 start (deg,q)=(9,2) n_topmixed=0 max_deg_q1=9 (D-1=9) max_excess=-1 bylevel top={'8': 15, '9': 15}
+   V=13 seed=349014 start (deg,q)=(14,2) n_topmixed=0 max_deg_q1=14 (D-1=14) max_excess=-1 bylevel top={'13': 24, '14': 24}
+   V=13 seed=349015 start (deg,q)=(14,1) n_topmixed=0 max_deg_q1=14 (D-1=14) max_excess=0 bylevel top={'13': 24, '14': 25}

@@ -1,0 +1,82 @@
+sphere  0 n=5 f= 5 edges=10 feasible patterns=    16 labellings=  6720 maxU= 2 max Phi_face=2 #(=9)=0 U at 9=[] 0s
+sphere  1 n=6 f= 8 edges=14 feasible patterns=    73 labellings= 20160 maxU= 4 max Phi_face=4 #(=9)=0 U at 9=[] 0s
+sphere  2 n=6 f= 9 edges=15 feasible patterns=   115 labellings= 20160 maxU= 5 max Phi_face=5 #(=9)=0 U at 9=[] 0s
+sphere  3 n=7 f=11 edges=18 feasible patterns=   281 labellings= 40320 maxU= 6 max Phi_face=5 #(=9)=0 U at 9=[] 0s
+sphere  4 n=7 f=12 edges=19 feasible patterns=   415 labellings= 40320 maxU= 7 max Phi_face=5 #(=9)=0 U at 9=[] 0s
+sphere  5 n=7 f=13 edges=20 feasible patterns=   659 labellings= 40320 maxU= 8 max Phi_face=5 #(=9)=0 U at 9=[] 0s
+sphere  6 n=7 f=12 edges=19 feasible patterns=   538 labellings= 40320 maxU= 8 max Phi_face=5 #(=9)=0 U at 9=[] 0s
+sphere  7 n=7 f=14 edges=21 feasible patterns=   870 labellings= 40320 maxU= 8 max Phi_face=5 #(=9)=0 U at 9=[] 0s
+sphere  8 n=8 f=14 edges=22 feasible patterns=  1077 labellings= 40320 maxU= 8 max Phi_face=6 #(=9)=0 U at 9=[] 0s
+sphere  9 n=8 f=15 edges=23 feasible patterns=  1519 labellings= 40320 maxU= 9 max Phi_face=7 #(=9)=0 U at 9=[] 1s
+sphere 10 n=8 f=14 edges=22 feasible patterns=   946 labellings= 40320 maxU= 8 max Phi_face=6 #(=9)=0 U at 9=[] 1s
+sphere 11 n=8 f=15 edges=23 feasible patterns=  1457 labellings= 40320 maxU= 9 max Phi_face=6 #(=9)=0 U at 9=[] 1s
+sphere 12 n=8 f=16 edges=24 feasible patterns=  2189 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 1s
+sphere 13 n=8 f=15 edges=23 feasible patterns=  1359 labellings= 40320 maxU= 8 max Phi_face=7 #(=9)=0 U at 9=[] 1s
+sphere 14 n=8 f=16 edges=24 feasible patterns=  2277 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 1s
+sphere 15 n=8 f=14 edges=22 feasible patterns=   963 labellings= 40320 maxU= 8 max Phi_face=6 #(=9)=0 U at 9=[] 1s
+sphere 16 n=8 f=15 edges=23 feasible patterns=  1905 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 1s
+sphere 17 n=8 f=17 edges=25 feasible patterns=  2748 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 2s
+sphere 18 n=8 f=17 edges=25 feasible patterns=  2898 labellings= 40320 maxU= 9 max Phi_face=7 #(=9)=0 U at 9=[] 2s
+sphere 19 n=8 f=16 edges=24 feasible patterns=  1940 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 2s
+sphere 20 n=8 f=16 edges=24 feasible patterns=  2286 labellings= 40320 maxU= 8 max Phi_face=7 #(=9)=0 U at 9=[] 2s
+sphere 21 n=8 f=16 edges=24 feasible patterns=  2036 labellings= 40320 maxU= 9 max Phi_face=8 #(=9)=0 U at 9=[] 2s
+sphere 22 n=8 f=17 edges=25 feasible patterns=  3495 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 2s
+sphere 23 n=8 f=17 edges=25 feasible patterns=  3547 labellings= 40320 maxU= 9 max Phi_face=7 #(=9)=0 U at 9=[] 3s
+sphere 24 n=8 f=18 edges=26 feasible patterns=  4634 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 3s
+sphere 25 n=8 f=17 edges=25 feasible patterns=  3321 labellings= 40320 maxU= 9 max Phi_face=8 #(=9)=0 U at 9=[] 3s
+sphere 26 n=8 f=18 edges=26 feasible patterns=  4328 labellings= 40320 maxU=11 max Phi_face=8 #(=9)=0 U at 9=[] 3s
+sphere 27 n=8 f=16 edges=24 feasible patterns=  2841 labellings= 40320 maxU= 9 max Phi_face=7 #(=9)=0 U at 9=[] 4s
+sphere 28 n=8 f=17 edges=25 feasible patterns=  3156 labellings= 40320 maxU=12 max Phi_face=8 #(=9)=0 U at 9=[] 4s
+sphere 29 n=8 f=15 edges=23 feasible patterns=  2114 labellings= 40320 maxU= 8 max Phi_face=6 #(=9)=0 U at 9=[] 4s
+sphere 30 n=8 f=18 edges=26 feasible patterns=  4735 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 4s
+sphere 31 n=8 f=16 edges=24 feasible patterns=  3124 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 5s
+sphere 32 n=8 f=17 edges=25 feasible patterns=  3962 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 5s
+sphere 33 n=8 f=19 edges=27 feasible patterns=  6071 labellings= 40320 maxU=10 max Phi_face=8 #(=9)=0 U at 9=[] 5s
+sphere 34 n=8 f=19 edges=27 feasible patterns=  5955 labellings= 40320 maxU=12 max Phi_face=8 #(=9)=0 U at 9=[] 6s
+sphere 35 n=8 f=19 edges=27 feasible patterns=  6687 labellings= 40320 maxU=10 max Phi_face=8 #(=9)=0 U at 9=[] 7s
+sphere 36 n=8 f=19 edges=27 feasible patterns=  5813 labellings= 40320 maxU=10 max Phi_face=8 #(=9)=0 U at 9=[] 7s
+sphere 37 n=8 f=18 edges=26 feasible patterns=  4962 labellings= 40320 maxU= 9 max Phi_face=8 #(=9)=0 U at 9=[] 7s
+sphere 38 n=8 f=18 edges=26 feasible patterns=  5156 labellings= 40320 maxU=11 max Phi_face=7 #(=9)=0 U at 9=[] 8s
+sphere 39 n=8 f=18 edges=26 feasible patterns=  5264 labellings= 40320 maxU=10 max Phi_face=8 #(=9)=0 U at 9=[] 8s
+sphere 40 n=8 f=17 edges=25 feasible patterns=  4439 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 9s
+sphere 41 n=8 f=20 edges=28 feasible patterns=  7523 labellings= 40320 maxU=11 max Phi_face=8 #(=9)=0 U at 9=[] 9s
+sphere 42 n=8 f=20 edges=28 feasible patterns=  7154 labellings= 40320 maxU=12 max Phi_face=8 #(=9)=0 U at 9=[] 10s
+sphere 43 n=8 f=20 edges=28 feasible patterns=  9031 labellings= 40320 maxU= 9 max Phi_face=8 #(=9)=0 U at 9=[] 11s
+sphere 44 n=8 f=19 edges=27 feasible patterns=  6539 labellings= 40320 maxU=10 max Phi_face=7 #(=9)=0 U at 9=[] 12s
+sphere 45 n=8 f=20 edges=28 feasible patterns=  6668 labellings= 40320 maxU=13 max Phi_face=9 #(=9)=48 U at 9=[9] 12s
+sphere 46 n=8 f=16 edges=24 feasible patterns=  3921 labellings= 40320 maxU= 9 max Phi_face=7 #(=9)=0 U at 9=[] 12s
+
+TOTAL labellings 1821120; max Phi_face 9; spheres with Phi_face = 9: [45]
+(U, Phi_face) histogram over all labellings:
+    (0, 0) 24438
+    (1, 1) 145532
+    (2, 2) 333686
+    (3, 3) 448942
+    (4, 2) 17688
+    (4, 4) 408570
+    (5, 3) 43164
+    (5, 5) 206842
+    (6, 4) 54000
+    (6, 6) 76746
+    (7, 5) 30764
+    (7, 7) 12746
+    (8, 4) 1424
+    (8, 6) 11318
+    (8, 8) 886
+    (9, 5) 1204
+    (9, 7) 2258
+    (9, 9) 48
+    (10, 6) 672
+    (10, 8) 56
+    (11, 5) 50
+    (11, 7) 50
+    (12, 6) 20
+    (13, 7) 16
+labellings with U >= 10: 864 ; max Phi_face among them: 8
+max U: 13
+Theorem C V=9: per vertex (v, U, #facets, Gale labelled facet set is extremal): [(0, 9, 20, True), (1, 9, 20, True), (2, 9, 20, True), (3, 9, 20, True), (4, 9, 20, True), (5, 9, 20, True), (6, 9, 20, True), (7, 9, 20, True), (8, 9, 20, True)]
+standard C(8,4) (Gale evenness) has 20 facets; is an extremal labelled set: True
+extremal sphere 45: n=8, f=20, |Aut|=16, isomorphic to C(8,4): True; labelled sets:
+     [[0, 1, 2, 3], [0, 1, 2, 7], [0, 1, 3, 4], [0, 1, 4, 5], [0, 1, 5, 6], [0, 1, 6, 7], [0, 2, 3, 7], [0, 3, 4, 5], [0, 3, 5, 6], [0, 3, 6, 7], [1, 2, 3, 4], [1, 2, 4, 5], [1, 2, 5, 6], [1, 2, 6, 7], [2, 3, 4, 7], [2, 4, 5, 7], [2, 5, 6, 7], [3, 4, 5, 6], [3, 4, 6, 7], [4, 5, 6, 7]]
+     [[0, 1, 2, 3], [0, 1, 2, 5], [0, 1, 3, 4], [0, 1, 4, 7], [0, 1, 5, 6], [0, 1, 6, 7], [0, 2, 3, 5], [0, 3, 4, 5], [0, 4, 5, 7], [0, 5, 6, 7], [1, 2, 3, 4], [1, 2, 4, 7], [1, 2, 5, 6], [1, 2, 6, 7], [2, 3, 4, 7], [2, 3, 5, 6], [2, 3, 6, 7], [3, 4, 5, 6], [3, 4, 6, 7], [4, 5, 6, 7]]
+     [[0, 1, 2, 3], [0, 1, 2, 7], [0, 1, 3, 4], [0, 1, 4, 5], [0, 1, 5, 6], [0, 1, 6, 7], [0, 2, 3, 7], [0, 3, 4, 7], [0, 4, 5, 7], [0, 5, 6, 7], [1, 2, 3, 4], [1, 2, 4, 5], [1, 2, 5, 6], [1, 2, 6, 7], [2, 3, 4, 5], [2, 3, 5, 6], [2, 3, 6, 7], [3, 4, 5, 6], [3, 4, 6, 7], [4, 5, 6, 7]]

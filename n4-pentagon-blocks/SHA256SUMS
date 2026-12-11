@@ -1,4 +1,7 @@
-c5369d1674220a92933e42debe6285f92c8fdedbbac8931fd40da975738d3d29  ./README.md
+d2e86ef0f8084b0331049665119158f323b5c340675c362399c7510eed740cc9  ./README.md
+642a890ad19bdabb0cbb145be163f8ee7189b0c9048c2d11638e64bbce5c1b0b  ./logs/p324.log
+3fcba99ad776363c7c15884dad16cb6bab5adfbdc141b0a35091585b84dcc069  ./p324_block_sat.py
+784495d1c03aa5f8bb2bc76594b81d7eba7a5a3c9e774d9f1a39e69ffeb1f3ad  ./p324_chain.py
 5049634ef82982dad50e8d96d7242d7060197f7bcd1880ed2cdcd7458ca11dc2  ./referee/REPORT.md
 e47532ac341a5f318a9ed1d7d03bf90cd56d6be68307a5e29398c28ae740f404  ./referee/logs/attacks.log
 4e5d0d67111d1748a4d3d7b1255de7258d6e154ac4337fadaeac1b5eb4f0fad2  ./referee/logs/b1_degree_check.log
@@ -25,4 +28,9 @@ fa143069d2c936768bc4e3d72319944c331a601b2c49cd505793650a24fe14cf  ./referee/scri
 aa3aebf2752745b3b321a04118c670285547998294611b2ce4e31a1d9921aa50  ./referee/scripts/run_b1sat2.sh
 1c3a45f6a899da7b3b7e688199fef27bf6fff7b510277ed3b4722939acbaf8e5  ./referee/scripts/run_b3.sh
 5bbec5257fbba64fbca3b05d0a82f8a5784b8551f15ade77555ed533049faee9  ./referee/scripts/run_b3b.sh
+32f5c041b11a5b9ec0e14ba14456e91fcc9a8e300dee2909425e47c433e94027  ./referee/writeup-P324/REPORT-writeup-review-2026-12-10.md
+2b466e2839b411ea0edbdfa1baf84841c4dcf1eddf79866cabec5cb0535342cf  ./referee/writeup-P324/check_p324.log
+9f4bc3208f230c62355ce97c1ba02512b3bc16341f64971d5e01e15a4597f0f7  ./referee/writeup-P324/check_p324.py
+641ef794b5bba6166494329b5c5f3c015949c8d395aff59b1efe03bbaaf0a314  ./referee/writeup-P324/p324_block_sat.rerun.log
+585f54b227f829fd8f44c71ea9adbfb852151cf0c9fa51bb950459c81bd3d3e4  ./referee/writeup-P324/p324_chain.run.log
 bb67e82a17597d2f31c1455c3f8f077877f0dd8ed19f92d5aebd09598a43907d  ./u_of_v.py

@@ -1,0 +1,99 @@
+maps 57
+vertices 681
+
+== section 1: max x by (V, r) [own code] ==
+V= 7 r= 2 max_x= 4 k^2= 4 k+r(k-1)/2=  3.0  (thmC7, deg 3, runs [2, 2, 2])
+V= 9 r= 1 max_x= 6 k^2= 9 k+r(k-1)/2=  4.0  (batch3-review-2026-12-10__code__p339__flat, deg 4, runs [3, 5])
+V= 9 r= 2 max_x= 7 k^2= 9 k+r(k-1)/2=  5.0  (run1/maxex_V9_atDsum_random_s347008.npy, deg 5, runs [1, 3, 4])
+V= 9 r= 3 max_x= 6 k^2= 9 k+r(k-1)/2=  6.0  (batch3-review-2026-12-10__code__p339__flat, deg 4, runs [1, 4, 2, 1])
+V= 9 r= 4 max_x= 9 k^2= 9 k+r(k-1)/2=  7.0  (batch3-review-2026-12-10__code__p339__flat, deg 6, runs [1, 2, 2, 2, 1])
+V= 9 r= 5 max_x= 9 k^2= 9 k+r(k-1)/2=  8.0  (run1/maxex_V9_atDsum_random_s347008.npy, deg 5, runs [2, 2, 1, 1, 1, 1])
+V= 9 r= 6 max_x= 7 k^2= 9 k+r(k-1)/2=  9.0  (batch3-review-2026-12-10__code__p339__flat, deg 4, runs [1, 1, 2, 1, 1, 1, 1])
+V= 9 r= 7 max_x= 6 k^2= 9 k+r(k-1)/2= 10.0  (batch3-review-2026-12-10__code__p339__flat, deg 4, runs [1, 1, 1, 1, 1, 1, 1, 1])
+V=11 r= 2 max_x=11 k^2=16 k+r(k-1)/2=  7.0  (batch3-review-2026-12-10__code__p339__flat, deg 7, runs [1, 4, 5])
+V=11 r= 3 max_x=12 k^2=16 k+r(k-1)/2=  8.5  (batch3-review-2026-12-10__code__p339__flat, deg 7, runs [3, 2, 1, 4])
+V=11 r= 4 max_x=15 k^2=16 k+r(k-1)/2= 10.0  (batch3-review-2026-12-10__code__p337__v3_V, deg 9, runs [1, 2, 1, 5, 1])
+V=11 r= 5 max_x=15 k^2=16 k+r(k-1)/2= 11.5  (batch3-review-2026-12-10__code__p337__v3_V, deg 9, runs [2, 1, 1, 2, 1, 3])
+V=11 r= 6 max_x=16 k^2=16 k+r(k-1)/2= 13.0  (batch3-review-2026-12-10__code__p339__flat, deg 10, runs [1, 2, 1, 2, 1, 2, 1])
+V=11 r= 7 max_x=16 k^2=16 k+r(k-1)/2= 14.5  (run1/maxex_V11_atDsum_random_s347020.npy, deg 9, runs [1, 1, 2, 1, 2, 1, 1, 1])
+V=11 r= 8 max_x=15 k^2=16 k+r(k-1)/2= 16.0  (run1/maxex_V11_atDsum_random_s347020.npy, deg 9, runs [1, 1, 1, 1, 1, 1, 2, 1, 1])
+V=11 r= 9 max_x=12 k^2=16 k+r(k-1)/2= 17.5  (p343__V11_nearext_p339_or.npy, deg 7, runs [1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+V=13 r= 2 max_x= 7 k^2=25 k+r(k-1)/2=  9.0  (batch3-review-2026-12-10__code__p337__v2_V, deg 4, runs [1, 8, 3])
+V=13 r= 3 max_x= 7 k^2=25 k+r(k-1)/2= 11.0  (batch3-review-2026-12-10__code__p337__v2_V, deg 4, runs [6, 2, 3, 1])
+V=13 r= 4 max_x=20 k^2=25 k+r(k-1)/2= 13.0  (referee-batch3__own_flat_V13.npy, deg 11, runs [1, 4, 4, 2, 1])
+V=13 r= 5 max_x=19 k^2=25 k+r(k-1)/2= 15.0  (referee-batch3__own_flat_V13.npy, deg 11, runs [1, 2, 1, 1, 4, 3])
+V=13 r= 6 max_x=24 k^2=25 k+r(k-1)/2= 17.0  (batch3-review-2026-12-10__code__p337__v3_V, deg 14, runs [1, 1, 2, 4, 2, 1, 1])
+V=13 r= 7 max_x=20 k^2=25 k+r(k-1)/2= 19.0  (batch3-review-2026-12-10__code__p339__flat, deg 11, runs [1, 1, 4, 1, 1, 2, 1, 1])
+V=13 r= 8 max_x=25 k^2=25 k+r(k-1)/2= 21.0  (run1/best_V13_atD_stored_s347030.npy, deg 15, runs [2, 1, 1, 2, 1, 1, 2, 1, 1])
+V=13 r= 9 max_x=20 k^2=25 k+r(k-1)/2= 23.0  (p344__V13_s605.npy, deg 11, runs [1, 1, 1, 1, 1, 1, 1, 2, 2, 1])
+V=13 r=10 max_x=19 k^2=25 k+r(k-1)/2= 25.0  (batch3-review-2026-12-10__code__p339__flat, deg 11, runs [1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1])
+V=15 r= 6 max_x=27 k^2=36 k+r(k-1)/2= 21.0  (start_maps_V15_V17.json:p343_V15_nearext, deg 16, runs [6, 2, 2, 1, 1, 1, 1])
+V=15 r= 7 max_x=30 k^2=36 k+r(k-1)/2= 23.5  (start_maps_V15_V17.json:p344_V15_s606, deg 16, runs [4, 1, 1, 1, 2, 2, 2, 1])
+V=15 r= 8 max_x=29 k^2=36 k+r(k-1)/2= 26.0  (start_maps_V15_V17.json:p343_V15_nearext, deg 16, runs [1, 1, 1, 3, 1, 3, 2, 1, 1])
+V=15 r= 9 max_x=30 k^2=36 k+r(k-1)/2= 28.5  (start_maps_V15_V17.json:ref_v1p_near_V15_t, deg 16, runs [1, 1, 1, 2, 2, 2, 1, 2, 1, 1])
+V=15 r=10 max_x=36 k^2=36 k+r(k-1)/2= 31.0  (thmC15, deg 21, runs [1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1])
+V=15 r=11 max_x=29 k^2=36 k+r(k-1)/2= 33.5  (start_maps_V15_V17.json:p344_V15_s606, deg 16, runs [1, 2, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1])
+V=15 r=12 max_x=28 k^2=36 k+r(k-1)/2= 36.0  (start_maps_V15_V17.json:p343_V15_nearext, deg 16, runs [1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1])
+V=17 r= 8 max_x=39 k^2=49 k+r(k-1)/2= 31.0  (run2/best_fx_V17_th3_thmc_s348008.npy, deg 23, runs [1, 1, 2, 2, 5, 2, 1, 1, 1])
+V=17 r= 9 max_x=42 k^2=49 k+r(k-1)/2= 34.0  (run2/best_fx_V17_th3_thmc_s348008.npy, deg 23, runs [1, 2, 1, 1, 1, 1, 1, 2, 1, 5])
+V=17 r=10 max_x=42 k^2=49 k+r(k-1)/2= 37.0  (start_maps_V15_V17.json:p339_flat_V17_resu, deg 22, runs [1, 1, 1, 1, 1, 1, 3, 2, 3, 1, 1])
+V=17 r=11 max_x=42 k^2=49 k+r(k-1)/2= 40.0  (run2/best_fx_V17_th3_thmc_s348008.npy, deg 23, runs [4, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1])
+V=17 r=12 max_x=49 k^2=49 k+r(k-1)/2= 43.0  (thmC17, deg 28, runs [1, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1, 1])
+V=17 r=13 max_x=42 k^2=49 k+r(k-1)/2= 46.0  (start_maps_V15_V17.json:p344_V17_s608, deg 22, runs [1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1])
+V=17 r=14 max_x=41 k^2=49 k+r(k-1)/2= 49.0  (run2/best_fx_V17_th3_thmc_s348008.npy, deg 23, runs [1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])
+
+  r = 2k-2 / 2k-1 / 2k / 2k+1 maxima per V:
+  V=7: k^2=4 {2: 4, 3: '-', 4: '-', 5: '-'}
+  V=9: k^2=9 {4: 9, 5: 9, 6: 7, 7: 6}
+  V=11: k^2=16 {6: 16, 7: 16, 8: 15, 9: 12}
+  V=13: k^2=25 {8: 25, 9: 20, 10: 19, 11: '-'}
+  V=15: k^2=36 {10: 36, 11: 29, 12: 28, 13: '-'}
+  V=17: k^2=49 {12: 49, 13: 42, 14: 41, 15: '-'}
+
+== section 2: parity split [own code] ==
+V k k^2 | max x  max Xeven  max Xodd  min Xeven  min Xodd | max Ueven  max Uodd
+7 2 4 | 4 4 0 4 0 | 4 0
+9 3 9 | 9 9 5 1 0 | 9 6
+11 4 16 | 16 16 8 3 0 | 16 9
+13 5 25 | 25 25 13 1 0 | 25 15
+15 6 36 | 36 36 18 10 0 | 36 23
+17 7 49 | 49 49 28 14 0 | 49 32
+tight mixed maps: {'run1/maxex_V11_atDsum_random_s347020.npy': {'x': 16, 'U': 16, 'r': 7, 'Xe': 10, 'Xo': 6}, 'run1/maxex_V9_atDsum_random_s347008.npy': {'x': 9, 'U': 9, 'r': 5, 'Xe': 5, 'Xo': 4}}
+
+== ucount: max U per V [own code] ==
+7 k^2 4 max U (4, 'thmC7', 0)
+9 k^2 9 max U (13, 'p343__V9_nearext_p339.npy', 5)
+11 k^2 16 max U (18, 'batch3-review-2026-12-10__code__p339__flat_V11_random_s15.npy', 9)
+13 k^2 25 max U (32, 'batch3-review-2026-12-10__code__p339__flat_V13_random_s5.npy', 9)
+15 k^2 36 max U (48, 'start_maps_V15_V17.json:p343_V15_nearext', 6)
+17 k^2 49 max U (64, 'start_maps_V15_V17.json:p344_V17_s608', 9)
+
+== section 5: EXACT max over heights (LP over sign patterns), U, hierarchical path / all-orders ==
+claimed table: thmC9 v0: U9 max9 hier 9/9 | maxex_V9 v0/3/5: U 7/8/8, max 7/8/8, hier 7/7,8/8,6/8 | p339 flat_V9_s13 v0/4: U 9/5, max 7/5, hier 3/5,3/5 | p343 V9 nearext v5: U13 max7 | thmC11 v0: U16 max16 hier 16/16 | p339 flat_V11_s3 v9: U13 max11
+thmC9                                        v=0 V=9 k^2= 9 x0=  9 U= 9  EXACT max_h X = 9 (pairs flipped 0)  hier path 9 / all-orders 9
+run1/maxex_V9_atDsum_random_s347008.npy      v=0 V=9 k^2= 9 x0= -7 U= 7  EXACT max_h X = 7 (pairs flipped 0)  hier path 7 / all-orders 7
+run1/maxex_V9_atDsum_random_s347008.npy      v=3 V=9 k^2= 9 x0= -8 U= 8  EXACT max_h X = 8 (pairs flipped 0)  hier path 8 / all-orders 8
+run1/maxex_V9_atDsum_random_s347008.npy      v=5 V=9 k^2= 9 x0= -8 U= 8  EXACT max_h X = 8 (pairs flipped 0)  hier path 6 / all-orders 8
+batch3-review-2026-12-10__code__p339__flat_V v=0 V=9 k^2= 9 x0=  7 U= 9  EXACT max_h X = 7 (pairs flipped 1)  hier path 3 / all-orders 5
+batch3-review-2026-12-10__code__p339__flat_V v=4 V=9 k^2= 9 x0=  5 U= 5  EXACT max_h X = 5 (pairs flipped 0)  hier path 3 / all-orders 5
+p343__V9_nearext_p339.npy                    v=5 V=9 k^2= 9 x0=  7 U=13  EXACT max_h X = 7 (pairs flipped 3)  hier path 5 / all-orders 7
+thmC11                                       v=0 V=11 k^2=16 x0= 16 U=16  EXACT max_h X = 16 (pairs flipped 0)  hier path 16 / all-orders 16
+batch3-review-2026-12-10__code__p339__flat_V v=9 V=11 k^2=16 x0=-11 U=13  EXACT max_h X = 11 (pairs flipped 1)  hier path 7 / all-orders 7
+run1/maxex_V11_atDsum_random_s347020.npy     v=0 V=11 k^2=16 x0= 14 U=14  EXACT max_h X = 14 (pairs flipped 0)  hier path 14 / all-orders 14
+run1/maxex_V11_atDsum_random_s347020.npy     v=2 V=11 k^2=16 x0= 15 U=15  EXACT max_h X = 15 (pairs flipped 0)  hier path 15 / all-orders 15
+run1/maxex_V11_atDsum_random_s347020.npy     v=7 V=11 k^2=16 x0= 14 U=14  EXACT max_h X = 14 (pairs flipped 0)  hier path 14 / all-orders 14
+
+  exact Phi at every vertex of all V = 9 maps:
+  batch3-review-2026-12-10__code__p339__flat_V9_rand (U, Phi) per vertex: [(8, 6), (6, 6), (8, 6), (8, 6), (6, 6), (7, 7), (6, 6), (6, 6), (6, 6)]
+  batch3-review-2026-12-10__code__p339__flat_V9_rand (U, Phi) per vertex: [(9, 7), (6, 6), (6, 6), (8, 6), (5, 5), (6, 6), (6, 6), (6, 6), (6, 6)]
+  batch3-review-2026-12-10__code__p339__flat_V9_rand (U, Phi) per vertex: [(5, 5), (6, 6), (7, 7), (6, 6), (6, 6), (9, 7), (6, 6), (6, 6), (8, 6)]
+  batch3-review-2026-12-10__code__p339__flat_V9_rand (U, Phi) per vertex: [(8, 6), (6, 6), (8, 6), (8, 6), (6, 6), (7, 7), (6, 6), (6, 6), (6, 6)]
+  batch3-review-2026-12-10__code__p339__flat_V9_thmc (U, Phi) per vertex: [(9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9)]
+  p343__V9_nearext_p339.npy                          (U, Phi) per vertex: [(7, 7), (7, 7), (5, 5), (10, 6), (8, 6), (13, 7), (8, 6), (10, 6), (5, 5)]
+  referee-batch3__own_flat_V9.npy                    (U, Phi) per vertex: [(6, 6), (9, 7), (6, 6), (6, 6), (8, 6), (8, 6), (8, 6), (8, 6), (6, 6)]
+  start_maps_selected.json:9:0                       (U, Phi) per vertex: [(7, 7), (7, 7), (5, 5), (10, 6), (8, 6), (13, 7), (8, 6), (10, 6), (5, 5)]
+  start_maps_selected.json:9:1                       (U, Phi) per vertex: [(6, 6), (9, 7), (6, 6), (6, 6), (8, 6), (8, 6), (8, 6), (8, 6), (6, 6)]
+  start_maps_selected.json:9:2                       (U, Phi) per vertex: [(8, 6), (6, 6), (8, 6), (8, 6), (6, 6), (7, 7), (6, 6), (6, 6), (6, 6)]
+  run1/maxex_V9_atDsum_random_s347008.npy            (U, Phi) per vertex: [(7, 7), (8, 8), (8, 8), (8, 8), (9, 9), (8, 8), (7, 7), (7, 7), (7, 7)]
+  thmC9                                              (U, Phi) per vertex: [(9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9), (9, 9)]
+  summary: {'total': 108, 'PhiU': 75, 'over': 0}   7s

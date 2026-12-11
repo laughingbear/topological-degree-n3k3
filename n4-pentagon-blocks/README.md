@@ -114,11 +114,52 @@ found no prior bound of this kind in the literature (Bihan's general Theorem 2 g
 scripts (`referee/scripts/`, written for a session with absolute paths `/home/claude/review/…`, left as received) and all logs
 (`referee/logs/`) are included.
 
-## 6. Files
+## 6. Addendum (2026-12-10): a sharper block bound — Theorem 27.2
+
+**Lemma 27.3.** In block t of the staircase, the three cells outside the full columns — (3t+1, 3t+3), (3t+1, 3t+4) and (3t+2, 3t+4),
+i.e. the facets {3t+1, 3t+2, 3t+3, 3t+4}, {3t+1, 3t+2, 3t+4, 3t+5}, {3t+2, 3t+3, 3t+4, 3t+5} — contribute at most 1 in absolute value
+together. The same holds for the three cells of the tail when r = 2.
+
+*Proof.* The three facets are pairwise adjacent (they share the triangles {3t+1, 3t+2, 3t+4}, {3t+2, 3t+3, 3t+4}, {3t+2, 3t+4, 3t+5}).
+Two facets sharing a triangle whose cones both contain −C₀ have opposite signs (Lemma 20.1, the fold lemma, of [n4-same-sign/](../n4-same-sign/README.md);
+for two cells in one column this is Lemma 23.1(a) of [n4-window-law/](../n4-window-law/README.md)). Among three pairwise adjacent facets, any two nonzero cells have opposite signs, so
+at most two are nonzero, and then their contributions cancel: the sum lies in {−1, 0, 1}. ∎
+
+**Theorem 27.2.** For every vertex map on C(V,4), V ≥ 7, in general position,
+
+    |deg| ≤ U′(V) := Σ_{t<B} (V − 3t − 4) + [r ≥ 1] = U(V) − B − [r = 2],   B = ⌊(V − 4)/3⌋, r = (V − 4) mod 3.
+
+*Proof.* As for Theorem 27.1, block by block: the k_t = V − 3t − 6 full columns of block t gain at most k_t + 1 by Theorem 26.2 (the
+potential bound k + φ(end) − φ(start) ≤ k + 1 from any start), and the three remaining cells of the block add at most 1 (Lemma 27.3):
+at most V − 3t − 4 per block, against V − 3t − 3 in §3. The tail is as in §3 (nothing for r = 0, one cell for r = 1), with Lemma 27.3
+in place of "≤ 1 + 1" when r = 2; so the tail adds [r ≥ 1]. The mirror argument is as in §3 (Lemma 27.3 is symmetric under reflection),
+and the last paragraph of §3 extends the bound to every map with 0 outside the convex hull of every facet image. ∎
+
+| V | 9 | 11 | 13 | 15 | 17 | 19 | 21 | 31 | 101 |
+|---|---|---|---|---|---|---|---|---|---|
+| U(V) (Theorem 27.1) | 8 | 14 | 21 | 29 | 39 | 50 | 62 | 144 | 1649 |
+| U′(V) (Theorem 27.2) | 6 | 12 | 18 | 25 | 35 | 45 | 56 | 135 | 1617 |
+| D(V) (conjectured maximum) | 6 | 10 | 15 | 21 | 28 | 36 | 45 | 105 | 1225 |
+
+At V = 9 the bound equals D(9). The constant stays 1/6.
+
+**Block maxima in the sign relaxations (computer-assisted, for the record).** With the staircase's own start (the three cells of
+Lemma 27.3 are functions of the chirotope of the pentagon and the next vertex; their sum is −1, 0, +1 on 216, 3,408, 216 of the 3,840
+states), the pentagon chain of Addendum 26 gives the largest gain of a whole block as 3, 3, 5, 5, 7, 7, 9, 9, 11, 11, 13 for
+k = 1, …, 11 and k + 2 for k = 12, …, 40 (`p324_chain.py`; an upper bound for real maps, exact for the chain); the SAT encoder of
+Addendum 26 with all Grassmann–Plücker relations and the true block geometry gives 3, 3, 5, 5, 7, 7, 9 for k = 1, …, 7
+(`p324_block_sat.py`: k ≤ 5 in `logs/p324.log`, whose first six lines are a superseded encoding with free partial columns; k = 6, 7 in the
+reviewer's rerun `referee/writeup-P324/p324_block_sat.rerun.log`). The term
+"+1" of Lemma 27.3 is attained by real maps: on Theorem C's map the three head cells of every block sum to +1 (V = 7, …, 31). So
+Lemma 27.3 cannot be improved to 0, and in the relaxations the remaining gap to D(V) lies between blocks, not inside them.
+(Reviewed: `referee/writeup-P324/REPORT-writeup-review-2026-12-10.md`, Part D — Lemma 27.3, Theorem 27.2 and the computations CONFIRMED.)
+
+## 7. Files
 - `README.md` (this file); `u_of_v.py` (the block sum, the closed form, the table; pure arithmetic);
 - `referee/REPORT.md`, `referee/scripts/`, `referee/logs/`; `SHA256SUMS`.
+- §6 (added 2026-12-10): `p324_chain.py` (block maxima from the pentagon chain; reads `../n4-pentagon-chain/code/c6_chain_own.py`; numpy, ~1 min), `p324_block_sat.py` (SAT encoder of Addendum 26 with the true block geometry; needs python-sat; usage as in the log), `logs/p324.log`; the write-up review with its own check of §6 in `referee/writeup-P324/`.
 
-## 7. References inside this repository
+## 8. References inside this repository
 Theorem L and Lemma A: [n4-linking/](../n4-linking/README.md) (Addendum 4). Lemma 23.1: [n4-window-law/](../n4-window-law/README.md)
 (Addendum 23). Lemma 25.1, Theorem 25.4: [n4-linking-bounds/](../n4-linking-bounds/README.md) (Addendum 25). Theorem 26.2, Theorem 26.4:
-[n4-pentagon-chain/](../n4-pentagon-chain/README.md) (Addendum 26). Theorems C and M: [n4-bounds/](../n4-bounds/README.md). D(V): [n4-same-sign/](../n4-same-sign/README.md).
+[n4-pentagon-chain/](../n4-pentagon-chain/README.md) (Addendum 26). Theorems C and M: [n4-bounds/](../n4-bounds/README.md). D(V) and Lemma 20.1 (the fold lemma): [n4-same-sign/](../n4-same-sign/README.md).

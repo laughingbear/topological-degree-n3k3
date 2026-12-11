@@ -1,0 +1,7 @@
+V=11 restart 0: best |W cap P| = 23 (|W cap Q| = 9, |W| = 32, deg = 7), its 322457
+V=11 restart 1: best |W cap P| = 23 (|W cap Q| = 9, |W| = 32, deg = 7), its 326478
+V=11 restart 2: best |W cap P| = 23 (|W cap Q| = 9, |W| = 32, deg = 7), its 318344
+V=11 restart 3: best |W cap P| = 23 (|W cap Q| = 9, |W| = 32, deg = 7), its 350117
+V=11 restart 4: best |W cap P| = 23 (|W cap Q| = 9, |W| = 32, deg = 7), its 486541
+V=11 restart 5: best |W cap P| = 23 (|W cap Q| = 9, |W| = 32, deg = 7), its 486621
+V=11: overall best 23 vs package 23 (law (3k^2-k+2)/2); F/2 = 22.0

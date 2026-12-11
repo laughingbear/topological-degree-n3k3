@@ -1,0 +1,47 @@
+stored V = 9 maps: 13 ['batch3-review-2026-12-10__code__p339__flat_V9_random_s1.npy', 'batch3-review-2026-12-10__code__p339__flat_V9_random_s13.npy', 'batch3-review-2026-12-10__code__p339__flat_V9_random_s14.npy', 'batch3-review-2026-12-10__code__p339__flat_V9_random_s1_or.npy', 'batch3-review-2026-12-10__code__p339__flat_V9_thmc_s2.npy', 'p343__V9_nearext_p339.npy', 'referee-batch3__own_flat_V9.npy', 'start_maps_selected.json:9:0', 'start_maps_selected.json:9:1', 'start_maps_selected.json:9:2', 'run1/maxex_V9_atDsum_random_s347008.npy', 'thmC9', 'p350redo_V9']
+  duplicate maps: batch3-review-2026-12-10__code__p339__flat_V9_random_s1.npy == batch3-review-2026-12-10__code__p339__flat_V9_random_s1_or.npy
+  duplicate maps: batch3-review-2026-12-10__code__p339__flat_V9_random_s1.npy == start_maps_selected.json:9:2
+  duplicate maps: batch3-review-2026-12-10__code__p339__flat_V9_random_s1_or.npy == start_maps_selected.json:9:2
+  duplicate maps: p343__V9_nearext_p339.npy == start_maps_selected.json:9:0
+  duplicate maps: referee-batch3__own_flat_V9.npy == start_maps_selected.json:9:1
+  batch3-review-2026-12-10__code__p339__flat_V9_random_s1.npy v=3: U=8 Phi_LP=6 Phi_face=6 Phi_conn=8 f=19 |V(P)|=8 x_v(4D)=6
+  batch3-review-2026-12-10__code__p339__flat_V9_random_s14.npy v=8: U=8 Phi_LP=6 Phi_face=6 Phi_conn=8 f=17 |V(P)|=8 x_v(4D)=-6
+  batch3-review-2026-12-10__code__p339__flat_V9_random_s1_or.npy v=3: U=8 Phi_LP=6 Phi_face=6 Phi_conn=8 f=19 |V(P)|=8 x_v(4D)=6
+  p343__V9_nearext_p339.npy v=3: U=10 Phi_LP=6 Phi_face=6 Phi_conn=8 f=20 |V(P)|=8 x_v(4D)=6
+  p343__V9_nearext_p339.npy v=4: U=8 Phi_LP=6 Phi_face=6 Phi_conn=8 f=20 |V(P)|=8 x_v(4D)=6
+  p343__V9_nearext_p339.npy v=5: U=13 Phi_LP=7 Phi_face=7 Phi_conn=11 f=20 |V(P)|=8 x_v(4D)=7
+  p343__V9_nearext_p339.npy v=6: U=8 Phi_LP=6 Phi_face=6 Phi_conn=8 f=20 |V(P)|=8 x_v(4D)=6
+  p343__V9_nearext_p339.npy v=7: U=10 Phi_LP=6 Phi_face=6 Phi_conn=8 f=20 |V(P)|=8 x_v(4D)=6
+  start_maps_selected.json:9:0 v=3: U=10 Phi_LP=6 Phi_face=6 Phi_conn=8 f=20 |V(P)|=8 x_v(4D)=6
+  start_maps_selected.json:9:0 v=4: U=8 Phi_LP=6 Phi_face=6 Phi_conn=8 f=20 |V(P)|=8 x_v(4D)=6
+  start_maps_selected.json:9:0 v=5: U=13 Phi_LP=7 Phi_face=7 Phi_conn=11 f=20 |V(P)|=8 x_v(4D)=7
+  start_maps_selected.json:9:0 v=6: U=8 Phi_LP=6 Phi_face=6 Phi_conn=8 f=20 |V(P)|=8 x_v(4D)=6
+  start_maps_selected.json:9:0 v=7: U=10 Phi_LP=6 Phi_face=6 Phi_conn=8 f=20 |V(P)|=8 x_v(4D)=6
+  start_maps_selected.json:9:2 v=3: U=8 Phi_LP=6 Phi_face=6 Phi_conn=8 f=19 |V(P)|=8 x_v(4D)=6
+117 vertices in 12s
+max Phi_LP over all 117 vertices: 9 ; max |x_v| (4D): 9
+(U, Phi_LP, Phi_face) histogram over U >= 8: {(8, 6, 6): 23, (8, 8, 8): 4, (9, 7, 7): 4, (9, 9, 9): 19, (10, 6, 6): 4, (13, 7, 7): 2}
+(U, Phi_LP, Phi_conn) histogram over U >= 8: {(8, 6, 6): 15, (8, 6, 8): 8, (8, 8, 8): 4, (9, 7, 7): 4, (9, 9, 9): 19, (10, 6, 8): 4, (13, 7, 11): 2}
+vertices with Phi_face > Phi_LP: 0 ; with Phi_conn > Phi_LP (U >= 8): 14
+Phi_conn > Phi_LP at vertices with U < 8: [('p350redo_V9', 2, 6, 4, 6), ('p350redo_V9', 4, 4, 2, 4)]
+
+authors climbed-path tallies (climb9b + climbface json): 1189 entries; (U, Phi_LP, Phi_face) -> count:
+    (6, -1, -1) 1
+    (7, -1, -1) 7
+    (8, -1, -1) 44
+    (8, 4, 4) 1
+    (8, 6, 6) 7
+    (8, 6, 8) 2
+    (9, 5, 5) 27
+    (9, 5, 7) 34
+    (9, 7, 7) 141
+    (9, 7, 9) 1
+    (10, 6, 6) 355
+    (10, 6, 8) 1
+    (10, 8, 8) 6
+    (11, 5, 5) 15
+    (11, 7, 7) 142
+    (12, 6, 6) 231
+    (13, 7, 7) 174
+  entries with Phi_LP != Phi_face (and both computed): 38 ; max Phi_face: 9 ; max U: 13 ; entries with U >= 9 and both computed: 1127
+  recomputation of their stored neq examples ((their U,lp,face), (mine)) -> count: {((9, 5, 7), (9, 5, 7)): 22, ((10, 6, 8), (10, 6, 8)): 1, ((9, 7, 9), (9, 7, 9)): 1}

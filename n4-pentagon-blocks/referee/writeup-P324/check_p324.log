@@ -1,0 +1,20 @@
+U(V) block sum == floor((V-4)(V+1)/6) and U'(V) == U - B - [r=2] for V = 7..400: OK
+V     : [9, 11, 13, 15, 17, 19, 21, 31, 101]
+U(V)  : [8, 14, 21, 29, 39, 50, 62, 144, 1649]
+U'(V) : [6, 12, 18, 25, 35, 45, 56, 135, 1617]
+D(V)  : [6, 10, 15, 21, 28, 36, 45, 105, 1225]
+random maps checked: 360 (V = 7..15): Theorem L == staircase at 3 directions each; max |head triple| = 1, max |tail triple| = 1; |deg| <= U'(V) always (max |deg|/U' = 0.400)
+Theorem C V=7: deg=3, D=3, U'=3, U=4, head triples=[1]
+Theorem C V=9: deg=6, D=6, U'=6, U=8, head triples=[1]
+Theorem C V=11: deg=10, D=10, U'=12, U=14, head triples=[1, 1]
+Theorem C V=13: deg=15, D=15, U'=18, U=21, head triples=[1, 1, 1]
+Theorem C V=15: deg=21, D=21, U'=25, U=29, head triples=[1, 1, 1]
+Theorem C V=17: deg=28, D=28, U'=35, U=39, head triples=[1, 1, 1, 1]
+Theorem C V=19: deg=36, D=36, U'=45, U=50, head triples=[1, 1, 1, 1, 1]
+Theorem C V=21: deg=45, D=45, U'=56, U=62, head triples=[1, 1, 1, 1, 1]
+Theorem C V=23: deg=55, D=55, U'=70, U=76, head triples=[1, 1, 1, 1, 1, 1]
+Theorem C V=25: deg=66, D=66, U'=84, U=91, head triples=[1, 1, 1, 1, 1, 1, 1]
+Theorem C V=27: deg=78, D=78, U'=99, U=107, head triples=[1, 1, 1, 1, 1, 1, 1]
+Theorem C V=29: deg=91, D=91, U'=117, U=125, head triples=[1, 1, 1, 1, 1, 1, 1, 1]
+Theorem C V=31: deg=105, D=105, U'=135, U=144, head triples=[1, 1, 1, 1, 1, 1, 1, 1, 1]
+ALL CHECKS PASSED

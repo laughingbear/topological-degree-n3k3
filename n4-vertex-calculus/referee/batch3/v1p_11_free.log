@@ -1,0 +1,14 @@
+V=11 free start=random: best S=3.980 min fx=0 fx=[2, 3, 0, 0, 3, 2, 2, 2, 2, 2, 2] deg=4 its=50010
+V=11 free start=thmc: best S=3.980 min fx=0 fx=[0, 0, 3, 2, 2, 2, 2, 2, 2, 2, 3] deg=4 its=41316
+V=11 free start=p337/climb_V11_s1_random.npy: best S=3.980 min fx=0 fx=[2, 2, 2, 2, 2, 2, 3, 0, 0, 3, 2] deg=4 its=46422
+V=11 free start=p337/v3_V11_s21_dmin9.npy: best S=3.980 min fx=0 fx=[2, 2, 2, 2, 2, 2, 3, 0, 0, 3, 2] deg=4 its=42442
+V=11 free start=p339/flat_V11_random_s15.npy: best S=3.980 min fx=0 fx=[0, 3, 2, 2, 2, 2, 2, 2, 2, 3, 0] deg=4 its=47344
+V=11 free start=p339/flat_V11_random_s16.npy: best S=3.980 min fx=0 fx=[0, 3, 2, 2, 2, 2, 2, 2, 2, 3, 0] deg=4 its=48541
+V=11 free start=p339/flat_V11_random_s3.npy: best S=3.980 min fx=0 fx=[0, 0, 3, 2, 2, 2, 2, 2, 2, 2, 3] deg=4 its=51893
+V=11 free start=p339/flat_V11_random_s3_or.npy: best S=3.980 min fx=0 fx=[3, 0, 0, 3, 2, 2, 2, 2, 2, 2, 2] deg=4 its=51897
+V=11 free start=p339/flat_V11_thmc_s4.npy: best S=3.980 min fx=0 fx=[0, 0, 3, 2, 2, 2, 2, 2, 2, 2, 3] deg=4 its=41901
+V=11 free start=p343/V11_nearext_p339_or.npy: best S=3.980 min fx=0 fx=[2, 3, 0, 0, 3, 2, 2, 2, 2, 2, 2] deg=4 its=46370
+V=11 free start=p344/V11_s601.npy: best S=7.986 min fx=0 fx=[2, 2, 0, 0, 2, 1, 2, 1, 1, 2, 1] deg=7 its=49717
+V=11 free start=p344/V11_s602.npy: best S=3.980 min fx=0 fx=[2, 2, 2, 2, 2, 3, 0, 0, 3, 2, 2] deg=4 its=50435
+V=11 free start=p344/V11_s603_fromCE.npy: best S=3.980 min fx=0 fx=[2, 3, 0, 0, 3, 2, 2, 2, 2, 2, 2] deg=4 its=52317
+V=11 free: OVERALL min_v fx = 0, fx = [2, 3, 0, 0, 3, 2, 2, 2, 2, 2, 2], deg = 4 (D = 10)

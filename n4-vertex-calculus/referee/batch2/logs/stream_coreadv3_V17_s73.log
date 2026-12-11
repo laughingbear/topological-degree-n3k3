@@ -1,0 +1,42 @@
+== /home/claude/pkg/batch2-review-2026-12-10/code/p331/coreadv3_V17_s73.npy: V=17 ==
+  V=17: 238 hyperplanes, 1646943 rays (from 2218636 triples) [32s]
+    rays 50000/1646943: incidences 864608, best so far N=1 N_fix=2 N'=0 [52s]
+    rays 100000/1646943: incidences 1685024, best so far N=1 N_fix=2 N'=0 [70s]
+    rays 150000/1646943: incidences 2512248, best so far N=1 N_fix=2 N'=0 [88s]
+    rays 200000/1646943: incidences 3334912, best so far N=1 N_fix=2 N'=0 [106s]
+    rays 250000/1646943: incidences 4155544, best so far N=1 N_fix=2 N'=0 [124s]
+    rays 300000/1646943: incidences 4997384, best so far N=1 N_fix=2 N'=0 [142s]
+    rays 350000/1646943: incidences 5822152, best so far N=1 N_fix=2 N'=0 [161s]
+    rays 400000/1646943: incidences 6661440, best so far N=1 N_fix=2 N'=0 [180s]
+    rays 450000/1646943: incidences 7486120, best so far N=1 N_fix=2 N'=0 [198s]
+    rays 500000/1646943: incidences 8325728, best so far N=1 N_fix=2 N'=0 [217s]
+    rays 550000/1646943: incidences 9148280, best so far N=1 N_fix=2 N'=0 [236s]
+    rays 600000/1646943: incidences 9986064, best so far N=1 N_fix=2 N'=0 [255s]
+    rays 650000/1646943: incidences 10807192, best so far N=1 N_fix=2 N'=0 [273s]
+    rays 700000/1646943: incidences 11642656, best so far N=1 N_fix=2 N'=0 [295s]
+    rays 750000/1646943: incidences 12462168, best so far N=1 N_fix=2 N'=0 [314s]
+    rays 800000/1646943: incidences 13283720, best so far N=1 N_fix=2 N'=0 [335s]
+    rays 850000/1646943: incidences 14092808, best so far N=1 N_fix=2 N'=0 [353s]
+    rays 900000/1646943: incidences 14903512, best so far N=1 N_fix=2 N'=0 [374s]
+    rays 950000/1646943: incidences 15712424, best so far N=1 N_fix=2 N'=0 [392s]
+    rays 1000000/1646943: incidences 16515440, best so far N=1 N_fix=2 N'=0 [413s]
+    rays 1050000/1646943: incidences 17318448, best so far N=1 N_fix=2 N'=0 [431s]
+    rays 1100000/1646943: incidences 18121592, best so far N=1 N_fix=2 N'=0 [451s]
+    rays 1150000/1646943: incidences 18930832, best so far N=1 N_fix=2 N'=0 [469s]
+    rays 1200000/1646943: incidences 19742432, best so far N=1 N_fix=2 N'=0 [488s]
+    rays 1250000/1646943: incidences 20549112, best so far N=1 N_fix=2 N'=0 [505s]
+    rays 1300000/1646943: incidences 21352520, best so far N=1 N_fix=2 N'=0 [523s]
+    rays 1350000/1646943: incidences 22159688, best so far N=1 N_fix=2 N'=0 [541s]
+    rays 1400000/1646943: incidences 22972904, best so far N=1 N_fix=2 N'=0 [558s]
+    rays 1450000/1646943: incidences 23776760, best so far N=1 N_fix=2 N'=0 [576s]
+    rays 1500000/1646943: incidences 24588152, best so far N=1 N_fix=2 N'=0 [593s]
+    rays 1550000/1646943: incidences 25394776, best so far N=1 N_fix=2 N'=0 [611s]
+    rays 1600000/1646943: incidences 26206160, best so far N=1 N_fix=2 N'=0 [629s]
+    rays 1646943/1646943: incidences 26972472, best so far N=1 N_fix=2 N'=0 [645s]
+  DONE: Zaslavsky cell count 3459228; cell-incidences evaluated 26972472; per-ray mismatches 0; exact incidence checks 5013742, smallest float-decided relative dot 7.2e-09; deg=9 q=55 [645s]
+  exact min N = 1; incidence histogram {1: 42460, 2: 136240, 3: 360860, 4: 1294006, 5: 2467668, 6: 3769594, 7: 3948800, 8: 3555176, 9: 3449684, 10: 3795708, 11: 2976816, 12: 1079456, 13: 96004}
+  exact min N_fix = 2; incidence histogram {2: 9204, 3: 90564, 4: 551794, 5: 1584846, 6: 2883364, 7: 3318390, 8: 3790382, 9: 3885114, 10: 4243572, 11: 3961872, 12: 1981154, 13: 552236, 14: 119580, 15: 400}
+  exact min N' = 0; incidence histogram {0: 25933216, 1: 1039256}
+  witness for min N=1: n = [0.580462, 0.377076, 0.439816, -0.572223]; sign-vector match True; direct recomputation N=1 N_fix=4 N'=0
+  witness for min N_fix=2: n = [0.550837, 0.441688, 0.43237, -0.560844]; sign-vector match True; direct recomputation N=2 N_fix=2 N'=0
+  witness for min N'=0: n = [0.465085, 0.107529, -0.793302, 0.377896]; sign-vector match True; direct recomputation N=4 N_fix=5 N'=0

@@ -1,5 +1,28 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-10, twenty-ninth addendum): Gale duality at a vertex — on C(7,4) and C(9,4) the signed count of crossing facets at
+> every vertex is at most k².** Fix a vertex v of a vertex map on C(V,4), V = 2k + 3, and count with signs the facets avoiding v whose cone contains ±C_v:
+> x_v. If x_v ≤ k² at every vertex for every odd V, the degree on cyclic 4-polytopes would be at most V²/8 + O(V). Projecting from C_v
+> turns x_v into a signed count of crossings of a planar path with free vertex heights; Gale duality turns that into the facets of one
+> simplicial polytope, with the signs as facet orientations and the heights as points. This proves x_v ≤ k² at V = 7 by hand and at
+> V = 9 by an exhaustive check over all 1,821,120 labelled simplicial 3-spheres on at most 8 vertices; Theorem C's map attains the bound,
+> and at V = 9 equality forces the Gale polytope to be C(8,4) (one of three labellings). Cold-reviewed twice (the reviewer re-enumerated the spheres by an independent exhaustive method). No novelty
+> is claimed. See [n4-gale-dual/](n4-gale-dual/README.md).
+
+> **New (2026-12-10, twenty-eighth addendum): the degree at a vertex — the q-refined bound, the every-direction identity, vertex lemmas,
+> the insertion calculus, Theorem C in closed form, and five counterexamples.** On C(V,4): deg < V(V−3)/8 + (3/8)·q with q the number
+> of negative facets (so the constant 1/8 for every family with q = o(V²)); the known identity 2·deg = n_0(n) + n_0(−n), read as a signed
+> count of antipodal crossings in the projection along ANY direction, gives deg ≤ F/4 + O(V) + ¼·N′(n) for every n; at every vertex
+> x_v + w_v = 2·deg, and removing a vertex obeys three exact identities; the conjecture "x_v ≤ k² at every vertex" (which would give 1/8
+> for all V) holds for every same-sign map; Theorem C's crossing facets at every vertex are exactly the k² pairs of arcs at even distance
+> (from the determinant formula 16·∏ sin(s_m − s_l) of the twentieth addendum). Five natural local statements are refuted by explicit maps. Cold-reviewed in three batches. No novelty is claimed. See
+> [n4-vertex-calculus/](n4-vertex-calculus/README.md).
+
+> **New (2026-12-10, note to the twenty-seventh addendum): a sharper block bound, |deg| ≤ U(V) − ⌊(V−4)/3⌋ − [V ≡ 0 (mod 3)].** In each
+> pentagon block of the staircase, the three cells next to the full columns contribute at most 1 together (fold lemma), not 2. The bound
+> is 6 = D(9) at V = 9, 18 at V = 13, 135 at V = 31; the constant stays 1/6. Cold-reviewed. See §6 of
+> [n4-pentagon-blocks/](n4-pentagon-blocks/README.md).
+
 > **New (2026-12-09, twenty-seventh addendum): on a cyclic 4-polytope with V vertices the degree is at most ⌊(V−4)(V+1)/6⌋.**
 > Seen from one vertex, the degree is a signed count over a staircase of facets; cutting the staircase into blocks of three rows —
 > the fans of pentagons — and applying the pentagon chain (k columns gain at most k + 1, for every k) to each block gives

@@ -1,0 +1,16 @@
+(A) C_i = Phi(i*pi*(V+1)/V) holds (V = 7..25).
+(B) sign det / prod sign sin over 20000 random 4-tuples takes the values {1} (a single constant => formula holds)
+    det/prod sin = 16.000000 and 16.000000 for two random 4-tuples (constant c = -16 expected)
+V= 7: at every vertex, crossing pairs == even-distance pairs (4 = k^2 = 4), all +1: True
+V= 9: at every vertex, crossing pairs == even-distance pairs (9 = k^2 = 9), all +1: True
+V=11: at every vertex, crossing pairs == even-distance pairs (16 = k^2 = 16), all +1: True
+V=13: at every vertex, crossing pairs == even-distance pairs (25 = k^2 = 25), all +1: True
+V=15: at every vertex, crossing pairs == even-distance pairs (36 = k^2 = 36), all +1: True
+V=17: at every vertex, crossing pairs == even-distance pairs (49 = k^2 = 49), all +1: True
+V=19: at every vertex, crossing pairs == even-distance pairs (64 = k^2 = 64), all +1: True
+V=21: at every vertex, crossing pairs == even-distance pairs (81 = k^2 = 81), all +1: True
+V=23: at every vertex, crossing pairs == even-distance pairs (100 = k^2 = 100), all +1: True
+V=25: at every vertex, crossing pairs == even-distance pairs (121 = k^2 = 121), all +1: True
+V=27: at every vertex, crossing pairs == even-distance pairs (144 = k^2 = 144), all +1: True
+V=29: at every vertex, crossing pairs == even-distance pairs (169 = k^2 = 169), all +1: True
+V=31: at every vertex, crossing pairs == even-distance pairs (196 = k^2 = 196), all +1: True

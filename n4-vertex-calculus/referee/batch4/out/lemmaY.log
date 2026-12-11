@@ -1,0 +1,14 @@
+--- P350-redo maps (claimed: V=9,11,13 at v=0: y = -5,-5,-8; deg(Gamma') = -2,-2,-4; deg in {0,1}) ---
+p350redo_V9: V=9 k=3  deg=1 (exact 1)  q=12  x_0=1 (exact 1, min |lam| 1.20e-02)  w_0=1  deg_B(+C_0)=-2 deg_B(-C_0)=-3 (exact -2,-3)  y_0=-5  deg(Gamma minus 0)=-2  checks: y=2deg'-x True, deg=deg'-dBm True, w=dBp-dBm True; -k=-3, -(2k-1)=-5
+p350redo_V11: V=11 k=4  deg=0 (exact 0)  q=23  x_0=1 (exact 1, min |lam| 3.83e-02)  w_0=-1  deg_B(+C_0)=-3 deg_B(-C_0)=-2 (exact -3,-2)  y_0=-5  deg(Gamma minus 0)=-2  checks: y=2deg'-x True, deg=deg'-dBm True, w=dBp-dBm True; -k=-4, -(2k-1)=-7
+   NOTE deg = 0: the reflected map also has deg = 0 and y_0 = 5; the sign of y_0 is a convention here.
+p350redo_V13: V=13 k=5  deg=0 (exact 0)  q=35  x_0=0 (exact 0, min |lam| 1.79e-02)  w_0=0  deg_B(+C_0)=-4 deg_B(-C_0)=-4 (exact -4,-4)  y_0=-8  deg(Gamma minus 0)=-4  checks: y=2deg'-x True, deg=deg'-dBm True, w=dBp-dBm True; -k=-5, -(2k-1)=-9
+   NOTE deg = 0: the reflected map also has deg = 0 and y_0 = 8; the sign of y_0 is a convention here.
+
+--- own minimiser of y_0 (deg >= 0 orientation), then with deg >= 1 enforced ---
+V=9 k=3 deg>=1 enforced=False: min y_0 = -5  (-k=-3, bound -(2k-1)=-5)  at deg=1, deg(Gamma')=-2, x_0=1, (dBp,dBm)=(-2,-3); evals 410480; y-histogram {-5: 67163, -4: 30393, -3: 56351, -2: 52897, -1: 86882, 0: 94672, 1: 16912, 2: 2401, 3: 2787, 4: 22}
+V=9 k=3 deg>=1 enforced=True: min y_0 = -5  (-k=-3, bound -(2k-1)=-5)  at deg=1, deg(Gamma')=-2, x_0=1, (dBp,dBm)=(-2,-3); evals 440944; y-histogram {-5: 73473, -4: 13191, -3: 60601, -2: 42544, -1: 103305, 0: 27929, 1: 9726, 2: 912, 3: 853, 4: 13}
+V=11 k=4 deg>=1 enforced=False: min y_0 = -7  (-k=-4, bound -(2k-1)=-7)  at deg=1, deg(Gamma')=-3, x_0=1, (dBp,dBm)=(-3,-4); evals 313306; y-histogram {-7: 45674, -6: 24765, -5: 32590, -4: 28020, -3: 26256, -2: 36425, -1: 50749, 0: 48342, 1: 10581, 2: 2811, 3: 3113, 4: 1345, 5: 2608, 6: 27}
+V=11 k=4 deg>=1 enforced=True: min y_0 = -6  (-k=-4, bound -(2k-1)=-7)  at deg=1, deg(Gamma')=-2, x_0=2, (dBp,dBm)=(-3,-3); evals 357474; y-histogram {-6: 58195, -5: 29707, -4: 33784, -3: 34031, -2: 46203, -1: 59237, 0: 22268, 1: 5983, 2: 1085, 3: 619, 4: 349, 5: 293, 6: 3}
+V=13 k=5 deg>=1 enforced=False: min y_0 = -9  (-k=-5, bound -(2k-1)=-9)  at deg=0, deg(Gamma')=-4, x_0=1, (dBp,dBm)=(-5,-4); evals 276257; y-histogram {-9: 37980, -8: 10245, -7: 26862, -6: 14562, -5: 20292, -4: 21260, -3: 25426, -2: 32442, -1: 37966, 0: 32958, 1: 8104, 2: 2570, 3: 1587, 4: 1198, 5: 845, 6: 873, 7: 421, 8: 662, 9: 4}
+V=13 k=5 deg>=1 enforced=True: min y_0 = -9  (-k=-5, bound -(2k-1)=-9)  at deg=1, deg(Gamma')=-3, x_0=3, (dBp,dBm)=(-5,-4); evals 297912; y-histogram {-9: 25668, -8: 12212, -7: 25949, -6: 16612, -5: 21667, -4: 21120, -3: 26940, -2: 33655, -1: 40191, 0: 17290, 1: 4878, 2: 1132, 3: 535, 4: 305, 5: 279, 6: 213, 7: 154, 8: 102}

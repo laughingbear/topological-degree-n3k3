@@ -1,0 +1,34 @@
+(0) 2D model vs 4D x_v: 960 vertices, mismatches 0
+(A) N=6: 6 H-sets, adjacent H-pairs by type (|di|,|dj|) {(0, 1): 3, (1, 1): 2, (1, 0): 3}, violations 0
+(A) N=8: 15 H-sets, adjacent H-pairs by type (|di|,|dj|) {(0, 1): 10, (1, 1): 4, (1, 0): 10}, violations 0
+(A) N=10: 28 H-sets, adjacent H-pairs by type (|di|,|dj|) {(0, 1): 21, (1, 1): 6, (1, 0): 21}, violations 0
+(A) N=12: 45 H-sets, adjacent H-pairs by type (|di|,|dj|) {(0, 1): 36, (1, 1): 8, (1, 0): 36}, violations 0
+(A) N=14: 66 H-sets, adjacent H-pairs by type (|di|,|dj|) {(0, 1): 55, (1, 1): 10, (1, 0): 55}, violations 0
+(A) N=16: 91 H-sets, adjacent H-pairs by type (|di|,|dj|) {(0, 1): 78, (1, 1): 12, (1, 0): 78}, violations 0
+
+V=7 (N=6): 1000 paths, 192 with a crossing; U histogram {0: 808, 1: 100, 2: 73, 3: 16, 4: 3}
+  Plucker identity worst residual 1.29e-13; genericity<=>Gale bases failures 0
+  D1 failures 0, D2 failures 0 (worst lambda/alpha ratio spread 2.0e-13), D3 failures 0
+  cone not pointed/full-dim although a pair crosses: 0
+  #vertices of P (paths with a crossing): {3: 83, 4: 82, 5: 25, 6: 2};  #facets of P: {3: 83, 4: 82, 5: 25, 6: 2}
+  D3': adjacent H-facet pairs by ((|di|,|dj|), iota product): {((0, 1), -1): 38, ((1, 0), -1): 43, ((1, 1), -1): 16}; failures 0
+  D4(ii): 960 random visibility patterns, 192 link cycles total, patterns with >2 changes around some link: 0; links not cycles: 0
+  time 1s
+
+V=9 (N=8): 1000 paths, 352 with a crossing; U histogram {0: 648, 1: 103, 2: 120, 3: 68, 4: 43, 5: 13, 6: 3, 7: 1, 8: 1}
+  Plucker identity worst residual 2.44e-13; genericity<=>Gale bases failures 0
+  D1 failures 0, D2 failures 0 (worst lambda/alpha ratio spread 2.5e-13), D3 failures 0
+  cone not pointed/full-dim although a pair crosses: 0
+  #vertices of P (paths with a crossing): {5: 36, 6: 95, 7: 132, 8: 89};  #facets of P: {5: 36, 8: 67, 9: 28, 11: 38, 12: 62, 13: 29, 14: 11, 15: 34, 16: 24, 17: 17, 18: 5, 19: 1}
+  D3': adjacent H-facet pairs by ((|di|,|dj|), iota product): {((0, 1), -1): 130, ((1, 0), -1): 116, ((1, 1), -1): 48}; failures 0
+  D4(ii): 1760 random visibility patterns, 6339 link cycles total, patterns with >2 changes around some link: 0; links not cycles: 0
+  time 3s
+
+V=11 (N=10): 1000 paths, 457 with a crossing; U histogram {0: 543, 1: 80, 2: 116, 3: 66, 4: 71, 5: 58, 6: 29, 7: 18, 8: 10, 9: 3, 10: 4, 13: 2}
+  Plucker identity worst residual 9.17e-13; genericity<=>Gale bases failures 0
+  D1 failures 0, D2 failures 0 (worst lambda/alpha ratio spread 5.8e-13), D3 failures 0
+  cone not pointed/full-dim although a pair crosses: 0
+  #vertices of P (paths with a crossing): {7: 23, 8: 69, 9: 133, 10: 232};  #facets of P: {7: 23, 12: 39, 15: 15, 16: 15, 17: 9, 20: 32, 21: 9, 23: 23, 24: 28, 25: 8, 26: 8, 27: 9, 28: 17, 29: 16, 30: 1, 31: 9, 32: 21, 33: 16, 34: 4, 35: 29, 36: 25, 37: 12, 38: 9, 39: 10, 40: 20, 41: 13, 42: 8, 43: 12, 44: 10, 45: 4, 46: 2, 47: 1}
+  D3': adjacent H-facet pairs by ((|di|,|dj|), iota product): {((0, 1), -1): 297, ((1, 0), -1): 252, ((1, 1), -1): 70}; failures 0
+  D4(ii): 2285 random visibility patterns, 50412 link cycles total, patterns with >2 changes around some link: 0; links not cycles: 0
+  time 7s

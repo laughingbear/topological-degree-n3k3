@@ -1,0 +1,25 @@
+/home/claude/pkg/batch3-review-2026-12-10/code/referee-scripts/exact_enum.py:10: SyntaxWarning: invalid escape sequence '\E'
+  signs of D\E on u are exact and nonzero; the hyperplanes in E are lines in the oriented 2-plane P = L^perp, sorted by
+== /home/claude/pkg/batch3-review-2026-12-10/code/p339/flat_V15_anneal_s24_or.npy: V=15 ==
+  V=15: 180 hyperplanes, 668295 rays (from 955860 triples) [19s]
+    rays 50000/668295: incidences 856644, best so far N=1 N_fix=5 N'=0 [46s]
+    rays 100000/668295: incidences 1685564, best so far N=0 N_fix=4 N'=0 [70s]
+    rays 150000/668295: incidences 2532076, best so far N=0 N_fix=4 N'=0 [96s]
+    rays 200000/668295: incidences 3363196, best so far N=0 N_fix=4 N'=0 [123s]
+    rays 250000/668295: incidences 4200604, best so far N=0 N_fix=4 N'=0 [149s]
+    rays 300000/668295: incidences 5035868, best so far N=0 N_fix=4 N'=0 [175s]
+    rays 350000/668295: incidences 5868404, best so far N=0 N_fix=4 N'=0 [198s]
+    rays 400000/668295: incidences 6681060, best so far N=0 N_fix=4 N'=0 [222s]
+    rays 450000/668295: incidences 7488908, best so far N=0 N_fix=4 N'=0 [245s]
+    rays 500000/668295: incidences 8294740, best so far N=0 N_fix=4 N'=0 [266s]
+    rays 550000/668295: incidences 9106628, best so far N=0 N_fix=4 N'=0 [290s]
+    rays 600000/668295: incidences 9917740, best so far N=0 N_fix=4 N'=0 [311s]
+    rays 650000/668295: incidences 10727828, best so far N=0 N_fix=4 N'=0 [334s]
+    rays 668295/668295: incidences 11027940, best so far N=0 N_fix=4 N'=0 [343s]
+  DONE: Zaslavsky cell count 1426710; cell-incidences evaluated 11027940; per-ray mismatches 0; exact incidence checks 2043810, smallest float-decided relative dot 3.0e-08; deg=16 q=28 [343s]
+  exact min N = 0; incidence histogram {0: 7136, 1: 133400, 2: 753294, 3: 1615898, 4: 1536554, 5: 1166654, 6: 1076982, 7: 764538, 8: 835260, 9: 668036, 10: 502902, 11: 399906, 12: 341690, 13: 252874, 14: 216604, 15: 171516, 16: 156044, 17: 123848, 18: 105948, 19: 83840, 20: 56380, 21: 28428, 22: 21580, 23: 8628}
+  exact min N_fix = 4; incidence histogram {4: 9144, 5: 113074, 6: 503878, 7: 1156234, 8: 1262362, 9: 1371626, 10: 1328422, 11: 1087110, 12: 878192, 13: 662722, 14: 547314, 15: 395952, 16: 361646, 17: 317846, 18: 240522, 19: 179580, 20: 149496, 21: 128452, 22: 103456, 23: 85680, 24: 60576, 25: 35712, 26: 25824, 27: 12988, 28: 7252, 29: 2880}
+  exact min N' = 0; incidence histogram {0: 3826136, 1: 2300206, 2: 1429938, 3: 1022368, 4: 596828, 5: 469068, 6: 362476, 7: 266996, 8: 213936, 9: 136854, 10: 112210, 11: 97808, 12: 78852, 13: 52632, 14: 33548, 15: 19020, 16: 7312, 17: 1512, 18: 240}
+  witness for min N=0: n = [0.311675, -0.385014, -0.483186, -0.72191]; sign-vector match True; direct recomputation N=0 N_fix=7 N'=0
+  witness for min N_fix=4: n = [0.806464, 0.507229, -0.091778, -0.289673]; sign-vector match True; direct recomputation N=1 N_fix=4 N'=0
+  witness for min N'=0: n = [0.697087, 0.164825, -0.539524, -0.442511]; sign-vector match True; direct recomputation N=5 N_fix=7 N'=0

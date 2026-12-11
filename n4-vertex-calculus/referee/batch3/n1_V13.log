@@ -1,0 +1,6 @@
+V=13 restart 0: best |W cap P| = 35 (|W cap Q| = 15, |W| = 50, deg = 10), its 522252
+V=13 restart 1: best |W cap P| = 33 (|W cap Q| = 15, |W| = 48, deg = 9), its 513139
+V=13 restart 2: best |W cap P| = 36 (|W cap Q| = 14, |W| = 50, deg = 11), its 765666
+V=13 restart 3: best |W cap P| = 35 (|W cap Q| = 15, |W| = 50, deg = 10), its 759240
+V=13 restart 4: best |W cap P| = 36 (|W cap Q| = 14, |W| = 50, deg = 11), its 644075
+V=13: overall best 36 vs package 36 (law (3k^2-k+2)/2); F/2 = 32.5

@@ -1,0 +1,46 @@
+V=17 k=7 D=28 deg=23 (threshold D-(k-1)=22) q=16
+claimed fx = (7, 5, 7, 4, 10, 4, 7, 4, 7, 6, 4, 4, 4, 5, 4, 4, 4); claimed min N' next to every vertex >= 4, = 4 at the minimising vertices
+v= 0: fx= 7  exact-cell min N' =  7 (max 10, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 2.5e-13)  x_v=40 w_v=6
+v= 1: fx= 5  exact-cell min N' =  5 (max 8, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 5.3e-13)  x_v=40 w_v=6
+v= 2: fx= 7  exact-cell min N' =  7 (max 10, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 2.3e-13)  x_v=40 w_v=6
+v= 3: fx= 4  exact-cell min N' =  4 (max 7, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 1.9e-14)  x_v=39 w_v=7
+v= 4: fx=10  exact-cell min N' = 10 (max 14, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 2.6e-13)  x_v=41 w_v=5
+v= 5: fx= 4  exact-cell min N' =  4 (max 9, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 3.7e-13)  x_v=39 w_v=7
+v= 6: fx= 7  exact-cell min N' =  7 (max 11, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 1.3e-13)  x_v=39 w_v=7
+v= 7: fx= 4  exact-cell min N' =  5 (max 8, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 2.9e-13)  x_v=39 w_v=7
+v= 8: fx= 7  exact-cell min N' =  7 (max 12, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 1.1e-13)  x_v=39 w_v=7
+v= 9: fx= 6  exact-cell min N' =  6 (max 11, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 1.1e-13)  x_v=41 w_v=5
+v=10: fx= 4  exact-cell min N' =  4 (max 9, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 1.4e-13)  x_v=41 w_v=5
+v=11: fx= 4  exact-cell min N' =  4 (max 8, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 1.3e-13)  x_v=41 w_v=5
+v=12: fx= 4  exact-cell min N' =  4 (max 8, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 9.3e-14)  x_v=41 w_v=5
+v=13: fx= 5  exact-cell min N' =  5 (max 10, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 3.6e-13)  x_v=42 w_v=4
+v=14: fx= 4  exact-cell min N' =  4 (max 7, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 2.0e-14)  x_v=42 w_v=4
+v=15: fx= 4  exact-cell min N' =  4 (max 7, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 2.7e-13)  x_v=40 w_v=6
+v=16: fx= 4  exact-cell min N' =  4 (max 8, 5320 probes, 42 circles, 1178 arrangement vertices; 4D cross-check ok, min |lam| 5.5e-13)  x_v=41 w_v=5
+fx = (7, 5, 7, 4, 10, 4, 7, 4, 7, 6, 4, 4, 4, 5, 4, 4, 4)  min fx = 4
+min N' next to each vertex = (7, 5, 7, 4, 10, 4, 7, 5, 7, 6, 4, 4, 4, 5, 4, 4, 4)  => min over vertices = 4
+   exact rational check v=3: x_v=39 fixP=39 fixQ=0 min |Cramer coeff| = 2.05e-02  (float x_v = 39)
+   exact rational check v=5: x_v=39 fixP=40 fixQ=1 min |Cramer coeff| = 2.06e-02  (float x_v = 39)
+   exact rational check v=7: x_v=39 fixP=40 fixQ=1 min |Cramer coeff| = 7.94e-03  (float x_v = 39)
+fx vector and deg unchanged under 50/50 perturbations of size 1e-7
+
+--- edge midpoints C_v + C_{v+1}: min N' in adjacent cells (4D evaluation at rho + 1e-7 delta, sector probes + random) ---
+edge (0,1): 15 circles, min N' = 4 (min |lam| 2.7e-10)
+edge (1,2): 15 circles, min N' = 5 (min |lam| 2.5e-10)
+edge (2,3): 15 circles, min N' = 4 (min |lam| 3.5e-10)
+edge (3,4): 15 circles, min N' = 8 (min |lam| 4.8e-11)
+edge (4,5): 15 circles, min N' = 9 (min |lam| 1.8e-10)
+edge (5,6): 15 circles, min N' = 2 (min |lam| 3.0e-10)
+edge (6,7): 15 circles, min N' = 0 (min |lam| 2.6e-10)
+edge (7,8): 15 circles, min N' = 0 (min |lam| 2.6e-10)
+edge (8,9): 15 circles, min N' = 4 (min |lam| 8.5e-11)
+edge (9,10): 15 circles, min N' = 5 (min |lam| 5.3e-11)
+edge (10,11): 15 circles, min N' = 1 (min |lam| 1.6e-10)
+edge (11,12): 15 circles, min N' = 4 (min |lam| 1.9e-10)
+edge (12,13): 15 circles, min N' = 3 (min |lam| 1.9e-10)
+edge (13,14): 15 circles, min N' = 1 (min |lam| 2.2e-11)
+edge (14,15): 15 circles, min N' = 7 (min |lam| 1.1e-10)
+edge (15,16): 15 circles, min N' = 7 (min |lam| 1.6e-10)
+edge (16,0): 15 circles, min N' = 0 (min |lam| 2.1e-10)
+edges with N' = 0 nearby: [6, 7, 16]  (claimed: v = 6, 7, 16)
+random directions: zero share 0.99% of 200000 (claimed 1.02%); N' histogram (first values) {0: 1982, 1: 2378, 2: 6527, 3: 7463, 4: 23366, 5: 26602, 6: 29293, 7: 30897, 8: 26723, 9: 19853, 10: 10809, 11: 7002, 12: 4377, 13: 2036, 14: 659, 15: 30, 16: 3}

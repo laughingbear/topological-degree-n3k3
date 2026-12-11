@@ -1,0 +1,18 @@
+A. Gale dictionary
+   N=6: 126 paths with crossings, 207 crossing pairs, 66 adjacent H-pairs, 630 (y, face) cycle checks
+   N=8: 206 paths with crossings, 539 crossing pairs, 218 adjacent H-pairs, 19190 (y, face) cycle checks
+   N=10: 262 paths with crossings, 1093 crossing pairs, 456 adjacent H-pairs, 159025 (y, face) cycle checks
+B. V = 7
+   (U, Phi) on the paths tested exactly: {(0, 0): 113, (1, 1): 40, (2, 2): 36, (3, 3): 9, (4, 2): 25, (4, 4): 1, (5, 3): 1} ; U = 5 crossing sets: {((1, 3), (1, 4), (1, 5), (2, 5), (3, 5))}
+C. F9 over all labelled spheres
+   47 spheres, 1821120 labellings; max Phi_face = 9; spheres reaching 9: [(44, 8, 20, 48)]
+   extremal sphere isomorphic to C(8,4): True
+D. V = 9 consistency
+   vertices checked: 368
+   Theorem C (V = 9): Phi_face = 9, U = 9, 20 facets at every vertex
+
+ALL CHECKS PASSED
+
+real	0m35.256s
+user	0m29.032s
+sys	0m6.114s

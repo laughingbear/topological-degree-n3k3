@@ -1,0 +1,5 @@
+own climbs: 400, max U reached 5, U = 5 paths 278
+  U = 5 types (crossing set, iota): {(((1, 3), (1, 4), (1, 5), (2, 5), (3, 5)), (-1, 1, -1, 1, -1)): 145, (((1, 3), (1, 4), (1, 5), (2, 5), (3, 5)), (1, -1, 1, -1, 1)): 133}
+  Phi_LP on U = 5 paths: {3: 278};  iota alternates along the five consecutive hexagon edges: 278/278
+  Farkas certificate supports for eta = iota: {((1, 4), (1, 5), (2, 5), (3, 5)): 189, ((1, 3), (1, 4), (1, 5), (2, 5)): 89}
+stored P352 paths (v7probe_s3521.json keep, 13): (cross, iota, my Phi, their U, their Phi) -> count: {(((1, 3), (1, 4), (1, 5), (2, 5), (3, 5)), (1, -1, 1, -1, 1), 3, 5, 3): 3, (((1, 3), (1, 4), (1, 5), (2, 5), (3, 5)), (-1, 1, -1, 1, -1), 3, 5, 3): 10}

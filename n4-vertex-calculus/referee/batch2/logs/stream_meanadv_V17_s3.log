@@ -1,0 +1,42 @@
+== /home/claude/pkg/batch2-review-2026-12-10/code/p331/meanadv_V17_s3.npy: V=17 ==
+  V=17: 238 hyperplanes, 1646943 rays (from 2218636 triples) [37s]
+    rays 50000/1646943: incidences 864608, best so far N=1 N_fix=3 N'=0 [64s]
+    rays 100000/1646943: incidences 1685024, best so far N=1 N_fix=3 N'=0 [86s]
+    rays 150000/1646943: incidences 2512248, best so far N=1 N_fix=3 N'=0 [109s]
+    rays 200000/1646943: incidences 3334912, best so far N=1 N_fix=2 N'=0 [129s]
+    rays 250000/1646943: incidences 4155544, best so far N=1 N_fix=2 N'=0 [149s]
+    rays 300000/1646943: incidences 4997384, best so far N=1 N_fix=2 N'=0 [169s]
+    rays 350000/1646943: incidences 5822152, best so far N=1 N_fix=2 N'=0 [190s]
+    rays 400000/1646943: incidences 6661440, best so far N=1 N_fix=2 N'=0 [211s]
+    rays 450000/1646943: incidences 7486120, best so far N=1 N_fix=2 N'=0 [233s]
+    rays 500000/1646943: incidences 8325728, best so far N=1 N_fix=2 N'=0 [256s]
+    rays 550000/1646943: incidences 9148280, best so far N=1 N_fix=2 N'=0 [277s]
+    rays 600000/1646943: incidences 9986064, best so far N=1 N_fix=2 N'=0 [300s]
+    rays 650000/1646943: incidences 10807192, best so far N=1 N_fix=2 N'=0 [323s]
+    rays 700000/1646943: incidences 11642656, best so far N=1 N_fix=2 N'=0 [345s]
+    rays 750000/1646943: incidences 12462168, best so far N=1 N_fix=2 N'=0 [366s]
+    rays 800000/1646943: incidences 13283720, best so far N=1 N_fix=2 N'=0 [387s]
+    rays 850000/1646943: incidences 14092808, best so far N=1 N_fix=2 N'=0 [406s]
+    rays 900000/1646943: incidences 14903512, best so far N=1 N_fix=2 N'=0 [428s]
+    rays 950000/1646943: incidences 15712424, best so far N=1 N_fix=2 N'=0 [451s]
+    rays 1000000/1646943: incidences 16515440, best so far N=1 N_fix=2 N'=0 [469s]
+    rays 1050000/1646943: incidences 17318448, best so far N=1 N_fix=2 N'=0 [490s]
+    rays 1100000/1646943: incidences 18121592, best so far N=1 N_fix=2 N'=0 [510s]
+    rays 1150000/1646943: incidences 18930832, best so far N=1 N_fix=2 N'=0 [531s]
+    rays 1200000/1646943: incidences 19742432, best so far N=1 N_fix=2 N'=0 [550s]
+    rays 1250000/1646943: incidences 20549112, best so far N=1 N_fix=2 N'=0 [569s]
+    rays 1300000/1646943: incidences 21352520, best so far N=1 N_fix=2 N'=0 [589s]
+    rays 1350000/1646943: incidences 22159688, best so far N=1 N_fix=2 N'=0 [609s]
+    rays 1400000/1646943: incidences 22972904, best so far N=1 N_fix=2 N'=0 [628s]
+    rays 1450000/1646943: incidences 23776760, best so far N=1 N_fix=2 N'=0 [649s]
+    rays 1500000/1646943: incidences 24588152, best so far N=1 N_fix=2 N'=0 [669s]
+    rays 1550000/1646943: incidences 25394776, best so far N=1 N_fix=2 N'=0 [688s]
+    rays 1600000/1646943: incidences 26206160, best so far N=1 N_fix=2 N'=0 [708s]
+    rays 1646943/1646943: incidences 26972472, best so far N=1 N_fix=2 N'=0 [725s]
+  DONE: Zaslavsky cell count 3459228; cell-incidences evaluated 26972472; per-ray mismatches 0; exact incidence checks 5013742, smallest float-decided relative dot 1.4e-08; deg=11 q=50 [725s]
+  exact min N = 1; incidence histogram {1: 23472, 2: 91140, 3: 276364, 4: 624330, 5: 1283956, 6: 1625660, 7: 1466372, 8: 1547132, 9: 2105844, 10: 2407938, 11: 2595638, 12: 3022560, 13: 2928156, 14: 2560054, 15: 1534996, 16: 2278510, 17: 411050, 18: 189300}
+  exact min N_fix = 2; incidence histogram {2: 952, 3: 31816, 4: 119780, 5: 223740, 6: 659308, 7: 1231354, 8: 1533852, 9: 1680870, 10: 1923478, 11: 2387320, 12: 3023272, 13: 2930208, 14: 2997610, 15: 2827922, 16: 2747650, 17: 1375862, 18: 668672, 19: 418118, 20: 190688}
+  exact min N' = 0; incidence histogram {0: 11691260, 1: 5819430, 2: 3990650, 3: 3362968, 4: 1094860, 5: 754798, 6: 258506}
+  witness for min N=1: n = [0.729076, 0.280879, -0.086399, 0.618135]; sign-vector match True; direct recomputation N=1 N_fix=3 N'=0
+  witness for min N_fix=2: n = [0.702088, 0.235614, -0.053948, 0.669812]; sign-vector match True; direct recomputation N=1 N_fix=2 N'=0
+  witness for min N'=0: n = [0.30563, -0.342638, 0.608687, -0.647062]; sign-vector match True; direct recomputation N=10 N_fix=12 N'=0

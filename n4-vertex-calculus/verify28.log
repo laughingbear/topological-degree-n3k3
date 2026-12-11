@@ -1,0 +1,21 @@
+A. Theorem C (closed form)
+   done; failures so far: 0
+B. Random maps
+   random maps checked: 320 ; failures so far: 0
+C. Certificates
+   V1_counterexample_V11.npy: V=11 deg=7 (D-(k-1) = 7) q=11 fx=[1, 1, 1, 1, 2, 1, 2, 2, 2, 1, 1] min fx=1
+   V1prime_c1_counterexample_V13.npy: V=13 deg=11 (D-(k-1) = 11) q=17 fx=[2, 4, 3, 2, 2, 2, 2, 3, 4, 5, 4, 2, 7] min fx=2
+   V1prime_c1_counterexample_V15.npy: V=15 deg=16 (D-(k-1) = 16) q=25 fx=[3, 3, 2, 4, 4, 4, 3, 6, 4, 2, 2, 2, 2, 2, 2] min fx=2
+   V1second_c3_counterexample_V17.npy: V=17 deg=23 (D-(k-1) = 22) q=16 fx=[7, 5, 7, 4, 10, 4, 7, 4, 7, 6, 4, 4, 4, 5, 4, 4, 4] min fx=4
+   lemmaY_counterexample_V9: deg=1 y_0=-5 (-k = -3, floor -(2k-1) = -5) deg(G minus 0)=-2 x_0=1
+   lemmaY_counterexample_V11: deg=1 y_0=-7 (-k = -4, floor -(2k-1) = -7) deg(G minus 0)=-3 x_0=1
+   lemmaY_counterexample_V13: deg=1 y_0=-9 (-k = -5, floor -(2k-1) = -9) deg(G minus 0)=-3 x_0=3
+   R1star_tight_mixed_V9_deg5.npy: V=9 deg=5 (D=6) q=5 max x_v=9 (k^2 = 9)
+   R1star_tight_mixed_V11_deg9.npy: V=11 deg=9 (D=10) q=5 max x_v=16 (k^2 = 16)
+   per-row two-sided ("lune") excess, max over the three near-extremal certificates: (np.int64(4), 'V1prime_c1_counterexample_V15.npy', 4, 6)
+
+ALL CHECKS PASSED
+
+real	0m4.945s
+user	0m4.832s
+sys	0m0.042s

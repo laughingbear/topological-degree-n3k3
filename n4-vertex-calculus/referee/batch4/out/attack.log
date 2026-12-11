@@ -1,0 +1,30 @@
+--- (A) 4D attack, deg >= D-1 ---
+{'V': 9, 'seed': 1, 'start': 'random', 'states': 398038, 'max_excess': 0, 'climb_s': 4.8, 'bylevel': {3: 8, 4: 8, 5: 9, 6: 9}}
+{'V': 9, 'seed': 2, 'start': 'random', 'states': 394082, 'max_excess': 0, 'climb_s': 1.0, 'bylevel': {3: 8, 4: 8, 5: 9, 6: 9}}
+{'V': 9, 'seed': 3, 'start': 'thmc', 'states': 403720, 'max_excess': 0, 'climb_s': None, 'bylevel': {3: 8, 4: 8, 5: 9, 6: 9}}
+{'V': 11, 'seed': 1, 'start': 'random', 'states': 295064, 'max_excess': 0, 'climb_s': 8.2, 'bylevel': {7: 14, 8: 15, 9: 16, 10: 16}}
+{'V': 11, 'seed': 2, 'start': 'random', 'states': 304461, 'max_excess': 0, 'climb_s': 18.2, 'bylevel': {7: 14, 8: 15, 9: 15, 10: 16}}
+{'V': 11, 'seed': 3, 'start': 'thmc', 'states': 317968, 'max_excess': 0, 'climb_s': 0.0, 'bylevel': {7: 14, 8: 15, 9: 16, 10: 16}}
+--- (B) open-path attack: anneal planar path, exact max over heights ---
+V=7 k^2=4: best exact Phi(gamma) = 4 (U = 4) over 31659 planar paths; Phi histogram {1: 4394, 2: 9511, 3: 13398, 4: 4356}
+Traceback (most recent call last):
+  File "/home/claude/ref/attack_r1star.py", line 88, in <module>
+    (Phi, U, g), ne, hist = attack_openpath(V, secs, seed)
+                            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/claude/ref/attack_r1star.py", line 65, in attack_openpath
+    cur, Phi, U = val(g); best = (Phi, U, g.copy()); t0 = time.time(); ne = 0; hist = {}
+                  ~~~^^^
+  File "/home/claude/ref/attack_r1star.py", line 63, in val
+    tab = pair_table(g); Phi, m, h, U = Phi_exact(tab, max_flips=4)
+                                        ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/claude/ref/check_p351_data.py", line 43, in Phi_exact
+    ok, h = realisable(tab, keys, eta)
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/claude/ref/check_p351_data.py", line 26, in realisable
+    n1 = max(max(k_) for k_ in keys) + 1
+         ~~~^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+--- (A) 4D attack, deg >= D-1 ---
+--- (B) open-path attack: anneal planar path, exact max over heights ---
+V=9 k^2=9: best exact Phi(gamma) = 9 (U = 9) over 46973 planar paths; Phi histogram {0: 380, 1: 432, 2: 1948, 3: 3409, 4: 7208, 5: 8670, 6: 7201, 7: 8893, 8: 4926, 9: 3906}
+V=9 k^2=9: best exact Phi(gamma) = 9 (U = 9) over 46375 planar paths; Phi histogram {0: 235, 1: 328, 2: 1651, 3: 2876, 4: 6636, 5: 7935, 6: 7720, 7: 9106, 8: 4993, 9: 4895}

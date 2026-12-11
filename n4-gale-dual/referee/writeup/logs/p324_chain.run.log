@@ -1,0 +1,6 @@
+six-point GP sign maps: 3840
+seven-point GP sign maps (extensions): 3486720 ; state pairs with at least one extension: 460800 [13s]
+start gains g(s):  {-1: 216, 0: 3408, 1: 216}
+block max, k = 1..40: [3, 3, 5, 5, 7, 7, 9, 9, 11, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+block max - k: [2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+law k+1+[k odd] holds for k<=40: False

@@ -1,0 +1,4 @@
+V=12 Q=19: max deg = 10  [9s]
+V=12 Q=20: max deg = 9  [38s]
+V=12 Q=21: max deg = 9  [72s]
+FRONTIER 12 [(19, 10), (20, 9), (21, 9)]

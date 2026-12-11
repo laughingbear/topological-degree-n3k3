@@ -1,0 +1,7 @@
+H-edges (label pair -> arc pair): {'45': (1, 3), '25': (1, 4), '23': (1, 5), '05': (2, 4), '03': (2, 5), '01': (3, 5)}
+(a) max |E(P) cap H| over all polygons on subsets of {0..5}: 5; polygons with 5: [((0, 1, 4, 5, 2, 3), [(1, 3), (1, 4), (1, 5), (2, 5), (3, 5)], 'consecutive')]
+(b) 6000 random paths (7s); (U, Phi) histogram: {(0, 0): 4351, (1, 1): 809, (2, 2): 671, (3, 3): 136, (4, 2): 32, (4, 4): 1}
+    U >= 5 paths: 0; types (crossing set, iota): {}
+    (LP-realisable, two-arc) counts over all patterns of paths with U >= 3: {(True, True): 1550, (False, False): 66}
+    max Phi = 4; Phi = 4 only at U = [4]; Phi at U = 5: []
+    Theorem C V=7: (U, Phi_LP, x_v) per vertex: [(4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4), (4, 4, 4)]

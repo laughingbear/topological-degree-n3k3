@@ -1,0 +1,12 @@
+n=5: closed pseudomanifolds containing 0123: 1; with all 5 vertices, edge links cycles, vertex links 2-spheres: 1; isomorphism classes: 1; facet counts {5: 1}; orbit sizes [1]; 0s
+n=6: closed pseudomanifolds containing 0123: 16; with all 6 vertices, edge links cycles, vertex links 2-spheres: 14; isomorphism classes: 2; facet counts {8: 1, 9: 1}; orbit sizes [10, 15]; 0s
+n=7: closed pseudomanifolds containing 0123: 807; with all 7 vertices, edge links cycles, vertex links 2-spheres: 762; isomorphism classes: 5; facet counts {11: 1, 12: 2, 13: 1, 14: 1}; orbit sizes [105, 360, 420, 630, 630]; 0s
+n=8: closed pseudomanifolds containing 0123: 362272; with all 8 vertices, edge links cycles, vertex links 2-spheres: 131376; isomorphism classes: 39; facet counts {14: 3, 15: 5, 16: 8, 17: 8, 18: 6, 19: 5, 20: 4}; orbit sizes [105, 672, 2520, 2520, 3360, 3360, 3360, 3360, 5040, 5040, 5040, 5040, 6720, 10080, 10080, 10080, 10080, 10080, 10080, 10080, 10080, 10080, 10080, 20160, 20160, 20160, 20160, 20160, 20160, 20160, 20160, 20160, 20160, 20160, 20160, 20160, 40320, 40320, 40320]; 76s
+   closed pseudomanifolds on 8 vertices that are NOT manifolds (labelled, containing 0123): 227328
+PL-sphere certificates (reduced to boundary of the 4-simplex by bistellar flips): 47 / 47
+by n:  {5: 1, 6: 2, 7: 5, 8: 39}
+package spheres: 47 ; own classes: 47 ; canonical forms equal as sets: True ; package duplicates: 0
+   package sphere 13 has 20 facets (neighbourly)
+   package sphere 18 has 20 facets (neighbourly)
+   package sphere 22 has 20 facets (neighbourly)
+   package sphere 44 has 20 facets (neighbourly)

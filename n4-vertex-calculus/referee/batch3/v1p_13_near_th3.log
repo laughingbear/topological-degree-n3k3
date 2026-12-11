@@ -1,0 +1,9 @@
+V=13 near start=thmc: best S=5.965 min fx=2 fx=[4, 4, 2, 3, 3, 3, 3, 2, 3, 2, 2, 2, 2] deg=11 its=74957
+V=13 near start=p337/v3_V13_s31_dmin14.npy: best S=2.958 min fx=2 fx=[3, 4, 4, 2, 7, 2, 3, 3, 2, 3, 3, 3, 3] deg=11 its=83155
+V=13 near start=p339/flat_V13_random_s5.npy: best S=11.972 min fx=0 fx=[3, 2, 3, 0, 1, 4, 3, 2, 3, 2, 1, 2, 2] deg=11 its=81523
+V=13 near start=p339/flat_V13_random_s5_or.npy: best S=14.975 min fx=0 fx=[3, 2, 3, 1, 0, 3, 1, 1, 1, 4, 1, 2, 3] deg=11 its=84166
+V=13 near start=p339/flat_V13_random_s6.npy: best S=11.970 min fx=0 fx=[0, 0, 3, 2, 1, 4, 1, 2, 4, 3, 3, 3, 4] deg=11 its=87909
+V=13 near start=p343/V13_nearext_p339.npy: best S=12.972 min fx=1 fx=[2, 1, 3, 1, 1, 4, 3, 2, 2, 4, 1, 1, 3] deg=11 its=83328
+V=13 near start=p344/V13_s604.npy: best S=10.967 min fx=0 fx=[2, 3, 6, 2, 2, 3, 2, 3, 3, 5, 0, 0, 2] deg=11 its=90733
+V=13 near start=p344/V13_s605.npy: best S=12.965 min fx=0 fx=[3, 3, 6, 2, 2, 2, 1, 3, 2, 9, 0, 0, 2] deg=11 its=93986
+V=13 near: OVERALL min_v fx = 2, fx = [3, 4, 4, 2, 7, 2, 3, 3, 2, 3, 3, 3, 3], deg = 11 (D = 15)
