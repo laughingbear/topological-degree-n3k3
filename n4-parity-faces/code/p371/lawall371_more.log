@@ -1,0 +1,12 @@
+states 120
+inconsistent relations (skipped) 19
+neighbour H (not touching) FAIL: X 5
+neighbour H (not touching) FAIL: Y 1
+neighbour H touching Q OK: X 91
+neighbour H touching Q OK: Y 165
+V=11 face (1, 6) rel [[0, 1, 2, 7], [0, 1, 5, 7], [0, 1, 5, 6], [1, 2, 5, 6]] Q=[0, 1, 2, 7] cls=neighbour H (not touching)
+V=11 face (3, 6) rel [[3, 4, 6, 7], [2, 5, 6, 7], [2, 4, 5, 6], [3, 4, 5, 6]] Q=[2, 5, 6, 7] cls=neighbour H (not touching)
+V=11 face (3, 6) rel [[3, 4, 6, 7], [2, 5, 6, 7], [2, 4, 5, 6], [3, 4, 5, 6]] Q=[2, 5, 6, 7] cls=neighbour H (not touching)
+V=11 face (3, 6) rel [[3, 4, 6, 7], [2, 5, 6, 7], [2, 4, 5, 6], [3, 4, 5, 6]] Q=[2, 5, 6, 7] cls=neighbour H (not touching)
+V=11 face (3, 6) rel [[3, 4, 6, 7], [2, 5, 6, 7], [2, 4, 5, 6], [3, 4, 5, 6]] Q=[2, 5, 6, 7] cls=neighbour H (not touching)
+V=11 face (3, 6) rel [[3, 4, 6, 7], [2, 5, 6, 7], [2, 4, 5, 6], [3, 4, 5, 6]] Q=[2, 5, 6, 7] cls=neighbour H (not touching)

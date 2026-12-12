@@ -1,0 +1,4 @@
+Gale complex of the moment-curve dual is C(8,4) (standard): True
+target U 11 nu 1 Phi_face 7 facets 20 | not a labelling of C(8,4); vertices 8
+target U 10 nu 0 U-2nu 10 Phi_face 8 | real path realises it: True | Phi_LP of that path 8 | labelling p [6, 1, 0, 5, 4, 3, 2, 7]
+target U 11 nu 1 Phi_face 7 facets 20 | not a labelling of C(8,4); vertices 8

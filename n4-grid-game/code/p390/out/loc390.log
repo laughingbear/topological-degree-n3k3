@@ -1,0 +1,12 @@
+# command: python3 p390/loc390.py p385/out/census385_states.json p384/out/w384_abs_N14_s41.json 2000 p390/out/loc390.json p390/out/loc390.log
+(1) isolated B3 (and run demands) by location: [(('census', 'colk'), 15326), (('census', 'corner'), 1951), (('census', 'hex'), 136), (('census', 'row1'), 15510), (('census', 'run'), 4), (('kill', 'row1'), 48), (('random', 'colk'), 9), (('random', 'corner'), 6), (('random', 'hex'), 6), (('random', 'row1'), 12)]
+    census by (k, location): [((4, 'colk'), 431), ((4, 'corner'), 1314), ((4, 'hex'), 50), ((4, 'row1'), 569), ((5, 'colk'), 1571), ((5, 'corner'), 591), ((5, 'hex'), 72), ((5, 'row1'), 1404), ((6, 'colk'), 543), ((6, 'corner'), 44), ((6, 'hex'), 14), ((6, 'row1'), 4437), ((6, 'run'), 3), ((7, 'colk'), 12781), ((7, 'corner'), 2), ((7, 'row1'), 9100), ((7, 'run'), 1)]
+    census: colk 0.4655, corner 0.0593, hex 0.0041, row1 0.4711
+    kill: row1 1.0000
+    random: colk 0.2727, corner 0.1818, hex 0.1818, row1 0.3636
+(2) payer by location under all R + all B1 at f_min (sink type used): [(('census', 'colk', 'B1'), 632), (('census', 'colk', 'R'), 14691), (('census', 'colk', 'free'), 3), (('census', 'corner', 'B1'), 31), (('census', 'corner', 'R'), 1897), (('census', 'corner', 'free'), 23), (('census', 'hex', 'B1'), 8), (('census', 'hex', 'R'), 121), (('census', 'hex', 'free'), 7), (('census', 'row1', 'B1'), 305), (('census', 'row1', 'R'), 14308), (('census', 'row1', 'free'), 897), (('census', 'run', 'free'), 4), (('kill', 'row1', 'B1'), 16), (('kill', 'row1', 'R'), 32), (('random', 'colk', 'B1'), 8), (('random', 'colk', 'R'), 1), (('random', 'corner', 'B1'), 4), (('random', 'corner', 'R'), 2), (('random', 'hex', 'B1'), 4), (('random', 'hex', 'R'), 2), (('random', 'row1', 'B1'), 9), (('random', 'row1', 'R'), 3)]
+    unpaid (must be empty): []
+(3) row-1 law: slack_r1 - slack (= isolated B3 off row 1 and corner) by source: [(('census', 0), 7981), (('census', 1), 1584), (('census', 2), 1515), (('census', 3), 3616), (('kill', 0), 16), (('random', 0), 1986), (('random', 1), 13), (('random', 2), 1)]
+    row-1 law slack on the census states where (L_iso) is tight: [(2, 300), (3, 2)] (states 302)
+    row-1 law fails (slack_r1 < 0) anywhere: 0
+elapsed 38 s

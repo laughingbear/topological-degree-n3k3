@@ -1,0 +1,6 @@
+out/Zprimal_N20.json: N 20 (V = 21) k^2 81 U 145 facets 825 F*-faces 40 relations checked 152 max|a_q| 2
+   checks: {'generic': True, 'complex = stored': True, 'pseudomanifold': True, 'orientable': True, 'face links single cycles': True, '|eta| <= 1': True, 'all F* 4-term relations |a_q| <= 2': True}
+   |objective| = 103  > k^2 = 81: True
+out/Zprimal_N22.json: N 22 (V = 23) k^2 100 U 181 facets 1210 F*-faces 46 relations checked 172 max|a_q| 2
+   checks: {'generic': True, 'complex = stored': True, 'pseudomanifold': True, 'orientable': True, 'face links single cycles': True, '|eta| <= 1': True, 'all F* 4-term relations |a_q| <= 2': True}
+   |objective| = 133  > k^2 = 100: True

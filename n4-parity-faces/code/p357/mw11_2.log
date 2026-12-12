@@ -1,0 +1,1 @@
+V11_thmC_s35752 segments 24 mutations 2571 intervals 2595 | off-mutation Phi changes 4 chirotope not constant in interval 0 | monotone segments 5 | jump sizes at mutations {-2: 15, -1: 30, 0: 2299, 1: 99, 2: 128} | end Phi Counter({16: 24}) | Phi_face jumps {-2: 21, -1: 31, 0: 2284, 1: 98, 2: 137} face-monotone segments 5 Phi_face < Phi_LP intervals 0 max Phi_face 16

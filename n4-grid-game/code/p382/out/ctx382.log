@@ -1,0 +1,8 @@
+# command: python3 p382/ctx382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/code p382/out/lemma382_r2_sat.json p382/out/ctx382.json p382/out/ctx382.log 200 382
+undecided interior entries stored: 2000
+14-label encoding: 364 vars, 160160 GP clauses
+joint SAT                                200
+realisation not found                    30
+realised AND independently undecided     170
+realised, keys re-verified               170
+elapsed 56 s

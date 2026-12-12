@@ -1,0 +1,5 @@
+12 k^2 25 {'F* (W4+E4 gap>=5)': 23.0, 'W46 + E46 all gaps': 23.0, 'W46 + E46 + gap-4 blocks': 23.0, 'W4 + B4 gap>=5 (F5)': 21.0, 'W4 + B4 gap 5,6 only': 27.0}
+14 k^2 36 {'F* (W4+E4 gap>=5)': 37.0, 'W46 + E46 all gaps': 37.0, 'W46 + E46 + gap-4 blocks': 37.0, 'W4 + B4 gap>=5 (F5)': 31.0, 'W4 + B4 gap 5,6 only': 43.0}
+16 k^2 49 {'F* (W4+E4 gap>=5)': 55.0, 'W46 + E46 all gaps': 55.0, 'W46 + E46 + gap-4 blocks': 53.0, 'W4 + B4 gap>=5 (F5)': 43.0, 'W4 + B4 gap 5,6 only': 62.0}
+18 k^2 64 {'F* (W4+E4 gap>=5)': 77.0, 'W46 + E46 all gaps': 77.0, 'W46 + E46 + gap-4 blocks': 75.0, 'W4 + B4 gap>=5 (F5)': 57.0, 'W4 + B4 gap 5,6 only': 85.667}
+20 k^2 81 {'F* (W4+E4 gap>=5)': 103.0, 'W46 + E46 all gaps': 103.0, 'W46 + E46 + gap-4 blocks': 101.0, 'W4 + B4 gap>=5 (F5)': 73.0, 'W4 + B4 gap 5,6 only': 113.0}

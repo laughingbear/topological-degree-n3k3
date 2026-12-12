@@ -1,0 +1,109 @@
+# P382 summary (Opus 5.5, 2026-12-11): concatenation of the driver logs (each begins with its command line).
+==== pair382.log
+# command: python3 p382/pair382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p382/out/pair382.log
+window base keys: 124
+single keys SAT on 6 labels: 124 of 124
+8-label encoding: 56 vars, 4480 GP clauses
+pairs: consistent SAT 6662, consistent UNSAT 1418, inconsistent SAT 0, inconsistent UNSAT 7296
+elapsed 4 s
+==== check382.log
+# command: python3 p382/check382.py p382/out/pairtable382.json /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/code /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/data p382/out/check382.log 20000
+(1) witnesses checked 6662, failures 0  (260s)
+(2) data states 11246, distinct consecutive pairs seen 292, of which NOT in the SAT table: 0
+(3) random real configurations 20000: distinct pairs 2091, NOT in SAT table: 0
+coverage: SAT pairs 6662; seen in data 292; seen in random 2091; union 2161
+elapsed 358 s
+==== lemma382_r1_sat.log
+# command: python3 p382/lemma382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p382/out/lemma382_r1_sat.json p382/out/lemma382_r1_sat.log 1
+(('L0c', 'R1o'), 'UNDECIDED')                  28
+(('L0c', 'R1o'), 'decided', -1)                818
+(('L0c', 'R1o'), 'decided', 1)                 21
+(('L1o', 'R0c'), 'UNDECIDED')                  28
+(('L1o', 'R0c'), 'decided', -1)                818
+(('L1o', 'R0c'), 'decided', 1)                 21
+(('L1o', 'R1o'), 'UNDECIDED')                  6576
+(('L1o', 'R1o'), 'decided', -1)                69094
+(('L1o', 'R1o'), 'decided', 1)                 5100
+TOTAL {'UNDECIDED': 6632, 'decided': 75872}  interior (both sides open) undecided: 6576
+elapsed 10 s
+==== lemma382_r1_free.log
+# command: python3 p382/lemma382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p382/out/lemma382_r1_free.json p382/out/lemma382_r1_free.log 1 --nosat
+(('L0c', 'R1o'), 'UNDECIDED')                  28
+(('L0c', 'R1o'), 'decided', -1)                915
+(('L0c', 'R1o'), 'decided', 1)                 21
+(('L1o', 'R0c'), 'UNDECIDED')                  28
+(('L1o', 'R0c'), 'decided', -1)                915
+(('L1o', 'R0c'), 'decided', 1)                 21
+(('L1o', 'R1o'), 'UNDECIDED')                  7776
+(('L1o', 'R1o'), 'decided', -1)                99600
+(('L1o', 'R1o'), 'decided', 1)                 6000
+TOTAL {'UNDECIDED': 7832, 'decided': 107472}  interior (both sides open) undecided: 7776
+elapsed 14 s
+==== lemma382_r2_sat.log
+# command: python3 p382/lemma382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p382/out/lemma382_r2_sat.json p382/out/lemma382_r2_sat.log 2
+(('L0c', 'R1c'), 'decided', -1)                825
+(('L0c', 'R1c'), 'decided', 1)                 42
+(('L0c', 'R2o'), 'UNDECIDED')                  56
+(('L0c', 'R2o'), 'decided', -1)                2469
+(('L0c', 'R2o'), 'decided', 1)                 112
+(('L1c', 'R0c'), 'decided', -1)                825
+(('L1c', 'R0c'), 'decided', 1)                 42
+(('L1c', 'R1c'), 'decided', -1)                70714
+(('L1c', 'R1c'), 'decided', 1)                 10056
+(('L1c', 'R2o'), 'UNDECIDED')                  6512
+(('L1c', 'R2o'), 'decided', -1)                212009
+(('L1c', 'R2o'), 'decided', 1)                 28828
+(('L2o', 'R0c'), 'UNDECIDED')                  56
+(('L2o', 'R0c'), 'decided', -1)                2469
+(('L2o', 'R0c'), 'decided', 1)                 112
+(('L2o', 'R1c'), 'UNDECIDED')                  6512
+(('L2o', 'R1c'), 'decided', -1)                212009
+(('L2o', 'R1c'), 'decided', 1)                 28828
+(('L2o', 'R2o'), 'UNDECIDED')                  39584
+(('L2o', 'R2o'), 'decided', -1)                635686
+(('L2o', 'R2o'), 'decided', 1)                 82240
+TOTAL {'decided': 1287266, 'UNDECIDED': 52720}  interior (both sides open) undecided: 39584
+elapsed 129 s
+==== lemma382_r2_free.log
+# command: python3 p382/lemma382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p382/out/lemma382_r2_free.json p382/out/lemma382_r2_free.log 2 --nosat
+(('L0c', 'R1c'), 'decided', -1)                922
+(('L0c', 'R1c'), 'decided', 1)                 42
+(('L0c', 'R2o'), 'UNDECIDED')                  56
+(('L0c', 'R2o'), 'decided', -1)                2796
+(('L0c', 'R2o'), 'decided', 1)                 112
+(('L1c', 'R0c'), 'decided', -1)                922
+(('L1c', 'R0c'), 'decided', 1)                 42
+(('L1c', 'R1c'), 'decided', -1)                101520
+(('L1c', 'R1c'), 'decided', 1)                 11856
+(('L1c', 'R2o'), 'UNDECIDED')                  7712
+(('L1c', 'R2o'), 'decided', -1)                307160
+(('L1c', 'R2o'), 'decided', 1)                 34120
+(('L2o', 'R0c'), 'UNDECIDED')                  56
+(('L2o', 'R0c'), 'decided', -1)                2796
+(('L2o', 'R0c'), 'decided', 1)                 112
+(('L2o', 'R1c'), 'UNDECIDED')                  7712
+(('L2o', 'R1c'), 'decided', -1)                307160
+(('L2o', 'R1c'), 'decided', 1)                 34120
+(('L2o', 'R2o'), 'UNDECIDED')                  47296
+(('L2o', 'R2o'), 'decided', -1)                929376
+(('L2o', 'R2o'), 'decided', 1)                 97664
+TOTAL {'decided': 1830720, 'UNDECIDED': 62832}  interior (both sides open) undecided: 47296
+elapsed 180 s
+==== ctx382.log
+# command: python3 p382/ctx382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/code p382/out/lemma382_r2_sat.json p382/out/ctx382.json p382/out/ctx382.log 200 382
+undecided interior entries stored: 2000
+14-label encoding: 364 vars, 160160 GP clauses
+joint SAT                                200
+realisation not found                    30
+realised AND independently undecided     170
+realised, keys re-verified               170
+elapsed 56 s
+==== ext382.log
+# command: python3 p382/ext382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/code p382/out/ctx382.json p382/out/ext382.json p382/out/ext382.log 60 40 382
+realised undecided witnesses available: 170
+both values occur (non-local)            34
+context unchanged by extension           60
+single value -1                          20
+single value 1                           6
+witnesses                                60
+elapsed 99 s

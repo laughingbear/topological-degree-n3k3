@@ -1,0 +1,7 @@
+# P368 walks on Bear's PC (Claude Science kernel, workdir wd_15phgb0fvjq8ra1hewtjh0n8e9, fresh bash kernels, 07:41-07:46 PT 2026-12-11).
+# Command: python3 /mnt/user-data/folders/math-lab/p368/walk368.py K 240 SEED walk368_kK.json   (stdout transcribed verbatim below)
+k=4 seed 41: V=11 {'X pairs': 12145, 'Y pairs': 10094, 'crossing pairs (R2/C1/C2)': 194819, 'identity failures': 0, 'max conflict pairs at end': 0, 'result ok': 22239, 'states with conflict pairs': 22239, 'steps': 3368379}
+k=5 seed 51: V=13 {'X pairs': 16852, 'Y pairs': 21466, 'crossing pairs (R2/C1/C2)': 396900, 'identity failures': 0, 'max conflict pairs at end': 0, 'result ok': 38318, 'states with conflict pairs': 36328, 'steps': 1842440}
+k=6 seed 61: V=15 {'X pairs': 12111, 'Y pairs': 24916, 'crossing pairs (R2/C1/C2)': 455874, 'identity failures': 0, 'max conflict pairs at end': 0, 'result ok': 37027, 'states with conflict pairs': 33330, 'steps': 1169325}
+k=7 seed 71: V=17 {'X pairs': 25028, 'Y pairs': 21096, 'crossing pairs (R2/C1/C2)': 664717, 'identity failures': 0, 'max conflict pairs at end': 0, 'result ok': 46124, 'states with conflict pairs': 39523, 'steps': 773960}
+# The kept states (walk368_k{4..7}.json, 300 each) stay in that workdir; the device-shell runs in out/walk368_dev_k*.json are the stored copies.

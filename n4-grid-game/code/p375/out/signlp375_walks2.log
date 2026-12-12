@@ -1,0 +1,92 @@
+# command: python3 signlp375.py signlp375_walks2.json signlp375_walks2.log /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/bw369_walks.json --every 2
+V=11 UBs - LP max: 0.0
+V=11 UBs <= k^2: 350
+V=11 UBs = LP: 350
+V=11 states: 350
+V=13 UBs - LP max: 0.0
+V=13 UBs <= k^2: 450
+V=13 UBs = LP: 450
+V=13 states: 450
+V=15 UBs - LP max: 0.0
+V=15 UBs <= k^2: 450
+V=15 UBs = LP: 450
+V=15 states: 450
+V=17 UBs - LP max: 0.0
+V=17 UBs <= k^2: 450
+V=17 UBs = LP: 450
+V=17 states: 450
+# optimal tau by facet class:
+X lo=B0 up=B0 tau=0: 3
+X lo=B0 up=B1 tau=0: 72
+X lo=B0 up=B2 tau=0: 15
+X lo=B0 up=B3 tau=0: 10
+X lo=B0 up=W0/1 tau=0: 48
+X lo=B0 up=W1/0 tau=0: 12
+X lo=B1 up=B0 tau=0: 18
+X lo=B1 up=B1 tau=0: 4
+X lo=B1 up=B2 tau=0: 83
+X lo=B1 up=B3 tau=0: 21
+X lo=B1 up=W0/1 tau=0: 49
+X lo=B1 up=W1/0 tau=0: 28
+X lo=B1 up=W1/1 tau=0: 1
+X lo=B1 up=W1/1 tau=1: 1
+X lo=B1 up=W1/2 tau=0: 12
+X lo=B1 up=W2/1 tau=0: 25
+X lo=B1 up=W3/0 tau=0: 13
+X lo=B2 up=B0 tau=0: 46
+X lo=B2 up=B1 tau=0: 2
+X lo=B2 up=B3 tau=0: 11
+X lo=B2 up=W0/0 tau=0: 7
+X lo=B2 up=W0/1 tau=0: 122
+X lo=B2 up=W1/0 tau=0: 13
+X lo=B2 up=W1/1 tau=0: 312
+X lo=B2 up=W1/1 tau=1: 27
+X lo=B2 up=W1/2 tau=0: 88
+X lo=B2 up=W2/1 tau=0: 24
+X lo=B2 up=W2/1 tau=1: 1
+X lo=B2 up=W3/0 tau=0: 18
+X lo=B3 up=B1 tau=0: 59
+X lo=B3 up=B1 tau=1: 8
+X lo=B3 up=B2 tau=0: 395
+X lo=B3 up=B2 tau=1: 38
+X lo=B3 up=B3 tau=0: 1
+X lo=B3 up=B3 tau=1: 919
+X lo=B3 up=W1/1 tau=0: 149
+X lo=B3 up=W1/1 tau=1: 74
+X lo=B3 up=W2/1 tau=0: 160
+X lo=B3 up=W2/1 tau=1: 942
+X lo=B3 up=W2/2 tau=1: 100
+X lo=B3 up=W3/0 tau=1: 55
+Y lo=B0 up=B0 tau=0: 40
+Y lo=B0 up=B1 tau=0: 80
+Y lo=B1 up=B0 tau=0: 26
+Y lo=B1 up=B1 tau=0: 9
+Y lo=B1 up=B3 tau=0: 59
+Y lo=B1 up=B3 tau=1: 8
+Y lo=B2 up=B1 tau=0: 6
+Y lo=B2 up=B3 tau=0: 201
+Y lo=B2 up=B3 tau=1: 232
+Y lo=B3 up=B3 tau=0: 10
+Y lo=B3 up=B3 tau=1: 660
+Y lo=W0/0 up=B0 tau=0: 36
+Y lo=W0/0 up=B2 tau=0: 1
+Y lo=W0/1 up=B0 tau=0: 60
+Y lo=W0/1 up=B1 tau=0: 50
+Y lo=W0/1 up=B2 tau=0: 56
+Y lo=W1/0 up=B0 tau=0: 34
+Y lo=W1/0 up=B1 tau=0: 16
+Y lo=W1/0 up=B2 tau=0: 10
+Y lo=W1/0 up=B3 tau=0: 11
+Y lo=W1/1 up=B0 tau=0: 9
+Y lo=W1/1 up=B1 tau=1: 7
+Y lo=W1/1 up=B2 tau=0: 152
+Y lo=W1/1 up=B2 tau=1: 95
+Y lo=W1/1 up=B3 tau=0: 18
+Y lo=W2/0 up=B0 tau=0: 16
+Y lo=W2/1 up=B0 tau=0: 1
+Y lo=W2/1 up=B1 tau=0: 12
+Y lo=W2/1 up=B2 tau=1: 27
+Y lo=W2/1 up=B3 tau=0: 414
+Y lo=W2/1 up=B3 tau=1: 533
+Y lo=W2/2 up=B2 tau=1: 100
+Y lo=W3/0 up=B3 tau=0: 33

@@ -1,0 +1,7 @@
+$ python verify30.py   (run 2026-12-11 from a fresh copy of this folder)
+PASS 1 Z_k lemmas and groups, k <= 16  k up to 16 failures 0
+PASS 2 Theorem 30.2 certificates (windows + end block)  N 8 bound 8 certificates 241 distinct complexes 241 problems {} max exact cost 8 relations used {('window', 4): 343, ('e
+PASS 3 Theorem 30.6 certificates (parity faces)  N 8 bound 8 certificates 241 distinct complexes 241 problems {} max exact cost 8 relations used {('window', 4): 343, ('e
+PASS 4 Theorem 30.8, F* LP > k^2 on Z_k, N = 14..26  objectives 37, 55, 77, 103, 133, 167, 205
+PASS 5 mixed-propagation table  198 patterns, 114 forced (+1: 57, -1: 57)
+ALL CHECKS PASSED

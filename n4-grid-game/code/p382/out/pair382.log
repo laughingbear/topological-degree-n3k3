@@ -1,0 +1,6 @@
+# command: python3 p382/pair382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p382/out/pair382.log
+window base keys: 124
+single keys SAT on 6 labels: 124 of 124
+8-label encoding: 56 vars, 4480 GP clauses
+pairs: consistent SAT 6662, consistent UNSAT 1418, inconsistent SAT 0, inconsistent UNSAT 7296
+elapsed 4 s

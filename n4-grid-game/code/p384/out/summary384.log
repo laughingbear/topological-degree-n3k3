@@ -1,0 +1,78 @@
+# P384 summary (Opus 5.5, 2026-12-11): driver logs (each begins with its command line) and walk results.
+==== prep384: command in out/prep384.cmd; U0 > 0 states collected 2362 of 2362
+==== check384_part0.log
+# command: python3 p384/check384.py p384/out/starts384.json p384/out/check384_part0.json p384/out/check384_part0.log 0/4
+{"states": 591, "route <= 0": 591, "capped": 0}
+elapsed 5 s
+==== check384_part1.log
+# command: python3 p384/check384.py p384/out/starts384.json p384/out/check384_part1.json p384/out/check384_part1.log 1/4
+{"states": 591, "route <= 0": 591, "capped": 0}
+elapsed 5 s
+==== check384_part2.log
+# command: python3 p384/check384.py p384/out/starts384.json p384/out/check384_part2.json p384/out/check384_part2.log 2/4
+{"states": 590, "route <= 0": 590, "capped": 0}
+elapsed 5 s
+==== check384_part3.log
+# command: python3 p384/check384.py p384/out/starts384.json p384/out/check384_part3.json p384/out/check384_part3.log 3/4
+{"states": 590, "route <= 0": 590, "capped": 0}
+elapsed 5 s
+==== w384_abs_N14_s41.json: argv p384/walk384.py abs p384/out/w384_abs_N14_s41.json 480 41 p384/out/starts384.json 14; steps 79622 accepted 11667 evaluated-U0>0 8953 best(route,U0) [1, 1] kills 17
+==== w384_abs_N16_s42.json: argv p384/walk384.py abs p384/out/w384_abs_N16_s42.json 480 42 p384/out/starts384.json 16; steps 48125 accepted 6101 evaluated-U0>0 5662 best(route,U0) [0, 2] kills 0
+==== w384_real_N14_s43.json: argv p384/walk384.py real p384/out/w384_real_N14_s43.json 480 43 p384/out/starts384.json 14; steps 72530 accepted 33660 evaluated-U0>0 15855 best(route,U0) [0, 3] kills 0
+==== w384_real_N16_s44.json: argv p384/walk384.py real p384/out/w384_real_N16_s44.json 480 44 p384/out/starts384.json 16; steps 41781 accepted 18034 evaluated-U0>0 13210 best(route,U0) [0, 2] kills 0
+==== kills384.log
+# command: python3 p384/kills384.py p384/out/kills384.json p384/out/kills384.log p384/out/w384_abs_N14_s41.json p384/out/w384_abs_N16_s42.json p384/out/w384_real_N14_s43.json p384/out/w384_real_N16_s44.json
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+LP <= k^2                        16
+REAL state with route > 0        9
+distinct kills                   16
+game <= 0                        16
+gp valid                         16
+not realised                     7
+realised                         9
+route > 0 (uncapped)             16
+==== diag384.log
+# command: python3 p384/diag384.py p384/out/kills384.json p384/out/diag384.log
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+patterns of faces touched by tau = 1: [(('B1', 'B1', 'B1', 'B3', 'B3', 'B3', 'W1/1', 'W1/1'), 9)]

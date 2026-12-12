@@ -1,0 +1,16 @@
+Lemma D upper without pair crossing: FAILS: 14
+Lemma D upper without pair crossing: holds: 7
+column lemma with one of the two crossing: FAILS: 36
+column lemma with one of the two crossing: holds: 17
+flip_C1: FAILS at S5: 300
+flip_C2: FAILS at S5: 300
+flip_R2: FAILS at S5: 300
+lemmaD_wrong_row: FAILS at S6: 156
+lemmaD_wrong_row: passes: 144
+lemmaD_wrong_sign: FAILS at S6: 300
+row lemma without (i+1,j) crossing: FAILS: 18
+row lemma without (i+1,j) crossing: holds: 9
+same_sign_shared: FAILS at S8(ii): 300
+shuffle_cycle: FAILS at S8(i): 281
+shuffle_cycle: passes: 19
+wrong_edge_position: FAILS at S2: 300

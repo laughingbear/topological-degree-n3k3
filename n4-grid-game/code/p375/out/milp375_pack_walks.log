@@ -1,0 +1,25 @@
+# command: python3 milp375.py milp375_pack_walks.json milp375_pack_walks.log pack /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/bw369_walks.json --every 8
+V=11 fractional tau used: 0
+V=11 pack value - LP max: 0.0
+V=11 pack value - k^2 max: -1.0
+V=11 pack value <= k^2: 88
+V=11 pack value = LP: 88
+V=11 states: 88
+V=13 fractional tau used: 0
+V=13 pack value - LP max: 0.0
+V=13 pack value - k^2 max: -1.0
+V=13 pack value <= k^2: 112
+V=13 pack value = LP: 112
+V=13 states: 112
+V=15 fractional tau used: 0
+V=15 pack value - LP max: 0.0
+V=15 pack value - k^2 max: -1.0
+V=15 pack value <= k^2: 113
+V=15 pack value = LP: 113
+V=15 states: 113
+V=17 fractional tau used: 0
+V=17 pack value - LP max: 1.0
+V=17 pack value - k^2 max: -1.0
+V=17 pack value <= k^2: 112
+V=17 pack value = LP: 87
+V=17 states: 112

@@ -1,0 +1,17 @@
+# command: python3 ml/p377/game377.py p377/game377_walks_chk.json p377/game377_walks_chk.log /mnt/user-data/folders/math-lab/p368/out/walk368_dev_k4.json,/mnt/user-data/folders/math-lab/p368/out/walk368_dev_k5.json,/mnt/user-data/folders/math-lab/p368/out/walk368_dev_k6.json,/mnt/user-data/folders/math-lab/p368/out/walk368_dev_k7.json --every 6
+V=11 game <= 0: 50
+V=11 game = val01 - k^2: 50
+V=11 game max: 0
+V=11 states: 50
+V=13 game <= 0: 50
+V=13 game = val01 - k^2: 50
+V=13 game max: 0
+V=13 states: 50
+V=15 game <= 0: 50
+V=15 game = val01 - k^2: 50
+V=15 game max: 0
+V=15 states: 50
+V=17 game <= 0: 50
+V=17 game = val01 - k^2: 50
+V=17 game max: 0
+V=17 states: 50

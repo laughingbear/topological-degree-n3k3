@@ -1,0 +1,3 @@
+# command: python3 p384/check384.py p384/out/starts384.json p384/out/check384_part2.json p384/out/check384_part2.log 2/4
+{"states": 590, "route <= 0": 590, "capped": 0}
+elapsed 5 s

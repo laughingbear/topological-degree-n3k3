@@ -1,0 +1,26 @@
+# P370 kernel logs (Opus 5.5, 2026-12-11; PC workdir wd_12c7qch0mjce22hgt1gd8ymjr8)
+## wconf370.py on bw369_walks.json + bw369_stored.json
+X delta=0.0 cross={Su a4} cycle: t1t2:S t2t3:a4 t3t4:n t0t4:n t0t1:Su   [620]
+X delta=0.0 cross={a4} cycle: t1t2:S t2t3:a4 t3t4:n t1t4:n   [466]
+X delta=0.0 cross={Su b4} cycle: t1t2:S t2t4:n t3t4:n t0t3:b4 t0t1:Su   [128]
+X delta=0.0 cross={Sl a3} cycle: t1t2:S t2t5:a3 t4t5:Sl t1t4:n   [38]
+X delta=0.0 cross={Sl a4} cycle: t1t2:S t2t3:a4 t3t4:n t4t5:Sl t1t5:n   [11]
+X delta=2.0 cross={Su a4 b4} cycle: t1t2:S t2t3:a4 t0t3:b4 t0t1:Su   [2219]
+X delta=2.0 cross={Sl Su a3 b4} cycle: t1t2:S t2t5:a3 t4t5:Sl t3t4:n t0t3:b4 t0t1:Su   [205]
+X delta=2.0 cross={a3 b3 b4} cycle: t1t2:S t2t5:a3 t0t5:b3 t0t3:b4 t1t3:n   [62]
+X delta=2.0 cross={a3 b3 b4} cycle: t1t2:S t2t5:a3 t0t5:b3 t0t3:b4 t3t4:n t1t4:n   [49]
+Y delta=0.0 cross={Sl a3} cycle: t3t4:S t1t3:n t1t2:n t2t5:a3 t4t5:Sl   [427]
+Y delta=0.0 cross={Sl a4} cycle: t3t4:S t4t5:Sl t1t5:n t1t2:n t2t3:a4   [304]
+Y delta=0.0 cross={a4} cycle: t3t4:S t1t4:n t1t2:n t2t3:a4   [212]
+Y delta=0.0 cross={Su b4} cycle: t3t4:S t0t3:b4 t0t1:Su t1t4:n   [138]
+Y delta=0.0 cross={b4} cycle: t3t4:S t0t3:b4 t0t2:n t1t2:n t1t4:n   [23]
+Y delta=0.0 cross={Su a4} cycle: t3t4:S t0t4:n t0t1:Su t1t2:n t2t3:a4   [10]
+Y delta=0.0 cross={Sl Su a3 b4} cycle: t3t4:S t0t3:b4 t0t1:Su t1t2:n t2t5:a3 t4t5:Sl   [9]
+Y delta=0.0 cross={a4} cycle: t3t4:S t2t4:n t2t3:a4   [7]
+Y delta=0.0 cross={Su b4} cycle: t3t4:S t0t3:b4 t0t1:Su t1t2:n t2t4:n   [6]
+Y delta=0.0 cross={b4} cycle: t3t4:S t0t4:n t0t3:b4   [1]
+Y delta=2.0 cross={Sl a3 a4} cycle: t3t4:S t4t5:Sl t2t5:a3 t2t3:a4   [2017]
+Y delta=2.0 cross={a3 b3 b4} cycle: t3t4:S t1t4:n t1t2:n t2t5:a3 t0t5:b3 t0t3:b4   [67]
+## check370.py on bw369_walks.json + bw369_stored.json
+neg=False {'A checks': 48071, 'B checks': 7019, 'BW X delta=0.0 W-hypothesis=False': 1263, 'BW X delta=2.0 W-hypothesis=True': 2535, 'BW Y delta=0.0 W-hypothesis=False': 1128, 'BW Y delta=0.0 W-hypothesis=True': 9, 'BW Y delta=2.0 W-hypothesis=True': 2084, 'BW edges': 7019, 'F checks': 12393, 'G checks': 1052, 'W certificates ok': 4628, 'states': 7368}
+

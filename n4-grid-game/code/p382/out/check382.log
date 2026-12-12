@@ -1,0 +1,6 @@
+# command: python3 p382/check382.py p382/out/pairtable382.json /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/code /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/data p382/out/check382.log 20000
+(1) witnesses checked 6662, failures 0  (260s)
+(2) data states 11246, distinct consecutive pairs seen 292, of which NOT in the SAT table: 0
+(3) random real configurations 20000: distinct pairs 2091, NOT in SAT table: 0
+coverage: SAT pairs 6662; seen in data 292; seen in random 2091; union 2161
+elapsed 358 s

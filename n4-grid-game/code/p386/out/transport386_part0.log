@@ -1,0 +1,6 @@
+# command: python3 p386/transport386.py /mnt/user-data/folders/math-lab/p385/out/census385_states.json /mnt/user-data/folders/math-lab/p385/out/census385_part*.json p386/out/transport386_part0.json p386/out/transport386_part0.log 0/4
+1000 states 7s
+2000 states 13s
+3000 states 20s
+{"U0>0": 596, "U0>0: frac4 - nu4 >= 0.5": 0, "U0>0: frac4 == nu4": 596, "U0>0: frac4 >= U0/2": 596, "U0>0: unpaid_1 <= 2 nu4": 113, "U0>0: unpaid_2 <= 2 nu4": 146, "U0>0: unpaid_3 <= 2 nu4": 146, "U0>0: unpaid_4 <= 2 nu4": 146, "U0>0: unpaid_5 <= 2 nu4": 146, "U0>0: unpaid_6 <= 2 nu4": 146, "U0>0: unpaid_99 <= 2 nu4": 146, "U0>0: unpaid_inf <= 2 nu4": 596, "nu4 known": 3674, "states": 3674, "unpaid_1 <= 2 nu4": 865, "unpaid_2 <= 2 nu4": 988, "unpaid_3 <= 2 nu4": 1084, "unpaid_4 <= 2 nu4": 1157, "unpaid_5 <= 2 nu4": 1157, "unpaid_6 <= 2 nu4": 1158, "unpaid_99 <= 2 nu4": 1158, "unpaid_inf <= 2 nu4": 3674, "unpaid_inf == max(U0,0)": 3674}
+elapsed 25 s

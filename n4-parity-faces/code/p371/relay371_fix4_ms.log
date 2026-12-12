@@ -1,0 +1,4 @@
+# batch-9 referee fix 4 (mixed tally category), 2026-12-11 09:36 PT. relay371.py SHA256 12c834a2a3fb96e01944e268625807989e80d639aa61b346c66cdd3b25039913
+# command (PC kernel): python3 relay371.py ms_fix.json ms_fix.log bw369_stored.json --holdouts --guaranteed --mixed
+{'states': 84, 'cost == LP': 84, 'max weight 1': 84, 'LAW X shared, upper face, touching H-neighbour: law holds': 237, 'LAW Y shared, lower face, touching H-neighbour: law holds': 156, 'LAW X shared, lower face, touching H-neighbour: law holds': 237, 'LAW Y shared, upper face, touching H-neighbour: law holds': 144, 'LAW Y shared, upper face, mixed-propagated (chirotable): law holds': 83}
+# 0 links left in 'NO touching H-neighbour'; the 83 mixed links equal the referee's count (report section 5).

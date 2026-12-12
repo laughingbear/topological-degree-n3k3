@@ -1,0 +1,4 @@
+# command: python3 p387/pat387.py p385/out/census385_states.json p387/out/pat387.json p387/out/pat387.log p384/out/w384_abs_N14_s41.json 2000
+census 14696 states, pattern-vs-face385 mismatches 0 (59s)
+rows by source {'census': 14696, 'kill': 16, 'random': 2000}; mismatches total 0; distinct features 1782 (census only 814)
+elapsed 67 s

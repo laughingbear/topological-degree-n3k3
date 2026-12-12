@@ -1,0 +1,34 @@
+# P378 summary (Opus 5.5, 2026-12-11). Commands: see p378/out/*.cmd and the argv field of every json.
+# Library: referee batch-10 rlib10.py + item3_game_vs_lp.py (exact row-DP game, own LP, own tables), copied unchanged to p378/code, p378/reflogs.
+validation: fast float-sign evaluator vs referee item3_all.json on 300 random states: game 300/300, LP 300/300, I_hex 300/300, I 300/300
+census MILP value == referee DP value on all 14,696 census states (assert in census378.py)
+w378_absA_N10_s32.json       steps  199892 accepted  42392 best game 0 best gap None kills 0 gap>=2 0 hist_gap {}
+w378_absA_N12_s31.json       steps  119160 accepted  18912 best game 0 best gap None kills 0 gap>=2 0 hist_gap {}
+w378_absA_N14_s12.json       steps  124084 accepted  16586 best game 0 best gap None kills 0 gap>=2 0 hist_gap {}
+w378_absA_N16_s11.json       steps   89091 accepted  11709 best game 0 best gap None kills 0 gap>=2 0 hist_gap {}
+w378_absB_N12_s33.json       steps   67378 accepted  67221 best game 0 best gap 0.0 kills 0 gap>=2 0 hist_gap {'0.0': 67221}
+w378_absB_N14_s22.json       steps   82751 accepted  82596 best game 0 best gap 0.0 kills 0 gap>=2 0 hist_gap {'0.0': 82596}
+w378_absB_N16_s21.json       steps   64770 accepted  64225 best game 0 best gap 1.0 kills 0 gap>=2 0 hist_gap {'0.0': 64126, '1.0': 99}
+w378_absB_N16_s34.json       steps   40052 accepted  39998 best game 0 best gap 1.0 kills 0 gap>=2 0 hist_gap {'0.0': 39997, '1.0': 1}
+w378_realA_N14_s14.json      steps  109068 accepted  47607 best game 0 best gap None kills 0 gap>=2 0 hist_gap {}
+w378_realA_N16_s13.json      steps   91429 accepted  39667 best game 0 best gap None kills 0 gap>=2 0 hist_gap {}
+w378_realB_N14_s24.json      steps   79637 accepted  79565 best game 0 best gap 0.0 kills 0 gap>=2 0 hist_gap {'0.0': 79565}
+w378_realB_N16_s23.json      steps   62518 accepted  62030 best game 0 best gap 1.0 kills 0 gap>=2 0 hist_gap {'0.0': 61463, '1.0': 567}
+total valid moves: 1129830; game > 0: 0 states; gap >= 2: 0 states
+census states: 14696 (reviewed 8,696 + wave-1 reservoirs 6,000)
+census test I <= -W                                          fails 0/14696
+census test I <= -W - B1 - B0                                fails 0/14696
+census test I + B2 + B3sh <= -W - B1 - B0 (= game<=0)        fails 0/14696
+census test Ib <= -W                                         fails 0/14696
+census test IbX + IbXY <= -wexc[W1]                          fails 5141/14696
+census test IbY + IbXY <= -wexc[W(k-1)]                      fails 5345/14696
+census test IbX <= floor(k/2)                                fails 0/14696
+census test IbY <= floor(k/2)                                fails 0/14696
+census test IbX <= floor((k-1)/2)                            fails 586/14696
+census test IbY <= floor((k-1)/2)                            fails 167/14696
+census test Ihex<=1                                          fails 0/14696
+label-free (every 2nd census state, 7,349): I <= -W0 fails 215 (all by 1); I <= -W_free fails 0 (min slack 1); Z0 <= 0 fails 1,193
+slack -W_opt - I: [(0, 483), (1, 883), (2, 3022), (3, 3137), (4, 4286), (5, 906), (6, 589), (7, 42), (8, 211), (9, 42), (10, 58), (11, 205), (12, 54), (13, 159), (14, 240), (15, 287), (16, 15), (17, 46), (19, 31)]
+class costs at optimum: W < 0 on all; B0 < 0; B1 <= 0; B4 = 0; B2 >= 0; B3shared >= 0; B3hex = B3bdry = +1 each (14,696/14,696)
+distributions: Ihex {0: 14560, 1: 136}; IbX {0: 5184, 1: 3945, 2: 4013, 3: 1554}; IbY {0: 7691, 1: 1576, 2: 1817, 3: 3612}; IbXY {0: 14588, 1: 108}
+consecutive boundary B3s: row 1 in 4636 states, column k in 5385 states

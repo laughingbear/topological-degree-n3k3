@@ -1,0 +1,25 @@
+# command: python3 p384/kills384.py p384/out/kills384.json p384/out/kills384.log p384/out/w384_abs_N14_s41.json p384/out/w384_abs_N16_s42.json p384/out/w384_real_N14_s43.json p384/out/w384_real_N16_s44.json
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": true}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+{"walk": "w384_abs_N14_s41.json", "N": 14, "U0": 1, "route": 1, "ncand": 0, "nfam": 0, "capped": false, "game": -1, "LP": 35.0, "k2": 36, "gp_all": true, "realised": false}
+LP <= k^2                        16
+REAL state with route > 0        9
+distinct kills                   16
+game <= 0                        16
+gp valid                         16
+not realised                     7
+realised                         9
+route > 0 (uncapped)             16

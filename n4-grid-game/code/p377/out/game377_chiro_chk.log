@@ -1,0 +1,13 @@
+# command: python3 ml/p377/game377.py p377/game377_chiro_chk.json p377/game377_chiro_chk.log /mnt/user-data/folders/math-lab/p373/out/walk373_N10_s1.json,/mnt/user-data/folders/math-lab/p373/out/walk373_N10_s2.json,/mnt/user-data/folders/math-lab/p373/out/walk373_N12_s1.json,/mnt/user-data/folders/math-lab/p373/out/walk373_N12_s2.json,/mnt/user-data/folders/math-lab/p373/out/walk373_N14_s1.json,/mnt/user-data/folders/math-lab/p373/out/walk373_N14_s2.json,/mnt/user-data/folders/math-lab/p373/out/walk373_N16_s1.json,/mnt/user-data/folders/math-lab/p373/out/walk373_N16_s2.json --every 6
+V=13 game <= 0: 79
+V=13 game = val01 - k^2: 79
+V=13 game max: 0
+V=13 states: 79
+V=15 game <= 0: 133
+V=15 game = val01 - k^2: 133
+V=15 game max: 0
+V=15 states: 133
+V=17 game <= 0: 134
+V=17 game = val01 - k^2: 134
+V=17 game max: 0
+V=17 states: 134

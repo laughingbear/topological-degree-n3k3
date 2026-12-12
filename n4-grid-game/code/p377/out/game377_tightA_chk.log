@@ -1,0 +1,13 @@
+# command: python3 ml/p377/game377.py p377/game377_tightA_chk.json p377/game377_tightA_chk.log /mnt/user-data/folders/math-lab/p372/out/selA.json,/mnt/user-data/folders/math-lab/p372/out/selA2.json --every 3
+V=13 game <= 0: 4
+V=13 game = val01 - k^2: 4
+V=13 game max: 0
+V=13 states: 4
+V=15 game <= 0: 92
+V=15 game = val01 - k^2: 92
+V=15 game max: 0
+V=15 states: 92
+V=17 game <= 0: 107
+V=17 game = val01 - k^2: 107
+V=17 game max: 0
+V=17 states: 107

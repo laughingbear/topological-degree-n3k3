@@ -1,0 +1,11 @@
+X face0 missing (a+1, b+0): 81
+X face0 missing (a+1, b+1): 88
+X face1 missing (a+0, b+0): 91
+X face1 missing (a+0, b+1): 78
+X ok: 169
+Y face0 missing (a+0, b+1): 62
+Y face0 missing (a+1, b+1): 69
+Y face1 missing (a+0, b+0): 63
+Y face1 missing (a+1, b+0): 68
+Y ok: 131
+tries: 3063505

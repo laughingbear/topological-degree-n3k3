@@ -1,0 +1,5 @@
+# command: python3 p385/check386.py p385/out/census385_states.json p384/out/w384_abs_N14_s41.json p385/out/check386.log
+census: {"states": 14696, "identity ok": 14696, "n3": 65213, "n3_iso": 32923, "runs e_R > 0": 4, "L_iso holds": 14696, "U0 <= n3_port + 1": 14696}
+slack distribution (top): [(0, 302), (1, 325), (2, 1771), (3, 2461), (4, 5093), (5, 2340), (6, 790), (7, 225)]
+slack-0 states by (U0, n3 with a port): [((2, 1), 302)]
+kills: {"states": 16, "identity ok": 16, "L_iso holds": 16, "n3_iso=3": 16}

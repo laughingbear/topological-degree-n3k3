@@ -1,0 +1,11 @@
+V=11 Y conflict pairs: 3
+V=13 X conflict pairs: 3
+V=13 Y conflict pairs: 3
+V=15 X conflict pairs: 6
+V=15 Y conflict pairs: 3
+V=17 X conflict pairs: 3
+adjacent 3-3 pairs, shared not crossing: 48
+crossing pairs (R2/C1/C2 checked): 420
+identity failures: 0
+result ok: 21
+states: 12

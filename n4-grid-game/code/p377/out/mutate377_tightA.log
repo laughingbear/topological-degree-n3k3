@@ -1,0 +1,24 @@
+# command: python3 ml/p377/mutate377.py p377/mutate377_tightA.log /mnt/user-data/folders/math-lab/p372/out/selA.json,/mnt/user-data/folders/math-lab/p372/out/selA2.json
+V=13 game=0.0: 13
+V=13 tight, B1->B2 same ports: game<=0: 11
+V=13 tight, B1->B2 same ports: n: 11
+V=13 tight, B4->B3 (no ports): game<=0: 0
+V=13 tight, B4->B3 (no ports): n: 13
+V=13 tight, window +1 tile crossing: game<=0: 8
+V=13 tight, window +1 tile crossing: n: 8
+V=15 game=0.0: 274
+V=15 tight, B2(no ports)->isolated B3: game<=0: 0
+V=15 tight, B2(no ports)->isolated B3: n: 225
+V=15 tight, B4->B3 (no ports): game<=0: 0
+V=15 tight, B4->B3 (no ports): n: 240
+V=15 tight, window +1 tile crossing: game<=0: 272
+V=15 tight, window +1 tile crossing: n: 274
+V=17 game=0.0: 320
+V=17 tight, B2(no ports)->isolated B3: game<=0: 0
+V=17 tight, B2(no ports)->isolated B3: n: 309
+V=17 tight, B2(ports)->B3 same ports: game<=0: 320
+V=17 tight, B2(ports)->B3 same ports: n: 320
+V=17 tight, B4->B3 (no ports): game<=0: 0
+V=17 tight, B4->B3 (no ports): n: 220
+V=17 tight, window +1 tile crossing: game<=0: 99
+V=17 tight, window +1 tile crossing: n: 308

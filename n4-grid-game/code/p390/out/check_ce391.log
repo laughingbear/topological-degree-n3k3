@@ -1,0 +1,8 @@
+# command: python3 p390/check_ce391.py /mnt/user-data/folders/math-lab/referee-batch13/referee-batch13/counterexamples/x2_clean_k7.json p390/out/check_ce391.log
+N 16, triples 560, zero determinants 0, float signs agree with exact: True
+k 7 U0 -13 n3iso 5 (L_iso) slack 14
+isolated B3 (position, location): [((1, 7), 'corner'), ((2, 7), 'colk'), ((3, 7), 'colk'), ((4, 7), 'colk'), ((5, 7), 'colk')]
+sinks (type, positions, capacity): [('B0', [(1, 3)], 2), ('B0', [(1, 4)], 2), ('B0', [(2, 4)], 2), ('R', [(1, 2)], 3), ('R', [(2, 3)], 3), ('R', [(3, 4)], 3), ('R', [(4, 5), (5, 6), (6, 7)], 2)]
+all 75 classes, radius 2: free units needed 3; with 2 free units: NOT PAID
+all R + all B1, radius 2: free units needed 3; with 2 free units: NOT PAID
+referee file says: need_all75 3, need_RB1 3, slack 14, iso [[1, 7], [2, 7], [3, 7], [4, 7], [5, 7]]

@@ -1,0 +1,59 @@
+# command: python3 ml/p377/wsplit377.py p377/wsplit377_stored.json p377/wsplit377_stored.log /mnt/user-data/folders/math-lab/p364/out/walks/walk_V13_cleanpar_random_s2302.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V13_cleanpar_tail3_s2301.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V13_par_thmC_s1301.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V13_par_zk_s1302.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_cleanpar_random_s2502.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_cleanpar_tail5_s2501.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_par_random_s1504.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_par_tail5_s1503.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_par_thmC_s1501.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_par_zk_s1502.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V17_par_random_s1702.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V17_par_tail5_s1701.json --every 25 --max 60
+V=13 opt rows: 42
+V=13 opt: split(01) - chain max: 0
+V=13 opt: split(01) = chain: 42
+V=13 opt: split(all) - chain max: 0
+V=13 opt: split(all) = chain: 42
+V=13 opt: split(half) - chain max: 1.0
+V=13 opt: split(half) = chain: 22
+V=13 rand rows: 420
+V=13 rand: split(01) - chain max: 0
+V=13 rand: split(01) = chain: 420
+V=13 rand: split(all) - chain max: 0
+V=13 rand: split(all) = chain: 420
+V=13 rand: split(half) - chain max: 2.0
+V=13 rand: split(half) = chain: 251
+V=13 single rows: 76
+V=13 single: split(01) - chain max: 0
+V=13 single: split(01) = chain: 76
+V=13 single: split(all) - chain max: 0
+V=13 single: split(all) = chain: 76
+V=13 single: split(half) - chain max: 1.0
+V=13 single: split(half) = chain: 29
+V=13 states: 42
+V=13 zero rows: 42
+V=13 zero: split(01) - chain max: 0
+V=13 zero: split(01) = chain: 42
+V=13 zero: split(all) - chain max: 0
+V=13 zero: split(all) = chain: 42
+V=13 zero: split(half) - chain max: 1.0
+V=13 zero: split(half) = chain: 37
+V=15 opt rows: 18
+V=15 opt: split(01) - chain max: 0
+V=15 opt: split(01) = chain: 18
+V=15 opt: split(all) - chain max: 0
+V=15 opt: split(all) = chain: 18
+V=15 opt: split(half) - chain max: 2.0
+V=15 opt: split(half) = chain: 14
+V=15 rand rows: 180
+V=15 rand: split(01) - chain max: 0
+V=15 rand: split(01) = chain: 180
+V=15 rand: split(all) - chain max: 0
+V=15 rand: split(all) = chain: 180
+V=15 rand: split(half) - chain max: 2.0
+V=15 rand: split(half) = chain: 107
+V=15 single rows: 56
+V=15 single: split(01) - chain max: 0
+V=15 single: split(01) = chain: 56
+V=15 single: split(all) - chain max: 0
+V=15 single: split(all) = chain: 56
+V=15 single: split(half) - chain max: 2.0
+V=15 single: split(half) = chain: 43
+V=15 states: 18
+V=15 zero rows: 18
+V=15 zero: split(01) - chain max: 0
+V=15 zero: split(01) = chain: 18
+V=15 zero: split(all) - chain max: 0
+V=15 zero: split(all) = chain: 18
+V=15 zero: split(half) - chain max: 1.0
+V=15 zero: split(half) = chain: 16

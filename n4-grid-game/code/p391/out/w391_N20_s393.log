@@ -1,0 +1,1 @@
+N=20 seed=393 steps=60357 acc=39341 maxU0=-15 maxgame=-15 kills=0 U0>0 evaluated: 0 modes {'exact': 60175, 'ub': 182} starts {'smooth': 55, 'seed': 53, 'gauss': 43}

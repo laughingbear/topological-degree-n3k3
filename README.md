@@ -1,5 +1,23 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-11, thirty-first addendum): the grid game — Conjecture P reduces to a finite labelling game.** Proposition R:
+> for every generic planar path of N = 2k + 2 vectors (and every uniform rank-3 chirotope), the parity-face LP Φ_P is at most
+> k² + (value of a grid game), whose cost is read from two finite tables, each exhaustive over all 23,808 face chirotopes. So "game
+> value ≤ 0 for every path" would imply Conjecture P, R1\* and the constant 1/8 on cyclic 4-polytopes. The window row of the game
+> splits into independent run minima with exact parity laws, and the game equals U0 plus the best total over face-disjoint repair
+> structures, with an exact formula for U0. Several natural routes to "game ≤ 0" are proved not to work, among them pairing rules of
+> radius 2 or 3 (refuted by real paths). **Game ≤ 0 is not proved for any k;** it holds on every state examined, including unreviewed
+> searches on real paths that reach the boundary game = 0 exactly at k = 8 and k = 9. Cold-reviewed in four batches; write-up reviewed. No novelty is claimed. See
+> [n4-grid-game/](n4-grid-game/README.md).
+
+> **New (2026-12-11, thirtieth addendum): parity faces — R1\* on the family Z_k for every k, two new proofs at V = 9, and the local
+> layer of a grid argument.** Conjecture R1\* (x_v ≤ k² at every vertex) would give the constant 1/8 on C(V,4). It is proved on the
+> family Z_k for every k (the family with the most crossing pairs known; bound k² − k + 1), and at V = 9 by two short lists of
+> weight-1 linear certificates. The bounding LP can be restricted to one "parity face" per tile; two parity faces share at most one
+> facet, and only grid neighbours do (Lemma G), so a proof of R1\* becomes a pricing rule on a k × k grid. The local layer of such an
+> argument is proved for every k; the conjecture F\* (k ≥ 6), a packing statement and an unrestricted sign law are refuted.
+> Cold-reviewed in three batches; write-up reviewed. No novelty is claimed. See [n4-parity-faces/](n4-parity-faces/README.md).
+
 > **New (2026-12-10, twenty-ninth addendum): Gale duality at a vertex — on C(7,4) and C(9,4) the signed count of crossing facets at
 > every vertex is at most k².** Fix a vertex v of a vertex map on C(V,4), V = 2k + 3, and count with signs the facets avoiding v whose cone contains ±C_v:
 > x_v. If x_v ≤ k² at every vertex for every odd V, the degree on cyclic 4-polytopes would be at most V²/8 + O(V). Projecting from C_v

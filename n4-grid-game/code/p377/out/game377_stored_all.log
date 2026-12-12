@@ -1,0 +1,13 @@
+# command: python3 ml/p377/game377.py p377/game377_stored_all.json p377/game377_stored_all.log /mnt/user-data/folders/math-lab/p364/out/walks/walk_V11_cleanpar_random_s2102.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V11_cleanpar_thmC_s2101.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V11_par_tail3_s1102.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V11_par_thmC_s1101.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V13_cleanpar_random_s2302.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V13_cleanpar_tail3_s2301.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V13_par_thmC_s1301.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V13_par_zk_s1302.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_cleanpar_random_s2502.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_cleanpar_tail5_s2501.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_par_random_s1504.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_par_tail5_s1503.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_par_thmC_s1501.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V15_par_zk_s1502.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V17_par_random_s1702.json,/mnt/user-data/folders/math-lab/p364/out/walks/walk_V17_par_tail5_s1701.json --nocheck
+V=11 game <= 0: 1600
+V=11 game max: 0
+V=11 states: 1600
+V=13 game <= 0: 1050
+V=13 game max: 0
+V=13 states: 1050
+V=15 game <= 0: 918
+V=15 game max: 0
+V=15 states: 918
+V=17 game <= 0: 400
+V=17 game max: 0
+V=17 states: 400

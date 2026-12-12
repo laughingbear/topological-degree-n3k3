@@ -1,0 +1,99 @@
+# P371 kernel logs (Opus 5.5, 2026-12-11; PC workdir wd_12c7qch0mjce22hgt1gd8ymjr8; script math-lab/p371/relay371.py)
+## hw (holdouts, walks, unrestricted MILP)
+{'states': 45, 'cost == LP': 45, 'max weight 1': 45, 'LAW X shared, upper face, touching H-neighbour: law holds': 99, 'LAW Y shared, lower face, touching H-neighbour: law holds': 83, 'LAW X shared, lower face, touching H-neighbour: law holds': 121, 'LAW Y shared, upper face, touching H-neighbour: law holds': 78, 'LAW Y shared, upper face, NO touching H-neighbour: law holds': 12}
+cost table: {(15, 'cost<=k2', 'cost==LP'): 21, (17, 'cost<=k2', 'cost==LP'): 24}
+[21] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~W(3),Y~B(3,6),H]x1 + B(3,6)B3[H,H,H,Y~B(3,5)]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[21] B(4,6)B3[X~W(5),H,H,H]x1 + W(5)W1/1[H,X~B(4,6),n,H]x1
+[17] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~B(3,6),Y~W(3),H]x1 + B(3,6)B3[H,H,Y~B(3,5),H]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[11] B(4,6)B2[X~W(5),n,H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[7] B(2,5)B3[X~B(3,5),H,H,H]x1 + B(3,5)B2[X~W(4),X~B(2,5),H,H]x1 + B(4,6)B2[X~W(5),Y~W(4),H,H]x1 + W(4)W1/1[X~B(3,5),H,Y~B(4,6),sing]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[5] B(4,6)B2[X~W(5),Y~W(4),H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[3] B(1,3)B2[X~W(2),n,H,H]x1 + W(2)W2/1[H,H,X~B(1,3),sing]x1
+## hs (holdouts, stored, unrestricted (last run: --max 20, with examples))
+{'states': 20, 'cost == LP': 20, 'max weight 1': 20, 'LAW X shared, upper face, touching H-neighbour: law holds': 54, 'LAW Y shared, lower face, touching H-neighbour: law holds': 51, 'LAW X shared, lower face, touching H-neighbour: law holds': 45, 'LAW Y shared, upper face, touching H-neighbour: law holds': 36, 'LAW X shared, lower face, NO touching H-neighbour: law holds': 11, 'LAW Y shared, upper face, propagated from same-kind neighbour: law holds': 15, 'LAW Y shared, upper face, NO touching H-neighbour: law holds': 3}
+cost table: {(15, 'cost<=k2', 'cost==LP'): 1, (17, 'cost<=k2', 'cost==LP'): 19}
+face B(2,4) B2; Q=X-low[D+1]; rel coef(cycle order of *)=[-1, 1, -1, 1] eps=+1 | cycle: t0t1:X-low[D+1]* t1t3:n t2t3:H(3, 9)[i+1]* t2t5:H(3, 8)[i-1]* t4t5:Y-up[D+1]* t0t4:n
+face B(2,4) B2; Q=X-low[D+1]; rel coef(cycle order of *)=[-1, 1, -1, 1] eps=+1 | cycle: t0t1:X-low[D+1]* t1t3:n t2t3:H(3, 9)[i+1]* t2t5:H(3, 8)[i-1]* t4t5:Y-up[D+1]* t0t4:n
+face B(2,4) B2; Q=X-low[D+1]; rel coef(cycle order of *)=[-1, 1, -1, 1] eps=+1 | cycle: t0t1:X-low[D+1]* t1t3:n t2t3:H(3, 9)[i+1]* t2t5:H(3, 8)[i-1]* t4t5:Y-up[D+1]* t0t4:n
+face B(2,4) B2; Q=X-low[D+1]; rel coef(cycle order of *)=[-1, 1, -1, 1] eps=+1 | cycle: t0t1:X-low[D+1]* t1t3:n t2t3:H(3, 9)[i+1]* t2t5:H(3, 8)[i-1]* t4t5:Y-up[D+1]* t0t4:n
+face B(2,4) B2; Q=X-low[D+1]; rel coef(cycle order of *)=[-1, 1, -1, 1] eps=+1 | cycle: t0t1:X-low[D+1]* t1t3:n t2t3:H(3, 9)[i+1]* t2t5:H(3, 8)[i-1]* t4t5:Y-up[D+1]* t0t4:n
+face B(2,4) B2; Q=X-low[D+1]; rel coef(cycle order of *)=[-1, 1, -1, 1] eps=+1 | cycle: t0t1:X-low[D+1]* t1t3:n t2t3:H(3, 9)[i+1]* t2t5:H(3, 8)[i-1]* t4t5:Y-up[D+1]* t0t4:n
+[15] B(4,6)B2[X~W(5),n,H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[10] B(2,4)B2[X~W(3),H,H,Y~W(2)]x1 + B(2,5)B3[X~B(3,5),H,H,H]x1 + B(3,5)B2[X~B(2,5),H,Y~B(3,6),Y~W(3)]x1 + B(3,6)B3[H,H,Y~B(3,5),H]x1 + W(2)W2/1[H,Y~B(2,4),sing,H]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[5] B(2,4)B3[X~W(3),H,H,H]x1 + B(2,5)B3[X~B(3,5),H,H,H]x1 + B(3,5)B2[X~B(2,5),H,Y~B(3,6),Y~W(3)]x1 + B(3,6)B3[H,H,Y~B(3,5),H]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[3] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~B(3,6),Y~W(3),H]x1 + B(3,6)B3[H,H,Y~B(3,5),H]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[3] B(4,6)B2[X~W(5),Y~W(4),H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+## gw (holdouts walks, guaranteed (touching + same-kind propagation))
+{'states': 45, 'cost == LP': 45, 'max weight 1': 45, 'LAW X shared, upper face, touching H-neighbour: law holds': 90, 'LAW Y shared, lower face, touching H-neighbour: law holds': 87, 'LAW X shared, lower face, touching H-neighbour: law holds': 117, 'LAW Y shared, upper face, touching H-neighbour: law holds': 90, 'LAW Y shared, lower face, propagated from same-kind neighbour: law holds': 3}
+cost table: {(15, 'cost<=k2', 'cost==LP'): 21, (17, 'cost<=k2', 'cost==LP'): 24}
+
+[24] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~B(3,6),Y~W(3),H]x1 + B(3,6)B3[H,H,Y~B(3,5),H]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[24] B(4,6)B2[X~W(5),n,H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[18] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~W(3),Y~B(3,6),H]x1 + B(3,6)B3[H,H,H,Y~B(3,5)]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[18] B(4,6)B3[X~W(5),H,H,H]x1 + W(5)W1/1[H,X~B(4,6),n,H]x1
+[3] B(2,4)B3[X~W(3),H,H,H]x1 + B(2,5)B3[X~B(3,5),H,H,H]x1 + B(3,5)B2[X~B(2,5),H,Y~W(3),Y~B(3,6)]x1 + B(3,6)B3[H,H,H,Y~B(3,5)]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+## gs (holdouts stored, guaranteed)
+{'states': 84, 'cost == LP': 27, 'max weight 1': 84, 'LAW X shared, upper face, touching H-neighbour: law holds': 111, 'LAW Y shared, lower face, touching H-neighbour: law holds': 111, 'LAW X shared, lower face, touching H-neighbour: law holds': 80, 'LAW Y shared, upper face, touching H-neighbour: law holds': 111}
+cost table: {(15, 'cost<=k2', 'cost==LP'): 1, (17, 'COST>k2', 'cost>LP'): 57, (17, 'cost<=k2', 'cost==LP'): 26}
+
+[57] B(2,4)B2[n,H,H,Y~W(2)]x1 + W(2)W2/1[H,Y~B(2,4),sing,H]x1
+[26] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~B(3,6),Y~W(3),H]x1 + B(3,6)B3[H,H,Y~B(3,5),H]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[26] B(4,6)B2[X~W(5),n,H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[1] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~W(3),Y~B(3,6),H]x1 + B(3,6)B3[H,H,H,Y~B(3,5)]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[1] B(4,6)B3[X~W(5),H,H,H]x1 + W(5)W1/1[H,X~B(4,6),n,H]x1
+## mw (holdouts walks, guaranteed + mixed propagation (chirotable))
+{'states': 45, 'cost == LP': 45, 'max weight 1': 45, 'LAW X shared, upper face, touching H-neighbour: law holds': 95, 'LAW Y shared, lower face, touching H-neighbour: law holds': 82, 'LAW X shared, lower face, touching H-neighbour: law holds': 98, 'LAW Y shared, upper face, touching H-neighbour: law holds': 80, 'LAW Y shared, lower face, propagated from same-kind neighbour: law holds': 3, 'LAW Y shared, upper face, NO touching H-neighbour: law holds': 24}
+cost table: {(15, 'cost<=k2', 'cost==LP'): 21, (17, 'cost<=k2', 'cost==LP'): 24}
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+[19] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~B(3,6),Y~W(3),H]x1 + B(3,6)B3[H,H,Y~B(3,5),H]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[19] B(4,6)B2[X~W(5),Y~W(4),H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[18] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~W(3),Y~B(3,6),H]x1 + B(3,6)B3[H,H,H,Y~B(3,5)]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[18] B(4,6)B3[X~W(5),H,H,H]x1 + W(5)W1/1[H,X~B(4,6),n,H]x1
+[5] B(2,5)B3[X~B(3,5),H,H,H]x1 + B(3,5)B2[X~W(4),X~B(2,5),H,H]x1 + B(4,6)B2[X~W(5),Y~W(4),H,H]x1 + W(4)W1/1[X~B(3,5),H,Y~B(4,6),sing]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+## ms (holdouts stored, guaranteed + mixed)
+{'states': 84, 'cost == LP': 84, 'max weight 1': 84, 'LAW X shared, upper face, touching H-neighbour: law holds': 237, 'LAW Y shared, lower face, touching H-neighbour: law holds': 156, 'LAW X shared, lower face, touching H-neighbour: law holds': 237, 'LAW Y shared, upper face, touching H-neighbour: law holds': 144, 'LAW Y shared, upper face, NO touching H-neighbour: law holds': 83}
+cost table: {(15, 'cost<=k2', 'cost==LP'): 1, (17, 'cost<=k2', 'cost==LP'): 83}
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+[69] B(2,5)B3[X~B(3,5),H,H,H]x1 + B(3,5)B2[X~W(4),X~B(2,5),H,H]x1 + B(4,6)B2[X~W(5),Y~W(4),H,H]x1 + W(4)W1/1[X~B(3,5),H,Y~B(4,6),sing]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[57] B(2,4)B2[H,H,Y~W(2),n]x1 + W(2)W2/1[H,Y~B(2,4),sing,H]x1
+[14] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~B(3,6),Y~W(3),H]x1 + B(3,6)B3[H,H,Y~B(3,5),H]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+[14] B(4,6)B2[X~W(5),Y~W(4),H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[1] B(2,4)B3[X~W(3),H,H,H]x1 + B(3,5)B2[H,Y~W(3),Y~B(3,6),H]x1 + B(3,6)B3[H,H,H,Y~B(3,5)]x1 + W(3)W1/1[sing,X~B(2,4),H,Y~B(3,5)]x1
+## gm_stored (every 4th stored state, guaranteed + mixed)
+{'states': 992, 'cost == LP': 983, 'max weight 1': 992, 'LAW Y shared, lower face, touching H-neighbour: law holds': 318, 'LAW Y shared, upper face, touching H-neighbour: law holds': 309, 'LAW X shared, upper face, touching H-neighbour: law holds': 346, 'LAW X shared, lower face, touching H-neighbour: law holds': 337, 'LAW Y shared, upper face, NO touching H-neighbour: law holds': 39, 'LAW X shared, lower face, propagated from same-kind neighbour: law holds': 9, 'LAW Y shared, lower face, propagated from same-kind neighbour: law holds': 15, 'LAW Y shared, upper face, propagated from same-kind neighbour: law holds': 4, 'LAW X shared, lower face, NO touching H-neighbour: law holds': 3}
+cost table: {(11, 'cost<=k2', 'cost==LP'): 400, (13, 'cost<=k2', 'cost==LP'): 263, (15, 'cost<=k2', 'cost==LP'): 228, (15, 'cost<=k2', 'cost>LP'): 1, (17, 'cost<=k2', 'cost==LP'): 92, (17, 'cost<=k2', 'cost>LP'): 8}
+face B(1,3) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(1, 7)[i+1]* t0t3:H(2, 7)[i-1]*
+face B(1,3) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(1, 7)[i+1]* t0t3:H(2, 7)[i-1]*
+face B(1,3) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(1, 7)[i+1]* t0t3:H(2, 7)[i-1]*
+face B(1,3) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(1, 7)[i+1]* t0t3:H(2, 7)[i-1]*
+face B(1,3) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(1, 7)[i+1]* t0t3:H(2, 7)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+[66] B(4,6)B2[X~W(5),n,H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[62] B(4,6)B2[X~W(5),n,H,H]x1 + W(5)W2/1[H,X~B(4,6),H,H]x1
+[57] B(2,4)B2[H,H,Y~W(2),n]x1 + W(2)W2/1[H,Y~B(2,4),sing,H]x1
+[31] B(2,4)B2[n,H,H,Y~W(2)]x1 + W(2)W2/1[H,Y~B(2,4),sing,H]x1
+[30] B(3,5)B2[n,H,H,Y~W(3)]x1 + W(3)W2/1[H,Y~B(3,5),sing,H]x1
+## gm_walks (every 3rd walk state (P367 + P368 sets), guaranteed + mixed)
+{'states': 1134, 'cost == LP': 1068, 'max weight 1': 1134, 'LAW X shared, upper face, touching H-neighbour: law holds': 1637, 'LAW Y shared, lower face, touching H-neighbour: law holds': 1389, 'LAW Y shared, upper face, touching H-neighbour: law holds': 1209, 'LAW X shared, lower face, touching H-neighbour: law holds': 1560, 'LAW Y shared, upper face, propagated from same-kind neighbour: law holds': 36, 'LAW Y shared, lower face, propagated from same-kind neighbour: law holds': 37, 'LAW Y shared, upper face, NO touching H-neighbour: law holds': 8, 'LAW X shared, lower face, NO touching H-neighbour: law holds': 17}
+cost table: {(13, 'cost<=k2', 'cost==LP'): 300, (15, 'cost<=k2', 'cost==LP'): 300, (17, 'cost<=k2', 'cost>LP'): 66, (11, 'cost<=k2', 'cost==LP'): 234, (17, 'cost<=k2', 'cost==LP'): 234}
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+face B(4,6) B2; Q=Y-up[D-1]; rel coef(cycle order of *)=[1, -1, 1, -1] eps=+1 | cycle: t0t1:X-low[D-1]* t1t5:n t4t5:Y-up[D-1]* t2t4:n t2t3:H(7, 13)[i+1]* t0t3:H(8, 13)[i-1]*
+[289] B(1,3)B3[H,Y~B(1,4),H,H]x1 + B(1,4)B3[H,H,Y~B(1,3),H]x1
+[192] B(4,6)B3[X~W(5),H,H,H]x1 + W(5)W2/1[sing,X~B(4,6),H,H]x1
+[186] B(4,6)B3[X~W(5),H,H,H]x1 + W(5)W2/1[H,X~B(4,6),H,H]x1
+[155] B(2,4)B3[Y~W(2),H,H,H]x1 + W(2)W2/1[H,Y~B(2,4),sing,H]x1
+[145] B(2,4)B3[X~W(3),H,H,H]x1 + W(3)W2/1[sing,X~B(2,4),H,H]x1

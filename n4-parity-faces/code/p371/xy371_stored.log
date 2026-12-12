@@ -1,0 +1,7 @@
+states 200
+Xlow+Yup pattern 0010: DX!=DY 17
+Xlow+Yup pattern 0101: DX=DY 101
+Xlow+Yup pattern 0110: DX!=DY 75
+Xlow+Yup pattern 1100: DX=DY 46
+Ylow+Xup pattern 0100: DX!=DY 3
+Ylow+Xup pattern 0110: DX!=DY 75

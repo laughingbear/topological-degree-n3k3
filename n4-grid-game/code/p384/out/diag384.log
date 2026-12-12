@@ -1,0 +1,29 @@
+# command: python3 p384/diag384.py p384/out/kills384.json p384/out/diag384.log
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+U0 1 game -1; tau=1 facets: ['W1/13+B1(3, 5):Ylo/Yup', 'B1(3, 5)+B3(3, 6):Ylo/Yup', 'W1/13+B3(2, 4):Xup/Xlo', 'B3(2, 5)+B1(3, 5):Xlo/Xup']
+   face cost changes (U0 -> opt): {'W2/12': (-1, 0), 'W1/13': (-1, -2), 'B3(2, 4)': (1, 0), 'B3(2, 5)': (1, 0), 'B1(3, 5)': (-1, 0), 'B3(3, 6)': (1, 0)}
+   mu changes: {3: (0, 1)}
+patterns of faces touched by tau = 1: [(('B1', 'B1', 'B1', 'B3', 'B3', 'B3', 'W1/1', 'W1/1'), 9)]

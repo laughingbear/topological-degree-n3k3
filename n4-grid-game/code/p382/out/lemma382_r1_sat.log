@@ -1,0 +1,12 @@
+# command: python3 p382/lemma382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p382/out/lemma382_r1_sat.json p382/out/lemma382_r1_sat.log 1
+(('L0c', 'R1o'), 'UNDECIDED')                  28
+(('L0c', 'R1o'), 'decided', -1)                818
+(('L0c', 'R1o'), 'decided', 1)                 21
+(('L1o', 'R0c'), 'UNDECIDED')                  28
+(('L1o', 'R0c'), 'decided', -1)                818
+(('L1o', 'R0c'), 'decided', 1)                 21
+(('L1o', 'R1o'), 'UNDECIDED')                  6576
+(('L1o', 'R1o'), 'decided', -1)                69094
+(('L1o', 'R1o'), 'decided', 1)                 5100
+TOTAL {'UNDECIDED': 6632, 'decided': 75872}  interior (both sides open) undecided: 6576
+elapsed 10 s

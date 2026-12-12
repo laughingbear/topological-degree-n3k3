@@ -1,0 +1,24 @@
+# command: python3 p382/lemma382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p382/out/lemma382_r2_sat.json p382/out/lemma382_r2_sat.log 2
+(('L0c', 'R1c'), 'decided', -1)                825
+(('L0c', 'R1c'), 'decided', 1)                 42
+(('L0c', 'R2o'), 'UNDECIDED')                  56
+(('L0c', 'R2o'), 'decided', -1)                2469
+(('L0c', 'R2o'), 'decided', 1)                 112
+(('L1c', 'R0c'), 'decided', -1)                825
+(('L1c', 'R0c'), 'decided', 1)                 42
+(('L1c', 'R1c'), 'decided', -1)                70714
+(('L1c', 'R1c'), 'decided', 1)                 10056
+(('L1c', 'R2o'), 'UNDECIDED')                  6512
+(('L1c', 'R2o'), 'decided', -1)                212009
+(('L1c', 'R2o'), 'decided', 1)                 28828
+(('L2o', 'R0c'), 'UNDECIDED')                  56
+(('L2o', 'R0c'), 'decided', -1)                2469
+(('L2o', 'R0c'), 'decided', 1)                 112
+(('L2o', 'R1c'), 'UNDECIDED')                  6512
+(('L2o', 'R1c'), 'decided', -1)                212009
+(('L2o', 'R1c'), 'decided', 1)                 28828
+(('L2o', 'R2o'), 'UNDECIDED')                  39584
+(('L2o', 'R2o'), 'decided', -1)                635686
+(('L2o', 'R2o'), 'decided', 1)                 82240
+TOTAL {'decided': 1287266, 'UNDECIDED': 52720}  interior (both sides open) undecided: 39584
+elapsed 129 s

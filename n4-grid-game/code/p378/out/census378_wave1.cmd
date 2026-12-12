@@ -1,0 +1,1 @@
+/sessions/mcp-8b310e9d90794f5d7e1d20e2/.claude-science/hosted/state/cc/8ae8df2d4e8670c3/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python p378/census378.py p378/out/census378_wave1.json wave1=p378/out/w378_absA_N14_s12.json,p378/out/w378_absA_N16_s11.json,p378/out/w378_realA_N14_s14.json,p378/out/w378_realA_N16_s13.json

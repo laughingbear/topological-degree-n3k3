@@ -1,0 +1,8 @@
+# command: python3 p382/ext382.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/code p382/out/ctx382.json p382/out/ext382.json p382/out/ext382.log 60 40 382
+realised undecided witnesses available: 170
+both values occur (non-local)            34
+context unchanged by extension           60
+single value -1                          20
+single value 1                           6
+witnesses                                60
+elapsed 99 s

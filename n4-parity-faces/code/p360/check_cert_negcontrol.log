@@ -1,0 +1,2 @@
+(5) Fact |a_q| <= 2 for every admissible +-1 cyclic sequence (m <= 8): True
+N 8 bound 8 certificates 864 distinct complexes 241 problems {'face complement not a window or end block (gap >= 5)': 183, 'cost differs from stored': 321, 'cost > bound': 185, 'relation format': 236} max exact cost 11 relations used {('window', 4): 1097, ('end block', 4): 457} 0.3 s

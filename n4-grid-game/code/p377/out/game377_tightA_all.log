@@ -1,0 +1,10 @@
+# command: python3 ml/p377/game377.py p377/game377_tightA_all.json p377/game377_tightA_all.log /mnt/user-data/folders/math-lab/p372/out/selA.json,/mnt/user-data/folders/math-lab/p372/out/selA2.json --nocheck
+V=13 game <= 0: 13
+V=13 game max: 0
+V=13 states: 13
+V=15 game <= 0: 274
+V=15 game max: 0
+V=15 states: 274
+V=17 game <= 0: 320
+V=17 game max: 0
+V=17 states: 320

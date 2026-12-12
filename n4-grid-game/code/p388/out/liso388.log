@@ -1,0 +1,4 @@
+# command: python3 p388/liso388.py p387/out/pat387.json p388/out/liso388.log
+census: rows 14696, L_iso holds 14696; slack distribution (lowest 6) [(0, 302), (1, 325), (2, 1771), (3, 2461), (4, 5093), (5, 2340)]; tightest (slack, k, n3iso, n_c, sum e_R, U0) (0, 5, 4, {'3': 5, '4': 1}, -2, 2)
+kill: rows 16, L_iso holds 16; slack distribution (lowest 6) [(4, 16)]; tightest (slack, k, n3iso, n_c, sum e_R, U0) (4, 6, 3, {'3': 7, '2': 2, '1': 1}, -4, 1)
+random: rows 2000, L_iso holds 2000; slack distribution (lowest 6) [(11, 2), (12, 1), (13, 7), (14, 5), (15, 19), (16, 28)]; tightest (slack, k, n3iso, n_c, sum e_R, U0) (11, 5, 1, {'2': 3, '3': 1, '0': 2}, -6, -10)

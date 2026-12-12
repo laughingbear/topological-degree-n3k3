@@ -1,0 +1,39 @@
+# command: python3 signlp375.py signlp375_stored.json signlp375_stored.log /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/bw369_stored.json --every 4
+V=11 UBs - LP max: 0.0
+V=11 UBs <= k^2: 400
+V=11 UBs = LP: 400
+V=11 states: 400
+V=13 UBs - LP max: 0.0
+V=13 UBs <= k^2: 263
+V=13 UBs = LP: 263
+V=13 states: 263
+V=15 UBs - LP max: 0.0
+V=15 UBs <= k^2: 229
+V=15 UBs = LP: 229
+V=15 states: 229
+V=17 UBs - LP max: 0.0
+V=17 UBs <= k^2: 100
+V=17 UBs = LP: 100
+V=17 states: 100
+# optimal tau by facet class:
+X-B anch(lo,up)=(0,1) tau=0: 1
+X-B anch(lo,up)=(1,1) tau=0: 538
+X-B anch(lo,up)=(1,1) tau=1: 16
+X-B anch(lo,up)=(1,1) tau=frac: 1
+X-W anch(lo,up)=(0,1) tau=0: 26
+X-W anch(lo,up)=(0,1) tau=1: 1
+X-W anch(lo,up)=(0,1) tau=frac: 6
+X-W anch(lo,up)=(1,1) tau=0: 793
+X-W anch(lo,up)=(1,1) tau=1: 51
+X-W anch(lo,up)=(1,1) tau=frac: 20
+Y-B anch(lo,up)=(0,1) tau=0: 6
+Y-B anch(lo,up)=(0,1) tau=1: 1
+Y-B anch(lo,up)=(0,1) tau=frac: 8
+Y-B anch(lo,up)=(1,1) tau=0: 466
+Y-B anch(lo,up)=(1,1) tau=1: 12
+Y-W anch(lo,up)=(1,0) tau=0: 77
+Y-W anch(lo,up)=(1,0) tau=1: 20
+Y-W anch(lo,up)=(1,0) tau=frac: 8
+Y-W anch(lo,up)=(1,1) tau=0: 894
+Y-W anch(lo,up)=(1,1) tau=1: 44
+Y-W anch(lo,up)=(1,1) tau=frac: 14

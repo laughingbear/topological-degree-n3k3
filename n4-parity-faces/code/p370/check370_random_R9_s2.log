@@ -1,0 +1,2 @@
+neg=False {'A checks': 427, 'B checks': 607, 'BW X delta=None W-hypothesis=False': 244, 'BW X delta=None W-hypothesis=True': 25, 'BW Y delta=None W-hypothesis=False': 296, 'BW Y delta=None W-hypothesis=True': 42, 'BW edges': 607, 'F checks': 501, 'G checks': 72, 'W certificates ok': 67, 'random configs': 600}
+

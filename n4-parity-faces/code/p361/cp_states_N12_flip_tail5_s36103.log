@@ -1,0 +1,10 @@
+N 12 states 2348 time 25.7
+cost = U - saving > k^2 counts: {'Q': 1}
+ U 26 max costQ 24 max cost2 24 max cost* 24
+ U 27 max costQ 25 max cost2 25 max cost* 25
+ U 28 max costQ 24 max cost2 24 max cost* 24
+ U 29 max costQ 25 max cost2 25 max cost* 25
+ U 30 max costQ 26 max cost2 24 max cost* 24
+ U 31 max costQ 25 max cost2 25 max cost* 25
+ U 32 max costQ 24 max cost2 24 max cost* 24
+ U 33 max costQ 25 max cost2 25 max cost* 25

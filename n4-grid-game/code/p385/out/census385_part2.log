@@ -1,0 +1,10 @@
+# command: python3 p385/census385.py p385/out/census385_states.json p385/out/census385_part2.json p385/out/census385_part2.log 2/4 14 20
+500 states 4s
+1000 states 14s
+1500 states 28s
+2000 states 41s
+2500 states 53s
+3000 states 69s
+3500 states 82s
+{"U0 <= 2 nu2_1": 519, "U0 <= 2 nu2_2": 526, "U0 <= 2 nu2_3": 557, "U0 <= 2 nu2_4": 602, "U0 <= 2 nu2_5": 602, "U0 <= 2 nu2_6": 602, "U0 <= 2 nu2_7": 602, "U0 <= 2 nu2_8": 602, "U0 > 0": 602, "U0 matches": 3674, "asym": 0, "capped": 3, "capped with U0 > 0": 0, "capped: game_6 == game": 3, "game_1 <= 0": 519, "game_2 <= 0": 526, "game_3 <= 0": 557, "game_4 <= 0": 602, "game_5 <= 0": 602, "game_6 <= 0": 602, "game_7 <= 0": 602, "game_8 <= 0": 602, "game_full == game": 3671, "m_eq=1": 3543, "m_eq=2": 24, "m_eq=3": 53, "m_eq=4": 53, "m_eq=5": 1, "m_le0=1": 519, "m_le0=2": 7, "m_le0=3": 31, "m_le0=4": 45, "odd negative structures": 414, "odd without exception window": 323, "ok_empty": 3674, "ok_opt": 3674, "ok_rand": 3674, "states": 3674}
+elapsed 87 s

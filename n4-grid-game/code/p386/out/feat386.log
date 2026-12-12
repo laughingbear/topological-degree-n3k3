@@ -1,0 +1,2 @@
+# command: python3 p386/feat386.py /mnt/user-data/folders/math-lab/p385/out/census385_states.json p386/out/feat386.json p386/out/feat386.log
+states 14696, distinct feature keys 192, elapsed 32 s

@@ -1,0 +1,8 @@
+mode=fstar N=8 bound=8 files=cert_V9_par.json
+certificates: 241   rejected: 0   accepted: 241   distinct complexes accepted: 241
+max exact cost: 8   cost histogram: {'6': 186, '7': 31, '8': 24}
+max cost by U: {10: '8', 11: '7', 12: '6', 13: '7'}
+relation kinds: {'window-4': 343, 'endblock-4': 167}
+weights: {'1': 510}
+relations per certificate: {1: 23, 2: 167, 3: 51}
+global sign eps used: {1: 241}

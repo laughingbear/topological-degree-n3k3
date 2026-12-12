@@ -1,0 +1,39 @@
+P364 run summaries, 2026-12-11 (Opus 5.5). Runs: plugin kernel on the device VM (scipy added there), scripts in this folder read from
+math-lab (read-only mount); walk JSONs (out/p364_out.tar.gz, sha256 3c20bda1...0b4b) and out/cert_V9_par.json were made in the plugin
+workdir and copied here through the chat. cert_V9_par.json can be regenerated with cert9_par.py (tested end to end).
+--- parity-face LP walks (walk364.py mode par, 140-150 s each)
+V11 par thmC s1101: configs 28462, max 16 (k^2 16), max at U>k^2 15, violations 0
+V11 par tail3 s1102: configs 28369, max 16, max at U>k^2 15, violations 0
+V13 par thmC s1301: configs 20674, max 25 (k^2 25), max at U>k^2 23, violations 0
+V13 par zk s1302: configs 20374, max 24, max at U>k^2 23, violations 0
+V15 par thmC s1501: configs 14495, max 36.000 (k^2 = 36), max at U>k^2: 33.0, violations 0
+V15 par zk s1502: configs 14162, max 34.000 (k^2 = 36), max at U>k^2: 33.0, violations 0
+V15 par tail5 s1503: configs 14597, max 36.000 (k^2 = 36), max at U>k^2: 34.0, violations 0
+V15 par random s1504: configs 14133, max 36.000 (k^2 = 36), max at U>k^2: 35.0, violations 0
+V17 par tail5 s1701: configs 10108, max 49.000 (k^2 = 49), max at U>k^2: 48.0, violations 0
+V17 par random s1702: configs 10570, max 45.000 (k^2 = 49), max at U>k^2: 45.0, violations 0
+total 175,944 configurations, 0 above k^2
+--- clean-packing cost walks (walk364.py mode cleanpar)
+V11 cleanpar thmC s2101: configs 17376, max 16.000 (k^2 = 16), max at U>k^2: 15.0, violations 0
+V11 cleanpar random s2102: configs 18617, max 15.000 (k^2 = 16), max at U>k^2: 15.0, violations 0
+V13 cleanpar tail3 s2301: configs 11456, max 25.000 (k^2 = 25), max at U>k^2: 24.0, violations 0
+V13 cleanpar random s2302: configs 11747, max 24.000 (k^2 = 25), max at U>k^2: 24.0, violations 0
+V15 cleanpar tail5 s2501: configs 8092, max 36.000 (k^2 = 36), max at U>k^2: 34.0, violations 0
+V15 cleanpar random s2502: configs 7718, max 35.000 (k^2 = 36), max at U>k^2: 35.0, violations 0
+total 75,006 configurations, 0 above k^2
+--- V = 9 complete (241 labelled complexes with U >= 10; famlib sphere LP)
+parity-face LP max 8; F5 max 8; F* max 8; parity clean packings: max cost 8 (cost 6: 186, 7: 31, 8: 24)
+cert_V9_par.json -> p360/check_cert.py 8 8: certificates 241, distinct complexes 241, problems {}, max exact cost 8,
+relations used {window 4: 343, end block 4: 167}; faces recomputed from the facets: T = {0..5} 166, {2..7} 177, {0,1,2,5,6,7} 167 (never {1..6});
+same 241 facet sets as p360/out/cert_V9_Fstar.json
+--- stored states, parity LP
+flip spheres: N10 scramble 400 max 15, N10 tail3 400 max 15, N12 scramble 400 max 22, N12 tail3 400 max 24, N12 tail5 400 max 22: 0 violations
+real paths p360: N8 264 max 8, N10 600 max 15, N12 600 max 22: 0 violations
+--- unit catalogue (components of optimal clean packings linked by shared non-H facets; B/W = block/window face, digit = # H-facets)
+299 hardest states (U > k^2, from cleanpar V13/V15 and par V17 walks): B4 325, W4 106, chain (B3,W3) 79, chain (B1,B2,B3,B3,W2,W3) 7
+~600 tight states of the V13/V15 walks: B4 712, W4 157, chain (B3,W3) 26, chain (B3,B3,W2) 9.  No (B3,B3) chain seen.
+--- three-crossing block faces (local364.py)
+12 local types on tight states; each has 1 or 2 currency facets (X/Y) on its cycle, local excess +1 at exactly one sign pattern of them, -1 otherwise.
+random 6-vector configurations: 8 of 173 three-H block cycles have NO currency edge (locally free excess 1);
+on 913 tight walk states (V11-15) such a face occurred in 2 (V11, corner face T(1,8)); 0 of 300 random N=12 paths.
+--- Part A exact check: check_partA.py 16 -> failures 0 (k = 3..16: Z1, window hexagon 01,03,23,25,45,14 with iota -,+,-,+ on 03,23,25,45, block 4-cycles with alternating iota)

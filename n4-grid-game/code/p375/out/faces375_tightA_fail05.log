@@ -1,0 +1,12 @@
+# command: python3 faces375.py faces375_tightA_fail05.log /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p372/selA.json,/sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p372/selA2.json 0.5 --fail --max 60
+# states: 60
+V=17 window chain - (3k-2) = -6.5 ; block excess sum = 7.5 ; UB - k^2 = 1.0: 60
+# block local values by (c, roles):
+V=17 c=2 roles=- local-2=0.0: 234
+V=17 c=2 roles=XloW,XupB,YloB,YupW local-2=0.0: 60
+V=17 c=2 roles=XloW,YupW local-2=0.0: 60
+V=17 c=3 roles=- local-2=1.0: 360
+V=17 c=3 roles=XloB local-2=0.5: 60
+V=17 c=3 roles=YupB local-2=0.5: 60
+V=17 c=3 roles=YupW local-2=0.5: 60
+V=17 c=4 roles=- local-2=0.0: 6

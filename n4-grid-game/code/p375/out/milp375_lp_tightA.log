@@ -1,0 +1,19 @@
+# command: python3 milp375.py milp375_lp_tightA.json milp375_lp_tightA.log lp /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p372/selA.json,/sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p372/selA2.json --every 3
+V=13 fractional tau used: 0
+V=13 lp value - LP max: 0.0
+V=13 lp value - k^2 max: 0.0
+V=13 lp value <= k^2: 4
+V=13 lp value = LP: 4
+V=13 states: 4
+V=15 fractional tau used: 63
+V=15 lp value - LP max: -0.0
+V=15 lp value - k^2 max: -0.0
+V=15 lp value <= k^2: 92
+V=15 lp value = LP: 92
+V=15 states: 92
+V=17 fractional tau used: 107
+V=17 lp value - LP max: 0.0
+V=17 lp value - k^2 max: 0.0
+V=17 lp value <= k^2: 107
+V=17 lp value = LP: 107
+V=17 states: 107

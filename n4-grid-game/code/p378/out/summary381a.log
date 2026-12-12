@@ -1,0 +1,11 @@
+# P381a summary (Opus 5.5, 2026-12-11). All checks in the PC kernel; code saved in p378/p381a_window_lemma.py; tables = reviewed table377w via the referee library.
+(1) Block side of (A)/(B): exact from the reviewed block table: B3 end -1 per priced port, relays 0 by definition; blocks do not see mu.
+(2) Free-product window-cluster lemma (all window keys, neighbours as one-bit profiles, shared-singleton consistency): FALSE.
+    [E] 13/33 placements fail (9 interior); [R] 3/10; [E,E] 81/125; [E,R] 26/50; [R,R] 11/25; [E,U,E] 504/1000; [E,U,R] 198/450; [R,U,R] 76/205.
+    Mechanism: the end window needs its own singleton (sigma at its best) while the neighbouring window loses 2 without it.
+(3) Data, 3-window segment with all outer bits: E windows with a failing outer choice 2,290/21,524; R 118/4,378.
+(4) Data, whole window chain (exact over all mu): pricing an E window (local best-sigma definition) changes the chain minimum by
+    -1 on 19,432 and +1 on 2,092 windows; R windows: -1 131, 0 4,157, +2 90.
+    All 2,092 bad E windows are in states with U0 <= 0 (partner B3 1,953, B2 139); in states with U0 > 0 every E window gives -1 (4,788/4,788).
+(5) Locality given mu0: re-optimising only mu bits within radius 2 of the window (mu0 kept elsewhere) reproduces the full-chain change
+    on 21,524/21,524 E windows; radius 1 on 21,327.

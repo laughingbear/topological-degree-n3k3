@@ -1,0 +1,1484 @@
+# F* certificates, N = 8 (V = 9), k^2 = 9. Facet names: (i,j) = crossing pair / H-facet; nXXXX = non-H facet with complement XXXX.
+# Each relation q = (F1,F2,F3,F4) in cyclic order around the face; it asserts |eta1 - eta2 + eta3 - eta4| <= 2; "s=-1" means the signs are flipped.
+# cost = 2*sum(mu) + sum|residual|; residual = iota on H-facets minus the relations.
+
+## 1. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     +(2,5) -n0125 +(1,4) -(2,4)
+   residual: 0
+
+## 2. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 3. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,3) +(2,4)
+   residual: 1*(5,7) -1*(4,7)
+
+## 4. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,5) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,5) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 5. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,7) +(2,6) -(2,7) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -n0125 +(2,6)
+   rel W1       mu=1     -(1,5) +n0125 -(1,3) +(1,4)
+   residual: 0
+
+## 6. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -n0125
+   rel W1       mu=1     -(1,5) +n0125 -(2,4) +(1,4)
+   residual: 0
+
+## 7. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(1,3)
+   residual: 1*(5,7) -1*(4,7)
+
+## 8. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(5,7) -1*(4,7)
+
+## 9. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 10. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,3) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6)
+
+## 11. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 12. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,6) +(1,7) +(2,6) -(2,7) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: -1*(1,4) 1*(1,3)
+
+## 13. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) -(2,7) +(3,7) +(4,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,6) +(1,7) -(2,7)
+   rel W3       mu=1     -n2567 +(3,7) -(4,7) +(4,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: 0
+
+## 14. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,7) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(1,3)
+   residual: 0
+
+## 15. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) +(2,6) -(2,7) -(3,5) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,4) +(2,4)
+   residual: 1*(5,7) -1*(4,7)
+
+## 16. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 17. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,3) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6)
+
+## 18. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W3       mu=1     -n2567 +(3,6) -(4,6) +(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 0
+
+## 19. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,6) -(1,7) +(2,4) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,4) -1*(1,4)
+
+## 20. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(3,7) 1*(3,6)
+
+## 21. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(4,7) 1*(3,6)
+
+## 22. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) +(3,7) -(4,6)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: 1*(3,7) -1*(4,6)
+
+## 23. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(2,6) 1*(1,6)
+
+## 24. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     +(1,5) -n0125 +(1,3) -(1,4)
+   residual: 0
+
+## 25. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,7) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 0
+
+## 26. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(2,7) -1*(2,6)
+
+## 27. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,4) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: -1*(1,5) 1*(2,4)
+
+## 28. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,4)
+
+## 29. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 30. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(4,7) -1*(4,6)
+
+## 31. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 32. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(3,7) -1*(3,6)
+
+## 33. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(4,7) 1*(3,6)
+
+## 34. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,4)
+
+## 35. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     -(1,4) +(1,3) -n0125 +(2,5)
+   residual: 0
+
+## 36. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,3) -(2,4)
+   residual: 0
+
+## 37. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(2,6) 1*(1,6)
+
+## 38. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,3) +(1,5) -(2,5)
+   residual: 1*(2,6) -1*(1,6)
+
+## 39. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,3) -(1,5) +(2,5)
+   residual: 0
+
+## 40. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 41. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,7) -(2,4) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     +(1,7) -(2,7) +(2,6) -n0125
+   rel W3       mu=1     -(4,7) +(3,7) -(3,6) +(3,5)
+   rel W1       mu=1     +n0125 -(1,5) +(1,4) -(2,4)
+   residual: 0
+
+## 42. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) +(2,4) -(2,7) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,6) +(1,7) -(2,7)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,3) +(2,4)
+   residual: 0
+
+## 43. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -n0125 +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +n0125 -(2,5)
+   residual: 0
+
+## 44. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) +(2,4) +(2,6) -(2,7) -(3,5) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,3) +(2,4)
+   residual: 1*(5,7) -1*(4,7)
+
+## 45. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 1*(2,7) -1*(2,6)
+
+## 46. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,7) +(2,5) -(2,7) -(3,5) +(3,7) +(4,6) -(4,7)
+   rel W3       mu=1     +(3,7) -(4,7) +(4,6) -(3,5)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: -1*(2,7) 1*(1,7)
+
+## 47. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,6) +(1,7) +(2,5) -(2,7) -(3,5) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,5) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +n0125
+   rel W1       mu=1     -(1,4) +(1,3) -n0125 +(2,5)
+   residual: 0
+
+## 48. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) -(2,7) +(3,5) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,6) +(1,7) -(2,7)
+   rel W3       mu=1     -n2567 +(3,7) -(4,7) +(3,5)
+   rel W1       mu=1     +(1,3) -(1,4) +(1,5) -(2,5)
+   residual: 0
+
+## 49. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,3) +(1,5) -(2,5)
+   residual: 1*(5,7) -1*(4,7)
+
+## 50. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) -(2,7) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,6) +(1,7) -(2,7)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,4) +(1,3)
+   residual: 0
+
+## 51. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,5) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,5) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 52. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) -(3,5) +(3,6) +(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W3       mu=1     -n2567 +(3,6) -(3,5) +(4,7)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 0
+
+## 53. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,5) +(2,7) +(3,5) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,5) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -n0125
+   rel W1       mu=1     +(1,4) -(1,3) +n0125 -(2,5)
+   residual: 0
+
+## 54. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     -(1,4) +(1,3) -n0125 +(2,5)
+   residual: 0
+
+## 55. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) -(3,5) +(3,7) +(4,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W3       mu=1     -n2567 +(3,7) -(4,7) +(4,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: 0
+
+## 56. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(2,7) -1*(2,6)
+
+## 57. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +n0125
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -n0125
+   residual: 0
+
+## 58. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(1,7) 1*(1,6)
+
+## 59. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,4) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: -1*(1,5) 1*(2,4)
+
+## 60. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6)
+
+## 61. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6)
+
+## 62. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,4)
+
+## 63. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 64. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(4,7) 1*(3,6)
+
+## 65. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) +(3,7) -(4,6)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(3,7) -1*(4,6)
+
+## 66. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 67. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) +(1,7) +(2,4) -(2,5) +(2,6) -(3,6) +(3,7) +(4,6) -(4,7)
+   rel W3       mu=1     -(4,7) +(3,7) -(3,6) +(4,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: 1*(1,7) 1*(2,6)
+
+## 68. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) +(2,4) +(2,6) -(2,7) -(3,5) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,3) +(2,4)
+   residual: 1*(5,7) -1*(4,7)
+
+## 69. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,5) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,5) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 70. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(1,7) -1*(2,6)
+
+## 71. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: -1*(2,7) 1*(2,6)
+
+## 72. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(2,7) -1*(2,6)
+
+## 73. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(1,7) 1*(1,6)
+
+## 74. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,6) -(2,7) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(1,5) -1*(1,4)
+
+## 75. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 0
+
+## 76. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(4,7) -1*(4,6)
+
+## 77. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,6) -(1,7) +(2,4) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,4) -1*(1,4)
+
+## 78. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,7) -(2,5) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(1,3)
+   residual: 1*(2,7) -1*(1,7)
+
+## 79. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,7) +(4,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(1,3)
+   residual: 1*(4,7) -1*(3,7)
+
+## 80. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     -(1,4) +(1,3) -n0125 +(2,5)
+   residual: 0
+
+## 81. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(2,6) 1*(1,6)
+
+## 82. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) +(2,5) -(2,6) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: -1*(2,6) 1*(1,6)
+
+## 83. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,3) +(2,4)
+   residual: 1*(5,7) -1*(4,7)
+
+## 84. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     +(1,4) -(2,4) +(2,5) -n0125
+   residual: 0
+
+## 85. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(2,6) 1*(1,6)
+
+## 86. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,7) +(2,5) -(2,7) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(1,3)
+   residual: -1*(2,7) 1*(1,7)
+
+## 87. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 1*(2,7) -1*(2,6)
+
+## 88. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,7) +(3,5) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,5) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -n0125
+   rel W1       mu=1     +n0125 -(1,5) +(1,4) -(2,4)
+   residual: 0
+
+## 89. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,7) +(2,4) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     -n0125 +(1,5) -(1,4) +(2,4)
+   residual: 0
+
+## 90. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,5) +(2,7) +(3,5) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,5) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -n0125
+   rel W1       mu=1     +(1,4) -(1,3) +n0125 -(2,5)
+   residual: 0
+
+## 91. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     -(1,4) +(1,3) -n0125 +(2,5)
+   residual: 0
+
+## 92. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 93. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(1,7) 1*(1,6)
+
+## 94. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,3) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6)
+
+## 95. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,7) -(2,5) +(2,7) +(3,5) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,5) -(4,6)
+   rel W1       mu=1     +(1,3) -(1,4) +(1,5) -(2,5)
+   residual: 1*(2,7) -1*(1,7)
+
+## 96. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(2,7) -1*(2,6)
+
+## 97. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,7) -(3,5) +(3,7) +(4,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,6) +(1,7) -(2,7)
+   rel W3       mu=1     -n2567 +(3,7) -(4,7) +(4,6)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,4) +(2,4)
+   residual: 0
+
+## 98. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,7) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,6) +(1,7) -(2,7)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,4) +(2,4)
+   residual: 0
+
+## 99. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) -(3,5) +(3,7) +(4,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W3       mu=1     -n2567 +(3,7) -(4,7) +(4,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: 0
+
+## 100. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(2,6) -1*(1,6)
+
+## 101. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: 0
+
+## 102. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(1,3)
+   residual: -1*(1,7) 1*(1,6)
+
+## 103. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W3       mu=1     -n2567 +(3,6) -(4,6) +(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 0
+
+## 104. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 105. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,4) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: -1*(1,5) 1*(2,4)
+
+## 106. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,3) +(1,5) -(2,5)
+   residual: 1*(2,6) -1*(1,6)
+
+## 107. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 108. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,6) +(1,7) +(2,6) -(2,7) -(3,5) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,5) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: -1*(1,4) 1*(1,3)
+
+## 109. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,7) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: -1*(1,7) 1*(2,6)
+
+## 110. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) -(3,5) +(3,6) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 0
+
+## 111. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) +(2,6) -(2,7) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(1,5) -1*(1,3)
+
+## 112. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,3) -(2,4)
+   residual: -1*(1,7) 1*(1,6)
+
+## 113. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(2,6) 1*(1,6)
+
+## 114. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) +(2,4) -(2,5) +(2,6) -(2,7) -(3,6) +(3,7) +(4,6) -(4,7)
+   rel W3       mu=1     -(4,7) +(3,7) -(3,6) +(4,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: -1*(2,7) 1*(2,6)
+
+## 115. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,7) -(2,5) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(1,3)
+   residual: 1*(2,7) -1*(1,7)
+
+## 116. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,7) +(5,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(1,3)
+   residual: 1*(5,7) -1*(3,7)
+
+## 117. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -n0125 +(2,6)
+   rel W1       mu=1     +(3,5) -(1,3) +n0125 -(2,5)
+   residual: 0
+
+## 118. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,7) +(2,5) -(2,6) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 1*(1,7) -1*(2,6)
+
+## 119. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) +(2,6) -(2,7) -(3,5) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,4) +(1,3)
+   residual: 1*(5,7) -1*(4,7)
+
+## 120. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,3) +(1,5) -(2,5)
+   residual: 1*(5,7) -1*(4,7)
+
+## 121. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 1*(2,7) -1*(2,6)
+
+## 122. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) +(3,7) -(4,6)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(3,7) -1*(4,6)
+
+## 123. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,7) -(2,5) +(2,7) +(3,5) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,5) -(4,6)
+   rel W1       mu=1     +(1,3) -(1,4) +(1,5) -(2,5)
+   residual: 1*(2,7) -1*(1,7)
+
+## 124. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) +(2,4) -(2,5) +(2,6) -(2,7) -(3,6) +(3,7) +(4,6) -(4,7)
+   rel W3       mu=1     -(4,7) +(3,7) -(3,6) +(4,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: -1*(2,7) 1*(2,6)
+
+## 125. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(3,5) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,5) +(3,7) -(4,7)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: -1*(1,7) 1*(1,6)
+
+## 126. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,7) -(2,5) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: -1*(1,7) 1*(1,3)
+
+## 127. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) -(2,4) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,5) +(1,3) -(2,4)
+   residual: -1*(1,7) 1*(1,6)
+
+## 128. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,7) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,5) +(1,4) -(1,3)
+   residual: -1*(2,7) 1*(1,7)
+
+## 129. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(2,6) 1*(1,6)
+
+## 130. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 131. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 132. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6)
+
+## 133. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6)
+
+## 134. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,7) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,3) -(2,4)
+   residual: 0
+
+## 135. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +n0125 -(2,6)
+   rel W1       mu=1     +(1,5) -n0125 +(1,3) -(1,4)
+   residual: 0
+
+## 136. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 137. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: 1*(5,7) -1*(4,7)
+
+## 138. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 139. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,3) +(1,5) -(2,5)
+   residual: 1*(3,7) -1*(3,6)
+
+## 140. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 141. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 1*(2,7) -1*(2,6)
+
+## 142. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(2,6) -1*(1,6)
+
+## 143. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6)
+
+## 144. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 145. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(1,3)
+   residual: 1*(5,7) -1*(4,7)
+
+## 146. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,3) -(2,4)
+   residual: -1*(3,7) 1*(3,6)
+
+## 147. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: 1*(3,6) -1*(1,3)
+
+## 148. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,3) -(2,4)
+   residual: 1*(5,7) -1*(4,7)
+
+## 149. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,6) +(1,7) +(2,6) -(2,7) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 150. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: -1*(1,4) 1*(1,3)
+
+## 151. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(3,5) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(2,5)
+
+## 152. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(3,7) 1*(3,6)
+
+## 153. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 154. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(3,6) +(3,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: 1*(3,7) -1*(3,6)
+
+## 155. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 156. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 157. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 158. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(3,6) +(3,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: 1*(3,7) -1*(3,6)
+
+## 159. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(3,7) -1*(3,6)
+
+## 160. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(5,7) -1*(4,7)
+
+## 161. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,6) -(1,7) +(2,4) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,4) -1*(1,4)
+
+## 162. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: 1*(4,7) -1*(4,6)
+
+## 163. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: -1*(1,4) 1*(1,3)
+
+## 164. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: -1*(4,7) 1*(3,7)
+
+## 165. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(4,6) 1*(3,6)
+
+## 166. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5)
+
+## 167. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(3,5) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(2,5)
+
+## 168. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: 1*(3,6) -1*(1,3)
+
+## 169. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(3,6) +(3,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,3) +(2,4)
+   residual: 1*(3,7) -1*(3,6)
+
+## 170. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(2,4)
+
+## 171. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: -1*(1,5) 1*(1,4)
+
+## 172. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,6) +(1,7) +(2,5) -(2,7) -(3,5) +(3,7) +(4,6) -(4,7)
+   rel E(1,6)   mu=1     +n0125 -(1,6) +(1,7) -(2,7)
+   rel W3       mu=1     +(3,7) -(4,7) +(4,6) -(3,5)
+   rel W1       mu=1     -(1,4) +(1,3) -n0125 +(2,5)
+   residual: 0
+
+## 173. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) +(1,7) -(2,5) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(1,7) 1*(1,3)
+
+## 174. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,7) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,6) +(1,7) -(2,7)
+   rel W1       mu=1     -(3,5) +(1,5) -(1,4) +(2,4)
+   residual: 0
+
+## 175. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,7) +(2,5) -(2,7) -(3,5) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,5) +(3,7) -(4,7)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: -1*(2,7) 1*(1,7)
+
+## 176. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,6) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(1,4) -1*(1,3)
+
+## 177. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,5) +(1,4) -(1,3)
+   residual: -1*(1,7) 1*(1,6)
+
+## 178. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W3       mu=1     -n2567 +(3,6) -(4,6) +(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 0
+
+## 179. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) +(2,4) -(2,7) -(3,5) +(3,7) +(4,6) -(4,7)
+   rel E(1,6)   mu=1     +n0125 -(1,6) +(1,7) -(2,7)
+   rel W3       mu=1     +(3,7) -(4,7) +(4,6) -(3,5)
+   rel W1       mu=1     -n0125 +(1,5) -(1,4) +(2,4)
+   residual: 0
+
+## 180. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(1,5) -(2,5) +(2,4) -(1,3)
+   residual: 1*(5,7) -1*(4,7)
+
+## 181. U = 10, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(3,6) +(3,7) +(4,6) -(4,7)
+   rel E(1,6)   mu=1     +(1,7) -(2,7) +(2,6) -n0125
+   rel W3       mu=1     -(4,7) +(3,7) -(3,6) +(4,6)
+   rel W1       mu=1     -(1,4) +(2,4) -(2,5) +n0125
+   residual: 0
+
+## 182. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) +(2,6) -(2,7) -(3,6) +(3,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) 1*(3,7) -1*(3,6) 1*(1,5) -1*(1,4) 1*(1,3)
+
+## 183. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(4,7) 1*(3,7) -1*(2,5) 1*(1,5) 1*(1,3)
+
+## 184. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,7) +(2,5) -(2,6) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 1*(5,7) -1*(4,7) 1*(1,7) 1*(3,6) -1*(2,6) -1*(3,5)
+
+## 185. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(4,7) 1*(3,7) -1*(2,5) -1*(1,4) 1*(1,3)
+
+## 186. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,7) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   residual: -1*(1,7) 1*(2,6) 1*(3,5) -1*(2,5) 1*(1,4) -1*(1,3)
+
+## 187. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) +(2,6) -(2,7) -(3,6) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(4,7) -1*(3,6) 1*(1,5) -1*(1,4) 1*(1,3)
+
+## 188. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(4,6) +(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(4,7) -1*(1,7) -1*(4,6) 1*(3,6) -1*(2,6) 1*(1,6)
+
+## 189. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   residual: -1*(2,7) 1*(2,6) 1*(3,5) -1*(2,5) 1*(1,4) -1*(1,3)
+
+## 190. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) +(2,5) -(2,6) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W2       mu=1     +(3,6) -(2,6) +(2,5) -(3,5)
+   residual: 1*(5,7) -1*(4,7) 1*(1,6) -1*(1,5) 1*(1,4) -1*(1,3)
+
+## 191. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(3,6) +(3,7) +(4,6) -(4,7)
+   rel W3       mu=1     -(4,7) +(3,7) -(3,6) +(4,6)
+   residual: -1*(2,7) 1*(1,7) 1*(2,6) -1*(2,5) 1*(2,4) -1*(1,4)
+
+## 192. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,7) -(2,4) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7)
+   rel W2       mu=1     -(3,6) +(2,6) -(2,4) +(3,5)
+   residual: -1*(4,7) 1*(3,7) -1*(2,7) 1*(1,7) -1*(1,5) 1*(1,4)
+
+## 193. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) +(3,5) -(3,7) -(4,6) +(4,7)
+   rel W2       mu=1     -(4,6) +(2,6) -(2,5) +(3,5)
+   residual: 1*(4,7) -1*(3,7) 1*(1,7) -1*(1,6) 1*(1,5) -1*(1,4)
+
+## 194. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) -(2,6) +(2,7) +(3,6) -(3,7) +(4,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(4,7) -1*(3,7) 1*(3,6) -1*(1,5) 1*(1,4) -1*(1,3)
+
+## 195. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   residual: 1*(2,7) -1*(1,7) -1*(2,6) 1*(2,5) -1*(2,4) 1*(1,4)
+
+## 196. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(4,7) 1*(3,7) -1*(2,5) 1*(1,5) -1*(1,4)
+
+## 197. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) +(3,5) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,5) -(4,6)
+   residual: 1*(1,7) 1*(2,6) -1*(1,6) -1*(2,5) 1*(1,5) -1*(1,4)
+
+## 198. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,7) +(3,5) -(3,7) -(4,6) +(4,7)
+   rel W1       mu=1     +(3,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(4,7) -1*(3,7) 1*(2,7) -1*(1,7) -1*(4,6) 1*(1,6)
+
+## 199. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,7) +(2,4) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   residual: 1*(2,7) -1*(1,7) -1*(2,6) 1*(1,5) 1*(2,4) -1*(1,4)
+
+## 200. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(4,6) +(4,7)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*(4,7) -1*(1,7) -1*(4,6) 1*(3,6) -1*(2,6) 1*(1,6)
+
+## 201. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) +(1,5) -(1,6) +(1,7) -(2,4) -(2,7) +(3,5) +(3,7) -(4,6) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,7) -(4,6)
+   rel E(1,6)   mu=1     +n2567 -(1,6) +(1,7) -(2,7)
+   residual: 1*(3,5) 1*(1,5) -1*(2,4) 1*(1,3)
+
+## 202. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   residual: -1*(2,7) 1*(2,6) 1*(3,5) -1*(2,5) 1*(1,4) -1*(1,3)
+
+## 203. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) +(2,5) -(2,6) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W2       mu=1     +(3,6) -(2,6) +(2,5) -(3,5)
+   residual: 1*(5,7) -1*(4,7) 1*(1,6) -1*(1,5) 1*(1,4) -1*(1,3)
+
+## 204. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) +(1,7) -(2,5) -(2,7) +(3,5) +(3,7) -(4,6) +(5,7)
+   rel W1       mu=1     +(1,3) -(1,4) +(1,5) -(2,5)
+   residual: 1*(5,7) 1*(3,7) -1*(2,7) 1*(1,7) -1*(4,6) 1*(3,5)
+
+## 205. U = 10, cost = 8  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) +(1,5) -(1,6) +(1,7) -(2,4) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   residual: 1*(1,7) -1*(1,6) 1*(3,5) 1*(1,5) -1*(2,4) 1*(1,3)
+
+## 206. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -n0157 +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*n0157
+
+## 207. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(3,5) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(2,5) 1*(1,5)
+
+## 208. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: -1*(1,7) -1*(2,6) 1*(1,6)
+
+## 209. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(3,5) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(2,5) 1*(1,5)
+
+## 210. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6) -1*(1,3)
+
+## 211. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) +(1,7) +(2,4) -(2,5) +(2,6) -(2,7) -(3,6) +(3,7) +(4,6) -(4,7)
+   rel E(1,6)   mu=1     -n0567 +(1,7) -(2,7) +(2,6)
+   rel W3       mu=1     -(4,7) +(3,7) -(3,6) +(4,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(2,4)
+   residual: 1*n0567
+
+## 212. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6) -1*(1,3)
+
+## 213. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     +(1,6) -(2,6) +(2,7) -n0267
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*n0267
+
+## 214. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -n0125 +(2,6)
+   rel W1       mu=1     +(3,5) -(1,3) +n0125 -(2,5)
+   residual: 1*(1,4)
+
+## 215. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) -(3,5) +(3,6) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -n2567 +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +n2567 -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: -1*(4,7)
+
+## 216. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(2,6) -1*(1,6) 1*(1,3)
+
+## 217. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: -1*(2,7) 1*(2,6) 1*(1,3)
+
+## 218. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: 1*(5,7) -1*(3,7) 1*(3,6)
+
+## 219. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(3,5) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(2,5) 1*(1,5)
+
+## 220. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -n0157 +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*n0157
+
+## 221. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: -1*(2,7) 1*(2,6) 1*(1,3)
+
+## 222. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,7) -(4,7) +(5,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     -(2,5) +(1,5) -(1,4) +(1,3)
+   residual: 1*(5,7) -1*(4,7) 1*(3,7)
+
+## 223. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) +(2,6) -(2,7) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(1,5) -1*(1,4) 1*(1,3)
+
+## 224. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(2,6) -1*(1,6) 1*(1,3)
+
+## 225. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     +(1,6) -(2,6) +(2,7) -n0267
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*n0267
+
+## 226. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   residual: 1*(2,5) -1*(1,5) 1*(1,3)
+
+## 227. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: -1*(3,7) 1*(3,6) -1*(1,3)
+
+## 228. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -n0267 +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*n0267
+
+## 229. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) +(2,6) -(2,7) -(3,5) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,5) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(1,5) -1*(1,4) 1*(1,3)
+
+## 230. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,7) -(2,5) +(2,6) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel W1       mu=1     +(1,3) -(1,4) +(1,5) -(2,5)
+   residual: -1*(1,7) 1*(2,6) 1*(3,5)
+
+## 231. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(3,5) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   residual: 1*(5,7) -1*(2,5) 1*(1,5)
+
+## 232. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(1,3) -(1,4) +(1,5) -(2,5)
+   residual: 1*(3,7) -1*(3,6) 1*(3,5)
+
+## 233. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,4) -(1,5) +(2,5)
+   residual: 1*(4,7) -1*(3,7) 1*(3,6)
+
+## 234. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(3,5) +(1,3) -(1,5) +(2,5)
+   residual: 1*(5,7) -1*(3,7) 1*(3,6)
+
+## 235. U = 11, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel E(1,6)   mu=1     +(1,6) -(2,6) +(2,7) -n0127
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 1*n0127
+
+## 236. U = 12, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 0
+
+## 237. U = 12, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 0
+
+## 238. U = 12, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,3) +(1,5) -(2,5)
+   residual: 0
+
+## 239. U = 12, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: -(1,3) +(1,4) -(1,5) +(1,6) -(1,7) +(2,5) -(2,6) +(2,7) -(3,5) +(3,6) -(3,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,7) +(3,6) -(3,5)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     -(1,3) +(1,4) -(1,5) +(2,5)
+   residual: 0
+
+## 240. U = 12, cost = 6  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,4) -(1,5) +(1,6) -(1,7) -(2,4) +(2,5) -(2,6) +(2,7) +(3,6) -(3,7) -(4,6) +(4,7)
+   rel W3       mu=1     +(4,7) -(3,7) +(3,6) -(4,6)
+   rel E(1,6)   mu=1     +(2,7) -(1,7) +(1,6) -(2,6)
+   rel W1       mu=1     +(2,5) -(1,5) +(1,4) -(2,4)
+   residual: 0
+
+## 241. U = 13, cost = 7  (src certificates_V9_U10.json)
+   crossing pairs with iota: +(1,3) -(1,4) +(1,5) -(1,6) +(1,7) -(2,5) +(2,6) -(2,7) +(3,5) -(3,6) +(3,7) -(4,7) +(5,7)
+   rel W3       mu=1     +(5,7) -(3,6) +(3,7) -(4,7)
+   rel E(1,6)   mu=1     -(2,7) +(1,7) -(1,6) +(2,6)
+   rel W1       mu=1     +(3,5) -(1,4) +(1,5) -(2,5)
+   residual: 1*(1,3)

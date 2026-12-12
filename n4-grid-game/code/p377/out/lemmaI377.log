@@ -1,0 +1,7 @@
+# command: python3 p377/lemmaI377.py p377/lemmaI377.log
+weight vectors tested (m = 3..6, w in {-1,0,1}^m): 1080
+formula = max over <=2-change sign patterns: always (asserted)
+LP optimum not a multiple of 1/2: 0
+LP != formula: 2 cases
+  m=6 w=(-1, 1, -1, 1, -1, 1) LP=3.0 formula=2
+  m=6 w=(1, -1, 1, -1, 1, -1) LP=3.0 formula=2

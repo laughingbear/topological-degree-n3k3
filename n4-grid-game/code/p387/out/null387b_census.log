@@ -1,0 +1,30 @@
+# command: python3 p387/null387b.py p387/out/pat387.json p387/out/null387b_census.json p387/out/null387b_census.log census
+sources ['census']: rows 14696, feature columns 814 by region {'D0': 3, 'D1': 3, 'L': 340, 'UB': 282, 'UW': 186} (+ one, k)
+(1) rank_p 706; verified relations 110 (fails 0); nullity over Q = 110 exactly (52s)
+    other rows (['kill', 'random']): 2016; relations holding on every evaluable other row: 43/110
+    relations by regions involved: [(('L', 'UB'), 27), (('L', 'UW'), 21), (('L',), 12), (('D0', 'D1', 'L', 'UB', 'UW'), 10), (('L', 'UB', 'UW'), 9), (('UB',), 6), (('UB', 'UW'), 6), (('D1', 'L'), 4), (('D1', 'L', 'UW'), 4), (('D1', 'L', 'UB'), 3), (('D1', 'L', 'UB', 'UW'), 3), (('D0', 'D1', 'L', 'UW'), 1), (('D0', 'L', 'UB', 'UW'), 1), (('UW',), 1), (('D1', 'L', 'one'), 1), (('D1', 'L', 'k'), 1)]
+    relations linking upper and lower/diagonal features (this basis): 79; with upper only: 13; lower/diag only: 18
+      [2 terms] -1*L|0000|000000000011110 +1*L|0000|000001100001010
+      [2 terms] -1*L|0000|000110000000110 +1*L|0000|001100000000011
+      [2 terms] -1*L|0000|010011001000000 +1*L|0000|010100000100100
+      [2 terms] -1*L|0000|010011010000110 +1*L|0000|100011000100010
+      [2 terms] -1*L|0000|010011001000000 +1*L|0000|110000010010000
+      [2 terms] -1*L|0000|011000000001010 +1*L|0010|000000000110011
+      [2 terms] -1*UB|0000|000001010100011 +1*UB|0000|000001100001010
+      [2 terms] -1*UB|0000|000000011101100 +1*UB|0000|001101001100001
+      [2 terms] -1*L|0100|000001010100100 +1*UB|0000|101001000010100
+      [2 terms] -1*L|0000|010010101100000 +1*UB|0001|000000011000001
+      [2 terms] -1*L|0000|010010011100100 +1*UB|0001|000110011000000
+      [2 terms] -1*L|0100|000000101101000 +1*UB|0001|001100101000001
+      [2 terms] -1*L|0010|101000010101001 +1*UB|1000|000000110101001
+      [2 terms] -1*L|0100|000001001100101 +1*UB|1000|000001010001110
+      [2 terms] -1*UB|0001|000000101000010 +1*UW|0000|000000110000011
+(2) column basis of the non-upper features: 330 of 348
+    b = n3iso - n1 - 2 n0    over Q: NO (proved: residual != 0 mod p); mod 2: NOT rewritable
+    n3iso                    over Q: NO (proved: residual != 0 mod p); mod 2: NOT rewritable
+    sum_B c                  over Q: NO (proved: residual != 0 mod p); mod 2: NOT rewritable
+    sum_B (c - 2)            over Q: NO (proved: residual != 0 mod p); mod 2: NOT rewritable
+    b + sum e_R              over Q: NO (proved: residual != 0 mod p); mod 2: NOT rewritable
+    U0                       over Q: NO (proved: residual != 0 mod p); mod 2: NOT rewritable
+    GF(2) rank of the non-upper columns 330
+elapsed 56 s

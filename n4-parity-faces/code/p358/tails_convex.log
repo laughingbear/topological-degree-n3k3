@@ -1,0 +1,12 @@
+N 6 tail 1 complex == cyclic(order): True U 4 k^2 4 Phi_LP(this realisation) 4
+N 6 tail 3 complex == cyclic(order): True U 4 k^2 4 Phi_LP(this realisation) 4
+N 6 tail 5 complex == cyclic(order): True U 4 k^2 4 Phi_LP(this realisation) 4
+N 8 tail 1 complex == cyclic(order): True U 9 k^2 9 Phi_LP(this realisation) 9
+N 8 tail 3 complex == cyclic(order): True U 9 k^2 9 Phi_LP(this realisation) 9
+N 8 tail 5 complex == cyclic(order): True U 9 k^2 9 Phi_LP(this realisation) 9
+N 8 tail 7 complex == cyclic(order): True U 9 k^2 9 Phi_LP(this realisation) 9
+N 10 tail 1 complex == cyclic(order): True U 16 k^2 16 Phi_LP(this realisation) 16
+N 10 tail 3 complex == cyclic(order): True U 16 k^2 16 Phi_LP(this realisation) 16
+N 10 tail 5 complex == cyclic(order): True U 16 k^2 16 Phi_LP(this realisation) 16
+N 10 tail 7 complex == cyclic(order): True U 16 k^2 16 Phi_LP(this realisation) 16
+N 10 tail 9 complex == cyclic(order): True U 16 k^2 16 Phi_LP(this realisation) 16

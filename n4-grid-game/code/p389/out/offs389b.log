@@ -1,0 +1,8 @@
+# command: python3 p389/offs389b.py p385/out/census385_states.json p384/out/w384_abs_N14_s41.json 2000 p389/out/offs389b.json p389/out/offs389b.log
+(3) isolated B3 by (source, t - s): [(('census', 2), 11147), (('census', 3), 11697), (('census', 4), 10033), (('census', 5), 44), (('census', 6), 2), (('kill', 2), 16), (('kill', 3), 16), (('kill', 4), 16), (('random', 2), 14), (('random', 3), 6), (('random', 4), 9), (('random', 5), 2), (('random', 6), 2)]
+    census by (k, t - s): [((4, 2), 1007), ((4, 3), 1357), ((5, 2), 1309), ((5, 3), 1738), ((5, 4), 591), ((6, 2), 2904), ((6, 3), 1125), ((6, 4), 965), ((6, 5), 44), ((7, 2), 5927), ((7, 3), 7477), ((7, 4), 8477), ((7, 6), 2)]
+    f_min (free units needed with all 75 classes): [(0, 10707), (1, 330), (2, 302)]
+(2') fair greedy S* (9 classes): R(+0,-2) 0.354, R(+2,+0) 0.351, R(+1,+0) 0.335, R(+0,-1) 0.332, R(+1,-2) 0.305, R(+2,-1) 0.304, B1(+2,+0) 0.016, B1(+0,-1) 0.007, R(+2,-2) 0.001 (73s)
+    re-check: census+kill 11339/11339 at f_min; random (fresh) 31/32 at their f_min
+    S* by sink type: {'R': 7, 'B1': 2}
+elapsed 74 s

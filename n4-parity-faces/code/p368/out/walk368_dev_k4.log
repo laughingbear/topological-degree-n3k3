@@ -1,0 +1,1 @@
+V=11 {'X pairs': 1406, 'Y pairs': 5625, 'crossing pairs (R2/C1/C2)': 63567, 'identity failures': 0, 'max conflict pairs at end': 0, 'result ok': 7031, 'states with conflict pairs': 7031, 'steps': 1316254}

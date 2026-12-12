@@ -1,0 +1,5 @@
+# command: python3 p386/book386.py p386/out/smoke_states.json p386/out/smoke386.json p386/out/smoke386.log 0/1
+{"L1 ok": 54, "L1 states with a failure": 30, "L1 states with a failure, U0>0": 23, "L1 total": 105, "L1p ok": 45, "L1p states with a failure": 21, "L1p states with a failure, U0>0": 21, "L1p total": 66, "L1pp ok": 0, "L1pp states with a failure": 0, "L1pp states with a failure, U0>0": 0, "L1pp total": 0, "U0>0": 40, "ident_ok": 80, "maxsave>=4": 0, "n3iso total": 208, "states": 80, "states with n3iso>0": 80, "states with n3iso>0 and U0>0": 40}
+L1 failing B3 neighbourhoods (port, neighbour type, neighbour shared ports | run single change): [["[('Xlo', 'B2', 'XloXupYloYup')]", 21], ["[('Yup', 'B2', 'XloXupYloYup')]", 21], ["[('Yup', 'R', 1)]", 7], ["[('Xlo', 'R', 1)]", 2]]
+L1p failing partner faces: [["('B2', 'XloYup')", 21]]
+elapsed 0 s

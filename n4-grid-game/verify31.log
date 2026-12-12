@@ -1,0 +1,5 @@
+$ python verify31.py   (run 2026-12-11 from a fresh copy of this folder)
+PASS 1 Table 31.1 read-off  165 entries, 46 keys, unpriced [(0, -2.0), (1, -1.0), (2, 0.0), (3, 1.0), (4, 0.0)], odd-parity entries [(2, ('Xlo', 'Xup', 'Ylo', 'Yup'), ('Xlo', 'Xup', 'Ylo', 'Yup'))]
+PASS 2 Proposition 31.16 state  V 15, k 6, zero determinants 0, port-free B2 blocks [(1, 5)]
+PASS 3 Proposition 31.18 (b) path  N 16, zero determinants 0, isolated B3 [(1, 7), (2, 7), (3, 7), (4, 7), (5, 7)], B0 [(1, 3), (1, 4), (2, 4)]
+ALL CHECKS PASSED

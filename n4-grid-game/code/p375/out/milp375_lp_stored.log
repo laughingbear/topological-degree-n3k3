@@ -1,0 +1,25 @@
+# command: python3 milp375.py milp375_lp_stored.json milp375_lp_stored.log lp /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/bw369_stored.json --every 8
+V=11 fractional tau used: 11
+V=11 lp value - LP max: 0.0
+V=11 lp value - k^2 max: -1.0
+V=11 lp value <= k^2: 200
+V=11 lp value = LP: 200
+V=11 states: 200
+V=13 fractional tau used: 21
+V=13 lp value - LP max: 0.0
+V=13 lp value - k^2 max: -1.0
+V=13 lp value <= k^2: 132
+V=13 lp value = LP: 132
+V=13 states: 132
+V=15 fractional tau used: 69
+V=15 lp value - LP max: 0.0
+V=15 lp value - k^2 max: -1.0
+V=15 lp value <= k^2: 114
+V=15 lp value = LP: 114
+V=15 states: 114
+V=17 fractional tau used: 43
+V=17 lp value - LP max: -0.0
+V=17 lp value - k^2 max: -1.0
+V=17 lp value <= k^2: 50
+V=17 lp value = LP: 50
+V=17 states: 50

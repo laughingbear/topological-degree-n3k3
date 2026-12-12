@@ -1,0 +1,72 @@
+# command: python3 signlp375.py signlp375_stored2.json signlp375_stored2.log /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/bw369_stored.json --every 2
+V=11 UBs - LP max: 0.0
+V=11 UBs <= k^2: 800
+V=11 UBs = LP: 800
+V=11 states: 800
+V=13 UBs - LP max: 0.0
+V=13 UBs <= k^2: 525
+V=13 UBs = LP: 525
+V=13 states: 525
+V=15 UBs - LP max: 0.0
+V=15 UBs <= k^2: 459
+V=15 UBs = LP: 459
+V=15 states: 459
+V=17 UBs - LP max: 0.0
+V=17 UBs <= k^2: 200
+V=17 UBs = LP: 200
+V=17 states: 200
+# optimal tau by facet class:
+X lo=B1 up=B2 tau=0: 1
+X lo=B1 up=W1/1 tau=0: 25
+X lo=B1 up=W1/1 tau=frac: 17
+X lo=B1 up=W1/2 tau=frac: 1
+X lo=B1 up=W2/1 tau=0: 19
+X lo=B2 up=B1 tau=0: 1
+X lo=B2 up=B2 tau=0: 774
+X lo=B2 up=B3 tau=0: 100
+X lo=B2 up=W1/0 tau=0: 151
+X lo=B2 up=W1/1 tau=0: 249
+X lo=B2 up=W1/1 tau=1: 31
+X lo=B2 up=W1/1 tau=frac: 12
+X lo=B2 up=W2/1 tau=0: 704
+X lo=B2 up=W2/1 tau=1: 37
+X lo=B2 up=W2/1 tau=frac: 17
+X lo=B2 up=W2/2 tau=0: 19
+X lo=B2 up=W3/0 tau=0: 91
+X lo=B3 up=B1 tau=0: 41
+X lo=B3 up=B1 tau=1: 2
+X lo=B3 up=B1 tau=frac: 1
+X lo=B3 up=B2 tau=0: 181
+X lo=B3 up=B2 tau=1: 28
+X lo=B3 up=W1/0 tau=0: 234
+X lo=B3 up=W1/1 tau=0: 142
+X lo=B3 up=W1/1 tau=1: 26
+X lo=B3 up=W1/1 tau=frac: 6
+X lo=B3 up=W2/1 tau=0: 3
+X lo=B3 up=W2/1 tau=1: 5
+X lo=B3 up=W2/2 tau=1: 3
+Y lo=B1 up=B3 tau=0: 16
+Y lo=B1 up=B3 tau=1: 2
+Y lo=B1 up=B3 tau=frac: 17
+Y lo=B2 up=B2 tau=0: 126
+Y lo=B2 up=B3 tau=0: 288
+Y lo=B2 up=B3 tau=1: 27
+Y lo=B3 up=B1 tau=0: 1
+Y lo=B3 up=B2 tau=0: 512
+Y lo=W1/0 up=B2 tau=0: 262
+Y lo=W1/0 up=B3 tau=0: 110
+Y lo=W1/1 up=B1 tau=0: 35
+Y lo=W1/1 up=B1 tau=1: 2
+Y lo=W1/1 up=B1 tau=frac: 18
+Y lo=W1/1 up=B2 tau=0: 177
+Y lo=W1/1 up=B2 tau=1: 55
+Y lo=W1/1 up=B2 tau=frac: 17
+Y lo=W1/1 up=B3 tau=0: 422
+Y lo=W2/1 up=B1 tau=0: 47
+Y lo=W2/1 up=B2 tau=0: 824
+Y lo=W2/1 up=B2 tau=1: 12
+Y lo=W2/1 up=B2 tau=frac: 12
+Y lo=W2/1 up=B3 tau=0: 5
+Y lo=W2/1 up=B3 tau=1: 55
+Y lo=W2/2 up=B3 tau=0: 5
+Y lo=W3/0 up=B2 tau=0: 65

@@ -1,0 +1,42 @@
+# command: python3 p383/viol383.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/code p383/out/auto383_sat.json p383/out/viol383.json p383/out/viol383.log
+non-additive outcome classes at distance >= 2: 34
+nA=1 nB=1 (d1,d2,d12)=(-1, -1, 0)                dist 2 windows 3: recompute True, joint SAT, realised ['-1', '-1', '0']
+nA=1 nB=1 (d1,d2,d12)=(1, 1, 0)                  dist 2 windows 3: recompute True, joint SAT, realised ['1', '1', '0']
+nA=1 nB=2 (d1,d2,d12)=(-1, -1, -1)               dist 2 windows 4: recompute True, joint SAT, realised ['-1', '-1', '-1']
+nA=1 nB=2 (d1,d2,d12)=(-1, 0, 1)                 dist 2 windows 4: recompute True, joint SAT, realised ['-1', '0', '1']
+nA=1 nB=2 (d1,d2,d12)=(1, 0, 0)                  dist 2 windows 4: recompute True, joint SAT, realised ['1', '0', '0']
+nA=1 nB=2 (d1,d2,d12)=(1, 2, 1)                  dist 2 windows 4: recompute True, joint SAT, realised ['1', '2', '1']
+nA=2 nB=1 (d1,d2,d12)=(-1, -1, -1)               dist 2 windows 4: recompute True, joint SAT, realised ['-1', '-1', '-1']
+nA=2 nB=1 (d1,d2,d12)=(0, -1, 1)                 dist 2 windows 4: recompute True, joint SAT, realised ['0', '-1', '1']
+nA=2 nB=1 (d1,d2,d12)=(0, 1, 0)                  dist 2 windows 4: recompute True, joint SAT, realised ['0', '1', '0']
+nA=2 nB=1 (d1,d2,d12)=(2, 1, 1)                  dist 2 windows 4: recompute True, joint SAT, realised ['2', '1', '1']
+nA=2 nB=2 (d1,d2,d12)=(-1, -1, -1)               dist 2 windows 5: recompute True, joint SAT, realised ['-1', '-1', '-1']
+nA=2 nB=2 (d1,d2,d12)=(-1, 0, 0)                 dist 2 windows 5: recompute True, joint SAT, realised ['-1', '0', '0']
+nA=2 nB=2 (d1,d2,d12)=(0, -1, 0)                 dist 2 windows 5: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(0, 0, 2)                  dist 2 windows 5: recompute True, joint SAT, realised ['0', '0', '2']
+nA=2 nB=2 (d1,d2,d12)=(0, 2, 1)                  dist 2 windows 5: recompute True, joint SAT, realised ['0', '2', '1']
+nA=2 nB=2 (d1,d2,d12)=(2, 0, 1)                  dist 2 windows 5: recompute True, joint SAT, realised ['2', '0', '1']
+nA=2 nB=2 (d1,d2,d12)=(2, 2, 2)                  dist 2 windows 5: recompute True, joint SAT, realised ['2', '2', '2']
+nA=1 nB=1 (d1,d2,d12)=(-1, -1, 0)                dist 3 windows 4: recompute True, joint SAT, realised ['-1', '-1', '0']
+nA=1 nB=1 (d1,d2,d12)=(1, 1, 0)                  dist 3 windows 4: recompute True, joint SAT, realised ['1', '1', '0']
+nA=1 nB=2 (d1,d2,d12)=(-1, -1, -1)               dist 3 windows 5: recompute True, joint SAT, realised ['-1', '-1', '-1']
+nA=1 nB=2 (d1,d2,d12)=(-1, 0, 1)                 dist 3 windows 5: recompute True, joint SAT, realised ['-1', '0', '1']
+nA=1 nB=2 (d1,d2,d12)=(1, 0, 0)                  dist 3 windows 5: recompute True, joint SAT, realised ['1', '0', '0']
+nA=1 nB=2 (d1,d2,d12)=(1, 2, 1)                  dist 3 windows 5: recompute True, joint SAT, realised ['1', '2', '1']
+nA=2 nB=1 (d1,d2,d12)=(-1, -1, -1)               dist 3 windows 5: recompute True, joint SAT, not realised
+nA=2 nB=1 (d1,d2,d12)=(0, -1, 1)                 dist 3 windows 5: recompute True, joint SAT, realised ['0', '-1', '1']
+nA=2 nB=1 (d1,d2,d12)=(0, 1, 0)                  dist 3 windows 5: recompute True, joint SAT, realised ['0', '1', '0']
+nA=2 nB=1 (d1,d2,d12)=(2, 1, 1)                  dist 3 windows 5: recompute True, joint SAT, realised ['2', '1', '1']
+nA=2 nB=2 (d1,d2,d12)=(-1, -1, -1)               dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(-1, 0, 0)                 dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(0, -1, 0)                 dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(0, 0, 2)                  dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(0, 2, 1)                  dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(2, 0, 1)                  dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(2, 2, 2)                  dist 3 windows 6: recompute True, joint SAT, not realised
+REAL non-additive witness                25
+joint SAT                                34
+realisation not found                    9
+realised, keys re-verified               25
+recompute ok                             34
+elapsed 26 s

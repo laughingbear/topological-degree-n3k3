@@ -1,0 +1,7 @@
+mode=fstar N=10 bound=15 files=cert_V11_par.json
+certificates: 165   rejected: 0   accepted: 165   distinct complexes accepted: 165
+max exact cost: 15   cost histogram: {'14': 126, '15': 39}
+max cost by U: {17: '15', 18: '14', 19: '15', 20: '14'}
+relation kinds: {'endblock-4': 132, 'window-4': 179}
+weights: {'1': 311}
+relations per certificate: {1: 38, 2: 112, 3: 12, 4: 2, 5: 1}

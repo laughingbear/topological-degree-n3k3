@@ -1,0 +1,25 @@
+uniform rank-3 chirotopes on 6 labelled elements: 23808
+Xlow+Yup: 440 chirotopes with both crossing
+  pattern 0000:    166 chirotopes, D_X*D_Y in [1]
+  pattern 0001:     46 chirotopes, D_X*D_Y in [-1, 1]
+  pattern 0010:    164 chirotopes, D_X*D_Y in [-1]
+  pattern 0100:      6 chirotopes, D_X*D_Y in [-1, 1]
+  pattern 0101:      2 chirotopes, D_X*D_Y in [1]
+  pattern 0110:      4 chirotopes, D_X*D_Y in [-1]
+  pattern 1000:     46 chirotopes, D_X*D_Y in [-1, 1]
+  pattern 1001:      2 chirotopes, D_X*D_Y in [1]
+  pattern 1100:      2 chirotopes, D_X*D_Y in [1]
+  pattern 1101:      2 chirotopes, D_X*D_Y in [-1]
+Ylow+Xup: 440 chirotopes with both crossing
+  pattern 0000:    166 chirotopes, D_X*D_Y in [1]
+  pattern 0001:     46 chirotopes, D_X*D_Y in [-1, 1]
+  pattern 0010:      6 chirotopes, D_X*D_Y in [-1, 1]
+  pattern 0011:      2 chirotopes, D_X*D_Y in [1]
+  pattern 0100:    164 chirotopes, D_X*D_Y in [-1]
+  pattern 0110:      4 chirotopes, D_X*D_Y in [-1]
+  pattern 1000:     46 chirotopes, D_X*D_Y in [-1, 1]
+  pattern 1001:      2 chirotopes, D_X*D_Y in [1]
+  pattern 1010:      2 chirotopes, D_X*D_Y in [1]
+  pattern 1011:      2 chirotopes, D_X*D_Y in [-1]
+control Lemma 3 X-low on 2976 chirotopes: iota(a+1,b)=D_X True, iota(a+1,b+1)=D_X True
+control column rule on 744: True

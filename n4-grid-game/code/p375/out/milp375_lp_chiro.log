@@ -1,0 +1,19 @@
+# command: python3 milp375.py milp375_lp_chiro.json milp375_lp_chiro.log lp /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p373/walk373_N12_s1.json,/sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p373/walk373_N12_s2.json,/sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p373/walk373_N14_s1.json,/sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p373/walk373_N14_s2.json,/sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p373/walk373_N16_s1.json,/sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/w372/p373/walk373_N16_s2.json --every 8
+V=13 fractional tau used: 7
+V=13 lp value - LP max: 0.0
+V=13 lp value - k^2 max: 0.0
+V=13 lp value <= k^2: 59
+V=13 lp value = LP: 59
+V=13 states: 59
+V=15 fractional tau used: 46
+V=15 lp value - LP max: 0.0
+V=15 lp value - k^2 max: 0.0
+V=15 lp value <= k^2: 100
+V=15 lp value = LP: 100
+V=15 states: 100
+V=17 fractional tau used: 97
+V=17 lp value - LP max: -0.0
+V=17 lp value - k^2 max: -0.0
+V=17 lp value <= k^2: 100
+V=17 lp value = LP: 100
+V=17 states: 100

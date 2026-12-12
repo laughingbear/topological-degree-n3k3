@@ -1,0 +1,9 @@
+# command: python3 p389/fail389.py p385/out/census385_states.json p384/out/w384_abs_N14_s41.json 2000 p389/out/fail389.log
+failing random state #30: k=7, demands=1, f_min=0
+  demand 0 : reachable classes [('B0', 0, -2), ('B0', 1, -2), ('B0', 1, -1), ('B0', 2, -2), ('B0', 2, 0), ('B1', 1, 0), ('B1', 2, -1)]
+  rule a: S*+R(+1,-1) pays at f_min: False; free units needed: 1
+  rule b: all R + 2 B1 pays at f_min: False; free units needed: 1
+  rule c: all R + all B1 pays at f_min: True; free units needed: 0
+rule a: S*+R(+1,-1) at f_min: census 11323/11323, kill 16/16, random 31/32
+rule b: all R + 2 B1 at f_min: census 11323/11323, kill 16/16, random 31/32
+rule c: all R + all B1 at f_min: census 11323/11323, kill 16/16, random 32/32

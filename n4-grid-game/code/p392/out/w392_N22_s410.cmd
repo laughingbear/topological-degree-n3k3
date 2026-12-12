@@ -1,0 +1,1 @@
+/sessions/mcp-8b310e9d90794f5d7e1d20e2/.claude-science/hosted/state/cc/8ae8df2d4e8670c3/compute.envs/gen/a239f841f6c41c3f3618bb8eeb29023a4d0ae8f7611383e7c9ec54123d3e9881/bin/python p392/walk392.py 22 900 410 p392/out/w392_N22_s410.json p392/out/w392_N20_s403.json,p392/out/w392_N20_s404.json,p392/out/w392_N20_s405.json,p392/out/w392_N20_s406.json 60

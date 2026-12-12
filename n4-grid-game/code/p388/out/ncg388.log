@@ -1,0 +1,2 @@
+# command: python3 p388/ncg388.py p385/out/census385_states.json p388/out/ncg388.json p388/out/ncg388.log 0/1 p384/out/w384_abs_N14_s41.json
+rows 14712; block crossing mismatches vs face385: 0; Euler identity fails: 0; elapsed 65 s

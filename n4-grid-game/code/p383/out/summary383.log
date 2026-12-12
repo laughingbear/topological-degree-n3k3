@@ -1,0 +1,104 @@
+# P383 summary (Opus 5.5, 2026-12-11): concatenation of the driver logs (each begins with its command line).
+==== auto383_sat.log
+# command: python3 p383/auto383.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p383/out/auto383_sat.json p383/out/auto383_sat.log
+keys 124, allowed consecutive pairs 6662
+layer 1: new states 578, total 750, outcomes 8 (0s)
+layer 2: new states 2322, total 3072, outcomes 37 (1s)
+layer 3: new states 4452, total 7524, outcomes 71 (3s)
+layer 4: new states 5309, total 12833, outcomes 107 (7s)
+layer 5: new states 3736, total 16569, outcomes 123 (11s)
+layer 6: new states 1001, total 17570, outcomes 123 (14s)
+layer 7: new states 24, total 17594, outcomes 123 (15s)
+layer 8: new states 0, total 17594, outcomes 123 (15s)
+--- single priced window: achievable d1 by |A|
+  |A| = 1: d1 in [-1, 1]
+  |A| = 2: d1 in [-1, 0, 2]
+--- two priced windows, by distance class and (|A|, |B|): outcome classes (d1, d2, d12)
+  dist 1 |A|=1 |B|=1: classes 6, non-additive 2: [(-1, -1, 0), (1, 1, 0)]
+  dist 1 |A|=1 |B|=2: classes 10, non-additive 4: [(-1, -1, -1), (-1, 0, 1), (1, 0, 0), (1, 2, 1)]
+  dist 1 |A|=2 |B|=1: classes 10, non-additive 4: [(-1, -1, -1), (0, -1, 1), (0, 1, 0), (2, 1, 1)]
+  dist 1 |A|=2 |B|=2: classes 8, non-additive 4: [(-1, -1, -1), (-1, 0, 0), (0, -1, 0), (0, 0, 2)]
+  dist 2 |A|=1 |B|=1: classes 6, non-additive 2: [(-1, -1, 0), (1, 1, 0)]
+  dist 2 |A|=1 |B|=2: classes 10, non-additive 4: [(-1, -1, -1), (-1, 0, 1), (1, 0, 0), (1, 2, 1)]
+  dist 2 |A|=2 |B|=1: classes 10, non-additive 4: [(-1, -1, -1), (0, -1, 1), (0, 1, 0), (2, 1, 1)]
+  dist 2 |A|=2 |B|=2: classes 16, non-additive 7: [(-1, -1, -1), (-1, 0, 0), (0, -1, 0), (0, 0, 2), (0, 2, 1), (2, 0, 1), (2, 2, 2)]
+  dist >=3 |A|=1 |B|=1: classes 6, non-additive 2: [(-1, -1, 0), (1, 1, 0)]
+  dist >=3 |A|=1 |B|=2: classes 10, non-additive 4: [(-1, -1, -1), (-1, 0, 1), (1, 0, 0), (1, 2, 1)]
+  dist >=3 |A|=2 |B|=1: classes 10, non-additive 4: [(-1, -1, -1), (0, -1, 1), (0, 1, 0), (2, 1, 1)]
+  dist >=3 |A|=2 |B|=2: classes 16, non-additive 7: [(-1, -1, -1), (-1, 0, 0), (0, -1, 0), (0, 0, 2), (0, 2, 1), (2, 0, 1), (2, 2, 2)]
+two single-port window ends with d1 = d2 = -1: d12 values by distance: [(1, -2), (1, 0), (2, -2), (2, 0), (3, -2), (3, 0)]
+NON-ADDITIVE outcome classes at distance >= 2: 34
+elapsed 15 s
+==== auto383_free.log
+# command: python3 p383/auto383.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs p382/out/pairtable382.json p383/out/auto383_free.json p383/out/auto383_free.log --nosat
+keys 124, allowed consecutive pairs 8080
+layer 1: new states 578, total 750, outcomes 8 (0s)
+layer 2: new states 2344, total 3094, outcomes 37 (1s)
+layer 3: new states 4582, total 7676, outcomes 71 (4s)
+layer 4: new states 5215, total 12891, outcomes 107 (9s)
+layer 5: new states 3712, total 16603, outcomes 123 (14s)
+layer 6: new states 973, total 17576, outcomes 123 (17s)
+layer 7: new states 24, total 17600, outcomes 123 (18s)
+layer 8: new states 0, total 17600, outcomes 123 (18s)
+--- single priced window: achievable d1 by |A|
+  |A| = 1: d1 in [-1, 1]
+  |A| = 2: d1 in [-1, 0, 2]
+--- two priced windows, by distance class and (|A|, |B|): outcome classes (d1, d2, d12)
+  dist 1 |A|=1 |B|=1: classes 6, non-additive 2: [(-1, -1, 0), (1, 1, 0)]
+  dist 1 |A|=1 |B|=2: classes 10, non-additive 4: [(-1, -1, -1), (-1, 0, 1), (1, 0, 0), (1, 2, 1)]
+  dist 1 |A|=2 |B|=1: classes 10, non-additive 4: [(-1, -1, -1), (0, -1, 1), (0, 1, 0), (2, 1, 1)]
+  dist 1 |A|=2 |B|=2: classes 8, non-additive 4: [(-1, -1, -1), (-1, 0, 0), (0, -1, 0), (0, 0, 2)]
+  dist 2 |A|=1 |B|=1: classes 6, non-additive 2: [(-1, -1, 0), (1, 1, 0)]
+  dist 2 |A|=1 |B|=2: classes 10, non-additive 4: [(-1, -1, -1), (-1, 0, 1), (1, 0, 0), (1, 2, 1)]
+  dist 2 |A|=2 |B|=1: classes 10, non-additive 4: [(-1, -1, -1), (0, -1, 1), (0, 1, 0), (2, 1, 1)]
+  dist 2 |A|=2 |B|=2: classes 16, non-additive 7: [(-1, -1, -1), (-1, 0, 0), (0, -1, 0), (0, 0, 2), (0, 2, 1), (2, 0, 1), (2, 2, 2)]
+  dist >=3 |A|=1 |B|=1: classes 6, non-additive 2: [(-1, -1, 0), (1, 1, 0)]
+  dist >=3 |A|=1 |B|=2: classes 10, non-additive 4: [(-1, -1, -1), (-1, 0, 1), (1, 0, 0), (1, 2, 1)]
+  dist >=3 |A|=2 |B|=1: classes 10, non-additive 4: [(-1, -1, -1), (0, -1, 1), (0, 1, 0), (2, 1, 1)]
+  dist >=3 |A|=2 |B|=2: classes 16, non-additive 7: [(-1, -1, -1), (-1, 0, 0), (0, -1, 0), (0, 0, 2), (0, 2, 1), (2, 0, 1), (2, 2, 2)]
+two single-port window ends with d1 = d2 = -1: d12 values by distance: [(1, -2), (1, 0), (2, -2), (2, 0), (3, -2), (3, 0)]
+NON-ADDITIVE outcome classes at distance >= 2: 34
+elapsed 18 s
+==== viol383.log
+# command: python3 p383/viol383.py /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/logs /mnt/user-data/folders/math-lab/referee-batch10/referee-batch10-2026-12-11/code p383/out/auto383_sat.json p383/out/viol383.json p383/out/viol383.log
+non-additive outcome classes at distance >= 2: 34
+nA=1 nB=1 (d1,d2,d12)=(-1, -1, 0)                dist 2 windows 3: recompute True, joint SAT, realised ['-1', '-1', '0']
+nA=1 nB=1 (d1,d2,d12)=(1, 1, 0)                  dist 2 windows 3: recompute True, joint SAT, realised ['1', '1', '0']
+nA=1 nB=2 (d1,d2,d12)=(-1, -1, -1)               dist 2 windows 4: recompute True, joint SAT, realised ['-1', '-1', '-1']
+nA=1 nB=2 (d1,d2,d12)=(-1, 0, 1)                 dist 2 windows 4: recompute True, joint SAT, realised ['-1', '0', '1']
+nA=1 nB=2 (d1,d2,d12)=(1, 0, 0)                  dist 2 windows 4: recompute True, joint SAT, realised ['1', '0', '0']
+nA=1 nB=2 (d1,d2,d12)=(1, 2, 1)                  dist 2 windows 4: recompute True, joint SAT, realised ['1', '2', '1']
+nA=2 nB=1 (d1,d2,d12)=(-1, -1, -1)               dist 2 windows 4: recompute True, joint SAT, realised ['-1', '-1', '-1']
+nA=2 nB=1 (d1,d2,d12)=(0, -1, 1)                 dist 2 windows 4: recompute True, joint SAT, realised ['0', '-1', '1']
+nA=2 nB=1 (d1,d2,d12)=(0, 1, 0)                  dist 2 windows 4: recompute True, joint SAT, realised ['0', '1', '0']
+nA=2 nB=1 (d1,d2,d12)=(2, 1, 1)                  dist 2 windows 4: recompute True, joint SAT, realised ['2', '1', '1']
+nA=2 nB=2 (d1,d2,d12)=(-1, -1, -1)               dist 2 windows 5: recompute True, joint SAT, realised ['-1', '-1', '-1']
+nA=2 nB=2 (d1,d2,d12)=(-1, 0, 0)                 dist 2 windows 5: recompute True, joint SAT, realised ['-1', '0', '0']
+nA=2 nB=2 (d1,d2,d12)=(0, -1, 0)                 dist 2 windows 5: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(0, 0, 2)                  dist 2 windows 5: recompute True, joint SAT, realised ['0', '0', '2']
+nA=2 nB=2 (d1,d2,d12)=(0, 2, 1)                  dist 2 windows 5: recompute True, joint SAT, realised ['0', '2', '1']
+nA=2 nB=2 (d1,d2,d12)=(2, 0, 1)                  dist 2 windows 5: recompute True, joint SAT, realised ['2', '0', '1']
+nA=2 nB=2 (d1,d2,d12)=(2, 2, 2)                  dist 2 windows 5: recompute True, joint SAT, realised ['2', '2', '2']
+nA=1 nB=1 (d1,d2,d12)=(-1, -1, 0)                dist 3 windows 4: recompute True, joint SAT, realised ['-1', '-1', '0']
+nA=1 nB=1 (d1,d2,d12)=(1, 1, 0)                  dist 3 windows 4: recompute True, joint SAT, realised ['1', '1', '0']
+nA=1 nB=2 (d1,d2,d12)=(-1, -1, -1)               dist 3 windows 5: recompute True, joint SAT, realised ['-1', '-1', '-1']
+nA=1 nB=2 (d1,d2,d12)=(-1, 0, 1)                 dist 3 windows 5: recompute True, joint SAT, realised ['-1', '0', '1']
+nA=1 nB=2 (d1,d2,d12)=(1, 0, 0)                  dist 3 windows 5: recompute True, joint SAT, realised ['1', '0', '0']
+nA=1 nB=2 (d1,d2,d12)=(1, 2, 1)                  dist 3 windows 5: recompute True, joint SAT, realised ['1', '2', '1']
+nA=2 nB=1 (d1,d2,d12)=(-1, -1, -1)               dist 3 windows 5: recompute True, joint SAT, not realised
+nA=2 nB=1 (d1,d2,d12)=(0, -1, 1)                 dist 3 windows 5: recompute True, joint SAT, realised ['0', '-1', '1']
+nA=2 nB=1 (d1,d2,d12)=(0, 1, 0)                  dist 3 windows 5: recompute True, joint SAT, realised ['0', '1', '0']
+nA=2 nB=1 (d1,d2,d12)=(2, 1, 1)                  dist 3 windows 5: recompute True, joint SAT, realised ['2', '1', '1']
+nA=2 nB=2 (d1,d2,d12)=(-1, -1, -1)               dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(-1, 0, 0)                 dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(0, -1, 0)                 dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(0, 0, 2)                  dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(0, 2, 1)                  dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(2, 0, 1)                  dist 3 windows 6: recompute True, joint SAT, not realised
+nA=2 nB=2 (d1,d2,d12)=(2, 2, 2)                  dist 3 windows 6: recompute True, joint SAT, not realised
+REAL non-additive witness                25
+joint SAT                                34
+realisation not found                    9
+realised, keys re-verified               25
+recompute ok                             34
+elapsed 26 s

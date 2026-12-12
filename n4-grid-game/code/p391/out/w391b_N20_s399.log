@@ -1,0 +1,1 @@
+N=20 seed=399 steps=49790 acc=23840 maxU0=-2 maxgame=-4 kills=0 U0>0 evaluated: 0 game=0 evaluated: 0 modes {'exact': 49549, 'ub': 241} starts {'end_L': 31, 'front_L': 15, 'mid_L': 16, 'end_s': 35, 'front_s': 16, 'mid_s': 12} seeds 1123; extensions: game {-26: 4, -25: 6, -22: 2, -21: 1} U0>0 0

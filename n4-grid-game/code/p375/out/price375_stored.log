@@ -1,0 +1,53 @@
+# command: python3 price375.py price375_stored.json price375_stored.log /sessions/mcp-ae85dabadc362954567b6888/.claude-science/hosted/state/cc/656b803e54083f7c/compute/workdirs/wd_12c7qch0mjce22hgt1gd8ymjr8/bw369_stored.json --every 4
+V=11 E<=D: 400
+V=11 LP=k2: 0
+V=11 UB(tau=0.0)-k2 max: 0.0
+V=11 UB(tau=0.0)<=k2: 400
+V=11 UB(tau=0.0)=LP: 397
+V=11 UB(tau=0.5)-k2 max: -1.0
+V=11 UB(tau=0.5)<=k2: 400
+V=11 UB(tau=0.5)=LP: 397
+V=11 UB(tau=1.0)-k2 max: -1.0
+V=11 UB(tau=1.0)<=k2: 400
+V=11 UB(tau=1.0)=LP: 400
+V=11 iso3-B1-2B0<=D: 400
+V=11 states: 400
+V=13 E<=D: 259
+V=13 LP=k2: 0
+V=13 UB(tau=0.0)-k2 max: 1.0
+V=13 UB(tau=0.0)<=k2: 259
+V=13 UB(tau=0.0)=LP: 256
+V=13 UB(tau=0.5)-k2 max: 0.0
+V=13 UB(tau=0.5)<=k2: 263
+V=13 UB(tau=0.5)=LP: 227
+V=13 UB(tau=1.0)-k2 max: 1.0
+V=13 UB(tau=1.0)<=k2: 249
+V=13 UB(tau=1.0)=LP: 139
+V=13 iso3-B1-2B0<=D: 263
+V=13 states: 263
+V=15 E<=D: 227
+V=15 LP=k2: 0
+V=15 UB(tau=0.0)-k2 max: 1.0
+V=15 UB(tau=0.0)<=k2: 227
+V=15 UB(tau=0.0)=LP: 215
+V=15 UB(tau=0.5)-k2 max: -1.0
+V=15 UB(tau=0.5)<=k2: 229
+V=15 UB(tau=0.5)=LP: 211
+V=15 UB(tau=1.0)-k2 max: 0.0
+V=15 UB(tau=1.0)<=k2: 229
+V=15 UB(tau=1.0)=LP: 110
+V=15 iso3-B1-2B0<=D: 229
+V=15 states: 229
+V=17 E<=D: 66
+V=17 LP=k2: 0
+V=17 UB(tau=0.0)-k2 max: 1.0
+V=17 UB(tau=0.0)<=k2: 66
+V=17 UB(tau=0.0)=LP: 49
+V=17 UB(tau=0.5)-k2 max: 0.0
+V=17 UB(tau=0.5)<=k2: 100
+V=17 UB(tau=0.5)=LP: 83
+V=17 UB(tau=1.0)-k2 max: 0.0
+V=17 UB(tau=1.0)<=k2: 100
+V=17 UB(tau=1.0)=LP: 54
+V=17 iso3-B1-2B0<=D: 100
+V=17 states: 100
