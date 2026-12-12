@@ -147,7 +147,8 @@ at most two changes around every edge. So x_v ≤ Φ ≤ 9 by Theorem 29.6. ∎
   never exceeded 7 where they differ, and Φ_face never exceeded 9 anywhere. The weaker rule "both colour classes connected in the dual graph" does NOT suffice: it allows 11 > 9
   on one stored vertex whose exact maximum is 7.
 - For V ≥ 11 nothing is claimed. The natural conjecture — Σ ι_F η_F ≤ k² for every labelled Gale polytope and every colouring with at most two
-  changes around every face with 2k − 4 vertices, with C(2k+2, 2k) the only extremal case — has not been tested.
+  changes around every face with 2k − 4 vertices, with C(2k+2, 2k−2) the only extremal case — has not been tested. (Typo corrected 2026-12-11; this line
+  first read C(2k+2, 2k).)
 - R1\* is proved for all same-sign maps at every odd V (Theorem 28.13).
 
 ## 8. Files
