@@ -1,0 +1,25 @@
+== logs/t1_S1.jsonl instances 14
+ tags {'sat N=6': 2, 'sat N=8': 3, 'sat N=10': 4, 'sat N=12': 5}
+ undecided 0
+ (V-del) failures 0 []
+ which vertices reach the budget {"('sat N=10', 'ends only')": 4, "('sat N=12', 'ends only')": 5, "('sat N=6', 'ends only')": 2, "('sat N=8', 'ends only')": 3}
+ some END vertex reaches budget {"('sat N=10', True)": 4, "('sat N=12', True)": 5, "('sat N=6', True)": 2, "('sat N=8', True)": 3}
+ min_m drop - budget {"('sat N=10', '0')": 4, "('sat N=12', '0')": 5, "('sat N=6', '0')": 2, "('sat N=8', '0')": 3}
+ (V-loc) failures 0 []
+ min_m delta - budget {"('sat N=10', '0')": 4, "('sat N=12', '0')": 5, "('sat N=6', '0')": 2, "('sat N=8', '0')": 3}
+== logs/t1_S3.jsonl instances 69
+ tags {'Cmax N=9': 69}
+ undecided 0
+ (V-del) failures 69 ['0x2b536ac5a4a9b4ac386e2', '0x2b536ac5a4a9b4ac306e2', '0x2b436ac5a4a9b4ac306e2', '0x2b4b6ac5a4a9b4ac306e2', '0x2b4b6ac5a4a9b4ac386e2']
+ which vertices reach the budget {"('Cmax N=9', 'none')": 69}
+ some END vertex reaches budget {"('Cmax N=9', False)": 69}
+ min_m drop - budget {"('Cmax N=9', '1')": 69}
+ (V-loc) failures 69 ['0x2b536ac5a4a9b4ac386e2', '0x2b536ac5a4a9b4ac306e2', '0x2b436ac5a4a9b4ac306e2', '0x2b4b6ac5a4a9b4ac306e2', '0x2b4b6ac5a4a9b4ac386e2']
+ min_m delta - budget {"('Cmax N=9', '1')": 69}
+== logs/t1_S4_10.jsonl instances 39
+ tags {'minor of sat N=10': 39}
+ undecided 0
+ (V-del) failures 0 []
+ which vertices reach the budget {"('minor of sat N=10', 'ends and middle')": 32, "('minor of sat N=10', 'ends only')": 7}
+ some END vertex reaches budget {"('minor of sat N=10', True)": 39}
+ min_m drop - budget {"('minor of sat N=10', '-3')": 32, "('minor of sat N=10', '0')": 7}

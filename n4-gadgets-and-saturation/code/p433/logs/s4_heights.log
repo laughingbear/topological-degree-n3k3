@@ -1,0 +1,28 @@
+{"N": 6, "t": 0, "U": 4, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "1", "997/3000", "-1", "1", "1"]}
+{"N": 6, "t": 1, "U": 4, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "199/1000", "-1", "1", "1", "899/1500"]}
+{"N": 8, "t": 0, "U": 9, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "1", "-869/3500", "-97/280", "1367/1750", "-1", "1", "1"]}
+{"N": 8, "t": 1, "U": 9, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "1591/8400", "-1", "-797/1200", "1", "-1", "3967/6000", "601/840"]}
+{"N": 8, "t": 2, "U": 9, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "-6/875", "-277/420", "6973/7000", "-1", "-1", "1", "6577/105000"]}
+{"N": 10, "t": 0, "U": 16, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "-1", "97/300", "53/250", "-609/1000", "653/750", "-1", "1", "-2621/3000", "1"]}
+{"N": 10, "t": 1, "U": 16, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "-31/3000", "-2201/3000", "-1", "97/300", "53/250", "-609/1000", "653/750", "-1", "1"]}
+{"N": 10, "t": 2, "U": 16, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "-827/3600", "-1223/3375", "13919/18000", "-1", "-797/1200", "1", "-1", "3967/6000", "6919/67500"]}
+{"N": 10, "t": 3, "U": 16, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true, "h": ["1", "-2693/5400", "409/6750", "467/1500", "-829/1350", "4561/5400", "-1", "1", "-33329/33750", "1"]}
+{"N": 12, "t": 0, "U": 25, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true}
+{"N": 12, "t": 1, "U": 25, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true}
+{"N": 12, "t": 2, "U": 25, "heights_found": false}
+{"N": 12, "t": 3, "U": 25, "heights_found": false}
+{"N": 12, "t": 4, "U": 25, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true}
+{"N": 14, "t": 0, "U": 36, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true}
+{"N": 14, "t": 1, "U": 36, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true}
+{"N": 14, "t": 2, "U": 36, "heights_found": false}
+{"N": 14, "t": 3, "U": 36, "heights_found": false}
+{"N": 14, "t": 4, "U": 36, "heights_found": false}
+{"N": 14, "t": 5, "U": 36, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true}
+{"N": 16, "t": 0, "U": 49, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true}
+{"N": 16, "t": 1, "U": 49, "heights_found": false}
+{"N": 16, "t": 2, "U": 49, "heights_found": false}
+{"N": 16, "t": 3, "U": 49, "heights_found": false}
+{"N": 16, "t": 4, "U": 49, "heights_found": false}
+{"N": 16, "t": 5, "U": 49, "heights_found": false}
+{"N": 16, "t": 6, "U": 49, "heights_found": true, "eta_in_Q": true, "eta_equals_iota_on_crossing": true}
+{"control_random_heights_in_Q": "40 of 40"}

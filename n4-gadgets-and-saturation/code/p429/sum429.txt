@@ -1,0 +1,28 @@
+# P429 summary (sum429 cell): N = 14, n = 13, B(13) = 36; max U = 61 (stop14.log). Levels u = 61..46 below; u = 45..37 NOT run.
+u  need finished  sec   models  blockcl  hard  hard_passE  %passE  failE_by_excess  sec/model
+61  13  True      0.1       1       0      1        0     0.0  {'1': 1}  0.1000
+60  12  True      0.3       5       1      4        4   100.0  {}  0.0600
+59  12  True      0.8      25       2     23       12    52.2  {'1': 11}  0.0320
+58  11  True      2.2      97       8     89       81    91.0  {'1': 8}  0.0227
+57  11  True      6.6     347      14    333      261    78.4  {'1': 72}  0.0190
+56  10  True     10.0     462      76    386      322    83.4  {'1': 64}  0.0216
+55  10  True     37.4    1840     188   1652     1383    83.7  {'1': 269}  0.0203
+54   9  True     41.7    1488     396   1092      878    80.4  {'1': 214}  0.0280
+53   9  True    137.3    6172     884   5288     4460    84.3  {'1': 827, '2': 1}  0.0222
+52   8  True    132.0    3730    1282   2448     1810    73.9  {'1': 638}  0.0354
+51   8  True    477.3   16557    2689  13868    11560    83.4  {'1': 2306, '2': 2}  0.0288
+50   7  True    529.4   10082    3178   6904     5213    75.5  {'1': 1689, '2': 2}  0.0525
+49   7  False   900.1   21223    4805  16418    13198    80.4  {'1': 3216, '2': 4}  0.0424
+48   6  False   901.0    9615    4178   5437     3892    71.6  {'1': 1541, '2': 4}  0.0937
+47   6  False   900.0   15038    5318   9720     7710    79.3  {'1': 1999, '2': 11}  0.0598
+46   5  False   900.1    6968    3638   3330     2025    60.8  {'1': 1298, '2': 7}  0.1292
+finished levels (61..50): models 40806, hard 32088, hard passing Lemma E 25984 (81.0 %)
+all levels incl. partial 49..46: models 93650, hard 66993, passing E 52809 (78.8 %)
+model ratios per 2 levels (finished): even [19.4, 4.76, 3.22, 2.51, 2.7] odd [13.88, 5.3, 3.35, 2.68]
+N = 12 reference (batch-20 referee table, block clauses + hard per level), even-level ratios 40->26: [16.8, 4.8, 3.1, 2.9, 2.07, 1.45, 1.04]
+estimate [low ratios [2.0, 1.7, 1.4, 1.2, 1.05, 1.0]]: models at u = 49..37 ~ 8.4e+05; at 0.1 s/model (u = 46..48 measured 0.06-0.13 s/model, rising): ~23 core-hours, ~12 h on 2 cores
+estimate [low ratios [2.0, 1.7, 1.4, 1.2, 1.05, 1.0]]: models at u = 49..37 ~ 8.4e+05; at 0.3 s/model (u = 46..48 measured 0.06-0.13 s/model, rising): ~70 core-hours, ~35 h on 2 cores
+estimate [mid ratios [2.5, 2.2, 1.9, 1.6, 1.3, 1.05]]: models at u = 49..37 ~ 2.5e+06; at 0.1 s/model (u = 46..48 measured 0.06-0.13 s/model, rising): ~69 core-hours, ~35 h on 2 cores
+estimate [mid ratios [2.5, 2.2, 1.9, 1.6, 1.3, 1.05]]: models at u = 49..37 ~ 2.5e+06; at 0.3 s/model (u = 46..48 measured 0.06-0.13 s/model, rising): ~208 core-hours, ~104 h on 2 cores
+estimate [high ratios [3.0, 2.8, 2.5, 2.2, 1.8, 1.4]]: models at u = 49..37 ~ 9.3e+06; at 0.1 s/model (u = 46..48 measured 0.06-0.13 s/model, rising): ~259 core-hours, ~130 h on 2 cores
+estimate [high ratios [3.0, 2.8, 2.5, 2.2, 1.8, 1.4]]: models at u = 49..37 ~ 9.3e+06; at 0.3 s/model (u = 46..48 measured 0.06-0.13 s/model, rising): ~778 core-hours, ~389 h on 2 cores

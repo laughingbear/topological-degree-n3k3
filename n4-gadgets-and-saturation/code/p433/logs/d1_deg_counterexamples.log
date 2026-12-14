@@ -1,0 +1,3 @@
+DEG1 i=1 (one-sided FB): N = 7, 0x34ae306e2: GP ok True, U = 5, Phi = 5 (exact: True), free True, c = [2, 3, 0, 2, 1, 2], a_L = 5, a_R = 3, B(n) = 6
+DEG2: N = 7, 0x2873e308a: GP ok True, U = 6, Phi = 6 (exact: True), free True, c = [3, 1, 2, 2, 0, 4], a_L = 4, a_R = 4, B(n) = 6
+DEG1 i=2: N = 8, 0x6b3599d4caccda: GP ok True, U = 7, Phi = 7 (exact: True), free True, c = [2, 2, 4, 0, 2, 1, 3], a_L = 4, a_R = 4, B(n) = 9

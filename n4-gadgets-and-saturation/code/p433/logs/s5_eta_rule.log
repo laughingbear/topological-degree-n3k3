@@ -1,0 +1,5 @@
+rule s(#B = 0..4) = (1, -1, -1, 1, 1) works at N = 8, 10 (all t)
+rule s(#B = 0..4) = (-1, 1, 1, -1, -1) works at N = 8, 10 (all t)
+N = 12: rule (1, -1, -1, 1, 1) works for all t: True
+N = 14: rule (1, -1, -1, 1, 1) works for all t: True
+N = 16: rule (1, -1, -1, 1, 1) works for all t: True

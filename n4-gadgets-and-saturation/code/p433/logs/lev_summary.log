@@ -1,0 +1,4 @@
+{"N": 8, "tau": 9, "off": 0, "complete": true, "models": 130, "clauses": 692, "violations": 0, "viol": [], "undecided": 0, "sec": 2.1}
+{"N": 8, "tau": 8, "off": -1, "complete": true, "models": 306, "clauses": 1656, "violations": 3, "viol": [{"m": "0xaab56a952ab52a", "U": 9, "phi": "9"}, {"m": "0x55556d552ab52a", "U": 9, "phi": "9"}, {"m": "0x554aad6aa556aa", "U": 9, "phi": "9"}], "undecided": 0, "sec": 4.5}
+{"N": 10, "tau": 16, "off": 0, "complete": true, "models": 4866, "clauses": 28970, "violations": 0, "viol": [], "undecided": 0, "sec": 159.3}
+{"N": 10, "tau": 15, "off": -1, "complete": true, "models": 19736, "clauses": 103154, "violations": 4, "viol": [{"m": "0x5555556adaaaa952aab56a952ab52a", "U": 16, "phi": "16"}, {"m": "0xaaab556ad54aa952aab56a952ab52a", "U": 16, "phi": "16"}, {"m": "0x5554aaaadab5555255556d552ab52a", "U": 16, "phi": "16"}, {"m": "0x5554aa955ab556aa554aad6aa556aa", "U": 16, "phi": "16"}], "undecided": 0, "sec": 668.9}

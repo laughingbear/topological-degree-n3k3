@@ -1,0 +1,31 @@
+{"N": 6, "t": 0, "U": 4, "B": 4, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [0], "sec": 0}
+{"N": 6, "t": 1, "U": 4, "B": 4, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [1], "sec": 0}
+{"N": 6, "family_masks_equal_saturated_list": true}
+{"N": 8, "t": 0, "U": 9, "B": 9, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [0], "sec": 0}
+{"N": 8, "t": 1, "U": 9, "B": 9, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [2], "sec": 0}
+{"N": 8, "t": 2, "U": 9, "B": 9, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [1], "sec": 0}
+{"N": 8, "family_masks_equal_saturated_list": true}
+{"N": 10, "t": 0, "U": 16, "B": 16, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [0], "sec": 0}
+{"N": 10, "t": 1, "U": 16, "B": 16, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [3], "sec": 0}
+{"N": 10, "t": 2, "U": 16, "B": 16, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [2], "sec": 0}
+{"N": 10, "t": 3, "U": 16, "B": 16, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [1], "sec": 0}
+{"N": 10, "family_masks_equal_saturated_list": true}
+{"N": 12, "t": 0, "U": 25, "B": 25, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [0], "sec": 0}
+{"N": 12, "t": 1, "U": 25, "B": 25, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [4], "sec": 0}
+{"N": 12, "t": 2, "U": 25, "B": 25, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [3], "sec": 0}
+{"N": 12, "t": 3, "U": 25, "B": 25, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [2], "sec": 0}
+{"N": 12, "t": 4, "U": 25, "B": 25, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [1], "sec": 0}
+{"N": 12, "family_masks_equal_saturated_list": true}
+{"N": 14, "t": 0, "U": 36, "B": 36, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [0], "sec": 0}
+{"N": 14, "t": 1, "U": 36, "B": 36, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [5], "sec": 1}
+{"N": 14, "t": 2, "U": 36, "B": 36, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [4], "sec": 1}
+{"N": 14, "t": 3, "U": 36, "B": 36, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [3], "sec": 1}
+{"N": 14, "t": 4, "U": 36, "B": 36, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [2], "sec": 1}
+{"N": 14, "t": 5, "U": 36, "B": 36, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [1], "sec": 1}
+{"N": 16, "t": 0, "U": 49, "B": 49, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [0], "sec": 1}
+{"N": 16, "t": 1, "U": 49, "B": 49, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [6], "sec": 1}
+{"N": 16, "t": 2, "U": 49, "B": 49, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [5], "sec": 2}
+{"N": 16, "t": 3, "U": 49, "B": 49, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [4], "sec": 2}
+{"N": 16, "t": 4, "U": 49, "B": 49, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [3], "sec": 2}
+{"N": 16, "t": 5, "U": 49, "B": 49, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [2], "sec": 2}
+{"N": 16, "t": 6, "U": 49, "B": 49, "table_is_Tt": true, "free": "free", "how": "lp", "mirror_is": [1], "sec": 3}

@@ -1,0 +1,9 @@
+set S2 instances 7
+DEG N=7 0x34ae306e2 U 5 Phi 5 B 6 sec 0.6
+DEG N=7 0x2873e308a U 6 Phi 6 B 6 sec 0.1
+DEG N=8 0x6b3599d4cacc U 7 Phi 7 B 9 sec 0.1
+FB N=11 0xad4aab554ae5 U 18 Phi 18 B 20 sec 0.6
+FB N=12 0x5694ab4b5269 U 18 Phi 18 B 25 sec 1.1
+FB N=11 0x152ada56cb51 U 15 Phi 15 B 20 sec 0.6
+FB N=13 0x34addb6a15d4 U 21 Phi 21 B 30 sec 2.1
+done

@@ -1,0 +1,7 @@
+python p432.py tables 12 tab12.json -> {"N": 12, "B": 25, "gadget_clauses": 56, "gadget_free_tables": 19673, "seconds": 160.3} 
+started 4 parts: python p432.py run 12 tab12.json 4 R run12.jsonl, R = 0..3, at 161 s
+part 3 of 4 done, 414 s
+part 1 of 4 done, 421 s
+part 0 of 4 done, 436 s
+part 2 of 4 done, 499 s
+all parts ended at 661 s, rc [0, 0, 0, 0]

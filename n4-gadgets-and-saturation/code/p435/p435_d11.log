@@ -1,0 +1,2 @@
+{"mask": "0x152ada56cb51aca6954ae556ab5149a572b512b0aa", "seed": 435, "seconds": 300.3, "restarts": 500, "found": false, "fewest_wrong_signs_seen": 0}
+{"mask": "0xad4aab554ae5355aab51aa556ae554a8aa3371118", "seed": 435, "seconds": 1.8, "restarts": 4, "found": true, "fewest_wrong_signs_seen": 0, "int_vectors": [[435, 190, 880], [523, -794, -311], [754, 296, 587], [-320, 168, -933], [-470, 10, 883], [-252, 936, -244], [-595, -679, 430], [-710, 681, 179], [960, -242, -140], [-981, 87, -174], [946, -129, -299]], "scale": 1000, "restart": 4, "iter": 182}

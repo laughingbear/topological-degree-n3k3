@@ -1,0 +1,8 @@
+p435_d7.log N=7 mask 0x34ae306e2: recomputed mask equal: True; zero det: False
+p435_d7.log N=7 mask 0x2873e308a: recomputed mask equal: True; zero det: False
+p435_d8.log N=8 mask 0x6b3599d4caccda: recomputed mask equal: True; zero det: False
+p435_d11.log N=11 mask 0xad4aab554ae5355aab51: recomputed mask equal: True; zero det: False
+p435_d12.log N=12 mask 0x5694ab4b5269a2aa45f4: recomputed mask equal: True; zero det: False
+p435_e11.log N=11 mask 0x152ada56cb51aca6954a: recomputed mask equal: True; zero det: False
+p435_e13.log N=13 mask 0x34addb6a15d452952529: recomputed mask equal: True; zero det: False
+realised masks: 7 of 7

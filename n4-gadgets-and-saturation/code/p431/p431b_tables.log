@@ -1,0 +1,12 @@
+N = 6: 2 saturated (chi(012) = +, so up to global sign); checkerboard has 4 pairs
+  0x556aa  only in table: [(1, 4), (2, 5)]  only in checkerboard: [(1, 5), (2, 4)]
+  0xab52a  only in table: []  only in checkerboard: []
+N = 8: 3 saturated (chi(012) = +, so up to global sign); checkerboard has 9 pairs
+  0x55556d552ab52a  only in table: [(1, 6), (2, 7), (3, 6), (4, 7)]  only in checkerboard: [(1, 7), (2, 6), (3, 7), (4, 6)]
+  0x554aad6aa556aa  only in table: [(1, 4), (1, 6), (2, 5), (2, 7)]  only in checkerboard: [(1, 5), (1, 7), (2, 4), (2, 6)]
+  0xaab56a952ab52a  only in table: []  only in checkerboard: []
+N = 10: 4 saturated (chi(012) = +, so up to global sign); checkerboard has 16 pairs
+  0x5554aaaadab5555255556d552ab52a  only in table: [(1, 6), (1, 8), (2, 7), (2, 9), (3, 6), (3, 8), (4, 7), (4, 9)]  only in checkerboard: [(1, 7), (1, 9), (2, 6), (2, 8), (3, 7), (3, 9), (4, 6), (4, 8)]
+  0x5555556adaaaa952aab56a952ab52a  only in table: [(1, 8), (2, 9), (3, 8), (4, 9), (5, 8), (6, 9)]  only in checkerboard: [(1, 9), (2, 8), (3, 9), (4, 8), (5, 9), (6, 8)]
+  0xaaab556ad54aa952aab56a952ab52a  only in table: []  only in checkerboard: []
+  0x5554aa955ab556aa554aad6aa556aa  only in table: [(1, 4), (1, 6), (1, 8), (2, 5), (2, 7), (2, 9)]  only in checkerboard: [(1, 5), (1, 7), (1, 9), (2, 4), (2, 6), (2, 8)]

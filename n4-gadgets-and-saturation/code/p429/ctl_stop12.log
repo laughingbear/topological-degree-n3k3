@@ -1,0 +1,7 @@
+# command: python size429.py 12 stop 26 45; N=12 n=11 B=25; pairs 45; triples 220; build 0.1s; clauses 66563
+sum y >= 35: SAT (model U = 35) 0.1s
+sum y >= 40: SAT (model U = 40) 0.1s
+sum y >= 43: UNSAT 0.0s
+sum y >= 41: SAT (model U = 41) 0.1s
+sum y >= 42: UNSAT 0.0s
+largest U with a chirotope on 12 labels: 41 (stop formula sum y >= 42 UNSAT)

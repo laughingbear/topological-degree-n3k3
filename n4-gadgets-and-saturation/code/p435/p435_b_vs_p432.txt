@@ -1,0 +1,3 @@
+N=8: P432 free masks 3, P435(b) family masks 3, equal sets: True
+N=10: P432 free masks 4, P435(b) family masks 4, equal sets: True
+N=12: P432 free masks 5, P435(b) family masks 5, equal sets: True

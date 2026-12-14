@@ -1,0 +1,14 @@
+# p430 (Opus 5.5): spot check of P428 with lib420 (sha 2dce5276...) + b422 + own minors/primal; cloud container
+(a) chi 1: U 26; Phi(g) in [64/3, 64/3]; Phi(gL) in [11, 11]; Phi(gR) in [12, 12]; d_L >= 31/3, d_R >= 28/3; both > 9: True
+    table: (1,3) (1,4) (1,5) (1,6) (1,8) (1,9) (1,10) (1,11) (2,6) (2,9) (2,11) (3,6) (3,7) (3,9) (3,11) (4,7) (4,11) (5,7) (5,9) (5,10) (5,11) (6,8) (7,9) (7,10) (7,11) (8,11)
+(a) chi 2: U 26; Phi(g) in [64/3, 64/3]; Phi(gL) in [11, 11]; Phi(gR) in [12, 12]; d_L >= 31/3, d_R >= 28/3; both > 9: True
+(a) chi 3: U 26; Phi(g) in [64/3, 64/3]; Phi(gL) in [11, 11]; Phi(gR) in [12, 12]; d_L >= 31/3, d_R >= 28/3; both > 9: True
+(a) chi 4: U 28; Phi(g) in [64/3, 64/3]; Phi(gL) in [12, 12]; Phi(gR) in [12, 12]; d_L >= 28/3, d_R >= 28/3; both > 9: True
+(a) all four confirmed: True
+(a) chi 1 satisfies all 63361 3-term GP clauses of b422 (incl. chi(012)=+): True
+(a) chi 2 satisfies all 63361 3-term GP clauses of b422 (incl. chi(012)=+): True
+(a) chi 3 satisfies all 63361 3-term GP clauses of b422 (incl. chi(012)=+): True
+(a) chi 4 satisfies all 63361 3-term GP clauses of b422 (incl. chi(012)=+): True
+(b) chirotopes on 6 labels with chi(012)=+ (b422): 11904
+(b) chirotopes containing each gadget: {'G1': 12, "G1'": 12, 'block': 60, "G2'": 12, 'G2': 12} ; not one alternating row with coefficients iota: 0
+(b) all five corner pairs cross on: 0 ; (1,3),(1,4),(2,4) all cross on: 0

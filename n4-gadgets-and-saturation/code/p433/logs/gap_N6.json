@@ -1,0 +1,1 @@
+{"N": 6, "B": 4, "complete": true, "counts": {"models": 4, "free": 2, "class_ge1": 2, "single_ge1": 0, "gap": 0, "undecided": 0}, "free": ["0x556aa", "0xab52a"], "gap_examples": [], "min_gap_saving": null, "sec": 0.0, "gaps": []}

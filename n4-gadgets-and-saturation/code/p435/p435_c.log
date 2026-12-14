@@ -1,0 +1,8 @@
+{"gadget": "H1", "chirotopes_chi012_plus": 20, "max_exact_dual_bound": "4", "ok": true, "sec": 0.0}
+{"gadget": "H2", "chirotopes_chi012_plus": 10, "max_exact_dual_bound": "4", "ok": true, "sec": 0.0}
+{"gadget": "H3", "chirotopes_chi012_plus": 24, "max_exact_dual_bound": "4", "ok": true, "sec": 0.1}
+{"gadget": "H4", "chirotopes_chi012_plus": 14, "max_exact_dual_bound": "4", "ok": true, "sec": 0.0}
+{"gadget": "H1'", "chirotopes_chi012_plus": 20, "max_exact_dual_bound": "4", "ok": true, "sec": 0.0}
+{"gadget": "H2'", "chirotopes_chi012_plus": 10, "max_exact_dual_bound": "4", "ok": true, "sec": 0.0}
+{"gadget": "H3'", "chirotopes_chi012_plus": 24, "max_exact_dual_bound": "4", "ok": true, "sec": 0.1}
+{"gadget": "H4'", "chirotopes_chi012_plus": 14, "max_exact_dual_bound": "4", "ok": true, "sec": 0.0}

@@ -1,0 +1,69 @@
+{"mask": "0x2b536ac5a4a9b4ac386e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b536ac5a4a9b4ac306e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b436ac5a4a9b4ac306e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4b6ac5a4a9b4ac306e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4b6ac5a4a9b4ac386e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b436ac5a4a9b4ac386e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b436ac5a4a9b6ac386e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4b6ac5a4a9b6ac386e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4b6ac5a4a9b6ac306e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b436ac5a4a9b6ac306e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b536ac5a4a9b6ac306e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b536ac5a4a9b6ac386e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b536ac5a4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5a4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5b4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5b4a996ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5b4a996ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5b4a996ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5b4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5b4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5a4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b436ac5a4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5a4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4b6ac5a4a9b6ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4b6ac5a4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5a4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5a4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b436ac5a4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5b4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5b4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5b4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5a4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b536ac5a4a9b4ac346e2", "Phi": "11", "budget2": 6, "ok_pairs": [[0, 5], [0, 6], [2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5b4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b536ac5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b436ac5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5b4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5b4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4b6ac5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4968c5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4968c5b4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4168c5b4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4168c5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b5168c5a4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b5168c5b4a9b4ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b5168c5b4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b5168c5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4168c5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4168c5b4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4968c5b4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4968c5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4b6ac5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5b4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5b4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b436ac5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b536ac5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5a4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5b4a9b6ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b516ac5b4a996ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b416ac5b4a996ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b496ac5b4a996ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4968c5b4a996ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b4168c5b4a996ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}
+{"mask": "0x2b5168c5b4a996ac346ea", "Phi": "11", "budget2": 6, "ok_pairs": [[2, 3], [2, 5], [5, 6], [6, 7], [7, 8]], "min_drop": "5"}

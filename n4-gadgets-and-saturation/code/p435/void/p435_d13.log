@@ -1,0 +1,3 @@
+  File "/sessions/mcp-49ca3630ec703777bd5f7e60/.claude-science/hosted/state/cc/5d5927be02504808/compute/workdirs/wd_nrybmxz81k7xmq8s76yewdcj21/p435/p435d.py", line 8
+    T = list(itertools.combinations(range(N), 3)); A, B, C = (np.array(x) for x in zip(*T))
+IndentationError: unexpected indent

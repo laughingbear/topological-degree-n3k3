@@ -1,0 +1,1 @@
+{"N": 6, "tau": 7, "off": 0, "complete": true, "models": 57, "clauses": 214, "violations": 0, "viol": [], "undecided": 0, "levels": [{"u": 9, "models": 1, "clauses": 2, "viol": 0, "wsum": 1, "sec": 0.0}, {"u": 8, "models": 56, "clauses": 212, "viol": 0, "wsum": 56, "sec": 0.5}], "sec": 0.5}

@@ -1,0 +1,15 @@
+N=6 t=1 U=4 0x556aa.. conic: order [1, 0, 3, 4, 5, 2] signs +-+-+-
+N=6 t=0 U=4 0xab52a.. conic: order [1, 0, 5, 4, 3, 2] signs +-+-+-
+N=8 t=1 U=9 0x554aad6aa556.. conic: order [1, 0, 3, 4, 5, 6, 7, 2] signs +-+-+-+-
+N=8 t=2 U=9 0x55556d552ab5.. conic: order [1, 0, 5, 6, 7, 4, 3, 2] signs +-+-+-+-
+N=8 t=0 U=9 0xaab56a952ab5.. conic: order [1, 0, 7, 6, 5, 4, 3, 2] signs +-+-+-+-
+N=10 t=1 U=16 0x5554aa955ab5.. conic: order [1, 0, 3, 4, 5, 6, 7, 8, 9, 2] signs +-+-+-+-+-
+N=10 t=2 U=16 0x5554aaaadab5.. conic: order [1, 0, 5, 6, 7, 8, 9, 4, 3, 2] signs +-+-+-+-+-
+N=10 t=3 U=16 0x5555556adaaa.. conic: order [1, 0, 7, 8, 9, 6, 5, 4, 3, 2] signs +-+-+-+-+-
+N=10 t=0 U=16 0xaaab556ad54a.. conic: order [1, 0, 9, 8, 7, 6, 5, 4, 3, 2] signs +-+-+-+-+-
+N=12 t=0 U=25 0xaaaab5556aad.. conic: order [1, 0, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2] signs +-+-+-+-+-+-
+N=12 t=1 U=25 0x55554aaa9552.. conic: order [1, 0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 2] signs +-+-+-+-+-+-
+N=12 t=4 U=25 0x555555556aad.. conic: order [1, 0, 9, 10, 11, 8, 7, 6, 5, 4, 3, 2] signs +-+-+-+-+-+-
+N=12 t=3 U=25 0x55554aaaaaad.. conic: order [1, 0, 7, 8, 9, 10, 11, 6, 5, 4, 3, 2] signs +-+-+-+-+-+-
+N=12 t=2 U=25 0x55554aaa9555.. conic: order [1, 0, 5, 6, 7, 8, 9, 10, 11, 4, 3, 2] signs +-+-+-+-+-+-
+control: random 8-vector configurations with a conic representation: 0 of 50

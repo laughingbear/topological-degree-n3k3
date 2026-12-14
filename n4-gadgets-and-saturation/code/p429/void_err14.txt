@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/claude/results/p429/size429.py", line 37, in <module>
+    ta = time.time(); r = s.solve_limited(expect_interrupt=True); tsat += time.time() - ta
+                          ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/12099bbeea69e57cf3552488b7e603d3ef1dbd76f4401664a9f3281c8b0da7e7/lib/python3.13/site-packages/pysat/solvers.py", line 1094, in solve_limited
+    return self.solver.solve_limited(assumptions, expect_interrupt)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.claude-science/cc/042486f3ed904967/compute.envs/gen/12099bbeea69e57cf3552488b7e603d3ef1dbd76f4401664a9f3281c8b0da7e7/lib/python3.13/site-packages/pysat/solvers.py", line 2772, in solve_limited
+    self.status = pysolvers.cadical195_solve_lim(self.cadical,
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+            assumptions, int(MainThread.check()))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pysolvers.error: Caught keyboard interrupt

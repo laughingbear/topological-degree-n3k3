@@ -1,0 +1,3 @@
+N=10: {'tables': 793, 'certified_by_blocks+R6': 709, 'with_some_R6': 717, 'short_by_1': 84}  (1s)
+N=11: {'tables': 22, 'certified_by_blocks+R6': 22, 'with_some_R6': 22}  (0s)
+N=12: {'tables': 36114, 'certified_by_blocks+R6': 33553, 'with_some_R6': 33865, 'short_by_1': 2559, 'short_by_2': 2}  (59s)

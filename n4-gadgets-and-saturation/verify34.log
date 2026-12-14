@@ -1,0 +1,18 @@
+PASS 1 (D-end)   N = 12 0xaa95c535a9f0e751d652  U = 26, a_L = 11, a_R = 10
+PASS 1 (D-end)   N = 12 0xaa954d35a9b0e755ba52  U = 28, a_L = 12, a_R = 12
+PASS 1 (D-end)   N = 12 0xaa95c535a9f0e751d652  U = 26, a_L = 11, a_R = 10
+PASS 1 (D-end)   N = 12 0xaa95c535a9f0e7519652  U = 26, a_L = 11, a_R = 10
+PASS 1 (FB)      N = 11 0xad4aab554ae5355aab51  U = 18, a_L = 9, a_R = 9
+PASS 1 (FB)      N = 12 0x5694ab4b5269a2aa45f4  U = 18, a_L = 10, a_R = 10
+PASS 1 (DEG1)    N =  7 0x34ae306e2  U = 5, a_L = 5, a_R = 3
+PASS 1 (DEG2)    N =  7 0x2873e308a  U = 6, a_L = 4, a_R = 4
+PASS 1 (DEG1)    N =  8 0x6b3599d4caccda  U = 7, a_L = 4, a_R = 4
+PASS 1 (FB)      N = 11 0x152ada56cb51aca6954a  U = 15, a_L = 9, a_R = 9
+PASS 1 (FB)      N = 13 0x34addb6a15d452952529  U = 21, a_L = 11, a_R = 11
+PASS 1 C_max     N =  9 0x2b416ac5a4a9b4ac346e  U = 11, a_L = 8, a_R = 6
+PASS 1 C_max     N =  9 0x2b4968c5b4a9b6ac346e  U = 11, a_L = 8, a_R = 6
+PASS 1 C_max     N =  9 0x2b536ac5a4a9b6ac346e  U = 11, a_L = 8, a_R = 6
+PASS 1 C_max     N =  9 0x2b5168c5b4a996ac346e  U = 11, a_L = 8, a_R = 6
+PASS 2 C_t has table T_t and U = k^2, N = 6..24  65 members
+PASS 3 Theorem S abstract type check (batch-22 referee code)  THEOREM S finite check: PASS
+ALL CHECKS PASSED

@@ -1,0 +1,42 @@
+validate N 7 0x34ae306e2 heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x34ae306e2 heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x34ae306e2 heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x34ae306e2 heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x34ae306e2 heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x34ae306e2 heights t2 exact clauses 2100 violated 0 all crossing + True
+validate N 7 0x2873e308a heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x2873e308a heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x2873e308a heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x2873e308a heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x2873e308a heights random clauses 2100 violated 0 all crossing + None
+validate N 7 0x2873e308a heights t2 exact clauses 2100 violated 0 all crossing + True
+validate N 8 0x6b3599d4ca heights random clauses 7840 violated 0 all crossing + None
+validate N 8 0x6b3599d4ca heights random clauses 7840 violated 0 all crossing + None
+validate N 8 0x6b3599d4ca heights random clauses 7840 violated 0 all crossing + None
+validate N 8 0x6b3599d4ca heights random clauses 7840 violated 0 all crossing + None
+validate N 8 0x6b3599d4ca heights random clauses 7840 violated 0 all crossing + None
+validate N 8 0x6b3599d4ca heights t2 exact clauses 7840 violated 0 all crossing + True
+validate N 11 0xad4aab554a heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0xad4aab554a heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0xad4aab554a heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0xad4aab554a heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0xad4aab554a heights random clauses 120120 violated 0 all crossing + None
+validate N 12 0x5694ab4b52 heights random clauses 237600 violated 0 all crossing + None
+validate N 12 0x5694ab4b52 heights random clauses 237600 violated 0 all crossing + None
+validate N 12 0x5694ab4b52 heights random clauses 237600 violated 0 all crossing + None
+validate N 12 0x5694ab4b52 heights random clauses 237600 violated 0 all crossing + None
+validate N 12 0x5694ab4b52 heights random clauses 237600 violated 0 all crossing + None
+validate N 12 0x5694ab4b52 heights t2 exact clauses 237600 violated 0 all crossing + True
+validate N 11 0x152ada56cb heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0x152ada56cb heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0x152ada56cb heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0x152ada56cb heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0x152ada56cb heights random clauses 120120 violated 0 all crossing + None
+validate N 11 0x152ada56cb heights t2 exact clauses 120120 violated 0 all crossing + True
+validate N 13 0x34addb6a15 heights random clauses 437580 violated 0 all crossing + None
+validate N 13 0x34addb6a15 heights random clauses 437580 violated 0 all crossing + None
+validate N 13 0x34addb6a15 heights random clauses 437580 violated 0 all crossing + None
+validate N 13 0x34addb6a15 heights random clauses 437580 violated 0 all crossing + None
+validate N 13 0x34addb6a15 heights random clauses 437580 violated 0 all crossing + None
+validate OK 40 lifts
+done

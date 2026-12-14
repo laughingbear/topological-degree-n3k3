@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-13, thirty-fourth addendum): table-only gadgets, saturated chirotopes at every k, and which end-peeling inductions fail.**
+> Local "gadgets" on six and seven consecutive labels each save 2 for every chirotope, which gives (E_LP) at N = 11 with no LP at all.
+> The extremal patterns are signed points on a conic: an explicit family is saturated (attains B(n) with nothing lost) for every k, by a
+> finite N-independent check, and for k ≤ 5 it is the only one. Five ways of proving the LP bound by peeling the ends of the path fail.
+> For real heights, "some end is always cheap" is false, but the slack hypothesis C_max has no known counterexample: its LP
+> counterexamples are not attained by any real heights (checked proofs). Cold-reviewed in four batches; write-up reviewed. No novelty
+> is claimed. See [n4-gadgets-and-saturation/](n4-gadgets-and-saturation/README.md).
+
 > **New (2026-12-13, thirty-third addendum): R1\* is proved at V = 11 and V = 13 (k = 4, 5).** Conjecture R1\* (x_v ≤ k² at every
 > vertex; at every odd V it would give the constant 1/8 on C(V,4)) now holds at V = 7, 9, 11 and 13. The proof goes through a chain of
 > relaxations of the true quantity down to a linear program (E_LP), with three short lemmas (the edge rule is the ±1 points of a

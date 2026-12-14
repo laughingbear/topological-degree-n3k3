@@ -1,0 +1,5 @@
+{"mask": "0xaa954d35a9b0e7", "U": {"full": 28, "L": 16, "R": 16}, "Phi_LP": {"full": "64/3", "L": "12", "R": "12"}, "Phi_OM": {"full": 20, "L": 12, "R": 12}, "LP drop L,R": ["28/3", "28/3"], "OM drop L,R": [8, 8], "budget": 9, "D-end LP": false, "D-end OM": true}
+{"mask": "0xaa95c535a9f0e7", "U": {"full": 26, "L": 15, "R": 16}, "Phi_LP": {"full": "64/3", "L": "11", "R": "12"}, "Phi_OM": {"full": 20, "L": 11, "R": 12}, "LP drop L,R": ["31/3", "28/3"], "OM drop L,R": [9, 8], "budget": 9, "D-end LP": false, "D-end OM": true}
+{"mask": "0xaa95c535a9f0e7", "U": {"full": 26, "L": 15, "R": 16}, "Phi_LP": {"full": "64/3", "L": "11", "R": "12"}, "Phi_OM": {"full": 20, "L": 11, "R": 12}, "LP drop L,R": ["31/3", "28/3"], "OM drop L,R": [9, 8], "budget": 9, "D-end LP": false, "D-end OM": true}
+{"mask": "0xaa95c535a9f0e7", "U": {"full": 26, "L": 15, "R": 16}, "Phi_LP": {"full": "64/3", "L": "11", "R": "12"}, "Phi_OM": {"full": 20, "L": 11, "R": 12}, "LP drop L,R": ["31/3", "28/3"], "OM drop L,R": [9, 8], "budget": 9, "D-end LP": false, "D-end OM": true}
+PH3 instances 4 | (D-end) holds at LP level on 0 | at OM level on 4

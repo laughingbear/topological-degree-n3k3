@@ -1,0 +1,4 @@
+{"N": 6, "tau": 7, "off": 0, "complete": true, "models": 57, "clauses": 214, "violations": 0, "viol": [], "undecided": 0, "sec": 0.5}
+{"N": 7, "tau": 10, "off": 0, "complete": true, "models": 267, "clauses": 500, "violations": 0, "viol": [], "undecided": 0, "sec": 2.2}
+{"N": 8, "tau": 14, "off": 0, "complete": true, "models": 1666, "clauses": 6132, "violations": 0, "viol": [], "undecided": 0, "sec": 22.7}
+{"N": 9, "tau": 18, "off": 0, "complete": false, "models": 130190, "clauses": 27968, "violations": 0, "viol": [], "undecided": 0, "sec": 1800.0}

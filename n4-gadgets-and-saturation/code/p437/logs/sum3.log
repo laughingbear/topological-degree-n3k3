@@ -1,0 +1,10 @@
+ p435 7 0x34ae306e2 U 5 {'cadical153': True, 'glucose4': True, 'minisat22': True}
+ p435 7 0x2873e308a U 6 {'cadical153': True, 'glucose4': True, 'minisat22': True}
+ p435 8 0x6b3599d4cacc U 7 {'cadical153': True, 'glucose4': True, 'minisat22': True}
+ p435 11 0xad4aab554ae5 U 18 {'cadical153': False, 'glucose4': False, 'minisat22': False}
+ p435 12 0x5694ab4b5269 U 18 {'cadical153': True, 'glucose4': True, 'minisat22': True}
+ p435 11 0x152ada56cb51 U 15 {'cadical153': True, 'glucose4': True, 'minisat22': True}
+ p435 13 0x34addb6a15d4 U 21 {'cadical153': False, 'glucose4': False, 'minisat22': False}
+PH1 all-iota lifting exists? {"('Cmax9', 'UNSAT')": 69, "('p435 N=11', 'SAT')": 1, "('p435 N=11', 'UNSAT')": 1, "('p435 N=12', 'SAT')": 1, "('p435 N=13', 'UNSAT')": 1, "('p435 N=7', 'SAT')": 2, "('p435 N=8', 'SAT')": 1, "('sat N=10', 'SAT')": 4, "('sat N=12', 'SAT')": 5, "('sat N=6', 'SAT')": 2, "('sat N=8', 'SAT')": 3} solver disagreements 0
+PH2 (U, Phi_OM) counts {'(11, 9)': 69}
+PH2 max over m of Phi_OM(minor) {7: 69} | OM-level (V-del) holds (drop <= 3) {True: 69}

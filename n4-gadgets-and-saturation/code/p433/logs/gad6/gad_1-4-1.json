@@ -1,0 +1,1 @@
+{"runs": [1, 4, 1], "labels": 6, "pairs": [[2, 4]], "maxsize": 7, "complete": true, "stats": {"candidates": 1, "sat_calls": 2, "skipped": 0}, "never": 0, "dead": 1, "minimal_gadgets": [], "sec": 0.0}

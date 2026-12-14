@@ -1,0 +1,9 @@
+N = 8 item5_n8.jsonl (28985 chirotopes): C_min: s > 0 on 1 ; failures 0 ; smallest margin B - s - Phi = 1 at 0x58b46e972556aa..
+N = 8 item5_n8.jsonl (28985 chirotopes): C_avg: s > 0 on 25 ; failures 0 ; smallest margin B - s - Phi = 1 at 0x58b46e972556aa..
+N = 8 item5_n8.jsonl (28985 chirotopes): C_max: s > 0 on 89 ; failures 0 ; smallest margin B - s - Phi = 1 at 0x58b46e972556aa..
+N = 12 item5_split_A.jsonl (6911 chirotopes): C_min: s > 0 on 1545 ; failures 0 ; smallest margin B - s - Phi = 1 at 0xaaaad535a9b4e6a956..
+N = 12 item5_split_A.jsonl (6911 chirotopes): C_avg: s > 0 on 2653 ; failures 0 ; smallest margin B - s - Phi = 1 at 0xaaaad535a9b4e6a956..
+N = 12 item5_split_A.jsonl (6911 chirotopes): C_max: s > 0 on 5254 ; failures 0 ; smallest margin B - s - Phi = 1 at 0xaaaad535a9b4e6a956..
+N = 12 item5_split_B.jsonl (1058 chirotopes): C_min: s > 0 on 0 ; failures 0 ; smallest margin B - s - Phi = 3 at 0xaab54aba95b4e655aa..
+N = 12 item5_split_B.jsonl (1058 chirotopes): C_avg: s > 0 on 11 ; failures 0 ; smallest margin B - s - Phi = 3 at 0xaab54aba95b4e655aa..
+N = 12 item5_split_B.jsonl (1058 chirotopes): C_max: s > 0 on 28 ; failures 0 ; smallest margin B - s - Phi = 3 at 0xaab54aba95b4e655aa..

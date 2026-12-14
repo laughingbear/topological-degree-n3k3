@@ -1,0 +1,11 @@
+N = 6: all t: eta in Q and eta = c*iota: True ; 6-set types 2 ; crossing 4-set types 6
+N = 8: all t: eta in Q and eta = c*iota: True ; 6-set types 69 ; crossing 4-set types 8
+N = 10: all t: eta in Q and eta = c*iota: True ; 6-set types 279 ; crossing 4-set types 8
+N = 12: all t: eta in Q and eta = c*iota: True ; 6-set types 419 ; crossing 4-set types 8
+N = 14: all t: eta in Q and eta = c*iota: True ; 6-set types 447 ; crossing 4-set types 8
+N = 16: all t: eta in Q and eta = c*iota: True ; 6-set types 448 ; crossing 4-set types 8
+N = 18: all t: eta in Q and eta = c*iota: True ; 6-set types 448 ; crossing 4-set types 8
+N = 20: all t: eta in Q and eta = c*iota: True ; 6-set types 448 ; crossing 4-set types 8
+global sign c over all N <= 20, all t: [-1]
+6-set types at N <= 16: 448 (of at most 7*64 = 448) ; types at N = 18 or 20 not seen at N <= 16: 0
+crossing 4-set types at N <= 16: 8 ; new at N = 18, 20: 0

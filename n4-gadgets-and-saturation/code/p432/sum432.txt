@@ -1,0 +1,11 @@
+# P432 summary: python cell over run12.jsonl (cwd p432)
+N = 12, B(11) = 25: gadget-free tables 19673 (tab12.json); in run12.jsonl 19673 lines, distinct indices 19673, each once: True, all 0..19672: True
+counts over all tables: {'calls': 78921, 'notfree_class': 78916, 'notfree_lp': 0, 'free': 5, 'undecided': 0}; undecided 0
+saturated chirotopes (chi(012) = +, so up to global sign): 5, on 5 tables
+conjectured family (checkerboard; parity flipped on rows <= 2t x columns >= 2t+2, t = 1..4): 5 tables, all with 25 pairs: True
+saturated tables == conjectured family: True
+  0xaaaab5556aad5aaa5554aa952aaab556ad54aa952aab56a952ab52a  family index t = [0]; only in table vs checkerboard: []
+  0x55554aaa9552ab55aaab556aa5554aa955ab556aa554aad6aa556aa  family index t = [1]; only in table vs checkerboard: [(1, 4), (1, 6), (1, 8), (1, 10), (2, 5), (2, 7), (2, 9), (2, 11)]
+  0x555555556aad5b555554aa952aaab556ad54aa952aab56a952ab52a  family index t = [4]; only in table vs checkerboard: [(1, 10), (2, 11), (3, 10), (4, 11), (5, 10), (6, 11), (7, 10), (8, 11)]
+  0x55554aaaaaad5b55aaaaaa9525555556adaaaa952aab56a952ab52a  family index t = [3]; only in table vs checkerboard: [(1, 8), (1, 10), (2, 9), (2, 11), (3, 8), (3, 10), (4, 9), (4, 11), (5, 8), (5, 10), (6, 9), (6, 11)]
+  0x55554aaa95555b55aaab555525554aaaadab5555255556d552ab52a  family index t = [2]; only in table vs checkerboard: [(1, 6), (1, 8), (1, 10), (2, 7), (2, 9), (2, 11), (3, 6), (3, 8), (3, 10), (4, 7), (4, 9), (4, 11)]

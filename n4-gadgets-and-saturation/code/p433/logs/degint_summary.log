@@ -1,0 +1,2 @@
+{"N": 8, "arcs": "2,3", "arcmin": 6, "complete": true, "models": 1731, "free": 1727, "undecided": 0, "first": [{"m": "0x6b3599d4caccda", "U": 7, "aL": 4, "aR": 4, "deg": [2, 2, 4, 0, 2, 1, 3]}, {"m": "0x6b3599c4caccda", "U": 7, "aL": 4, "aR": 4, "deg": [2, 2, 4, 0, 2, 1, 3]}], "sec": 8.2}
+{"N": 8, "arcs": "3,4", "arcmin": 6, "complete": true, "models": 0, "free": 0, "undecided": 0, "first": [], "sec": 0.0}

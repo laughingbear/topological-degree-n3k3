@@ -1,0 +1,4 @@
+{"N": 7, "arcs": "1,2", "arcmin": 5, "complete": true, "models": 103, "free": 100, "undecided": 0, "first": [{"m": "0x34ae306e2", "U": 5, "aL": 5, "aR": 3, "deg": [2, 3, 0, 2, 1, 2]}, {"m": "0x34ac306e2", "U": 5, "aL": 5, "aR": 3, "deg": [2, 3, 0, 2, 1, 2]}], "sec": 0.4}
+{"N": 7, "arcs": "2,3", "arcmin": 5, "complete": true, "models": 0, "free": 0, "undecided": 0, "first": [], "sec": 0.0}
+{"N": 7, "arcs": "3,4", "arcmin": 5, "complete": true, "models": 0, "free": 0, "undecided": 0, "first": [], "sec": 0.0}
+{"N": 7, "arcs": "1,6", "arcmin": 6, "complete": true, "models": 134, "free": 130, "undecided": 0, "first": [{"m": "0x2873e308a", "U": 6, "aL": 4, "aR": 4, "deg": [3, 1, 2, 2, 0, 4]}, {"m": "0x2873e30aa", "U": 6, "aL": 4, "aR": 4, "deg": [3, 1, 2, 2, 0, 4]}], "sec": 0.5}
