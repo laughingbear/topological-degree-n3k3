@@ -1,0 +1,24 @@
+Rend N9 done 13 fails 0 core 2 tight 0 3 s
+Rend N10 done 27 fails 0 core 4 tight 0 12 s
+Sviol N10 done 41 fails 0 core 4 tight 0 20 s
+V1 N10 done 56 fails 0 core 4 tight 0 29 s
+thmC3 prefix 8 done 69 fails 0 core 4 tight 1 31 s
+thmC4 prefix 9 done 81 fails 0 core 4 tight 2 34 s
+thmC4 prefix 10 done 95 fails 0 core 4 tight 3 43 s
+random N9 #0 done 107 fails 0 core 4 tight 3 45 s
+random N9 #1 done 121 fails 0 core 4 tight 3 49 s
+random N9 #2 done 132 fails 0 core 4 tight 3 51 s
+random N9 #3 done 146 fails 0 core 4 tight 3 53 s
+random N9 #4 done 160 fails 0 core 4 tight 3 57 s
+random N9 #5 done 173 fails 0 core 4 tight 3 60 s
+random N10 #0 done 188 fails 0 core 4 tight 3 64 s
+random N10 #1 done 203 fails 0 core 4 tight 3 72 s
+random N10 #2 done 218 fails 0 core 4 tight 3 81 s
+random N10 #3 done 232 fails 0 core 4 tight 3 82 s
+random N10 #4 done 246 fails 0 core 4 tight 3 90 s
+random N10 #5 done 259 fails 0 core 4 tight 3 94 s
+conic C_0 N10 done 273 fails 0 core 4 tight 3 102 s
+conic C_1 N10 done 286 fails 0 core 4 tight 4 110 s
+conic C_2 N10 done 300 fails 0 core 4 tight 5 118 s
+conic C_3 N10 done 312 fails 0 core 4 tight 6 125 s
+# T1b total chirotopes 312 FAILURES 0 in core case 4 C_max margin 0 6 sec 125

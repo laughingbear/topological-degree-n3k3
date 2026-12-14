@@ -1,0 +1,3 @@
+N 9 B 12 tau 18 tau(n-2) 10 B(n-2) 6
+columns: U aL aR Phi lL lR c | gR: U Phi lL lR | gL: U Phi lL lR | step bounds | CL value | C_max margin  -> count
+(11, 8, 6, 9, 8, 6, 3, 'gR:', 5, 5, 5, 3, 'gL:', 3, 3, 2, 3, 'stepR', 11, 'stepL', 11, 'CL', 19, 'margin', -1) -> 69

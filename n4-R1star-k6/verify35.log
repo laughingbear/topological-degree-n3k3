@@ -1,0 +1,10 @@
+PASS 1 S-rule witness N = 10 0x5695aa9735...  U 17 A 8 Z 7 A+Z 15 > 2(n-2) = 14; heights integer: True
+PASS 1 S-rule witness N = 10 0x56a5aab535...  U 17 A 8 Z 8 A+Z 16 > 2(n-2) = 14; heights integer: True
+PASS 1 S-rule witness N = 11 0x9292ad68b5...  U 18 A 9 Z 8 A+Z 17 > 2(n-2) = 16; heights integer: True
+PASS 2 B(n) forms  B(12) = 30, B(13) = 36
+PASS 3 iota*eta = sign det4 (Lemma 35.5)  955 crossing pairs, 0 mismatches
+PASS 4 (SUB) sub-table [[1, 3], [1, 4]]...  crossing in T' 10, sum 10 > B(7) = 9
+PASS 4 (SUB) sub-table [[1, 3], [1, 4]]...  crossing in T' 10, sum 10 > B(7) = 9
+PASS 4 (SUB) sub-table [[1, 3], [1, 4]]...  crossing in T' 10, sum 10 > B(7) = 9
+PASS 4 (SUB) sub-table [[1, 3], [1, 5]]...  crossing in T' 10, sum 10 > B(7) = 9
+ALL PASS

@@ -1,0 +1,9 @@
+{"N": 8, "a": 4, "b": 4, "xL": -1, "xR": -1, "g": 9, "cmax_margin": -1, "steps": [[9, true, 0.2]], "mask": "0xaab56a952ab52a", "q": {"U": 9, "aL": 5, "aR": 5, "phi": 9, "lL": 5, "lR": 5, "c": 2, "kappa": 2, "corner": [[1, 7], [2, 6]]}}
+{"N": 8, "a": 5, "b": 4, "xL": 0, "xR": -1, "g": 9, "cmax_margin": 0, "steps": [[9, true, 0.2]], "mask": "0x554aad6aa556aa", "q": {"U": 9, "aL": 5, "aR": 5, "phi": 9, "lL": 5, "lR": 5, "c": 2, "kappa": 2, "corner": [[1, 6], [2, 7]]}}
+{"N": 8, "a": 5, "b": 5, "xL": 0, "xR": 0, "g": 9, "cmax_margin": 0, "steps": [[9, true, 0.3]], "mask": "0xaab56a952ab52a", "q": {"U": 9, "aL": 5, "aR": 5, "phi": 9, "lL": 5, "lR": 5, "c": 2, "kappa": 2, "corner": [[1, 7], [2, 6]]}}
+{"N": 8, "a": 6, "b": 4, "xL": 1, "xR": -1, "g": 7, "cmax_margin": -1, "steps": [[8, false, 0.1], [7, true, 0.2]], "mask": "0xa968cd2e6a666a", "q": {"U": 7, "aL": 6, "aR": 4, "phi": 7, "lL": 6, "lR": 4, "c": 3, "kappa": 3, "corner": [[1, 7], [2, 6], [2, 7]]}}
+{"N": 8, "a": 6, "b": 5, "xL": 1, "xR": 0, "g": 7, "cmax_margin": -1, "steps": [[8, false, 0.1], [7, true, 0.2]], "mask": "0x5a5a9b4ac62ec6", "q": {"U": 9, "aL": 6, "aR": 5, "phi": 7, "lL": 6, "lR": 5, "c": 3, "kappa": 3, "corner": [[1, 6], [1, 7], [2, 6]]}}
+{"N": 8, "a": 6, "b": 6, "g": null, "feasible": false}
+{"N": 8, "a": 7, "b": 4, "g": null, "feasible": false}
+{"N": 8, "a": 8, "b": 4, "g": null, "feasible": false}
+{"N": 8, "a": 9, "b": 4, "g": null, "feasible": false}

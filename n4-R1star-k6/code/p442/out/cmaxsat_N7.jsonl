@@ -1,0 +1,4 @@
+{"sat": false, "vars": 1512, "clauses": 6460, "sec": 0.0, "N": 7, "kind": "QB", "a": null, "pat": null, "nec": 0, "red": 1, "solver": "cadical153"}
+{"sat": false, "vars": 2580, "clauses": 11100, "sec": 0.0, "N": 7, "kind": "QL", "a": 5, "pat": null, "nec": 0, "red": 1, "solver": "cadical153"}
+{"sat": false, "vars": 2580, "clauses": 11100, "sec": 0.0, "N": 7, "kind": "QL", "a": 6, "pat": null, "nec": 0, "red": 1, "solver": "cadical153"}
+{"sat": false, "vars": 2506, "clauses": 10933, "sec": 0.0, "N": 7, "kind": "QL", "a": 7, "pat": null, "nec": 0, "red": 1, "solver": "cadical153"}

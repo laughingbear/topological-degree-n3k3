@@ -1,0 +1,1 @@
+{"sat": true, "vars": 137539, "clauses": 640396, "sec": 61.4, "mask": "0x2aad5555aaab556aa55554aaa9552ab55aaab556aa5554aa955ab556aa554aad6aa556aa", "gp_ok": true, "X0": 30, "L1": null, "N": 13, "kind": "QB", "a": null, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}

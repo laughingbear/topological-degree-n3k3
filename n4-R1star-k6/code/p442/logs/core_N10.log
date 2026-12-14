@@ -1,0 +1,19 @@
+# core split N 10 B 16 tau 23
+pat (0, 0, 1, 1) thr x (1, 1) max Phi 11 | model exact x (1, 1) kappa 2 Phi 11 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -4
+pat (0, 1, 0, 1) thr x (1, 1) max Phi 10 | model exact x (1, 1) kappa 2 Phi 10 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -5
+pat (0, 1, 1, 0) thr x (1, 1) max Phi 11 | model exact x (1, 1) kappa 2 Phi 11 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -4
+pat (0, 1, 1, 1) thr x (1, 0) max Phi 13 | model exact x (1, 0) kappa 3 Phi 13 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -2
+pat (0, 1, 1, 1) thr x (1, 1) max Phi 13 | model exact x (1, 1) kappa 3 Phi 13 core True step bound 17 C_max bound 15 step deficit 2 C_max margin -2
+pat (0, 1, 1, 1) thr x (2, 0) max Phi 12 | model exact x (2, 0) kappa 3 Phi 12 core True step bound 15 C_max bound 14 step deficit 1 C_max margin -2
+pat (1, 0, 1, 0) thr x (1, 1) max Phi 11 | model exact x (1, 1) kappa 2 Phi 11 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -4
+pat (1, 0, 1, 1) thr x (1, 0) max Phi 14 | model exact x (1, 0) kappa 3 Phi 14 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -1
+pat (1, 0, 1, 1) thr x (1, 1) max Phi 13 | model exact x (1, 1) kappa 3 Phi 13 core True step bound 17 C_max bound 15 step deficit 2 C_max margin -2
+pat (1, 0, 1, 1) thr x (2, 0) max Phi 11 | model exact x (2, 0) kappa 3 Phi 11 core True step bound 15 C_max bound 14 step deficit 1 C_max margin -3
+pat (1, 1, 0, 0) thr x (1, 1) max Phi 10 | model exact x (1, 1) kappa 2 Phi 10 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -5
+pat (1, 1, 0, 1) thr x (1, 0) max Phi 14 | model exact x (1, 0) kappa 3 Phi 14 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -1
+pat (1, 1, 0, 1) thr x (1, 1) max Phi 11 | model exact x (1, 1) kappa 3 Phi 11 core True step bound 17 C_max bound 15 step deficit 2 C_max margin -4
+pat (1, 1, 0, 1) thr x (2, 0) max Phi 12 | model exact x (2, 0) kappa 3 Phi 12 core True step bound 15 C_max bound 14 step deficit 1 C_max margin -2
+pat (1, 1, 1, 0) thr x (1, 0) max Phi 13 | model exact x (1, 0) kappa 3 Phi 13 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -2
+pat (1, 1, 1, 0) thr x (1, 1) max Phi 13 | model exact x (1, 1) kappa 3 Phi 13 core True step bound 17 C_max bound 15 step deficit 2 C_max margin -2
+pat (1, 1, 1, 1) thr x (1, 1) max Phi 11 | model exact x (1, 1) kappa 2 Phi 11 core True step bound 16 C_max bound 15 step deficit 1 C_max margin -4
+# done sec 80

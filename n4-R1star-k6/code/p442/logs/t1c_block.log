@@ -1,0 +1,7 @@
+JOINT corner block all + : {'cadical153': False, 'glucose4': False, 'minisat22': False}
+  all four cross, + on all but (1, 4) : True model passes direct GP check: True
+  all four cross, + on all but (1, 5) : True model passes direct GP check: True
+  all four cross, + on all but (2, 4) : True model passes direct GP check: True
+  all four cross, + on all but (2, 5) : True model passes direct GP check: True
+chirotopes (chi(012)=+) with the four corner pairs crossing: 60
+brute-force max of the corner sum over all liftings, by chirotope: [(2, 40)]

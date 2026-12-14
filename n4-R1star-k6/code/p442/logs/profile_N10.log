@@ -1,0 +1,19 @@
+# profile N 10 B 16 tau 23 n-2 7
+a 6 b 5 x (-1, -2) g = 16 C_max margin -1 steps [(16, True, 2.1)] model (U,Phi,lL,lR,c): (16, 16, 7, 7, 2)
+a 6 b 6 x (-1, -1) g = 16 C_max margin -1 steps [(16, True, 3.8)] model (U,Phi,lL,lR,c): (16, 16, 7, 7, 2)
+a 7 b 5 x (0, -2) g = 16 C_max margin 0 steps [(16, True, 3.3)] model (U,Phi,lL,lR,c): (16, 16, 7, 7, 2)
+a 7 b 6 x (0, -1) g = 16 C_max margin 0 steps [(16, True, 3.6)] model (U,Phi,lL,lR,c): (16, 16, 7, 7, 2)
+a 7 b 7 x (0, 0) g = 16 C_max margin 0 steps [(16, True, 3.6)] model (U,Phi,lL,lR,c): (16, 16, 7, 7, 2)
+a 8 b 5 x (1, -2) g = 14 C_max margin -1 steps [(15, False, 5.1), (14, True, 2.4)] model (U,Phi,lL,lR,c): (14, 14, 8, 7, 3)
+a 8 b 6 x (1, -1) g = 14 C_max margin -1 steps [(15, False, 6.1), (14, True, 4.6)] model (U,Phi,lL,lR,c): (14, 14, 8, 7, 2)
+a 8 b 7 x (1, 0) g = 14 C_max margin -1 steps [(15, False, 5.5), (14, True, 5.1)] model (U,Phi,lL,lR,c): (14, 14, 8, 7, 3)
+a 8 b 8 x (1, 1) g = 13 C_max margin -2 steps [(15, False, 4.0), (14, False, 3.9), (13, True, 2.9)] model (U,Phi,lL,lR,c): (15, 13, 8, 8, 3)
+a 9 b 5 x (2, -2) g = 13 C_max margin -1 steps [(14, False, 1.0), (13, True, 2.1)] model (U,Phi,lL,lR,c): (13, 13, 9, 6, 3)
+a 9 b 6 x (2, -1) g = 13 C_max margin -1 steps [(14, False, 1.1), (13, True, 2.0)] model (U,Phi,lL,lR,c): (13, 13, 9, 6, 3)
+a 9 b 7 x (2, 0) g = 12 C_max margin -2 steps [(14, False, 1.0), (13, False, 1.1), (12, True, 1.8)] model (U,Phi,lL,lR,c): (16, 12, 9, 7, 3)
+a 9 b 8 x (2, 1) bands alone: INFEASIBLE 0.7
+a 10 b 5 x (3, -2) bands alone: INFEASIBLE 0.5
+a 11 b 5 x (4, -2) bands alone: INFEASIBLE 0.5
+a 12 b 5 x (5, -2) bands alone: INFEASIBLE 0.5
+a 13 b 5 x (6, -2) bands alone: INFEASIBLE 0.4
+# done sec 87

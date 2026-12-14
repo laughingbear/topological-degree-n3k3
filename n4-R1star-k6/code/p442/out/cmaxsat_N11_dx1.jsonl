@@ -1,0 +1,9 @@
+{"sat": true, "vars": 42927, "clauses": 198657, "sec": 2.9, "mask": "0x155aaab529525554ad6adab529525ab56a952ab52a", "gp_ok": true, "X0": 20, "L1": null, "N": 11, "kind": "QB", "a": null, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}
+{"sat": true, "vars": 78144, "clauses": 361196, "sec": 4.7, "mask": "0x155aaab529525554ad6adab5a95252b56a952ab52a", "gp_ok": true, "X0": 20, "L1": 8, "N": 11, "kind": "QL", "a": 8, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}
+{"sat": true, "vars": 78144, "clauses": 361196, "sec": 1.5, "mask": "0x16ad554ae951acab516ae542e951e8b565552ab52a", "gp_ok": true, "X0": 19, "L1": 9, "N": 11, "kind": "QL", "a": 9, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}
+{"sat": true, "vars": 78144, "clauses": 361196, "sec": 1.4, "mask": "0x55a82b556ac53d4aa9512b556ae4d4a8d6ae556aa", "gp_ok": true, "X0": 18, "L1": 10, "N": 11, "kind": "QL", "a": 10, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}
+{"sat": true, "vars": 78144, "clauses": 361196, "sec": 0.4, "mask": "0x55ac2b534ae53d4acb512b534ae4e5a8b4ae386e2", "gp_ok": true, "X0": 17, "L1": 11, "N": 11, "kind": "QL", "a": 11, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}
+{"sat": false, "vars": 78144, "clauses": 361196, "sec": 0.5, "N": 11, "kind": "QL", "a": 12, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}
+{"sat": false, "vars": 78144, "clauses": 361196, "sec": 0.4, "N": 11, "kind": "QL", "a": 13, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}
+{"sat": false, "vars": 78144, "clauses": 361196, "sec": 0.4, "N": 11, "kind": "QL", "a": 14, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}
+{"sat": false, "vars": 77937, "clauses": 360492, "sec": 0.5, "N": 11, "kind": "QL", "a": 15, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 1}

@@ -1,0 +1,40 @@
+{"N": 9, "kind": "QB", "a": 0, "dx": 0, "vars": 545, "clauses": 51265, "res": {"glucose4": [false, 0.2], "drat_lines": 5419, "minisat22": [false, 0.2]}, "drat_trim": "s VERIFIED", "sec": 0.9}
+{"N": 9, "kind": "QL", "a": 7, "dx": 0, "vars": 874, "clauses": 102105, "res": {"glucose4": [false, 0.2], "drat_lines": 5506, "minisat22": [false, 0.2]}, "drat_trim": "s VERIFIED", "sec": 1.0}
+{"N": 9, "kind": "QL", "a": 8, "dx": 0, "vars": 882, "clauses": 102121, "res": {"glucose4": [false, 0.0], "drat_lines": 1674, "minisat22": [false, 0.0]}, "drat_trim": "s VERIFIED", "sec": 0.6}
+{"N": 9, "kind": "QL", "a": 9, "dx": 0, "vars": 886, "clauses": 102129, "res": {"glucose4": [false, 0.0], "drat_lines": 1481, "minisat22": [false, 0.0]}, "drat_trim": "s VERIFIED", "sec": 0.6}
+{"N": 9, "kind": "QL", "a": 10, "dx": 0, "vars": 886, "clauses": 102129, "res": {"glucose4": [false, 0.0], "drat_lines": 1450, "minisat22": [false, 0.0]}, "drat_trim": "s VERIFIED", "sec": 0.7}
+{"N": 9, "kind": "QL", "a": 11, "dx": 0, "vars": 882, "clauses": 102121, "res": {"glucose4": [false, 0.0], "drat_lines": 0, "minisat22": [false, 0.0]}, "drat_trim": "s VERIFIED", "sec": 0.6}
+{"N": 10, "kind": "QB", "a": 0, "dx": 0, "vars": 909, "clauses": 112297, "res": {"glucose4": [false, 0.9], "drat_lines": 29315, "minisat22": [false, 1.0]}, "drat_trim": "s VERIFIED", "sec": 2.9}
+{"N": 10, "kind": "QL", "a": 8, "dx": 0, "vars": 1403, "clauses": 223785, "res": {"glucose4": [false, 1.4], "drat_lines": 25104, "minisat22": [false, 1.7]}, "drat_trim": "s VERIFIED", "sec": 5.1}
+{"N": 10, "kind": "QL", "a": 9, "dx": 0, "vars": 1417, "clauses": 223813, "res": {"glucose4": [false, 0.3], "drat_lines": 3988, "minisat22": [false, 0.2]}, "drat_trim": "s VERIFIED", "sec": 1.9}
+{"N": 10, "kind": "QL", "a": 10, "dx": 0, "vars": 1427, "clauses": 223833, "res": {"glucose4": [false, 0.1], "drat_lines": 2169, "minisat22": [false, 0.1]}, "drat_trim": "s VERIFIED", "sec": 1.4}
+{"N": 10, "kind": "QL", "a": 11, "dx": 0, "vars": 1433, "clauses": 223845, "res": {"glucose4": [false, 0.1], "drat_lines": 2070, "minisat22": [false, 0.1]}, "drat_trim": "s VERIFIED", "sec": 1.3}
+{"N": 10, "kind": "QL", "a": 12, "dx": 0, "vars": 1435, "clauses": 223849, "res": {"glucose4": [false, 0.1], "drat_lines": 2026, "minisat22": [false, 0.1]}, "drat_trim": "s VERIFIED", "sec": 1.4}
+{"N": 10, "kind": "QL", "a": 13, "dx": 0, "vars": 1433, "clauses": 223845, "res": {"glucose4": [false, 0.1], "drat_lines": 0, "minisat22": [false, 0.1]}, "drat_trim": "s VERIFIED", "sec": 1.4}
+{"N": 11, "kind": "QB", "a": 0, "dx": 0, "vars": 1458, "clauses": 224017, "res": {"glucose4": [false, 7.0], "drat_lines": 186836, "minisat22": [false, 28.4]}, "drat_trim": "s VERIFIED", "sec": 41.3}
+{"N": 11, "kind": "QL", "a": 9, "dx": 0, "vars": 2168, "clauses": 446583, "res": {"glucose4": [false, 21.5], "drat_lines": 266222, "minisat22": [false, 28.0]}, "drat_trim": "s VERIFIED", "sec": 65.1}
+{"N": 11, "kind": "QL", "a": 10, "dx": 0, "vars": 2188, "clauses": 446623, "res": {"glucose4": [false, 4.7], "drat_lines": 34937, "minisat22": [false, 4.9]}, "drat_trim": "s VERIFIED", "sec": 14.2}
+{"N": 11, "kind": "QL", "a": 11, "dx": 0, "vars": 2204, "clauses": 446655, "res": {"glucose4": [false, 0.3], "drat_lines": 4164, "minisat22": [false, 0.3]}, "drat_trim": "s VERIFIED", "sec": 3.6}
+{"N": 11, "kind": "QL", "a": 12, "dx": 0, "vars": 2216, "clauses": 446679, "res": {"glucose4": [false, 0.1], "drat_lines": 2770, "minisat22": [false, 0.1]}, "drat_trim": "s VERIFIED", "sec": 3.0}
+{"N": 11, "kind": "QL", "a": 13, "dx": 0, "vars": 2224, "clauses": 446695, "res": {"glucose4": [false, 0.1], "drat_lines": 2720, "minisat22": [false, 0.1]}, "drat_trim": "s VERIFIED", "sec": 2.7}
+{"N": 11, "kind": "QL", "a": 14, "dx": 0, "vars": 2228, "clauses": 446703, "res": {"glucose4": [false, 0.1], "drat_lines": 2698, "minisat22": [false, 0.1]}, "drat_trim": "s VERIFIED", "sec": 2.7}
+{"N": 11, "kind": "QL", "a": 15, "dx": 0, "vars": 2228, "clauses": 446703, "res": {"glucose4": [false, 0.1], "drat_lines": 0, "minisat22": [false, 0.1]}, "drat_trim": "s VERIFIED", "sec": 2.8}
+{"N": 12, "kind": "QB", "a": 0, "dx": 0, "vars": 2199, "clauses": 415221, "res": {"glucose4": [false, 24.6], "drat_lines": 463241, "minisat22": [false, 138.9]}, "drat_trim": "s VERIFIED", "sec": 180.6}
+{"N": 12, "kind": "QB", "a": 0, "dx": 0, "vars": 2199, "clauses": 415221, "res": {"glucose4": [false, 28.7], "drat_lines": 463241}, "drat_trim": "s VERIFIED", "sec": 45.5}
+{"N": 12, "kind": "QL", "a": 10, "dx": 0, "vars": 3188, "clauses": 828101, "res": {"glucose4": [false, 91.4], "drat_lines": 689998}, "drat_trim": "s VERIFIED", "sec": 149.1}
+{"N": 12, "kind": "QL", "a": 11, "dx": 0, "vars": 3216, "clauses": 828157, "res": {"glucose4": [false, 35.2], "drat_lines": 271625}, "drat_trim": "s VERIFIED", "sec": 57.0}
+{"N": 12, "kind": "QL", "a": 12, "dx": 0, "vars": 3240, "clauses": 828205, "res": {"glucose4": [false, 1.4], "drat_lines": 9723}, "drat_trim": "s VERIFIED", "sec": 7.4}
+{"N": 12, "kind": "QL", "a": 13, "dx": 0, "vars": 3260, "clauses": 828245, "res": {"glucose4": [false, 0.3], "drat_lines": 3711}, "drat_trim": "s VERIFIED", "sec": 6.0}
+{"N": 12, "kind": "QL", "a": 14, "dx": 0, "vars": 3276, "clauses": 828277, "res": {"glucose4": [false, 0.3], "drat_lines": 3619}, "drat_trim": "s VERIFIED", "sec": 5.3}
+{"N": 12, "kind": "QL", "a": 15, "dx": 0, "vars": 3288, "clauses": 828301, "res": {"glucose4": [false, 0.3], "drat_lines": 3497}, "drat_trim": "s VERIFIED", "sec": 5.7}
+{"N": 12, "kind": "QL", "a": 16, "dx": 0, "vars": 3296, "clauses": 828317, "res": {"glucose4": [false, 0.3], "drat_lines": 3468}, "drat_trim": "s VERIFIED", "sec": 5.8}
+{"N": 12, "kind": "QL", "a": 17, "dx": 0, "vars": 3300, "clauses": 828325, "res": {"glucose4": [false, 0.2], "drat_lines": 0}, "drat_trim": "s VERIFIED", "sec": 5.6}
+{"N": 13, "kind": "QB", "a": 0, "dx": 0, "vars": 3230, "clauses": 725681, "res": {"glucose4": [false, 212.8], "drat_lines": 2573858}, "drat_trim": "s VERIFIED", "sec": 511.6}
+{"N": 14, "kind": "QB", "a": 0, "dx": 0, "vars": 4550, "clauses": 1208173, "res": {"glucose4": [false, 916.7], "drat_lines": 7597931}, "drat_trim": "s VERIFIED", "sec": 1650.2}
+{"N": 13, "kind": "QL", "a": 13, "dx": 0, "vars": 4638, "clauses": 1447845, "res": {"glucose4": [false, 60.0], "drat_lines": 248037}, "drat_trim": "s VERIFIED", "sec": 103.3}
+{"N": 13, "kind": "QL", "a": 14, "dx": 0, "vars": 4666, "clauses": 1447901, "res": {"glucose4": [false, 2.1], "drat_lines": 9209}, "drat_trim": "s VERIFIED", "sec": 14.1}
+{"N": 13, "kind": "QL", "a": 15, "dx": 0, "vars": 4690, "clauses": 1447949, "res": {"glucose4": [false, 0.7], "drat_lines": 4658}, "drat_trim": "s VERIFIED", "sec": 11.4}
+{"N": 13, "kind": "QL", "a": 16, "dx": 0, "vars": 4710, "clauses": 1447989, "res": {"glucose4": [false, 0.5], "drat_lines": 4457}, "drat_trim": "s VERIFIED", "sec": 10.7}
+{"N": 13, "kind": "QL", "a": 17, "dx": 0, "vars": 4726, "clauses": 1448021, "res": {"glucose4": [false, 0.5], "drat_lines": 4351}, "drat_trim": "s VERIFIED", "sec": 11.3}
+{"N": 13, "kind": "QL", "a": 18, "dx": 0, "vars": 4738, "clauses": 1448045, "res": {"glucose4": [false, 0.5], "drat_lines": 4330}, "drat_trim": "s VERIFIED", "sec": 10.4}
+{"N": 13, "kind": "QL", "a": 19, "dx": 0, "vars": 4746, "clauses": 1448061, "res": {"glucose4": [false, 0.5], "drat_lines": 0}, "drat_trim": "s VERIFIED", "sec": 10.6}

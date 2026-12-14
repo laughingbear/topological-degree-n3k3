@@ -1,0 +1,1 @@
+{"N": 11, "kind": "QL", "a": 11, "dx": 0, "vars": 2204, "clauses": 446655, "res": {"glucose4": [false, 0.3], "drat_lines": 4164, "minisat22": [false, 0.3]}, "drat_trim": "s VERIFIED", "sec": 3.6}

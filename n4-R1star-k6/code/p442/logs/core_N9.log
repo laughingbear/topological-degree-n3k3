@@ -1,0 +1,8 @@
+# core split N 9 B 12 tau 18
+pat (0, 1, 1, 1) thr x (1, 0) max Phi 10 | model exact x (1, 0) kappa 3 Phi 10 core True step bound 12 C_max bound 11 step deficit 1 C_max margin -1
+pat (1, 0, 1, 1) thr x (1, 0) max Phi 7 | model exact x (1, 0) kappa 3 Phi 7 core True step bound 12 C_max bound 11 step deficit 1 C_max margin -4
+pat (1, 1, 0, 1) thr x (1, 0) max Phi 11 | model exact x (1, 0) kappa 3 Phi 11 core True step bound 12 C_max bound 11 step deficit 1 C_max margin 0
+pat (1, 1, 0, 1) thr x (1, 1) max Phi 9 | model exact x (1, 1) kappa 3 Phi 9 core True step bound 13 C_max bound 11 step deficit 2 C_max margin -2
+pat (1, 1, 0, 1) thr x (2, 0) max Phi 9 | model exact x (2, 0) kappa 3 Phi 9 core True step bound 11 C_max bound 10 step deficit 1 C_max margin -1
+pat (1, 1, 1, 0) thr x (1, 0) max Phi 8 | model exact x (1, 0) kappa 3 Phi 8 core True step bound 12 C_max bound 11 step deficit 1 C_max margin -3
+# done sec 11

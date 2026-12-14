@@ -1,0 +1,298 @@
+== T1b step check
+# T1b total chirotopes 312 FAILURES 0 in core case 4 C_max margin 0 6 sec 125
+ by N: [(8, 13), (9, 103), (10, 196)]  failures: 0  core: 4  margin 0: 6  max margin: 0
+== T1c corner block
+JOINT corner block all + : {'cadical153': False, 'glucose4': False, 'minisat22': False}
+  all four cross, + on all but (1, 4) : True model passes direct GP check: True
+  all four cross, + on all but (1, 5) : True model passes direct GP check: True
+  all four cross, + on all but (2, 4) : True model passes direct GP check: True
+  all four cross, + on all but (2, 5) : True model passes direct GP check: True
+chirotopes (chi(012)=+) with the four corner pairs crossing: 60
+brute-force max of the corner sum over all liftings, by chirotope: [(2, 40)]
+== T2a validation
+(a) N = 5 chirotopes with chi(012)=+ : 192 expected 192 OK
+(a) N = 6 chirotopes with chi(012)=+ : 11904 expected 11904 OK
+(b) liftings at m = 6: 144 144 OK
+(b) liftings at m = 6: 148 148 OK
+(b) liftings at m = 6: 144 144 OK
+(b) liftings at m = 6: 148 148 OK
+(b) liftings at m = 6: 148 148 OK
+# (c) compared 36 mismatches 0
+== the 69 (anat69)
+N 9 B 12 tau 18 tau(n-2) 10 B(n-2) 6
+columns: U aL aR Phi lL lR c | gR: U Phi lL lR | gL: U Phi lL lR | step bounds | CL value | C_max margin  -> count
+(11, 8, 6, 9, 8, 6, 3, 'gR:', 5, 5, 5, 3, 'gL:', 3, 3, 2, 3, 'stepR', 11, 'stepL', 11, 'CL', 19, 'margin', -1) -> 69
+== core-case models at N = 9 (anat)
+N 9 B 12 tau 18 tau(n-2) 10 B(n-2) 6
+columns: U aL aR Phi lL lR c | gR: U Phi lL lR | gL: U Phi lL lR | step bounds | CL value | C_max margin  -> count
+(10, 7, 6, 10, 7, 6, 3, 'gR:', 4, 4, 4, 2, 'gL:', 3, 3, 1, 3, 'stepR', 10, 'stepL', 10, 'CL', 17, 'margin', -1) -> 1
+(11, 7, 6, 7, 7, 6, 3, 'gR:', 5, 3, 4, 4, 'gL:', 4, 4, 4, 3, 'stepR', 9, 'stepL', 11, 'CL', 16, 'margin', -4) -> 1
+(11, 7, 6, 11, 7, 6, 3, 'gR:', 5, 5, 4, 3, 'gL:', 4, 4, 3, 3, 'stepR', 11, 'stepL', 11, 'CL', 18, 'margin', 0) -> 1
+(11, 7, 7, 9, 7, 7, 3, 'gR:', 4, 4, 4, 2, 'gL:', 4, 4, 2, 4, 'stepR', 11, 'stepL', 11, 'CL', 18, 'margin', -2) -> 1
+(11, 8, 6, 9, 8, 6, 3, 'gR:', 5, 5, 5, 3, 'gL:', 3, 3, 2, 3, 'stepR', 11, 'stepL', 11, 'CL', 19, 'margin', -1) -> 1
+(12, 7, 6, 8, 7, 6, 3, 'gR:', 6, 4, 4, 4, 'gL:', 5, 5, 4, 3, 'stepR', 10, 'stepL', 12, 'CL', 17, 'margin', -3) -> 1
+== cmaxsat (first encoding, cadical153): per file
+  out/cmaxsat_N7.jsonl {'UNSAT': 4} sum sec 0.0 max sec 0.0
+      QB a None dx 0 UNSAT 0.0 s 
+      QL a 5 dx 0 UNSAT 0.0 s 
+      QL a 6 dx 0 UNSAT 0.0 s 
+      QL a 7 dx 0 UNSAT 0.0 s 
+  out/cmaxsat_N8.jsonl {'UNSAT': 5} sum sec 0.0 max sec 0.0
+      QB a None dx 0 UNSAT 0.0 s 
+      QL a 6 dx 0 UNSAT 0.0 s 
+      QL a 7 dx 0 UNSAT 0.0 s 
+      QL a 8 dx 0 UNSAT 0.0 s 
+      QL a 9 dx 0 UNSAT 0.0 s 
+  out/cmaxsat_N8_dx1.jsonl {'SAT': 2, 'UNSAT': 4} sum sec 0.2 max sec 0.1
+      QB a None dx 1 SAT 0.0 s model X=9 L=None gp_ok=True 0x554aad6aa556aa
+      QL a 5 dx 1 SAT 0.1 s model X=9 L=5 gp_ok=True 0x55556d552ab52a
+      QL a 6 dx 1 UNSAT 0.1 s 
+      QL a 7 dx 1 UNSAT 0.0 s 
+      QL a 8 dx 1 UNSAT 0.0 s 
+      QL a 9 dx 1 UNSAT 0.0 s 
+  out/cmaxsat_N9.jsonl {'UNSAT': 6} sum sec 0.8 max sec 0.3
+      QB a None dx 0 UNSAT 0.1 s 
+      QL a 7 dx 0 UNSAT 0.3 s 
+      QL a 8 dx 0 UNSAT 0.1 s 
+      QL a 9 dx 0 UNSAT 0.1 s 
+      QL a 10 dx 0 UNSAT 0.1 s 
+      QL a 11 dx 0 UNSAT 0.1 s 
+  out/cmaxsat_N9_dx1.jsonl {'SAT': 4, 'UNSAT': 3} sum sec 0.7 max sec 0.1
+      QB a None dx 1 SAT 0.1 s model X=12 L=None gp_ok=True 0xab529524ab56a952ab52a
+      QL a 6 dx 1 SAT 0.1 s model X=12 L=6 gp_ok=True 0x4aae952a8b56d552ab52a
+      QL a 7 dx 1 SAT 0.1 s model X=11 L=7 gp_ok=True 0xaad16ac974a996ac346ea
+      QL a 8 dx 1 SAT 0.1 s model X=10 L=8 gp_ok=True 0xd49c951b1b574951c791c
+      QL a 9 dx 1 UNSAT 0.1 s 
+      QL a 10 dx 1 UNSAT 0.1 s 
+      QL a 11 dx 1 UNSAT 0.1 s 
+  out/cmaxsat_N10.jsonl {'UNSAT': 7} sum sec 4.0 max sec 1.9
+      QB a None dx 0 UNSAT 0.8 s 
+      QL a 8 dx 0 UNSAT 1.9 s 
+      QL a 9 dx 0 UNSAT 0.5 s 
+      QL a 10 dx 0 UNSAT 0.2 s 
+      QL a 11 dx 0 UNSAT 0.2 s 
+      QL a 12 dx 0 UNSAT 0.2 s 
+      QL a 13 dx 0 UNSAT 0.2 s 
+  out/cmaxsat_N10_dx1.jsonl {'SAT': 2, 'UNSAT': 6} sum sec 6.4 max sec 2.5
+      QB a None dx 1 SAT 0.9 s model X=16 L=None gp_ok=True 0x5554aa955ab556aa554aad6aa556aa
+      QL a 7 dx 1 SAT 1.7 s model X=16 L=7 gp_ok=True 0xaaab556ad54aa952aab56a952ab52a
+      QL a 8 dx 1 UNSAT 2.5 s 
+      QL a 9 dx 1 UNSAT 0.5 s 
+      QL a 10 dx 1 UNSAT 0.2 s 
+      QL a 11 dx 1 UNSAT 0.2 s 
+      QL a 12 dx 1 UNSAT 0.2 s 
+      QL a 13 dx 1 UNSAT 0.2 s 
+  out/cmaxsat_N11.jsonl {'UNSAT': 8} sum sec 27.0 max sec 14.2
+      QB a None dx 0 UNSAT 4.6 s 
+      QL a 9 dx 0 UNSAT 14.2 s 
+      QL a 10 dx 0 UNSAT 5.8 s 
+      QL a 11 dx 0 UNSAT 0.7 s 
+      QL a 12 dx 0 UNSAT 0.4 s 
+      QL a 13 dx 0 UNSAT 0.4 s 
+      QL a 14 dx 0 UNSAT 0.5 s 
+      QL a 15 dx 0 UNSAT 0.4 s 
+  out/cmaxsat_N11_dx1.jsonl {'SAT': 5, 'UNSAT': 4} sum sec 12.7 max sec 4.7
+      QB a None dx 1 SAT 2.9 s model X=20 L=None gp_ok=True 0x155aaab529525554ad6adab529525ab56a952ab52a
+      QL a 8 dx 1 SAT 4.7 s model X=20 L=8 gp_ok=True 0x155aaab529525554ad6adab5a95252b56a952ab52a
+      QL a 9 dx 1 SAT 1.5 s model X=19 L=9 gp_ok=True 0x16ad554ae951acab516ae542e951e8b565552ab52a
+      QL a 10 dx 1 SAT 1.4 s model X=18 L=10 gp_ok=True 0x55a82b556ac53d4aa9512b556ae4d4a8d6ae556aa
+      QL a 11 dx 1 SAT 0.4 s model X=17 L=11 gp_ok=True 0x55ac2b534ae53d4acb512b534ae4e5a8b4ae386e2
+      QL a 12 dx 1 UNSAT 0.5 s 
+      QL a 13 dx 1 UNSAT 0.4 s 
+      QL a 14 dx 1 UNSAT 0.4 s 
+      QL a 15 dx 1 UNSAT 0.5 s 
+  out/cmaxsat_N12.jsonl {'UNSAT': 9} sum sec 99.4 max sec 44.5
+      QB a None dx 0 UNSAT 13.7 s 
+      QL a 10 dx 0 UNSAT 44.5 s 
+      QL a 11 dx 0 UNSAT 31.5 s 
+      QL a 12 dx 0 UNSAT 5.1 s 
+      QL a 13 dx 0 UNSAT 1.0 s 
+      QL a 14 dx 0 UNSAT 1.0 s 
+      QL a 15 dx 0 UNSAT 1.0 s 
+      QL a 16 dx 0 UNSAT 0.8 s 
+      QL a 17 dx 0 UNSAT 0.8 s 
+  out/cmaxsat_N12_dx1_QB.jsonl {'SAT': 1} sum sec 20.5 max sec 20.5
+      QB a None dx 1 SAT 20.5 s model X=25 L=None gp_ok=True 0x55554aaa9552ab55aaab556aa5554aa955ab556aa554aad6aa556aa
+  out/cmaxsat_N13.jsonl {'UNSAT': 10} sum sec 739.0 max sec 322.7
+      QB a None dx 0 UNSAT 101.2 s 
+      QL a 11 dx 0 UNSAT 322.7 s 
+      QL a 12 dx 0 UNSAT 253.9 s 
+      QL a 13 dx 0 UNSAT 47.1 s 
+      QL a 14 dx 0 UNSAT 4.3 s 
+      QL a 15 dx 0 UNSAT 2.0 s 
+      QL a 16 dx 0 UNSAT 2.0 s 
+      QL a 17 dx 0 UNSAT 2.0 s 
+      QL a 18 dx 0 UNSAT 1.6 s 
+      QL a 19 dx 0 UNSAT 2.2 s 
+  out/cmaxsat_N13_dx1_QB.jsonl {'SAT': 1} sum sec 61.4 max sec 61.4
+      QB a None dx 1 SAT 61.4 s model X=30 L=None gp_ok=True 0x2aad5555aaab556aa55554aaa9552ab55aaab556aa5554aa955ab556aa554aad6aa556aa
+  out/cmaxsat_N14.jsonl {'UNSAT': 1} sum sec 370.8 max sec 370.8
+      QB a None dx 0 UNSAT 370.8 s 
+  out/cmaxsat_N14_dx1_QB.jsonl {'SAT': 1} sum sec 197.0 max sec 197.0
+      QB a None dx 1 SAT 197.0 s model X=36 L=None gp_ok=True 0xaaaaab55556aaad55ab5552aaaa5554aa952aaaab5556aad5aaa5554aa952aaab556ad54aa952aab56a952ab52a
+== xcheck (second encoding, glucose4 DRAT + drat-trim)
+  N 9 records 6 all glucose4 UNSAT: True drat-trim: {'s VERIFIED': 6} minisat22 UNSAT on 6 of 6
+      QB a 0 vars 545 clauses 51265 glucose4 s 0.2 drat lines 5419 s VERIFIED
+      QL a 7 vars 874 clauses 102105 glucose4 s 0.2 drat lines 5506 s VERIFIED
+      QL a 8 vars 882 clauses 102121 glucose4 s 0.0 drat lines 1674 s VERIFIED
+      QL a 9 vars 886 clauses 102129 glucose4 s 0.0 drat lines 1481 s VERIFIED
+      QL a 10 vars 886 clauses 102129 glucose4 s 0.0 drat lines 1450 s VERIFIED
+      QL a 11 vars 882 clauses 102121 glucose4 s 0.0 drat lines 0 s VERIFIED
+  N 10 records 7 all glucose4 UNSAT: True drat-trim: {'s VERIFIED': 7} minisat22 UNSAT on 7 of 7
+      QB a 0 vars 909 clauses 112297 glucose4 s 0.9 drat lines 29315 s VERIFIED
+      QL a 8 vars 1403 clauses 223785 glucose4 s 1.4 drat lines 25104 s VERIFIED
+      QL a 9 vars 1417 clauses 223813 glucose4 s 0.3 drat lines 3988 s VERIFIED
+      QL a 10 vars 1427 clauses 223833 glucose4 s 0.1 drat lines 2169 s VERIFIED
+      QL a 11 vars 1433 clauses 223845 glucose4 s 0.1 drat lines 2070 s VERIFIED
+      QL a 12 vars 1435 clauses 223849 glucose4 s 0.1 drat lines 2026 s VERIFIED
+      QL a 13 vars 1433 clauses 223845 glucose4 s 0.1 drat lines 0 s VERIFIED
+  N 11 records 8 all glucose4 UNSAT: True drat-trim: {'s VERIFIED': 8} minisat22 UNSAT on 8 of 8
+      QB a 0 vars 1458 clauses 224017 glucose4 s 7.0 drat lines 186836 s VERIFIED
+      QL a 9 vars 2168 clauses 446583 glucose4 s 21.5 drat lines 266222 s VERIFIED
+      QL a 10 vars 2188 clauses 446623 glucose4 s 4.7 drat lines 34937 s VERIFIED
+      QL a 11 vars 2204 clauses 446655 glucose4 s 0.3 drat lines 4164 s VERIFIED
+      QL a 12 vars 2216 clauses 446679 glucose4 s 0.1 drat lines 2770 s VERIFIED
+      QL a 13 vars 2224 clauses 446695 glucose4 s 0.1 drat lines 2720 s VERIFIED
+      QL a 14 vars 2228 clauses 446703 glucose4 s 0.1 drat lines 2698 s VERIFIED
+      QL a 15 vars 2228 clauses 446703 glucose4 s 0.1 drat lines 0 s VERIFIED
+  N 12 records 10 all glucose4 UNSAT: True drat-trim: {'s VERIFIED': 10} minisat22 UNSAT on 1 of 1
+      QB a 0 vars 2199 clauses 415221 glucose4 s 24.6 drat lines 463241 s VERIFIED
+      QB a 0 vars 2199 clauses 415221 glucose4 s 28.7 drat lines 463241 s VERIFIED
+      QL a 10 vars 3188 clauses 828101 glucose4 s 91.4 drat lines 689998 s VERIFIED
+      QL a 11 vars 3216 clauses 828157 glucose4 s 35.2 drat lines 271625 s VERIFIED
+      QL a 12 vars 3240 clauses 828205 glucose4 s 1.4 drat lines 9723 s VERIFIED
+      QL a 13 vars 3260 clauses 828245 glucose4 s 0.3 drat lines 3711 s VERIFIED
+      QL a 14 vars 3276 clauses 828277 glucose4 s 0.3 drat lines 3619 s VERIFIED
+      QL a 15 vars 3288 clauses 828301 glucose4 s 0.3 drat lines 3497 s VERIFIED
+      QL a 16 vars 3296 clauses 828317 glucose4 s 0.3 drat lines 3468 s VERIFIED
+      QL a 17 vars 3300 clauses 828325 glucose4 s 0.2 drat lines 0 s VERIFIED
+  N 13 records 8 all glucose4 UNSAT: True drat-trim: {'s VERIFIED': 8} minisat22 UNSAT on 0 of 0
+      QB a 0 vars 3230 clauses 725681 glucose4 s 212.8 drat lines 2573858 s VERIFIED
+      QL a 13 vars 4638 clauses 1447845 glucose4 s 60.0 drat lines 248037 s VERIFIED
+      QL a 14 vars 4666 clauses 1447901 glucose4 s 2.1 drat lines 9209 s VERIFIED
+      QL a 15 vars 4690 clauses 1447949 glucose4 s 0.7 drat lines 4658 s VERIFIED
+      QL a 16 vars 4710 clauses 1447989 glucose4 s 0.5 drat lines 4457 s VERIFIED
+      QL a 17 vars 4726 clauses 1448021 glucose4 s 0.5 drat lines 4351 s VERIFIED
+      QL a 18 vars 4738 clauses 1448045 glucose4 s 0.5 drat lines 4330 s VERIFIED
+      QL a 19 vars 4746 clauses 1448061 glucose4 s 0.5 drat lines 0 s VERIFIED
+  N 14 records 1 all glucose4 UNSAT: True drat-trim: {'s VERIFIED': 1} minisat22 UNSAT on 0 of 0
+      QB a 0 vars 4550 clauses 1208173 glucose4 s 916.7 drat lines 7597931 s VERIFIED
+== profiles g_N(a,b)
+  N 8 x (-1, -1) g 9 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (9, 9, 5, 5, 2) 0xaab56a952ab52a
+  N 8 x (0, -1) g 9 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (9, 9, 5, 5, 2) 0x554aad6aa556aa
+  N 8 x (0, 0) g 9 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (9, 9, 5, 5, 2) 0xaab56a952ab52a
+  N 8 x (1, -1) g 7 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (7, 7, 6, 4, 3) 0xa968cd2e6a666a
+  N 8 x (1, 0) g 7 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (9, 7, 6, 5, 3) 0x5a5a9b4ac62ec6
+  N 8 a 6 b 6 bands infeasible
+  N 8 a 7 b 4 bands infeasible
+  N 8 a 8 b 4 bands infeasible
+  N 8 a 9 b 4 bands infeasible
+  N 9 x (-1, -1) g 12 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (12, 12, 6, 6, 2) 0x56a2d52aab56a952ab52a
+  N 9 x (0, -1) g 12 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (12, 12, 6, 6, 2) 0xab6a9522ab56a952ab52a
+  N 9 x (0, 0) g 12 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (12, 12, 6, 6, 2) 0xab55692554b6d6924b52a
+  N 9 x (1, -1) g 11 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (11, 11, 7, 6, 2) 0x552e95168b5768d1cb918
+  N 9 x (1, 0) g 11 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (11, 11, 7, 6, 2) 0x54ae951a8b574b51cb918
+  N 9 x (1, 1) g 9 B-g None C_max margin -2 model (U,Phi,lL,lR,c) (11, 9, 7, 7, 3) 0xa5536a9564ab34ad386e2
+  N 9 x (2, -1) g 10 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (10, 10, 8, 5, 3) 0xd4be951b1a574b51cb918
+  N 9 x (2, 0) g 9 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (11, 9, 8, 6, 3) 0x3b134ac5a5a9b4ac386e2
+  N 9 a 8 b 7 bands infeasible
+  N 9 a 9 b 5 bands infeasible
+  N 9 a 10 b 5 bands infeasible
+  N 9 a 11 b 5 bands infeasible
+  N 10 x (-1, -2) g 16 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (16, 16, 7, 7, 2) 0x5554aaaadab5555255556d552ab52a
+  N 10 x (-1, -1) g 16 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (16, 16, 7, 7, 2) 0x5554aa955ab556aa554aad6aa556aa
+  N 10 x (0, -2) g 16 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (16, 16, 7, 7, 2) 0x5554aaaadab5555255556d552ab52a
+  N 10 x (0, -1) g 16 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (16, 16, 7, 7, 2) 0x5555556adaaaa952aab56a952ab52a
+  N 10 x (0, 0) g 16 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (16, 16, 7, 7, 2) 0x5554aaaadab5555255556d552ab52a
+  N 10 x (1, -2) g 14 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (14, 14, 8, 7, 3) 0x53552e951aad16ae974a896ae346ea
+  N 10 x (1, -1) g 14 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (14, 14, 8, 7, 2) 0xaaab52d1954ad2e6a968cd2e6aa662
+  N 10 x (1, 0) g 14 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (14, 14, 8, 7, 3) 0xacab534ae54acb51a9a574b51cf918
+  N 10 x (1, 1) g 13 B-g None C_max margin -2 model (U,Phi,lL,lR,c) (15, 13, 8, 8, 3) 0xa95a554aca5aab53a6d162b532b13a
+  N 10 x (2, -2) g 13 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (13, 13, 9, 6, 3) 0x2da26c9545d936ab364aa3aab5519c
+  N 10 x (2, -1) g 13 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (13, 13, 9, 6, 3) 0xac5a934aea56cb51b1a574b51cb91a
+  N 10 x (2, 0) g 12 B-g None C_max margin -2 model (U,Phi,lL,lR,c) (16, 12, 9, 7, 3) 0x5552b258cad4da73a5a564b539b138
+  N 10 a 9 b 8 bands infeasible
+  N 10 a 10 b 5 bands infeasible
+  N 10 a 11 b 5 bands infeasible
+  N 10 a 12 b 5 bands infeasible
+  N 10 a 13 b 5 bands infeasible
+  N 11 x (-1, -2) g 20 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (20, 20, 8, 8, 2) 0xaa5554aa873aaab5578c54aa873aabc62872e34aa
+  N 11 x (-1, -1) g 20 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (20, 20, 8, 8, 2) 0x155aaab529525554ad6adab529524ab56a952ab52a
+  N 11 x (0, -2) g 20 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (20, 20, 8, 8, 2) 0xaa5554a2d19aaab5d2e654a2d19ae9732d12ab52a
+  N 11 x (0, -1) g 20 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (20, 20, 8, 8, 2) 0x155aaab529525554ad6adab6a9524ab56a952ab52a
+  N 11 x (0, 0) g 20 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (20, 20, 8, 8, 2) 0x155aaab5a9525554a56adab5a95252b56a952ab52a
+  N 11 x (1, -2) g 19 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (19, 19, 9, 7, 3) 0x16a5554ae959acab516ae54ae951a8b565752ab52a
+  N 11 x (1, -1) g 19 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (19, 19, 9, 7, 3) 0xd52aab556ac5358aa951ab556ae554a8d6aa556aa
+  N 11 x (1, 0) g 19 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (19, 19, 9, 8, 2) 0xaa5554ae951aaab516ae54ae951e8b574951cb918
+  N 11 x (1, 1) g 18 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (18, 18, 9, 9, 2) 0xaaa9b42e973564bd168c4b4da6c783d9968c6ccc6
+  N 11 x (2, -2) g 18 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (18, 18, 10, 7, 3) 0x12a55542e959acabd16a6542e959e8b536ad94999a
+  N 11 x (2, -1) g 18 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (18, 18, 10, 7, 3) 0x14a4b95aa919b46a556e695aa919d2b732919ab52a
+  N 11 x (2, 0) g 18 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (18, 18, 10, 8, 2) 0xaa55d4ac951aa2b536aea56cb51b1a574b51cb91a
+  N 11 x (2, 1) g 16 B-g None C_max margin -2 model (U,Phi,lL,lR,c) (20, 16, 10, 9, 3) 0x15a7a0bd16a9a5b42e9462b516ad4f4a896ae346e2
+  N 11 a 10 b 10 bands infeasible
+  N 11 x (3, -2) g 17 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (17, 17, 11, 7, 3) 0x1aa55d4ae959ac2b516a6d4ae959b0b536959c999a
+  N 11 x (3, -1) g 17 B-g None C_max margin 0 model (U,Phi,lL,lR,c) (17, 17, 11, 7, 3) 0x4daa1b934ac53e46cb515a934ae4e5a8b4ae306e2
+  N 11 x (3, 0) g 16 B-g None C_max margin -1 model (U,Phi,lL,lR,c) (18, 16, 11, 8, 3) 0x55a91b134ac56a4ecb535a934ac4e5a8b4ae386e2
+  N 11 a 11 b 9 bands infeasible
+  N 11 a 12 b 6 bands infeasible
+  N 11 a 13 b 6 bands infeasible
+  N 11 a 14 b 6 bands infeasible
+  N 11 a 15 b 6 bands infeasible
+== core split
+  out/core_N9.jsonl cells 6 models in core case 6 margin-0 core models 1 by c: [(3, 6)] max over cells of [max Phi - (B - max(threshold x))]: 0 step deficits (model): [(1, 5), (2, 1)]
+     pat [0, 1, 1, 1] thr (7, 6) max Phi 10 exact x (1, 0) kappa 3 core True step 12 need 11 deficit 1 margin -1 margin_thr -1 0xa56a951b2a572b51ab6e2
+     pat [1, 0, 1, 1] thr (7, 6) max Phi 7 exact x (1, 0) kappa 3 core True step 12 need 11 deficit 1 margin -4 margin_thr -4 0xab516ada9c39c78caccc6
+     pat [1, 1, 0, 1] thr (7, 6) max Phi 11 exact x (1, 0) kappa 3 core True step 12 need 11 deficit 1 margin 0 margin_thr 0 0xd4b6973a4b4669b3a30ca
+     pat [1, 1, 0, 1] thr (7, 7) max Phi 9 exact x (1, 1) kappa 3 core True step 13 need 11 deficit 2 margin -2 margin_thr -2 0xb4d16a9974ab16ad346e2
+     pat [1, 1, 0, 1] thr (8, 6) max Phi 9 exact x (2, 0) kappa 3 core True step 11 need 10 deficit 1 margin -1 margin_thr -1 0x2b416ac5b4a996ac346ea
+     pat [1, 1, 1, 0] thr (7, 6) max Phi 8 exact x (1, 0) kappa 3 core True step 12 need 11 deficit 1 margin -3 margin_thr -3 0x2d45a53552d65a539b138
+  out/core_N10.jsonl cells 17 models in core case 17 margin-0 core models 0 by c: [(2, 5), (3, 11), (4, 1)] max over cells of [max Phi - (B - max(threshold x))]: -1 step deficits (model): [(1, 13), (2, 4)]
+     pat [0, 0, 1, 1] thr (8, 8) max Phi 11 exact x (1, 1) kappa 2 core True step 16 need 15 deficit 1 margin -4 margin_thr -4 0xaad4ae9622b5169da968cd2e6a666a
+     pat [0, 1, 0, 1] thr (8, 8) max Phi 10 exact x (1, 1) kappa 2 core True step 16 need 15 deficit 1 margin -5 margin_thr -5 0xd5ab5168c54ae973aa6a8b2ae346ea
+     pat [0, 1, 1, 0] thr (8, 8) max Phi 11 exact x (1, 1) kappa 2 core True step 16 need 15 deficit 1 margin -4 margin_thr -4 0xa9d4ae9722b5168da968cd2e6a666a
+     pat [0, 1, 1, 1] thr (8, 7) max Phi 13 exact x (1, 0) kappa 3 core True step 16 need 15 deficit 1 margin -2 margin_thr -2 0xaa56a2d29a95d2d6a968cd2d6a666c
+     pat [0, 1, 1, 1] thr (8, 8) max Phi 13 exact x (1, 1) kappa 3 core True step 17 need 15 deficit 2 margin -2 margin_thr -2 0x55ab5568c54aa973a9b56c554aacc6
+     pat [0, 1, 1, 1] thr (9, 7) max Phi 12 exact x (2, 0) kappa 3 core True step 15 need 14 deficit 1 margin -2 margin_thr -2 0xa2a66cb5159934ae4e5a8b4ae346ea
+     pat [1, 0, 1, 0] thr (8, 8) max Phi 11 exact x (1, 1) kappa 2 core True step 16 need 15 deficit 1 margin -4 margin_thr -4 0xa9ad4da732b4968c5b4b9968c6ccca
+     pat [1, 0, 1, 1] thr (8, 7) max Phi 14 exact x (1, 0) kappa 3 core True step 16 need 15 deficit 1 margin -1 margin_thr -1 0x53552e951aad16ae974a896ae346ea
+     pat [1, 0, 1, 1] thr (8, 8) max Phi 13 exact x (1, 1) kappa 3 core True step 17 need 15 deficit 2 margin -2 margin_thr -2 0xd457a2ead945d0a9d17ab48a9d5954
+     pat [1, 0, 1, 1] thr (9, 7) max Phi 11 exact x (2, 0) kappa 3 core True step 15 need 14 deficit 1 margin -3 margin_thr -3 0x2ba09f0e15b64f1e4d870b71e386e2
+     pat [1, 1, 0, 0] thr (8, 8) max Phi 10 exact x (1, 1) kappa 2 core True step 16 need 15 deficit 1 margin -5 margin_thr -5 0xa9aab26ac2d49a53572d659539d138
+     pat [1, 1, 0, 1] thr (8, 7) max Phi 14 exact x (1, 0) kappa 3 core True step 16 need 15 deficit 1 margin -1 margin_thr -1 0x5554aa9545c956abb54aa56a95999c
+     pat [1, 1, 0, 1] thr (8, 8) max Phi 11 exact x (1, 1) kappa 3 core True step 17 need 15 deficit 2 margin -4 margin_thr -4 0x6a54ae973ab5168c364aabaab55338
+     pat [1, 1, 0, 1] thr (9, 7) max Phi 12 exact x (2, 0) kappa 3 core True step 15 need 14 deficit 1 margin -2 margin_thr -2 0x5d52b24acad6cb53a5a564b539d138
+     pat [1, 1, 1, 0] thr (8, 7) max Phi 13 exact x (1, 0) kappa 3 core True step 16 need 15 deficit 1 margin -2 margin_thr -2 0x5695aa9536a556ac4d4a8d6ae546aa
+     pat [1, 1, 1, 0] thr (8, 8) max Phi 13 exact x (1, 1) kappa 3 core True step 17 need 15 deficit 2 margin -2 margin_thr -2 0x56a5aab535a554ac594a9d4ac94ec6
+     pat [1, 1, 1, 1] thr (8, 8) max Phi 11 exact x (1, 1) kappa 2 core True step 16 need 15 deficit 1 margin -4 margin_thr -4 0xaaad4da732b5168c5b4b9968c6ccca
+  out/core_N11.jsonl cells 31 models in core case 31 margin-0 core models 0 by c: [(2, 14), (3, 14), (4, 3)] max over cells of [max Phi - (B - max(threshold x))]: -1 step deficits (model): [(1, 25), (2, 6)]
+     pat [0, 0, 1, 1] thr (9, 9) max Phi 13 exact x (1, 1) kappa 2 core True step 20 need 19 deficit 1 margin -6 margin_thr -6 0xaa55a94da525555d169daa2e9725b2d6960c6ccca
+     pat [0, 1, 0, 1] thr (9, 9) max Phi 18 exact x (1, 1) kappa 2 core True step 20 need 19 deficit 1 margin -1 margin_thr -1 0xaaa9b4ae973564b5168c4b4da6c783d5968c6ccc6
+     pat [0, 1, 0, 1] thr (9, 10) max Phi 14 exact x (1, 2) kappa 2 core True step 19 need 18 deficit 1 margin -4 margin_thr -4 0xaa29ac2e973d6535168c534da72593c6968c6ccca
+     pat [0, 1, 0, 1] thr (10, 9) max Phi 14 exact x (2, 1) kappa 2 core True step 19 need 18 deficit 1 margin -4 margin_thr -4 0xaa25b42e973da4bd168c4b0f84c783d9960ceccca
+     pat [0, 1, 1, 0] thr (9, 9) max Phi 15 exact x (1, 1) kappa 2 core True step 20 need 19 deficit 1 margin -4 margin_thr -4 0x151da4bd16aa25b42e955b4f07ab87c2a6bb313338
+     pat [0, 1, 1, 0] thr (9, 10) max Phi 14 exact x (1, 2) kappa 2 core True step 19 need 18 deficit 1 margin -4 margin_thr -4 0x129aaaa2e9725555d168dab4da72592c6968c6ccca
+     pat [0, 1, 1, 0] thr (10, 9) max Phi 14 exact x (2, 1) kappa 2 core True step 19 need 18 deficit 1 margin -4 margin_thr -4 0x155da4b5169225b4ae96da4b2593a6d364b539b13a
+     pat [0, 1, 1, 1] thr (9, 8) max Phi 18 exact x (1, 0) kappa 3 core True step 20 need 19 deficit 1 margin -1 margin_thr -1 0x152ad54aa951acab554ae54aab51aab562952a36ea
+     pat [0, 1, 1, 1] thr (9, 9) max Phi 17 exact x (1, 1) kappa 3 core True step 21 need 19 deficit 2 margin -2 margin_thr -2 0x152ada56cb51acaa554ae55aab512aa572b512b91c
+     pat [0, 1, 1, 1] thr (10, 8) max Phi 17 exact x (2, 0) kappa 3 core True step 19 need 18 deficit 1 margin -1 margin_thr -1 0xad525a934ae53596cb519a934aeb65a8b6ae346ea
+     pat [1, 0, 0, 1] thr (9, 9) max Phi 18 exact x (1, 1) kappa 2 core True step 20 need 19 deficit 1 margin -1 margin_thr -1 0xaba9b42e972564bd168d5b4da74783d5960c6ccc6
+     pat [1, 0, 0, 1] thr (9, 10) max Phi 14 exact x (1, 2) kappa 2 core True step 19 need 18 deficit 1 margin -4 margin_thr -4 0xaa55ad4da72d6535168daaae9725b2d6968c6ccca
+     pat [1, 0, 0, 1] thr (10, 9) max Phi 14 exact x (2, 1) kappa 2 core True step 19 need 18 deficit 1 margin -4 margin_thr -4 0xaa25b42e962da4bd169d4b64f2e4d868972e346ea
+     pat [1, 0, 1, 0] thr (9, 9) max Phi 13 exact x (1, 1) kappa 2 core True step 20 need 19 deficit 1 margin -6 margin_thr -6 0x155da53d16ac25a22e9545cd16aba4d3a69939b138
+     pat [1, 0, 1, 1] thr (9, 8) max Phi 17 exact x (1, 0) kappa 3 core True step 20 need 19 deficit 1 margin -2 margin_thr -2 0x55aaab556adaa6664d51999b2aeaa6a8b2ae546aa
+     pat [1, 0, 1, 1] thr (10, 8) max Phi 13 exact x (2, 0) kappa 3 core True step 19 need 18 deficit 1 margin -5 margin_thr -5 0x155aaabd16adaa5c8b873a37478cc9d55c554aacc6
+     pat [1, 1, 0, 0] thr (9, 9) max Phi 18 exact x (1, 1) kappa 2 core True step 20 need 19 deficit 1 margin -1 margin_thr -1 0xa9a9ac2e972564bd168d4b4da6c592d9960c6ccc6
+     pat [1, 1, 0, 0] thr (9, 10) max Phi 14 exact x (1, 2) kappa 2 core True step 19 need 18 deficit 1 margin -4 margin_thr -4 0xa929ac2e972d653d168d534da7268b46960c6ccca
+     pat [1, 1, 0, 0] thr (10, 9) max Phi 14 exact x (2, 1) kappa 2 core True step 19 need 18 deficit 1 margin -4 margin_thr -4 0xa925b42e972da4bd168d4b4da4c792d9964c6ccca
+     pat [1, 1, 0, 1] thr (9, 8) max Phi 18 exact x (1, 0) kappa 3 core True step 20 need 19 deficit 1 margin -1 margin_thr -1 0x16a5554ae953a9ab516ac54ae953a8b56d6d2ab52a
+     pat [1, 1, 0, 1] thr (9, 9) max Phi 17 exact x (1, 1) kappa 3 core True step 21 need 19 deficit 2 margin -2 margin_thr -2 0x15ada4bd17ab25b42e854b46caad85c2a6bab15154
+     pat [1, 1, 0, 1] thr (9, 10) max Phi 16 exact x (1, 2) kappa 3 core True step 20 need 18 deficit 2 margin -2 margin_thr -2 0x152ad54aa951a9ac554ac55aab53d93c65552ab6aa
+     pat [1, 1, 0, 1] thr (10, 8) max Phi 17 exact x (2, 0) kappa 3 core True step 19 need 18 deficit 1 margin -1 margin_thr -1 0x55aaabd16ac56552e953aad16ac974a9962c346ea
+     pat [1, 1, 0, 1] thr (10, 9) max Phi 16 exact x (2, 1) kappa 3 core True step 20 need 18 deficit 2 margin -2 margin_thr -2 0x1527a2b516a985d4ae9562b536ad4e5a8b4ae346e2
+     pat [1, 1, 0, 1] thr (11, 8) max Phi 16 exact x (3, 0) kappa 3 core True step 18 need 17 deficit 1 margin -1 margin_thr -1 0x55aa2b5168c5ed4ae9732b5168c4f4a8b4ae346ea
+     pat [1, 1, 1, 0] thr (9, 8) max Phi 17 exact x (1, 1) kappa 3 core True step 21 need 19 deficit 2 margin -2 margin_thr -2 0xaa55ab556ad5554aa956ab556a9a968cd2e6aa662
+     pat [1, 1, 1, 0] thr (9, 9) max Phi 17 exact x (1, 1) kappa 3 core True step 21 need 19 deficit 2 margin -2 margin_thr -2 0x15aad2b516ad55d4ae9563b134a94e5a8b4ae346e2
+     pat [1, 1, 1, 0] thr (10, 8) max Phi 15 exact x (2, 0) kappa 3 core True step 19 need 18 deficit 1 margin -3 margin_thr -3 0x1aa55a56cb555552b258cad4da73a5a564b539d138
+     pat [1, 1, 1, 1] thr (9, 9) max Phi 17 exact x (1, 1) kappa 2 core True step 20 need 19 deficit 1 margin -2 margin_thr -2 0x15ada4bd16b325b42e94cb4f07b387c2669b39333a
+     pat [1, 1, 1, 1] thr (9, 10) max Phi 16 exact x (1, 2) kappa 2 core True step 19 need 18 deficit 1 margin -2 margin_thr -2 0xaa2aaa2e973d555d168c554da7368b46164c6ccca
+     pat [1, 1, 1, 1] thr (10, 9) max Phi 16 exact x (2, 1) kappa 2 core True step 19 need 18 deficit 1 margin -2 margin_thr -2 0xa525b42ea4cda4bd15b34b4da4c592d9968c6ceca

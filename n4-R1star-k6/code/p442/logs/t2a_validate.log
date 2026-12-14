@@ -1,0 +1,44 @@
+(a) N = 5 chirotopes with chi(012)=+ : 192 expected 192 OK
+(a) N = 6 chirotopes with chi(012)=+ : 11904 expected 11904 OK
+(b) liftings at m = 6: 144 144 OK
+(b) liftings at m = 6: 148 148 OK
+(b) liftings at m = 6: 144 144 OK
+(b) liftings at m = 6: 148 148 OK
+(b) liftings at m = 6: 148 148 OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) 69 N 9 U 11 p439lib (Phi,lL,lR) = (9, 8, 6) Joint = (9, 8, 6) OK
+(c) thmC4 prefix 9 +26 flips N 9 U 6 p439lib (Phi,lL,lR) = (6, 3, 3) Joint = (6, 3, 3) OK
+(c) random N9 #5 +28 flips N 9 U 3 p439lib (Phi,lL,lR) = (3, 3, 1) Joint = (3, 3, 1) OK
+(c) random N9 #1 +28 flips N 9 U 2 p439lib (Phi,lL,lR) = (2, 2, 1) Joint = (2, 2, 1) OK
+(c) random N9 #0 +4 flips N 9 U 4 p439lib (Phi,lL,lR) = (4, 2, 2) Joint = (4, 2, 2) OK
+(c) random N9 #0 +10 flips N 9 U 6 p439lib (Phi,lL,lR) = (6, 4, 2) Joint = (6, 4, 2) OK
+(c) thmC4 prefix 9 +14 flips N 9 U 6 p439lib (Phi,lL,lR) = (6, 3, 3) Joint = (6, 3, 3) OK
+(c) random N9 #5 +26 flips N 9 U 3 p439lib (Phi,lL,lR) = (3, 3, 1) Joint = (3, 3, 1) OK
+(c) random N9 #1 +16 flips N 9 U 2 p439lib (Phi,lL,lR) = (2, 2, 1) Joint = (2, 2, 1) OK
+(c) random N9 #0 +18 flips N 9 U 4 p439lib (Phi,lL,lR) = (4, 4, 1) Joint = (4, 4, 1) OK
+(c) random N9 #1 +22 flips N 9 U 2 p439lib (Phi,lL,lR) = (2, 2, 1) Joint = (2, 2, 1) OK
+(c) random N9 #2 +4 flips N 9 U 4 p439lib (Phi,lL,lR) = (4, 2, 1) Joint = (4, 2, 1) OK
+(c) Rend N9 N 9 U 12 p439lib (Phi,lL,lR) = (8, 7, 7) Joint = (8, 7, 7) OK
+(c) random N9 #0 +24 flips N 9 U 2 p439lib (Phi,lL,lR) = (2, 2, 1) Joint = (2, 2, 1) OK
+(c) random N9 #0 +16 flips N 9 U 4 p439lib (Phi,lL,lR) = (4, 4, 1) Joint = (4, 4, 1) OK
+(c) random N9 #5 +14 flips N 9 U 3 p439lib (Phi,lL,lR) = (3, 3, 1) Joint = (3, 3, 1) OK
+(c) random N9 #5 +2 flips N 9 U 5 p439lib (Phi,lL,lR) = (3, 3, 1) Joint = (3, 3, 1) OK
+(c) random N9 #2 +2 flips N 9 U 4 p439lib (Phi,lL,lR) = (4, 2, 1) Joint = (4, 2, 1) OK
+(c) random N9 #0 +12 flips N 9 U 4 p439lib (Phi,lL,lR) = (4, 4, 1) Joint = (4, 4, 1) OK
+(c) thmC3 prefix 8 +16 flips N 8 U 5 p439lib (Phi,lL,lR) = (5, 3, 3) Joint = (5, 3, 3) OK
+(c) random N9 #4 +18 flips N 9 U 2 p439lib (Phi,lL,lR) = (2, 1, 1) Joint = (2, 1, 1) OK
+(c) random N9 #5 N 9 U 5 p439lib (Phi,lL,lR) = (3, 3, 1) Joint = (3, 3, 1) OK
+(c) thmC3 prefix 8 N 8 U 9 p439lib (Phi,lL,lR) = (9, 5, 5) Joint = (9, 5, 5) OK
+(c) thmC4 prefix 9 +12 flips N 9 U 7 p439lib (Phi,lL,lR) = (7, 4, 4) Joint = (7, 4, 4) OK
+(c) random N9 #2 +20 flips N 9 U 4 p439lib (Phi,lL,lR) = (4, 2, 1) Joint = (4, 2, 1) OK
+# (c) compared 36 mismatches 0

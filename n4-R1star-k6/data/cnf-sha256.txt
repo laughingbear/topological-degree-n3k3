@@ -1,0 +1,8 @@
+# sha256 of the CNFs quoted in section 4 (rebuild deterministically, then compare)
+f8641f842c692c69819d07c3e02d9836890cc303c99749dc6a1918b05c96af4f  E-B QB N=12 (xcheck442.py 12 QB)
+a7b89882cf60c929cfc57f2bb70f95ffae9a5647d03630fec1fa3f42f8ff12c8  E-B QB N=13 (xcheck442.py 13 QB)
+f268ba4b161d3cbdd1e63bba076e83d2fcfdd078a58ed4605f3ade1b5615a7ec  E-B QB N=14 (xcheck442.py 14 QB; 36,306,237 bytes)
+ff4c78a1ed90250c51747a96ebf53ac1155b69df9c6ffa370c1c1512f4c81b0b  E-C QB N=13 (referee refquery.py)
+e51e342a62f9e89d17e3278dd77056cc779286e381a1b13cf721d2fc71b58326  E-C QB N=14 (referee refquery.py)
+193f70330c88e6d9d22d5735530b067e5f444c95278ec3452c247f1b60e13405  E-C QL N=13 a=11 (referee refquery.py)
+573246d2738fd7eda1a15486dd19edf0d8b1af79fcbeba47b493d1edadbcf272  E-C QL N=13 a=12 (referee refquery.py)

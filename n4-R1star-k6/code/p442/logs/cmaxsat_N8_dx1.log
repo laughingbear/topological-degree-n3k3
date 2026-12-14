@@ -1,0 +1,8 @@
+# cmaxsat N 8 B 9 tau 14 nec 0 red 1 cadical153 jobs 6 timeout 120.0 dx (thresholds on X lowered by) 1
+QB a None pat None -> SAT 0.0 s 0x554aad6aa556aa 9 None
+QL a 5 pat None -> SAT 0.1 s 0x55556d552ab52a 9 5
+QL a 6 pat None -> UNSAT 0.1 s   
+QL a 7 pat None -> UNSAT 0.0 s   
+QL a 8 pat None -> UNSAT 0.0 s   
+QL a 9 pat None -> UNSAT 0.0 s   
+# done N 8 UNSAT 4 SAT 2 TIMEOUT 0 sec 0

@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-14, thirty-fifth addendum): R1\* is proved at V = 15 (k = 6), without the LP.** Conjecture R1\* (x_v ≤ k² at every
+> vertex; at every odd V it would give the constant 1/8 on C(V,4)) now holds at V = 7, 9, 11, 13 and 15. The proof bounds the maximum
+> over oriented-matroid liftings, which contains every pattern of real heights, by one SAT question over all chirotopes on 14 labels,
+> answered UNSAT in two independently written encodings with a DRAT proof checked by drat-trim. The same method proves the slack
+> hypothesis C_max at the lifting level, hence for real heights, for every N ≤ 13 (it is false for the LP), and three exact integer
+> paths show that the S-rule is false for real heights. No new degree values (deg ≤ D(V) was already known for V ≤ 15). Cold-reviewed;
+> write-up reviewed. No novelty is claimed. See [n4-R1star-k6/](n4-R1star-k6/README.md).
+
 > **New (2026-12-13, thirty-fourth addendum): table-only gadgets, saturated chirotopes at every k, and which end-peeling inductions fail.**
 > Local "gadgets" on six and seven consecutive labels each save 2 for every chirotope, which gives (E_LP) at N = 11 with no LP at all.
 > The extremal patterns are signed points on a conic: an explicit family is saturated (attains B(n) with nothing lost) for every k, by a

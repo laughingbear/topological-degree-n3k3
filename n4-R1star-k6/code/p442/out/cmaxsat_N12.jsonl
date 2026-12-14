@@ -1,0 +1,9 @@
+{"sat": false, "vars": 79048, "clauses": 367191, "sec": 13.7, "N": 12, "kind": "QB", "a": null, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
+{"sat": false, "vars": 145161, "clauses": 673156, "sec": 44.5, "N": 12, "kind": "QL", "a": 10, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
+{"sat": false, "vars": 145161, "clauses": 673156, "sec": 31.5, "N": 12, "kind": "QL", "a": 11, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
+{"sat": false, "vars": 145161, "clauses": 673156, "sec": 5.1, "N": 12, "kind": "QL", "a": 12, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
+{"sat": false, "vars": 145161, "clauses": 673156, "sec": 1.0, "N": 12, "kind": "QL", "a": 13, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
+{"sat": false, "vars": 145161, "clauses": 673156, "sec": 1.0, "N": 12, "kind": "QL", "a": 14, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
+{"sat": false, "vars": 145161, "clauses": 673156, "sec": 1.0, "N": 12, "kind": "QL", "a": 15, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
+{"sat": false, "vars": 145161, "clauses": 673156, "sec": 0.8, "N": 12, "kind": "QL", "a": 16, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
+{"sat": false, "vars": 144917, "clauses": 672264, "sec": 0.8, "N": 12, "kind": "QL", "a": 17, "pat": null, "nec": 0, "red": 1, "solver": "cadical153", "dx": 0}
