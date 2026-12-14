@@ -1,0 +1,2 @@
+# command: python p410/edge410.py paths big_k9 p405/fable/out/g3cert_k9.json   (cwd work/)
+p405/fable/out/g3cert_k9.json: k 9 N 20 | U 86 (U - k^2 +5) | positive 4-sets 793, cycles 24842 (len>=4: 15408) | control c1 (200 random h) violations 0 | Phi_edge 12 (MILP status 1, NOT optimal: value is only a feasible lower bound; dual upper bound 56.00) -> Phi_edge - k^2 = -69  | 3614 s

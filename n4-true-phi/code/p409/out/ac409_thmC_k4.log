@@ -1,0 +1,4 @@
+# command: python p409/ac409.py thmC:4 thmC_k4 3000   (cwd math-lab/)
+#0 thmC N 10 U 16 | single max_h T_j (j=3..n): [1, 1, 2, 2, 3, 3, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7)] | AC ok | 0.0 s
+summary thmC_k4: 1 paths; AC violated on 0 paths; unsolved cells 0
+done

@@ -1,0 +1,7 @@
+# command: python p414/om414.py c5diag c5diag   (cwd work/)   OM_TLIM=600.0
+# (functions of om414 loaded by) python p414/c5diag414.py   (cwd work/)
+set 5: G = [(-10, 3, 11), (26, -8, -26), (-29, 0, 10), (17, -27, 11), (-29, 14, -19)]
+  seen under random h but NOT in the exact table: []
+  in the exact table but not seen in 2,000 h: [(-1, 1, -1, 1, -1)]
+  with 200,000 more random h: seen 10 patterns; table 10; seen - table []; table - seen []
+done

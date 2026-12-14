@@ -1,0 +1,20 @@
+# cmd: 2026-12-13T01:51:02Z  /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/ph6_lpmm417.py out/starts417.json out/ph6_lpmm417.log "-+-+-+-+-+-+--+--+-+-+-+-++-+-+-++--+-+-++--+-+-+-+-+--+-+-+--+++-+--++-++++---++++---+-+--+-+-+--+++-+-+-++---+--+++--+"  > out/ph6_lpmm417.stdout
+# cmd: code/ph6_lpmm417.py out/starts417.json out/ph6_lpmm417.log -+-+-+-+-+-+--+--+-+-+-+-++-+-+-++--+-+-++--+-+-+-+-+--+-+-+--+++-+--++-++++---++++---+-+--+-+-+--+++-+-+-++---+--+++--+
+# cmd: walkLP417.py R 8 0 1 out/starts417.json /tmp/ph6_R_8
+# walkLP417 obj R: N 8, bound 5, 287 starts, wall 0 s, seed 1, stale 300
+obj R N 8 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-5.0: 37, -4.0: 17, -3.0: 16, -2.0: 32, -1.0: 101, 0.0: 85}
+# cmd: walkLP417.py R 9 0 1 out/starts417.json /tmp/ph6_R_9
+# walkLP417 obj R: N 9, bound 6, 287 starts, wall 0 s, seed 1, stale 300
+obj R N 9 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-2.0: 54, -1.5: 1, -1.0: 52, -0.667: 2, -0.5: 1, 0.0: 103}
+# cmd: walkLP417.py R 10 0 1 out/starts417.json /tmp/ph6_R_10
+# walkLP417 obj R: N 10, bound 7, 287 starts, wall 0 s, seed 1, stale 300
+obj R N 10 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-4.0: 4, -3.0: 33, -2.0: 37, -1.5: 1, -1.0: 90, 0.0: 62}
+# cmd: walkLP417.py V 8 0 1 out/starts417.json /tmp/ph6_V_8
+# walkLP417 obj V: N 8, bound 5, 287 starts, wall 0 s, seed 1, stale 300
+obj V N 8 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-5.0: 42, -4.0: 13, -3.0: 16, -2.0: 32, -1.0: 96, 0.0: 89}
+# cmd: walkLP417.py V 9 0 1 out/starts417.json /tmp/ph6_V_9
+# walkLP417 obj V: N 9, bound 6, 287 starts, wall 0 s, seed 1, stale 300
+obj V N 9 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-1.5: 1, -1.0: 48, -0.667: 2, -0.6: 1, -0.5: 2, 0.0: 103}
+# cmd: walkLP417.py V 10 0 1 out/starts417.json /tmp/ph6_V_10
+# walkLP417 obj V: N 10, bound 7, 287 starts, wall 0 s, seed 1, stale 300
+obj V N 10 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-1.5: 6, -1.333: 2, -1.286: 1, -1.25: 1, -1.0: 78, 0.0: 65}

@@ -1,0 +1,5 @@
+# command: python code/item6_peel.py inputs/kill398_k6.json inputs/g2cert_k7.json
+inputs/kill398_k6.json [g0 end]: k 6 game(P) 1 U0(P) 1 iso [(1, 3), (1, 4), (1, 5)] | P' (k 5): game -1 U0 -1 iso [] | shared X(1,t): t in [] | game(P) - game(P') = +2
+inputs/kill398_k6.json [far end (reversed)]: k 6 game(P) 1 U0(P) 1 iso [(2, 6), (3, 6), (4, 6)] | P' (k 5): game -1 U0 -1 iso [(1, 5), (2, 5), (3, 5)] | shared X(1,t): t in [3, 4] | game(P) - game(P') = +2
+inputs/g2cert_k7.json [g0 end]: k 7 game(P) 2 U0(P) 2 iso [(1, 4), (1, 5), (3, 7), (4, 7), (5, 7)] | P' (k 6): game 1 U0 1 iso [(2, 6), (3, 6), (4, 6)] | shared X(1,t): t in [3] | game(P) - game(P') = +1
+inputs/g2cert_k7.json [far end (reversed)]: k 7 game(P) 2 U0(P) 2 iso [(1, 3), (1, 4), (1, 5), (3, 7), (4, 7)] | P' (k 6): game 0 U0 0 iso [(2, 6), (3, 6)] | shared X(1,t): t in [] | game(P) - game(P') = +2

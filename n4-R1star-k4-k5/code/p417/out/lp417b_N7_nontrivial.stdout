@@ -1,0 +1,6 @@
+# cmd: 2026-12-13T01:46:13Z  code/chiro417d 7 1 0 out/nontriv7 1000000000 > out/nontriv7.log && wc -l out/nontriv7.eq && /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/lp417b.py 7 out/nontriv7.eq --log out/lp417b_N7_nontrivial.log  > out/lp417b_N7_nontrivial.stdout
+9496 out/nontriv7.eq
+# cmd: code/lp417b.py 7 out/nontriv7.eq --log out/lp417b_N7_nontrivial.log
+records nontriv7.eq N 7 (9496 chirotopes): {'S_lp': 9496, 'S_cert_equals_lp': 9496, 'X_trivial': 8688, 'X_lp': 808, 'X_cert_equals_lp': 808}
+   (A+Z): max exact certified bound - 2(n-2) = -1 at chi=656c20ec2 ; top of histogram {'-3': 888, '-2': 6768, '-1': 1840}
+   X    : max exact certified bound - B(n)   = 0 at chi=1406aa462 ; top of histogram {'-2': 40, '-1': 1656, '0': 7800}

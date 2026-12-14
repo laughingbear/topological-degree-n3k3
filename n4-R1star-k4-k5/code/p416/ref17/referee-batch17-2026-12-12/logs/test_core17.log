@@ -1,0 +1,4 @@
+(1a) phiH vs brute force on random real paths: 400/400 agree
+(1b) phiH vs brute force on 300 synthetic instances: 300 agree
+(2) H-cell candidates vs scanning all 6-sets: 0 of 60 paths differ
+(3) combinatorial vs geometric cell order: 0 of 1374 cycles differ

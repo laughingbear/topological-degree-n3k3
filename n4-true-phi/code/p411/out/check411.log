@@ -1,0 +1,9 @@
+# command: python p411/check411.py   (cwd work/)
+thmC_k3: U 9; 50 random h: sum_j -Q_N_before == X(h) on all: True
+thmC_k4: U 16; 50 random h: sum_j -Q_N_before == X(h) on all: True
+thmC_k5: U 25; 50 random h: sum_j -Q_N_before == X(h) on all: True
+p408_k4_#7: U 18; 50 random h: sum_j -Q_N_before == X(h) on all: True
+p408_k4_#13: U 17; 50 random h: sum_j -Q_N_before == X(h) on all: True
+p408_k4_#47: U 16; 50 random h: sum_j -Q_N_before == X(h) on all: True
+p408_k4_#50: U 12; 50 random h: sum_j -Q_N_before == X(h) on all: True
+total mismatches 0 of 350

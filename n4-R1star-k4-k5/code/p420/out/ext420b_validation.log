@@ -1,0 +1,13 @@
+# commands (cwd work/):
+gcc -O2 -w -o p420/ext419b p420/ext419b.c && gcc -O2 -w -o p420/ext420b p420/ext420b.c
+p420/ext419b validate > /tmp/v.log; grep -v -E "user|inputs|elapsed|^ *$|command" p419/out/ext419_validate.log | diff - /tmp/v.log && echo VALIDATE_IDENTICAL
+for r in 0 1 2 3; do p420/ext419b n8 4 $r /tmp/n8b > /tmp/n8b_$r.log; cmp /tmp/n8b_part$r.dump p419/out/n8_part$r.dump && cmp /tmp/n8b_$r.log p419/out/ext419_n8_part$r.log && echo N8_PART_${r}_IDENTICAL; done
+p420/ext420b 1 0 /tmp/est9 0 2000
+# output:
+VALIDATE_IDENTICAL
+N8_PART_0_IDENTICAL
+N8_PART_1_IDENTICAL
+N8_PART_2_IDENTICAL
+N8_PART_3_IDENTICAL
+part 0/1 slice 2000: 7-prefixes (chi012=+) 1743360, used (this part/slice, U7>=2) 359, 8-chirotopes 117386, with U8>=7 1783, 9-chirotopes 1259136, U9>=13 1320
+U histogram (U>=13): 13:1046 14:274

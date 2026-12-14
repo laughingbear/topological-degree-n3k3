@@ -1,0 +1,8 @@
+# command: python code/item1_paths.py single inputs/g2cert_k7.json inputs/g2cert_k8.json inputs/g3cert_k9.json
+inputs/g2cert_k7.json[None] k 7 N 16 | generic (min |det|/norms 5.14e-04) | U 53 w 1 | game path/rev/mirror/rev+mirror 2/2/2/2 | U0 2 | stored game None | own parity LP: float 51.000000, exact eta 51 (feasible True), exact dual bound 51  => Phi_P = 51 = k^2 +2 | iso B3 [(1, 4), (1, 5), (3, 7), (4, 7), (5, 7)]
+inputs/g2cert_k8.json[None] k 8 N 18 | generic (min |det|/norms 1.61e-04) | U 68 w 0 | game path/rev/mirror/rev+mirror 2/2/2/2 | U0 2 | stored game None | own parity LP: float 66.000000, exact eta 66 (feasible True), exact dual bound 66  => Phi_P = 66 = k^2 +2 | iso B3 [(1, 8), (4, 8), (5, 8)]
+inputs/g3cert_k9.json[None] k 9 N 20 | generic (min |det|/norms 9.96e-05) | U 86 w 2 | game path/rev/mirror/rev+mirror 3/3/3/3 | U0 3 | stored game None | own parity LP: float 84.000000, exact eta 84 (feasible True), exact dual bound 84  => Phi_P = 84 = k^2 +3 | iso B3 [(1, 9), (2, 9), (5, 9), (6, 9)]
+summary over 3 paths (0 s):
+  k 7: 1 paths; game values (all four orientations) [2]; U0 [2]; game == U0 on 1; stored game == game on 0/0; Phi_P exact [lower, upper] [('51', '51')]; min |det|/norms 5.14e-04
+  k 8: 1 paths; game values (all four orientations) [2]; U0 [2]; game == U0 on 1; stored game == game on 0/0; Phi_P exact [lower, upper] [('66', '66')]; min |det|/norms 1.61e-04
+  k 9: 1 paths; game values (all four orientations) [3]; U0 [3]; game == U0 on 1; stored game == game on 0/0; Phi_P exact [lower, upper] [('84', '84')]; min |det|/norms 9.96e-05

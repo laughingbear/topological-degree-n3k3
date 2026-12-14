@@ -1,0 +1,12 @@
+# command: python p407/exact407.py p408/out/samples408_k6.json 1 4 3000   (cwd work/)
+#1 E {'e': 1, 'X_float': 25}: U 37 (e +1) | Phi_true 25 (s 11) EXACT | R^4 25 | certs 151 | 20.1 s
+#5 E {'e': 1, 'X_float': 21}: U 37 (e +1) | Phi_true 23 (s 13) EXACT | R^4 23 | certs 195 | 23.4 s
+#9 E {'e': 2, 'X_float': 25}: U 39 (e +3) | Phi_true 27 (s 9) EXACT | R^4 27 | certs 144 | 12.1 s
+#13 E {'e': 2, 'X_float': 25}: U 31 (e -5) | Phi_true 27 (s 9) EXACT | R^4 27 | certs 4 | 0.2 s
+#17 E {'e': 3, 'X_float': 21}: U 39 (e +3) | Phi_true 25 (s 11) EXACT | R^4 25 | certs 236 | 66.9 s
+#21 E {'e': 3, 'X_float': 21}: U 39 (e +3) | Phi_true 21 (s 15) EXACT | R^4 21 | certs 395 | 129.5 s
+#25 E {'e': 5, 'X_float': 21}: U 39 (e +3) | Phi_true 23 (s 13) EXACT | R^4 23 | certs 296 | 66.7 s
+#29 E {'e': 5, 'X_float': 21}: U 41 (e +5) | Phi_true 27 (s 9) EXACT | R^4 27 | certs 254 | 35.9 s
+#33 E {'e': 8, 'X_float': 19}: U 29 (e -7) | Phi_true 21 (s 15) EXACT | R^4 21 | certs 45 | 0.7 s
+#37 E {'e': 8, 'X_float': 24}: U 36 (e +0) | Phi_true 24 (s 12) EXACT | R^4 24 | certs 82 | 2.0 s
+done

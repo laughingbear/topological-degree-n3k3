@@ -1,0 +1,10 @@
+# command: python p412/famH412.py set_thmC thmC 3 8   (cwd math-lab/)
+ThmC_k3: k 3 N 8 U 9 (k^2 9) | cells with >= 4 crossing pairs: 3 | Phi_H 9 (status 0) -> Phi_H - k^2 = +0  | 0.0 s
+ThmC_k4: k 4 N 10 U 16 (k^2 16) | cells with >= 4 crossing pairs: 5 | Phi_H 16 (status 0) -> Phi_H - k^2 = +0  | 0.0 s
+ThmC_k5: k 5 N 12 U 25 (k^2 25) | cells with >= 4 crossing pairs: 7 | Phi_H 25 (status 0) -> Phi_H - k^2 = +0  | 0.0 s
+ThmC_k6: k 6 N 14 U 36 (k^2 36) | cells with >= 4 crossing pairs: 9 | Phi_H 36 (status 0) -> Phi_H - k^2 = +0  | 0.0 s
+ThmC_k7: k 7 N 16 U 49 (k^2 49) | cells with >= 4 crossing pairs: 11 | Phi_H 49 (status 0) -> Phi_H - k^2 = +0  | 0.0 s
+ThmC_k8: k 8 N 18 U 64 (k^2 64) | cells with >= 4 crossing pairs: 13 | Phi_H 64 (status 0) -> Phi_H - k^2 = +0  | 0.0 s
+SUMMARY set_thmC: 6 paths | Phi_H > k^2 on 0 [] | max Phi_H - k^2 = +0 | Phi_H == k^2 on 6 | not optimal 0
+cell types (gap pattern | cyclic order of the crossing pairs, relative labels): count
+   11111 | 0123 0145 2345 1234 : 48

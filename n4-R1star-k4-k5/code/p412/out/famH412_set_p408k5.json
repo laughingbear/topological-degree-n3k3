@@ -1,0 +1,902 @@
+[
+{
+"name": "samples408_k5.json#0",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 7,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#1",
+"k": 5,
+"N": 12,
+"U": 14,
+"ncell": 0,
+"phi_H": 14,
+"st": 0
+},
+{
+"name": "samples408_k5.json#2",
+"k": 5,
+"N": 12,
+"U": 23,
+"ncell": 5,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#3",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 9,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#4",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 13,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#5",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 9,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#6",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 15,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#7",
+"k": 5,
+"N": 12,
+"U": 23,
+"ncell": 13,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#8",
+"k": 5,
+"N": 12,
+"U": 20,
+"ncell": 3,
+"phi_H": 16,
+"st": 0
+},
+{
+"name": "samples408_k5.json#9",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 13,
+"phi_H": 16,
+"st": 0
+},
+{
+"name": "samples408_k5.json#10",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 11,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#11",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 18,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#12",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 11,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#13",
+"k": 5,
+"N": 12,
+"U": 23,
+"ncell": 3,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#14",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 16,
+"phi_H": 16,
+"st": 0
+},
+{
+"name": "samples408_k5.json#15",
+"k": 5,
+"N": 12,
+"U": 21,
+"ncell": 2,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#16",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 15,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#17",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 15,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#18",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 9,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#19",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 11,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#20",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 12,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#21",
+"k": 5,
+"N": 12,
+"U": 31,
+"ncell": 31,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#22",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 18,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#23",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 5,
+"phi_H": 22,
+"st": 0
+},
+{
+"name": "samples408_k5.json#24",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 14,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#25",
+"k": 5,
+"N": 12,
+"U": 25,
+"ncell": 12,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#26",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 11,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#27",
+"k": 5,
+"N": 12,
+"U": 20,
+"ncell": 4,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#28",
+"k": 5,
+"N": 12,
+"U": 23,
+"ncell": 4,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#29",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 10,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#30",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 9,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#31",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 7,
+"phi_H": 16,
+"st": 0
+},
+{
+"name": "samples408_k5.json#32",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 19,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#33",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 19,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#34",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 15,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#35",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 14,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#36",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 3,
+"phi_H": 22,
+"st": 0
+},
+{
+"name": "samples408_k5.json#37",
+"k": 5,
+"N": 12,
+"U": 23,
+"ncell": 13,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#38",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 21,
+"phi_H": 15,
+"st": 0
+},
+{
+"name": "samples408_k5.json#39",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 13,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#40",
+"k": 5,
+"N": 12,
+"U": 20,
+"ncell": 4,
+"phi_H": 14,
+"st": 0
+},
+{
+"name": "samples408_k5.json#41",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 12,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#42",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 15,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#43",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 11,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#44",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 10,
+"phi_H": 22,
+"st": 0
+},
+{
+"name": "samples408_k5.json#45",
+"k": 5,
+"N": 12,
+"U": 29,
+"ncell": 18,
+"phi_H": 21,
+"st": 0
+},
+{
+"name": "samples408_k5.json#46",
+"k": 5,
+"N": 12,
+"U": 23,
+"ncell": 7,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#47",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 15,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#48",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 11,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#49",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 29,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#50",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 13,
+"phi_H": 21,
+"st": 0
+},
+{
+"name": "samples408_k5.json#51",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 6,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#52",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 11,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#53",
+"k": 5,
+"N": 12,
+"U": 27,
+"ncell": 12,
+"phi_H": 23,
+"st": 0
+},
+{
+"name": "samples408_k5.json#54",
+"k": 5,
+"N": 12,
+"U": 19,
+"ncell": 4,
+"phi_H": 15,
+"st": 0
+},
+{
+"name": "samples408_k5.json#55",
+"k": 5,
+"N": 12,
+"U": 29,
+"ncell": 20,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#56",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 10,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#57",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 20,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#58",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 11,
+"phi_H": 22,
+"st": 0
+},
+{
+"name": "samples408_k5.json#59",
+"k": 5,
+"N": 12,
+"U": 25,
+"ncell": 8,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#60",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 19,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#61",
+"k": 5,
+"N": 12,
+"U": 23,
+"ncell": 7,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#62",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 7,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#63",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 12,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#64",
+"k": 5,
+"N": 12,
+"U": 32,
+"ncell": 22,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#65",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 16,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#66",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 14,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#67",
+"k": 5,
+"N": 12,
+"U": 20,
+"ncell": 5,
+"phi_H": 14,
+"st": 0
+},
+{
+"name": "samples408_k5.json#68",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 10,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#69",
+"k": 5,
+"N": 12,
+"U": 29,
+"ncell": 20,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#70",
+"k": 5,
+"N": 12,
+"U": 29,
+"ncell": 17,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#71",
+"k": 5,
+"N": 12,
+"U": 31,
+"ncell": 20,
+"phi_H": 21,
+"st": 0
+},
+{
+"name": "samples408_k5.json#72",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 5,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#73",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 19,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#74",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 20,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#75",
+"k": 5,
+"N": 12,
+"U": 25,
+"ncell": 9,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#76",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 8,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#77",
+"k": 5,
+"N": 12,
+"U": 31,
+"ncell": 20,
+"phi_H": 21,
+"st": 0
+},
+{
+"name": "samples408_k5.json#78",
+"k": 5,
+"N": 12,
+"U": 31,
+"ncell": 23,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#79",
+"k": 5,
+"N": 12,
+"U": 31,
+"ncell": 24,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#80",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 14,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#81",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 12,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#82",
+"k": 5,
+"N": 12,
+"U": 22,
+"ncell": 5,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#83",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 8,
+"phi_H": 16,
+"st": 0
+},
+{
+"name": "samples408_k5.json#84",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 14,
+"phi_H": 14,
+"st": 0
+},
+{
+"name": "samples408_k5.json#85",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 19,
+"phi_H": 16,
+"st": 0
+},
+{
+"name": "samples408_k5.json#86",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 10,
+"phi_H": 14,
+"st": 0
+},
+{
+"name": "samples408_k5.json#87",
+"k": 5,
+"N": 12,
+"U": 29,
+"ncell": 13,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#88",
+"k": 5,
+"N": 12,
+"U": 33,
+"ncell": 27,
+"phi_H": 19,
+"st": 0
+},
+{
+"name": "samples408_k5.json#89",
+"k": 5,
+"N": 12,
+"U": 25,
+"ncell": 10,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#90",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 21,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#91",
+"k": 5,
+"N": 12,
+"U": 26,
+"ncell": 14,
+"phi_H": 14,
+"st": 0
+},
+{
+"name": "samples408_k5.json#92",
+"k": 5,
+"N": 12,
+"U": 29,
+"ncell": 14,
+"phi_H": 17,
+"st": 0
+},
+{
+"name": "samples408_k5.json#93",
+"k": 5,
+"N": 12,
+"U": 34,
+"ncell": 33,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#94",
+"k": 5,
+"N": 12,
+"U": 28,
+"ncell": 16,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#95",
+"k": 5,
+"N": 12,
+"U": 18,
+"ncell": 3,
+"phi_H": 14,
+"st": 0
+},
+{
+"name": "samples408_k5.json#96",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 7,
+"phi_H": 16,
+"st": 0
+},
+{
+"name": "samples408_k5.json#97",
+"k": 5,
+"N": 12,
+"U": 24,
+"ncell": 8,
+"phi_H": 18,
+"st": 0
+},
+{
+"name": "samples408_k5.json#98",
+"k": 5,
+"N": 12,
+"U": 30,
+"ncell": 21,
+"phi_H": 20,
+"st": 0
+},
+{
+"name": "samples408_k5.json#99",
+"k": 5,
+"N": 12,
+"U": 32,
+"ncell": 27,
+"phi_H": 18,
+"st": 0
+}
+]

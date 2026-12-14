@@ -1,0 +1,11 @@
+# command: python3 lp_cert.py p400/batch14-review-2026-12-11 p404/out/p404_certs_k7.json p404/out/lpcert404_k7.json p404/out/lpcert404_k7.log
+cert 0: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 87, H 53, rows 96)
+cert 1: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 87, H 53, rows 96)
+cert 2: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 87, H 53, rows 96)
+cert 3: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 86, H 51, rows 95)
+cert 4: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 86, H 51, rows 95)
+cert 5: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 86, H 51, rows 95)
+cert 6: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 86, H 51, rows 95)
+cert 7: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 86, H 51, rows 95)
+cert 8: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 86, H 51, rows 95)
+cert 9: k 7  HiGHS LP 51.000000  exact feasible eta: True  exact objective 51  k^2 49  ->  Phi_P - k^2 >= 2  (vars 86, H 51, rows 95)

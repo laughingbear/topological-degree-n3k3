@@ -1,0 +1,9 @@
+# command: python p416/xref416.py   (cwd work/)   referee code from referee-batch17-2026-12-12.zip (3b8916ec...5584)
+control Theorem C k = 4: referee Phi_H 16 U 16 (expect 16)
+candidate 0: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+  referee H-cells (cyclic order): [0123 1245 2345 0134]; [0123 0189 1289 2389]; [2345 2367 4567 3456]; [3456 3478 5678 4567]
+candidate 1: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+candidate 2: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+candidate 3: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+candidate 4: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+done

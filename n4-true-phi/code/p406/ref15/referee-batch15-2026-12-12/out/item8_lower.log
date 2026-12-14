@@ -1,0 +1,13 @@
+# command: python code/item8_phitrue.py lower 0 inputs/g2cert_k8.json inputs/g3cert_k9.json inputs/g1cert_K9c0.json inputs/g1cert_s911.json
+== inputs/g2cert_k8.json: k 8, U 68, k^2 64 | MILP+greedy lower bound X(h) = 36 (exact; R^4 recount x = 36) [MILP (0, 51.0)]
+   not finished: iteration cap; lower bound 36 after 0 iterations
+   (58 s)
+== inputs/g3cert_k9.json: k 9, U 86, k^2 81 | MILP+greedy lower bound X(h) = 42 (exact; R^4 recount x = 42) [MILP (1, 63.0)]
+   not finished: iteration cap; lower bound 42 after 0 iterations
+   (60 s)
+== inputs/g1cert_K9c0.json: k 9, U 86, k^2 81 | MILP+greedy lower bound X(h) = 46 (exact; R^4 recount x = 46) [MILP (0, 64.99999999999996)]
+   not finished: iteration cap; lower bound 46 after 0 iterations
+   (49 s)
+== inputs/g1cert_s911.json: k 10, U 103, k^2 100 | MILP+greedy lower bound X(h) = 55 (exact; R^4 recount x = 55) [MILP (1, 76.0)]
+   not finished: iteration cap; lower bound 55 after 0 iterations
+   (60 s)

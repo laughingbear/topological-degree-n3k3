@@ -1,0 +1,57 @@
+# command: python p412/famH412.py sig_p408k6 samples p408/out/samples408_k6.json   (cwd math-lab/)   FAMH_TYPES=None
+samples408_k6.json#0: k 6 N 14 U 34 (k^2 36) | cells with >= 4 crossing pairs: 15 | Phi_H 22 (status 0) -> Phi_H - k^2 = -14  | 0.0 s
+samples408_k6.json#1: k 6 N 14 U 37 (k^2 36) | cells with >= 4 crossing pairs: 18 | Phi_H 27 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k6.json#2: k 6 N 14 U 36 (k^2 36) | cells with >= 4 crossing pairs: 13 | Phi_H 24 (status 0) -> Phi_H - k^2 = -12  | 0.0 s
+samples408_k6.json#3: k 6 N 14 U 26 (k^2 36) | cells with >= 4 crossing pairs: 1 | Phi_H 26 (status 0) -> Phi_H - k^2 = -10  | 0.0 s
+samples408_k6.json#4: k 6 N 14 U 38 (k^2 36) | cells with >= 4 crossing pairs: 18 | Phi_H 28 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k6.json#5: k 6 N 14 U 37 (k^2 36) | cells with >= 4 crossing pairs: 17 | Phi_H 23 (status 0) -> Phi_H - k^2 = -13  | 0.0 s
+samples408_k6.json#6: k 6 N 14 U 28 (k^2 36) | cells with >= 4 crossing pairs: 7 | Phi_H 20 (status 0) -> Phi_H - k^2 = -16  | 0.0 s
+samples408_k6.json#7: k 6 N 14 U 36 (k^2 36) | cells with >= 4 crossing pairs: 11 | Phi_H 28 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k6.json#8: k 6 N 14 U 34 (k^2 36) | cells with >= 4 crossing pairs: 12 | Phi_H 24 (status 0) -> Phi_H - k^2 = -12  | 0.0 s
+samples408_k6.json#9: k 6 N 14 U 39 (k^2 36) | cells with >= 4 crossing pairs: 19 | Phi_H 31 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k6.json#10: k 6 N 14 U 38 (k^2 36) | cells with >= 4 crossing pairs: 19 | Phi_H 24 (status 0) -> Phi_H - k^2 = -12  | 0.0 s
+samples408_k6.json#11: k 6 N 14 U 38 (k^2 36) | cells with >= 4 crossing pairs: 24 | Phi_H 24 (status 0) -> Phi_H - k^2 = -12  | 0.0 s
+samples408_k6.json#12: k 6 N 14 U 38 (k^2 36) | cells with >= 4 crossing pairs: 20 | Phi_H 24 (status 0) -> Phi_H - k^2 = -12  | 0.0 s
+samples408_k6.json#13: k 6 N 14 U 31 (k^2 36) | cells with >= 4 crossing pairs: 9 | Phi_H 27 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k6.json#14: k 6 N 14 U 38 (k^2 36) | cells with >= 4 crossing pairs: 20 | Phi_H 26 (status 0) -> Phi_H - k^2 = -10  | 0.0 s
+samples408_k6.json#15: k 6 N 14 U 37 (k^2 36) | cells with >= 4 crossing pairs: 16 | Phi_H 29 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k6.json#16: k 6 N 14 U 32 (k^2 36) | cells with >= 4 crossing pairs: 9 | Phi_H 24 (status 0) -> Phi_H - k^2 = -12  | 0.0 s
+samples408_k6.json#17: k 6 N 14 U 39 (k^2 36) | cells with >= 4 crossing pairs: 19 | Phi_H 27 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k6.json#18: k 6 N 14 U 40 (k^2 36) | cells with >= 4 crossing pairs: 23 | Phi_H 28 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k6.json#19: k 6 N 14 U 39 (k^2 36) | cells with >= 4 crossing pairs: 23 | Phi_H 27 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k6.json#20: k 6 N 14 U 33 (k^2 36) | cells with >= 4 crossing pairs: 12 | Phi_H 25 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k6.json#21: k 6 N 14 U 39 (k^2 36) | cells with >= 4 crossing pairs: 20 | Phi_H 23 (status 0) -> Phi_H - k^2 = -13  | 0.0 s
+samples408_k6.json#22: k 6 N 14 U 40 (k^2 36) | cells with >= 4 crossing pairs: 21 | Phi_H 28 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k6.json#23: k 6 N 14 U 28 (k^2 36) | cells with >= 4 crossing pairs: 8 | Phi_H 24 (status 0) -> Phi_H - k^2 = -12  | 0.0 s
+samples408_k6.json#24: k 6 N 14 U 41 (k^2 36) | cells with >= 4 crossing pairs: 21 | Phi_H 25 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k6.json#25: k 6 N 14 U 39 (k^2 36) | cells with >= 4 crossing pairs: 14 | Phi_H 27 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k6.json#26: k 6 N 14 U 29 (k^2 36) | cells with >= 4 crossing pairs: 5 | Phi_H 23 (status 0) -> Phi_H - k^2 = -13  | 0.0 s
+samples408_k6.json#27: k 6 N 14 U 42 (k^2 36) | cells with >= 4 crossing pairs: 32 | Phi_H 28 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k6.json#28: k 6 N 14 U 36 (k^2 36) | cells with >= 4 crossing pairs: 17 | Phi_H 26 (status 0) -> Phi_H - k^2 = -10  | 0.0 s
+samples408_k6.json#29: k 6 N 14 U 41 (k^2 36) | cells with >= 4 crossing pairs: 18 | Phi_H 27 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k6.json#30: k 6 N 14 U 41 (k^2 36) | cells with >= 4 crossing pairs: 21 | Phi_H 29 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k6.json#31: k 6 N 14 U 41 (k^2 36) | cells with >= 4 crossing pairs: 30 | Phi_H 25 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k6.json#32: k 6 N 14 U 44 (k^2 36) | cells with >= 4 crossing pairs: 31 | Phi_H 24 (status 0) -> Phi_H - k^2 = -12  | 0.0 s
+samples408_k6.json#33: k 6 N 14 U 29 (k^2 36) | cells with >= 4 crossing pairs: 7 | Phi_H 23 (status 0) -> Phi_H - k^2 = -13  | 0.0 s
+samples408_k6.json#34: k 6 N 14 U 42 (k^2 36) | cells with >= 4 crossing pairs: 22 | Phi_H 28 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k6.json#35: k 6 N 14 U 44 (k^2 36) | cells with >= 4 crossing pairs: 23 | Phi_H 28 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k6.json#36: k 6 N 14 U 33 (k^2 36) | cells with >= 4 crossing pairs: 14 | Phi_H 23 (status 0) -> Phi_H - k^2 = -13  | 0.0 s
+samples408_k6.json#37: k 6 N 14 U 36 (k^2 36) | cells with >= 4 crossing pairs: 15 | Phi_H 26 (status 0) -> Phi_H - k^2 = -10  | 0.0 s
+samples408_k6.json#38: k 6 N 14 U 44 (k^2 36) | cells with >= 4 crossing pairs: 28 | Phi_H 28 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k6.json#39: k 6 N 14 U 41 (k^2 36) | cells with >= 4 crossing pairs: 22 | Phi_H 23 (status 0) -> Phi_H - k^2 = -13  | 0.0 s
+SUMMARY sig_p408k6: 40 paths | Phi_H > k^2 on 0 [] | max Phi_H - k^2 = -5 | Phi_H == k^2 on 0 | not optimal 0
+cell types (gap pattern | cyclic order of the crossing pairs, relative labels): count
+   1-111 | 0123+ 0134- 0145+ 2345+ : 33
+   1-111 | 0123+ 0134- 0145+ 2345- : 38
+   11-11 | 0134+ 0145- 1245+ 1234- : 442
+   111-1 | 0123+ 0145+ 1245- 2345+ : 36
+   111-1 | 0123+ 0145- 1245+ 2345- : 30
+   11111 | 0123+ 0134- 0145+ 1245- : 13
+   11111 | 0123+ 0134- 0145+ 1245- 2345+ : 11
+   11111 | 0123+ 0134- 2345- 1245+ : 3
+   11111 | 0123+ 0145+ 2345+ 1234- : 2
+   11111 | 0123+ 0145- 1245+ 1234- : 5
+   11111 | 0123+ 0145- 2345+ 1234- : 1
+   11111 | 0134+ 0145- 1245+ 1234- : 62
+   11111 | 0134+ 0145- 1245+ 2345- : 13
+   11111 | 0134+ 0145- 2345+ 1234- : 5

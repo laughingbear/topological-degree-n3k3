@@ -1,0 +1,7 @@
+PASS 1 kill_k6.json: N = 14, generic, U = 37  k = 6, k^2 = 36
+PASS 1 game2_k7.json: N = 16, generic, U = 53  k = 7, k^2 = 49
+PASS 1 game2_k8.json: N = 18, generic, U = 68  k = 8, k^2 = 64
+PASS 1 game3_k9.json: N = 20, generic, U = 86  k = 9, k^2 = 81
+PASS 1 kill_k9.json: N = 20, generic, U = 86  k = 9, k^2 = 81
+PASS 2 k = 6 path: eta = iota (0 flips) is unrealisable (support of 11 pairs, positive 1-dim null space)  so Phi_true <= 37 - 2 = 35 < 36 = k^2
+ALL CHECKS PASSED

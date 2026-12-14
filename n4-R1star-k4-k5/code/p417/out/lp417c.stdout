@@ -1,0 +1,15 @@
+# cmd: 2026-12-13T01:49:20Z  /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/lp417c.py /mnt/user-data/folders/math-lab out/lp417c.log p408k5 p407k5 p408k6 games  > out/lp417c.stdout
+# cmd: code/lp417c.py /mnt/user-data/folders/math-lab out/lp417c.log p408k5 p407k5 p408k6 games
+p408k5: 100 paths, LPs needed 69 (certificate = LP float on 69), unsolved 0; max exact certified bound - k^2 = 0 at ('p408k5 #25', 25); histogram {'-11': 3, '-10': 1, '-9': 2, '-17/2': 1, '-25/3': 1, '-8': 15, '-15/2': 1, '-50/7': 1, '-7': 27, '-6': 12, '-5': 10, '-4': 2, '-3': 2, '-2': 7, '-1': 11, '0': 4}
+p407k5: 180 paths, LPs needed 9 (certificate = LP float on 9), unsolved 0; max exact certified bound - k^2 = 0 at ('p407k5 #63', 25); histogram {'-25': 3, '-24': 2, '-23': 5, '-22': 6, '-21': 8, '-20': 9, '-19': 8, '-18': 9, '-17': 4, '-16': 1, '-15': 2, '-14': 2, '-11': 2, '-10': 2, '-9': 4, '-8': 4, '-7': 17, '-6': 9, '-5': 14, '-4': 6, '-3': 9, '-2': 12, '-1': 5, '0': 37}
+p408k6: 40 paths, LPs needed 25 (certificate = LP float on 25), unsolved 0; max exact certified bound - k^2 = 0 at ('p408k6 #2', 36); histogram {'-13': 3, '-12': 5, '-11': 3, '-10': 7, '-47/5': 1, '-9': 4, '-8': 4, '-7': 3, '-5': 1, '-4': 1, '-3': 2, '-2': 2, '0': 4}
+   K6: N 14 U 37 k^2 36 | LP float 25.0000 | exact certified bound 25 | rows 8052, certificate rows 11, 0 s 
+   game2_k7: N 16 U 53 k^2 49 | LP float 33.0000 | exact certified bound 33 | rows 18816, certificate rows 16, 0 s 
+   game2_k8: N 18 U 68 k^2 64 | LP float 45.6667 | exact certified bound 137/3 | rows 41474, certificate rows 47, 2 s 
+   game3_k9: N 20 U 86 k^2 81 | LP float 57.3333 | exact certified bound 172/3 | rows 80784, certificate rows 35, 5 s 
+   K9c0: N 20 U 86 k^2 81 | LP float 60.0000 | exact certified bound 60 | rows 78924, certificate rows 17, 3 s 
+   s911: N 22 U 103 k^2 100 | LP float 71.0000 | exact certified bound 71 | rows 144642, certificate rows 20, 9 s 
+   s912: N 22 U 107 k^2 100 | LP float 79.0000 | exact certified bound 79 | rows 149820, certificate rows 19, 12 s 
+   s913: LP not solved in the time limit (U 128, rows 253092, 603 s)
+   s914: N 24 U 126 k^2 121 | LP float 93.3389 | exact certified bound 2188313630426393711/23432463767512800 | rows 256744, certificate rows 119, 212 s 
+games: 9 paths, LPs needed 8 (certificate = LP float on 7), unsolved 1; max exact certified bound - k^2 = -11 at ('K6', 37); histogram {'-29': 1, '-647014485442655089/23432463767512800': 1, '-71/3': 1, '-21': 2, '-55/3': 1, '-16': 1, '-11': 1}

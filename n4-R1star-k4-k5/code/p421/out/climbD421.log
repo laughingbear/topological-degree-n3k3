@@ -1,0 +1,2 @@
+seed 4215 N 10: evals 18473, restarts 122, accepted steps at margin 0 with U > B: 219, best score (1, 0.0, 23) info {'U': 23, 'lp': 13.0, 'm0': 6.0, 'mn': 6.0}, candidates 0
+seed 4216 N 9: evals 34089, restarts 232, accepted steps at margin 0 with U > B: 1640, best score (1, 0.0, 15) info {'U': 15, 'lp': 11.0, 'm0': 5.0, 'mn': 5.0}, candidates 0

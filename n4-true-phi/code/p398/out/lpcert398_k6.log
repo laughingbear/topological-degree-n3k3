@@ -1,0 +1,3 @@
+# command: python3 lp_cert.py p400/batch14-review-2026-12-11 p398/out/kill398_k6_cert.json p398/out/lpcert398_k6.json p398/out/lpcert398_k6.log 3968
+cert 0: k 6  HiGHS LP 37.000000  exact feasible eta: True  exact objective 37  k^2 36  ->  Phi_P - k^2 >= 1  (vars 64, H 37, rows 83)
+sanity census#3968 (tight): own LP 36.000000, reviewed parity_lp 36.000000, k^2 36, exact objective of rounded eta 36 (feasible True)

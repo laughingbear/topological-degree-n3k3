@@ -1,0 +1,3 @@
+python p393/walk393.py 22 1800 411 p393/out/w393_N22_s411.json p392/out/w392_N20_s403.json,p392/out/w392_N20_s404.json,p392/out/w392_N20_s405.json,p392/out/w392_N20_s406.json
+distinct sign vectors: game=0 0, U0>0 46
+N=22 seed=411 steps=19791 acc=7523 maxU0=1 maxgame=-1 kills=0 U0>0 evaluated: 67 game=0 evaluated: 0 modes {'exact': 19791} starts {'end_s': 11, 'mid_s': 6, 'mid_L': 5, 'front_s': 9, 'end_L': 13, 'front_L': 6} seeds 8; extensions: game {-15: 2, -14: 1, -13: 2, -12: 1} U0>0 0

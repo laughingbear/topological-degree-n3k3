@@ -1,0 +1,2 @@
+# command: python code/item2_certs.py check k6
+inputs/kill398_k6.json: k 6 U 37 k^2 36 | 1/1 supports give an exact positive certificate (no LP used) | DFS over flip sets of size <= 0: none survives (1 nodes) => Phi_true <= U - 2(m+1) = 35 (k^2 -1)   [0 s]

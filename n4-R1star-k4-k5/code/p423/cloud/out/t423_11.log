@@ -1,0 +1,18 @@
+05:38:05 # command: python t423.py 11
+05:38:09 level u = 21 (need 1): 21 block certificates, 22 hard tables, 4 s
+05:38:11 level u = 22 (need 1): 19 block certificates, 0 hard tables, 1 s
+05:38:18 level u = 23 (need 2): 91 block certificates, 0 hard tables, 7 s
+05:38:20 level u = 24 (need 2): 72 block certificates, 0 hard tables, 3 s
+05:38:23 level u = 25 (need 3): 117 block certificates, 0 hard tables, 3 s
+05:38:24 level u = 26 (need 3): 78 block certificates, 0 hard tables, 1 s
+05:38:25 level u = 27 (need 4): 70 block certificates, 0 hard tables, 1 s
+05:38:26 level u = 28 (need 4): 44 block certificates, 0 hard tables, 0 s
+05:38:26 level u = 29 (need 5): 17 block certificates, 0 hard tables, 0 s
+05:38:26 level u = 30 (need 5): 11 block certificates, 0 hard tables, 0 s
+05:38:26 level u = 31 (need 6): 4 block certificates, 0 hard tables, 0 s
+05:38:26 level u = 32 (need 6): 2 block certificates, 0 hard tables, 0 s
+05:38:26 level u = 33: UNSAT at once -> no table with U >= 33? checking atleast
+05:38:26 no table with U >= 33: done with levels
+05:38:26 N = 11: hard tables 22 (by U: [(21, 22)])
+05:38:27   hard table 1/22: chirotopes certified 55 (solver calls 55), 1 s
+05:38:36 N = 11: hard-table chirotope classes certified 754 (solver calls 754); max exact LP bound 15 (chi 0xaa2aaa554add555aaa52aa916adaa68cd6ac5552a, U 21); LP > B(n) = 20 on 0; 10 s

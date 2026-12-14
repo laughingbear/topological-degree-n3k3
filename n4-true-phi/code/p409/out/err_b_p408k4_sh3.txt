@@ -1,0 +1,28 @@
+# command: python p409/peel409b.py p408/out/samples408_k4.json p408k4 3000 3 4   (cwd math-lab/)
+#3 E N 10: U 17 Phi 11 | both-ends U 9 Phi 7 | last-two U 9 Phi 7 | first-two U 9 Phi 7 | d2 7 | P2both True P2end True P2start True | 0.5 s
+#7 E N 10: U 18 Phi 12 | both-ends U 9 Phi 7 | last-two U 9 Phi 7 | first-two U 10 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.8 s
+#11 E N 10: U 14 Phi 10 | both-ends U 7 Phi 7 | last-two U 8 Phi 6 | first-two U 6 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.2 s
+#15 E N 10: U 16 Phi 10 | both-ends U 8 Phi 6 | last-two U 8 Phi 6 | first-two U 8 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.6 s
+#19 E N 10: U 17 Phi 9 | both-ends U 10 Phi 6 | last-two U 9 Phi 5 | first-two U 8 Phi 4 | d2 7 | P2both True P2end True P2start True | 1.0 s
+#23 E N 10: U 16 Phi 8 | both-ends U 9 Phi 5 | last-two U 8 Phi 4 | first-two U 8 Phi 4 | d2 7 | P2both True P2end True P2start True | 0.8 s
+#27 E N 10: U 16 Phi 10 | both-ends U 9 Phi 7 | last-two U 8 Phi 4 | first-two U 8 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.6 s
+#31 E N 10: U 12 Phi 8 | both-ends U 5 Phi 5 | last-two U 4 Phi 4 | first-two U 6 Phi 4 | d2 7 | P2both True P2end True P2start True | 0.3 s
+#35 E N 10: U 19 Phi 13 | both-ends U 10 Phi 6 | last-two U 9 Phi 7 | first-two U 9 Phi 7 | d2 7 | P2both True P2end True P2start True | 0.6 s
+#39 E N 10: U 19 Phi 11 | both-ends U 9 Phi 7 | last-two U 9 Phi 5 | first-two U 10 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.9 s
+#43 E N 10: U 18 Phi 8 | both-ends U 8 Phi 6 | last-two U 8 Phi 6 | first-two U 11 Phi 7 | d2 7 | P2both True P2end True P2start True | 1.7 s
+#47 E N 10: U 16 Phi 10 | both-ends U 8 Phi 4 | last-two U 4 Phi 4 | first-two U 10 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.8 s
+#51 E N 10: U 13 Phi 13 | both-ends U 6 Phi 6 | last-two U 6 Phi 6 | first-two U 7 Phi 7 | d2 7 | P2both True P2end True P2start True | 0.3 s
+#55 E N 10: U 20 Phi 10 | both-ends U 10 Phi 6 | last-two U 10 Phi 6 | first-two U 10 Phi 6 | d2 7 | P2both True P2end True P2start True | 2.7 s
+#59 E N 10: U 16 Phi 12 | both-ends U 7 Phi 5 | last-two U 10 Phi 6 | first-two U 7 Phi 7 | d2 7 | P2both True P2end True P2start True | 0.5 s
+#63 E N 10: U 17 Phi 11 | both-ends U 9 Phi 5 | last-two U 7 Phi 5 | first-two U 9 Phi 5 | d2 7 | P2both True P2end True P2start True | 0.7 s
+#67 E N 10: U 19 Phi 13 | both-ends U 8 Phi 4 | last-two U 10 Phi 8 | first-two U 11 Phi 7 | d2 7 | P2both False P2end True P2start True | 0.8 s
+#71 E N 10: U 15 Phi 9 | both-ends U 9 Phi 5 | last-two U 7 Phi 5 | first-two U 9 Phi 5 | d2 7 | P2both True P2end True P2start True | 0.8 s
+#75 E N 10: U 21 Phi 11 | both-ends U 10 Phi 6 | last-two U 11 Phi 7 | first-two U 10 Phi 6 | d2 7 | P2both True P2end True P2start True | 2.3 s
+#79 E N 10: U 21 Phi 11 | both-ends U 12 Phi 6 | last-two U 13 Phi 7 | first-two U 11 Phi 7 | d2 7 | P2both True P2end True P2start True | 1.6 s
+#83 E N 10: U 16 Phi 10 | both-ends U 10 Phi 6 | last-two U 8 Phi 4 | first-two U 8 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.3 s
+#87 E N 10: U 19 Phi 11 | both-ends U 10 Phi 6 | last-two U 9 Phi 7 | first-two U 9 Phi 7 | d2 7 | P2both True P2end True P2start True | 0.6 s
+#91 E N 10: U 19 Phi 11 | both-ends U 9 Phi 7 | last-two U 8 Phi 6 | first-two U 10 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.4 s
+#95 E N 10: U 16 Phi 12 | both-ends U 8 Phi 6 | last-two U 6 Phi 6 | first-two U 8 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.2 s
+#99 E N 10: U 20 Phi 12 | both-ends U 10 Phi 6 | last-two U 9 Phi 7 | first-two U 10 Phi 6 | d2 7 | P2both True P2end True P2start True | 0.5 s
+summary p408k4: 25 paths; P2both fails 1, P2end fails 0, P2start fails 0, all three fail 0
+done

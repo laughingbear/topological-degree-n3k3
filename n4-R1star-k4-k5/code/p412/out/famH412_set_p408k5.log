@@ -1,0 +1,116 @@
+# command: python p412/famH412.py set_p408k5 samples p408/out/samples408_k5.json   (cwd math-lab/)
+samples408_k5.json#0: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 7 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#1: k 5 N 12 U 14 (k^2 25) | cells with >= 4 crossing pairs: 0 | Phi_H 14 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k5.json#2: k 5 N 12 U 23 (k^2 25) | cells with >= 4 crossing pairs: 5 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#3: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 9 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#4: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 13 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#5: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 9 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#6: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 15 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#7: k 5 N 12 U 23 (k^2 25) | cells with >= 4 crossing pairs: 13 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#8: k 5 N 12 U 20 (k^2 25) | cells with >= 4 crossing pairs: 3 | Phi_H 16 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k5.json#9: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 13 | Phi_H 16 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k5.json#10: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 11 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#11: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 18 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#12: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 11 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#13: k 5 N 12 U 23 (k^2 25) | cells with >= 4 crossing pairs: 3 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#14: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 16 | Phi_H 16 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k5.json#15: k 5 N 12 U 21 (k^2 25) | cells with >= 4 crossing pairs: 2 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#16: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 15 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#17: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 15 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#18: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 9 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#19: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 11 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#20: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 12 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#21: k 5 N 12 U 31 (k^2 25) | cells with >= 4 crossing pairs: 31 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#22: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 18 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#23: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 5 | Phi_H 22 (status 0) -> Phi_H - k^2 = -3  | 0.0 s
+samples408_k5.json#24: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 14 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#25: k 5 N 12 U 25 (k^2 25) | cells with >= 4 crossing pairs: 12 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#26: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 11 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#27: k 5 N 12 U 20 (k^2 25) | cells with >= 4 crossing pairs: 4 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#28: k 5 N 12 U 23 (k^2 25) | cells with >= 4 crossing pairs: 4 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#29: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 10 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#30: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 9 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#31: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 7 | Phi_H 16 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k5.json#32: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 19 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#33: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 19 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#34: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 15 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#35: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 14 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#36: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 3 | Phi_H 22 (status 0) -> Phi_H - k^2 = -3  | 0.0 s
+samples408_k5.json#37: k 5 N 12 U 23 (k^2 25) | cells with >= 4 crossing pairs: 13 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#38: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 21 | Phi_H 15 (status 0) -> Phi_H - k^2 = -10  | 0.0 s
+samples408_k5.json#39: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 13 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#40: k 5 N 12 U 20 (k^2 25) | cells with >= 4 crossing pairs: 4 | Phi_H 14 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k5.json#41: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 12 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#42: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 15 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#43: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 11 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#44: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 10 | Phi_H 22 (status 0) -> Phi_H - k^2 = -3  | 0.0 s
+samples408_k5.json#45: k 5 N 12 U 29 (k^2 25) | cells with >= 4 crossing pairs: 18 | Phi_H 21 (status 0) -> Phi_H - k^2 = -4  | 0.0 s
+samples408_k5.json#46: k 5 N 12 U 23 (k^2 25) | cells with >= 4 crossing pairs: 7 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#47: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 15 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#48: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 11 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#49: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 29 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#50: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 13 | Phi_H 21 (status 0) -> Phi_H - k^2 = -4  | 0.0 s
+samples408_k5.json#51: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 6 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#52: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 11 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#53: k 5 N 12 U 27 (k^2 25) | cells with >= 4 crossing pairs: 12 | Phi_H 23 (status 0) -> Phi_H - k^2 = -2  | 0.0 s
+samples408_k5.json#54: k 5 N 12 U 19 (k^2 25) | cells with >= 4 crossing pairs: 4 | Phi_H 15 (status 0) -> Phi_H - k^2 = -10  | 0.0 s
+samples408_k5.json#55: k 5 N 12 U 29 (k^2 25) | cells with >= 4 crossing pairs: 20 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#56: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 10 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#57: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 20 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#58: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 11 | Phi_H 22 (status 0) -> Phi_H - k^2 = -3  | 0.0 s
+samples408_k5.json#59: k 5 N 12 U 25 (k^2 25) | cells with >= 4 crossing pairs: 8 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#60: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 19 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#61: k 5 N 12 U 23 (k^2 25) | cells with >= 4 crossing pairs: 7 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#62: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 7 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#63: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 12 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#64: k 5 N 12 U 32 (k^2 25) | cells with >= 4 crossing pairs: 22 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#65: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 16 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#66: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 14 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#67: k 5 N 12 U 20 (k^2 25) | cells with >= 4 crossing pairs: 5 | Phi_H 14 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k5.json#68: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 10 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#69: k 5 N 12 U 29 (k^2 25) | cells with >= 4 crossing pairs: 20 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#70: k 5 N 12 U 29 (k^2 25) | cells with >= 4 crossing pairs: 17 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#71: k 5 N 12 U 31 (k^2 25) | cells with >= 4 crossing pairs: 20 | Phi_H 21 (status 0) -> Phi_H - k^2 = -4  | 0.0 s
+samples408_k5.json#72: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 5 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#73: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 19 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#74: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 20 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#75: k 5 N 12 U 25 (k^2 25) | cells with >= 4 crossing pairs: 9 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#76: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 8 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#77: k 5 N 12 U 31 (k^2 25) | cells with >= 4 crossing pairs: 20 | Phi_H 21 (status 0) -> Phi_H - k^2 = -4  | 0.0 s
+samples408_k5.json#78: k 5 N 12 U 31 (k^2 25) | cells with >= 4 crossing pairs: 23 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#79: k 5 N 12 U 31 (k^2 25) | cells with >= 4 crossing pairs: 24 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#80: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 14 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#81: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 12 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#82: k 5 N 12 U 22 (k^2 25) | cells with >= 4 crossing pairs: 5 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#83: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 8 | Phi_H 16 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k5.json#84: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 14 | Phi_H 14 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k5.json#85: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 19 | Phi_H 16 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k5.json#86: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 10 | Phi_H 14 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k5.json#87: k 5 N 12 U 29 (k^2 25) | cells with >= 4 crossing pairs: 13 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#88: k 5 N 12 U 33 (k^2 25) | cells with >= 4 crossing pairs: 27 | Phi_H 19 (status 0) -> Phi_H - k^2 = -6  | 0.0 s
+samples408_k5.json#89: k 5 N 12 U 25 (k^2 25) | cells with >= 4 crossing pairs: 10 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#90: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 21 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#91: k 5 N 12 U 26 (k^2 25) | cells with >= 4 crossing pairs: 14 | Phi_H 14 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k5.json#92: k 5 N 12 U 29 (k^2 25) | cells with >= 4 crossing pairs: 14 | Phi_H 17 (status 0) -> Phi_H - k^2 = -8  | 0.0 s
+samples408_k5.json#93: k 5 N 12 U 34 (k^2 25) | cells with >= 4 crossing pairs: 33 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#94: k 5 N 12 U 28 (k^2 25) | cells with >= 4 crossing pairs: 16 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#95: k 5 N 12 U 18 (k^2 25) | cells with >= 4 crossing pairs: 3 | Phi_H 14 (status 0) -> Phi_H - k^2 = -11  | 0.0 s
+samples408_k5.json#96: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 7 | Phi_H 16 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+samples408_k5.json#97: k 5 N 12 U 24 (k^2 25) | cells with >= 4 crossing pairs: 8 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+samples408_k5.json#98: k 5 N 12 U 30 (k^2 25) | cells with >= 4 crossing pairs: 21 | Phi_H 20 (status 0) -> Phi_H - k^2 = -5  | 0.0 s
+samples408_k5.json#99: k 5 N 12 U 32 (k^2 25) | cells with >= 4 crossing pairs: 27 | Phi_H 18 (status 0) -> Phi_H - k^2 = -7  | 0.0 s
+SUMMARY set_p408k5: 100 paths | Phi_H > k^2 on 0 [] | max Phi_H - k^2 = -2 | Phi_H == k^2 on 0 | not optimal 0
+cell types (gap pattern | cyclic order of the crossing pairs, relative labels): count
+   1-111 | 0123 0134 0145 2345 : 131
+   11-11 | 0134 0145 1245 1234 : 750
+   111-1 | 0123 0145 1245 2345 : 155
+   11111 | 0123 0134 0145 1245 : 27
+   11111 | 0123 0134 0145 1245 2345 : 30
+   11111 | 0123 0134 0145 2345 : 3
+   11111 | 0123 0134 2345 1245 : 5
+   11111 | 0123 0145 1245 1234 : 14
+   11111 | 0123 0145 1245 2345 : 3
+   11111 | 0123 0145 2345 1234 : 8
+   11111 | 0134 0145 1245 1234 : 126
+   11111 | 0134 0145 1245 2345 : 28
+   11111 | 0134 0145 2345 1234 : 12

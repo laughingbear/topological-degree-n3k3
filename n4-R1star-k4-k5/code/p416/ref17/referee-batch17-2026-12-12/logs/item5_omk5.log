@@ -1,0 +1,11 @@
+# P408 k = 5 paths with U > 25 (first 10): [0, 3, 4, 5, 6, 9, 10, 11, 12, 14]
+P408 k5 #0: U 26 | Phi_true 16 | own Phi_edge 18 (st 0) | own Phi_OM 18 (st 0, dual bound 18.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 3 s
+P408 k5 #3: U 26 | Phi_true 14 | own Phi_edge 18 (st 0) | own Phi_OM 14 (st 0, dual bound 14.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 66 s
+P408 k5 #4: U 26 | Phi_true 18 | own Phi_edge 18 (st 0) | own Phi_OM 18 (st 0, dual bound 18.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 2 s
+P408 k5 #5: U 26 | Phi_true 18 | own Phi_edge 18 (st 0) | own Phi_OM 18 (st 0, dual bound 18.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 4 s
+P408 k5 #6: U 27 | Phi_true 17 | own Phi_edge 19 (st 0) | own Phi_OM 17 (st 0, dual bound 17.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 23 s
+P408 k5 #9: U 26 | Phi_true 16 | own Phi_edge 16 (st 0) | own Phi_OM 16 (st 0, dual bound 16.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 46 s
+P408 k5 #10: U 26 | Phi_true 20 | own Phi_edge 20 (st 0) | own Phi_OM 20 (st 0, dual bound 20.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 3 s
+P408 k5 #11: U 28 | Phi_true 18 | own Phi_edge 20 (st 0) | own Phi_OM 20 (st 0, dual bound 20.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 4 s
+P408 k5 #12: U 26 | Phi_true 18 | own Phi_edge 18 (st 0) | own Phi_OM 18 (st 0, dual bound 18.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 23 s
+P408 k5 #14: U 26 | Phi_true 16 | own Phi_edge 16 (st 0) | own Phi_OM 16 (st 0, dual bound 16.0; tables violated 0, edge-rule max changes 2) | k^2 25 | 32 s

@@ -1,0 +1,18 @@
+# command: python p412/famH412.py types_GS paths referee-batch15/referee-batch15-2026-12-12/inputs/kill398_k6.json referee-batch15/referee-batch15-2026-12-12/inputs/g2cert_k7.json referee-batch15/referee-batch15-2026-12-12/inputs/g2cert_k8.json referee-batch15/referee-batch15-2026-12-12/inputs/g3cert_k9.json referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_s911.json referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_s912.json referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_s913.json referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_s914.json referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_K9c0.json   (cwd math-lab/)   FAMH_TYPES=11-11,11111
+kill398_k6.json: k 6 N 14 U 37 (k^2 36) | cells with >= 4 crossing pairs: 10 | Phi_H 27 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+g2cert_k7.json: k 7 N 16 U 53 (k^2 49) | cells with >= 4 crossing pairs: 18 | Phi_H 35 (status 0) -> Phi_H - k^2 = -14  | 0.0 s
+g2cert_k8.json: k 8 N 18 U 68 (k^2 64) | cells with >= 4 crossing pairs: 19 | Phi_H 48 (status 0) -> Phi_H - k^2 = -16  | 0.0 s
+g3cert_k9.json: k 9 N 20 U 86 (k^2 81) | cells with >= 4 crossing pairs: 27 | Phi_H 60 (status 0) -> Phi_H - k^2 = -21  | 0.1 s
+g1cert_s911.json: k 10 N 22 U 103 (k^2 100) | cells with >= 4 crossing pairs: 31 | Phi_H 73 (status 0) -> Phi_H - k^2 = -27  | 0.1 s
+g1cert_s912.json: k 10 N 22 U 107 (k^2 100) | cells with >= 4 crossing pairs: 27 | Phi_H 83 (status 0) -> Phi_H - k^2 = -17  | 0.1 s
+g1cert_s913.json: k 11 N 24 U 128 (k^2 121) | cells with >= 4 crossing pairs: 29 | Phi_H 98 (status 0) -> Phi_H - k^2 = -23  | 0.1 s
+g1cert_s914.json: k 11 N 24 U 126 (k^2 121) | cells with >= 4 crossing pairs: 32 | Phi_H 96 (status 0) -> Phi_H - k^2 = -25  | 0.1 s
+g1cert_K9c0.json: k 9 N 20 U 86 (k^2 81) | cells with >= 4 crossing pairs: 26 | Phi_H 62 (status 0) -> Phi_H - k^2 = -19  | 0.1 s
+SUMMARY types_GS: 9 paths | Phi_H > k^2 on 0 [] | max Phi_H - k^2 = -9 | Phi_H == k^2 on 0 | not optimal 0
+cell types (gap pattern | cyclic order of the crossing pairs, relative labels): count
+   11-11 | 0134+ 0145- 1245+ 1234- : 197
+   11111 | 0123+ 0134- 0145+ 1245- : 5
+   11111 | 0123+ 0145- 1245+ 1234- : 1
+   11111 | 0134+ 0145- 1245+ 1234- : 12
+   11111 | 0134+ 0145- 1245+ 2345- : 1
+   11111 | 0134+ 0145- 2345+ 1234- : 3

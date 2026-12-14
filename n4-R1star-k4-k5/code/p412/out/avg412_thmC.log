@@ -1,0 +1,22 @@
+# command: python p412/avg412.py thmC thmC 2 5   (cwd math-lab/)
+ThmC_k2_prefix5: N 5 n 4 U 2 | S2max 8 vs n(n-2) = 8, n(n-1)-1 = 11  (D2 [2, 2, 2, 2], X 2) | S1max 8 (D1 [1, 2, 2, 2, 1], X 2) | status [0, 0] | 0.0 s
+ThmC_k2_prefix6: N 6 n 5 U 4 | S2max 15 vs n(n-2) = 15, n(n-1)-1 = 19  (D2 [3, 3, 3, 3, 3], X 4) | S1max 16 (D1 [2, 3, 3, 3, 3, 2], X 4) | status [0, 0] | 0.0 s
+ThmC_k3_prefix5: N 5 n 4 U 2 | S2max 8 vs n(n-2) = 8, n(n-1)-1 = 11  (D2 [2, 2, 2, 2], X 2) | S1max 8 (D1 [1, 2, 2, 2, 1], X 2) | status [0, 0] | 0.0 s
+ThmC_k3_prefix6: N 6 n 5 U 4 | S2max 15 vs n(n-2) = 15, n(n-1)-1 = 19  (D2 [3, 3, 3, 3, 3], X 4) | S1max 16 (D1 [2, 3, 3, 3, 3, 2], X 4) | status [0, 0] | 0.0 s
+ThmC_k3_prefix7: N 7 n 6 U 6 | S2max 24 vs n(n-2) = 24, n(n-1)-1 = 29  (D2 [4, 4, 4, 4, 4, 4], X 6) | S1max 24 (D1 [2, 4, 4, 4, 4, 4, 2], X 6) | status [0, 0] | 0.0 s
+ThmC_k3_prefix8: N 8 n 7 U 9 | S2max 35 vs n(n-2) = 35, n(n-1)-1 = 41  (D2 [5, 5, 5, 5, 5, 5, 5], X 9) | S1max 36 (D1 [3, 5, 5, 5, 5, 5, 5, 3], X 9) | status [0, 0] | 0.0 s
+ThmC_k4_prefix5: N 5 n 4 U 2 | S2max 8 vs n(n-2) = 8, n(n-1)-1 = 11  (D2 [2, 2, 2, 2], X 2) | S1max 8 (D1 [1, 2, 2, 2, 1], X 2) | status [0, 0] | 0.0 s
+ThmC_k4_prefix6: N 6 n 5 U 4 | S2max 15 vs n(n-2) = 15, n(n-1)-1 = 19  (D2 [3, 3, 3, 3, 3], X 4) | S1max 16 (D1 [2, 3, 3, 3, 3, 2], X 4) | status [0, 0] | 0.0 s
+ThmC_k4_prefix7: N 7 n 6 U 6 | S2max 24 vs n(n-2) = 24, n(n-1)-1 = 29  (D2 [4, 4, 4, 4, 4, 4], X 6) | S1max 24 (D1 [2, 4, 4, 4, 4, 4, 2], X 6) | status [0, 0] | 0.0 s
+ThmC_k4_prefix8: N 8 n 7 U 9 | S2max 35 vs n(n-2) = 35, n(n-1)-1 = 41  (D2 [5, 5, 5, 5, 5, 5, 5], X 9) | S1max 36 (D1 [3, 5, 5, 5, 5, 5, 5, 3], X 9) | status [0, 0] | 0.0 s
+ThmC_k4_prefix9: N 9 n 8 U 12 | S2max 48 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [6, 6, 6, 6, 6, 6, 6, 6], X 12) | S1max 48 (D1 [3, 6, 6, 6, 6, 6, 6, 6, 3], X 12) | status [0, 0] | 0.0 s
+ThmC_k4_prefix10: N 10 n 9 U 16 | S2max 63 vs n(n-2) = 63, n(n-1)-1 = 71  (D2 [7, 7, 7, 7, 7, 7, 7, 7, 7], X 16) | S1max 64 (D1 [4, 7, 7, 7, 7, 7, 7, 7, 7, 4], X 16) | status [0, 0] | 1.1 s
+ThmC_k5_prefix5: N 5 n 4 U 2 | S2max 8 vs n(n-2) = 8, n(n-1)-1 = 11  (D2 [2, 2, 2, 2], X 2) | S1max 8 (D1 [1, 2, 2, 2, 1], X 2) | status [0, 0] | 0.0 s
+ThmC_k5_prefix6: N 6 n 5 U 4 | S2max 15 vs n(n-2) = 15, n(n-1)-1 = 19  (D2 [3, 3, 3, 3, 3], X 4) | S1max 16 (D1 [2, 3, 3, 3, 3, 2], X 4) | status [0, 0] | 0.0 s
+ThmC_k5_prefix7: N 7 n 6 U 6 | S2max 24 vs n(n-2) = 24, n(n-1)-1 = 29  (D2 [4, 4, 4, 4, 4, 4], X 6) | S1max 24 (D1 [2, 4, 4, 4, 4, 4, 2], X 6) | status [0, 0] | 0.0 s
+ThmC_k5_prefix8: N 8 n 7 U 9 | S2max 35 vs n(n-2) = 35, n(n-1)-1 = 41  (D2 [5, 5, 5, 5, 5, 5, 5], X 9) | S1max 36 (D1 [3, 5, 5, 5, 5, 5, 5, 3], X 9) | status [0, 0] | 0.0 s
+ThmC_k5_prefix9: N 9 n 8 U 12 | S2max 48 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [6, 6, 6, 6, 6, 6, 6, 6], X 12) | S1max 48 (D1 [3, 6, 6, 6, 6, 6, 6, 6, 3], X 12) | status [0, 0] | 0.0 s
+ThmC_k5_prefix10: N 10 n 9 U 16 | S2max 63 vs n(n-2) = 63, n(n-1)-1 = 71  (D2 [7, 7, 7, 7, 7, 7, 7, 7, 7], X 16) | S1max 64 (D1 [4, 7, 7, 7, 7, 7, 7, 7, 7, 4], X 16) | status [0, 0] | 0.9 s
+ThmC_k5_prefix11: N 11 n 10 U 20 | S2max 80 vs n(n-2) = 80, n(n-1)-1 = 89  (D2 [8, 8, 8, 8, 8, 6, 6, 12, 8, 8], X 18) | S1max 80 (D1 [4, 8, 8, 8, 8, 8, 8, 8, 8, 8, 4], X 20) | status [0, 0] | 2.2 s
+ThmC_k5_prefix12: N 12 n 11 U 25 | S2max 103 vs n(n-2) = 99, n(n-1)-1 = 109  (D2 [9, 15, 7, 7, 9, 9, 9, 7, 7, 15, 9], X 21) | S1max 100 (D1 [5, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 5], X 25) | status [0, 0] | 8.3 s
+SUMMARY thmC: 20 paths | (AV2) S2max > n(n-2) on 1 ['ThmC_k5_prefix12'] | (AV2w) S2max > n(n-1)-1 on 0 | max S2max - n(n-2) = 4 | S2max == n(n-2) on 19 | not optimal 0

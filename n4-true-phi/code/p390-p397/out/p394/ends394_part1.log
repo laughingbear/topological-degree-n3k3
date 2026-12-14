@@ -1,0 +1,2 @@
+# command: python3 ends394.py census,kill,bound,ref 1 2 p394/out/ends394_part1.json p394/out/ends394_part1.log
+states 7861 (groups ['census', 'kill', 'bound', 'ref'], part 1/2); elapsed 78 s

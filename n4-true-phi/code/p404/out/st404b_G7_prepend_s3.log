@@ -1,0 +1,3 @@
+# command: python p404/stack404.py CERT:p404/out/p404_certs.json:1 prepend 3 12000 p404/out/st404b_G7_prepend_s3.json p404/out/st404b_G7_prepend_s3.log
+# started 2026-12-12 16:41:47
+seed CERT:p404/out/p404_certs.json:1 N 16 exact game (reviewed) 2 own 2 U0 2

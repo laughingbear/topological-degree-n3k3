@@ -1,0 +1,3 @@
+# command: python p410/edge410.py p408idx p408_k6_late 6 35 39   (cwd work/)
+p408_k6_#35: k 6 N 14 | U 44 (U - k^2 +8) | positive 4-sets 192, cycles 2214 (len>=4: 1454) | control c1 (200 random h) violations 0 | Phi_edge 28 (MILP status 0; dual upper bound 28.00) -> Phi_edge - k^2 = -8 (Phi_true 22) | 49 s
+p408_k6_#39: k 6 N 14 | U 41 (U - k^2 +5) | positive 4-sets 178, cycles 2072 (len>=4: 1361) | control c1 (200 random h) violations 0 | Phi_edge 23 (MILP status 0; dual upper bound 23.00) -> Phi_edge - k^2 = -13 (Phi_true 21) | 111 s

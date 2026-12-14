@@ -1,0 +1,2 @@
+# command: python p412/fam412.py paths game_k7_H referee-batch15/referee-batch15-2026-12-12/inputs/g2cert_k7.json   (cwd math-lab/)
+referee-batch15/referee-batch15-2026-12-12/inputs/g2cert_k7.json: k 7 U 53 (k^2 49) pos 316 | Phi_H 35 (status 0, ub 35.0; 22 cycles) | Phi_dom None (status -1, ub None; 0 sets, 0 cycles) | Phi_edge(P410) None | 0 s

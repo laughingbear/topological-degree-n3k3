@@ -1,0 +1,8 @@
+# command: python code/item8_phitrue.py k6 3000 inputs/kill398_k6.json
+== inputs/kill398_k6.json: k 6, U 37, k^2 36 | MILP+greedy lower bound X(h) = 21 (exact; R^4 recount x = 21) [MILP (0, 29.000000000000004)]
+      iter 0: cuts 1, current MILP optimum 37, lower 21
+      iter 200: cuts 201, current MILP optimum 25, lower 21
+   cutting planes: 392 iterations, 392 exact certificates; MILP says no pattern above 21 survives
+   solver-free DFS over flip sets of size <= 7 with the stored certificates: NO pattern with X >= 23 survives (56109 nodes)
+   => Phi_true = 21 EXACTLY (k^2 -15); realised by exact h with X(h) = 21, R^4 recount 21
+   (74 s)

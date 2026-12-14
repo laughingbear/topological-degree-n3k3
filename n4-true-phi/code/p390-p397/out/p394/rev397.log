@@ -1,0 +1,7 @@
+# command: python3 rev397.py p394/out/rev397.log
+chirotopes: 23808
+eps=+1: face cycles mirrored on 23808 of 23808 chirotopes
+   descriptive signs: [(('B', 'DX->DY flipped'), 23808), (('B', 'iota same'), 11904), (('W', 'DX->DY flipped'), 23808), (('W', 'iota same'), 17856)]
+eps=-1: face cycles mirrored on 23808 of 23808 chirotopes
+   descriptive signs: [(('B', 'DX->DY same'), 23808), (('B', 'iota flipped'), 11904), (('W', 'DX->DY same'), 23808), (('W', 'iota flipped'), 17856)]
+elapsed 97 s

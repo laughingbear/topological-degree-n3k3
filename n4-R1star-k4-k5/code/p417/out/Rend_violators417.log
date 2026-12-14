@@ -1,0 +1,8 @@
+R-end violator N 10: U 18; bb417 mode E t = 8: YES; witness (verified on every cell): D2_l = [8, 8, 7, 7, 8, 5, 5, 9, 8], A = 8, Z = 8, X = 12; E at t = 9: NO
+   (V2) on it: mode D t = 8: NO ; t = 7: NO ; exact M2 = 6 (budget 7); Phi_edge = 12 (B(n) = 16); S-rule max(A+Z) = 16 (2(n-2) = 14)
+   crossing pairs: (1, 4)- (1, 5)+ (1, 6)- (1, 7)+ (1, 8)- (1, 9)+ (2, 4)+ (2, 5)- (2, 6)+ (2, 8)+ (3, 7)- (3, 9)- (4, 7)+ (4, 8)- (5, 7)- (5, 8)+ (5, 9)- (6, 9)+ ; pairs with m = -1 in the witness: [(1, 5), (3, 7), (5, 7)]
+   chi = +-+-+-+-+-++-+----+-+++-+--+-+++--+++-+-+-++++-+---+-++-+---++-----+-+++-+--+-+-+--+--+-+++-+-+-+--+-+-+-+-++-++--+++--+
+R-end violator N 9: U 12; bb417 mode E t = 7: YES; witness (verified on every cell): D2_l = [7, 6, 5, 6, 6, 6, 8, 7], A = 7, Z = 7, X = 10; E at t = 8: NO
+   (V2) on it: mode D t = 7: NO ; t = 6: NO ; exact M2 = 5 (budget 6); Phi_edge = 10 (B(n) = 12); S-rule max(A+Z) = 14 (2(n-2) = 12)
+   crossing pairs: (1, 4)- (1, 5)+ (1, 7)- (1, 8)+ (2, 4)+ (2, 6)+ (2, 8)- (3, 5)- (3, 8)+ (4, 7)- (5, 7)+ (6, 8)- ; pairs with m = -1 in the witness: [(3, 5)]
+   chi = +-+--+--+-+++-+-+-++-+-+--+++-+--++-+-+--+-+-++---+-+--+-+-+--+++-+-+---+-+-++-+-+-+

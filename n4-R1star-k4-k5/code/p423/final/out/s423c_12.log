@@ -1,0 +1,21 @@
+# command: python s423c.py 12 4   (cwd work/p423)
+N = 12, B(n) = 25: hard tables 36114; done 36114; missing 0; done twice 0
+certificate classes 1737572 (solver calls 1737572); failures (bound > B) 0
+max exact LP bound 24 on chi 0xaaad52ba95ad5a956a2b52952aaab556ad54aa952aab56a952ab52a (U 26, table index 2568)
+  U 26: tables 11392, classes 581468, max bound 24
+  U 27: tables 327, classes 1912, max bound 21
+  U 28: tables 10732, classes 474022, max bound 22
+  U 29: tables 609, classes 12071, max bound 23
+  U 30: tables 7047, classes 447389, max bound 22
+  U 31: tables 740, classes 10205, max bound 21
+  U 32: tables 3149, classes 134803, max bound 22
+  U 33: tables 476, classes 3989, max bound 21
+  U 34: tables 994, classes 49232, max bound 22
+  U 35: tables 142, classes 1624, max bound 21
+  U 36: tables 335, classes 16836, max bound 21
+  U 37: tables 69, classes 1437, max bound 21
+  U 38: tables 77, classes 1905, max bound 108/5
+  U 39: tables 20, classes 654, max bound 21
+  U 40: tables 4, classes 24, max bound 20
+  U 41: tables 1, classes 1, max bound 21
+VERDICT: (E_LP) holds on every chirotope with a hard table at N = 12

@@ -1,0 +1,31 @@
+{
+ "N": 24,
+ "k": 11,
+ "U": 126,
+ "flips": {
+  "1,20|2,15": {
+   "gordan": "null dim 0 on support 17",
+   "margin": -0.0,
+   "h": null
+  },
+  "2,6|4,9": {
+   "gordan": "null dim 0 on support 20",
+   "margin": -0.0,
+   "h": null
+  }
+ },
+ "all_iota_unrealisable": true,
+ "summary": {
+  "1": [
+   126,
+   126
+  ],
+  "2": [
+   7873,
+   7875
+  ]
+ },
+ "realised": [],
+ "maxflips": 2,
+ "bound_if_all_unrealisable": 120
+}

@@ -1,0 +1,13 @@
+# command: python3 rev394.py p394/out/rev394.json p394/out/rev394.log 10
+(0a) block table: 165 entries, 0 not mirror-symmetric (25 self-mirror)
+(0a) window table: 956 entries, 0 not mirror-symmetric (54 self-mirror)
+(0b) census eps=+1: states 1470; face data mirrored 1470; runs mirrored 1470; U0 equal 1470; exact game equal 1470
+(0b) census eps=-1: states 1470; face data mirrored 1470; runs mirrored 1470; U0 equal 1470; exact game equal 1470
+(0b) kill   eps=+1: states 16; face data mirrored 16; runs mirrored 16; U0 equal 16; exact game equal 16
+(0b) kill   eps=-1: states 16; face data mirrored 16; runs mirrored 16; U0 equal 16; exact game equal 16
+(0b) bound  eps=+1: states 360; face data mirrored 360; runs mirrored 360; U0 equal 360; exact game equal 360
+(0b) bound  eps=-1: states 360; face data mirrored 360; runs mirrored 360; U0 equal 360; exact game equal 360
+(0b) ref    eps=+1: states 651; face data mirrored 651; runs mirrored 651; U0 equal 651; exact game equal 651
+(0b) ref    eps=-1: states 651; face data mirrored 651; runs mirrored 651; U0 equal 651; exact game equal 651
+mismatches (first 20): []
+elapsed 144 s

@@ -1,0 +1,8 @@
+# command: python p404/flip404.py p404/out/g1cert_s914.json p404/out/flip404d_s914.json p404/out/flip404d_s914.log 2
+path p404/out/g1cert_s914.json  N 24  k 11  U 126  k^2 121  (U - 2 = 124, U - 4 = 122)
+all-iota pattern: unrealisable certificate True
+1-flip patterns: 126 of 126 unrealisable (exact certificates)
+flips 1,20|2,15: NO certificate (null dim 0 on support 17); LP margin -0.0; exact h verified: False
+flips 2,6|4,9: NO certificate (null dim 0 on support 20); LP margin -0.0; exact h verified: False
+2-flip patterns: 7873 of 7875 unrealisable (exact certificates)
+=> undecided (no certificate and no exact realisation for some pattern)

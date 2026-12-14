@@ -1,0 +1,7 @@
+# command: python p412/avg412.py climbS2_p408_s4141 climbfrom 4141 150 p408/out/samples408_k4.json   (cwd math-lab/)
+BEST (S2max - (n(n-1)-1), U) = (-13, 15) from start #10 at step 1 restart 1 (0 s); D2 = [6, 7, 6, 7, 6, 6, 8, 8, 4]
+BEST (S2max - (n(n-1)-1), U) = (-9, 14) from start #68 at step 52 restart 2 (10 s); D2 = [7, 7, 7, 8, 7, 7, 6, 8, 5]
+BEST (S2max - (n(n-1)-1), U) = (-9, 19) from start #48 at step 159 restart 4 (75 s); D2 = [6, 8, 8, 6, 7, 7, 7, 8, 5]
+BEST (S2max - (n(n-1)-1), U) = (-7, 19) from start #36 at step 199 restart 5 (89 s); D2 = [6, 8, 7, 6, 6, 9, 6, 10, 6]
+BEST (S2max - (n(n-1)-1), U) = (-6, 19) from start #36 at step 235 restart 5 (92 s); D2 = [6, 6, 7, 8, 6, 9, 6, 10, 7]
+climbfrom S2 seed 4141: 423 steps, 7 restarts, best (S2max - (n(n-1)-1), U) = (-6, 19)

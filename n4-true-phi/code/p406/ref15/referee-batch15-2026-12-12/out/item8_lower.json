@@ -1,0 +1,42 @@
+[
+{
+"file": "inputs/g2cert_k8.json",
+"k": 8,
+"U": 68,
+"k2": 64,
+"lower": 36,
+"status": "iteration cap",
+"iters": 0,
+"ncerts": 0
+},
+{
+"file": "inputs/g3cert_k9.json",
+"k": 9,
+"U": 86,
+"k2": 81,
+"lower": 42,
+"status": "iteration cap",
+"iters": 0,
+"ncerts": 0
+},
+{
+"file": "inputs/g1cert_K9c0.json",
+"k": 9,
+"U": 86,
+"k2": 81,
+"lower": 46,
+"status": "iteration cap",
+"iters": 0,
+"ncerts": 0
+},
+{
+"file": "inputs/g1cert_s911.json",
+"k": 10,
+"U": 103,
+"k2": 100,
+"lower": 55,
+"status": "iteration cap",
+"iters": 0,
+"ncerts": 0
+}
+]

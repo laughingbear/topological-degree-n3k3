@@ -1,0 +1,36 @@
+# P416 self-test before launch (resume, kill, routines); test outputs are deleted afterwards, this log is kept
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "<string>", line 7, in <module>
+NameError: name '__file__' is not defined. Did you mean: '__name__'?
+
+sweep run HOURS=0.004: 23:29:01 record: Phi_H 9 (k^2 9), U 9, step 22395, signatures 3500 | 23:29:02 END: steps 24983, distinct signatures 3731, best (Phi_H, U) [9, 9], violations 0, max U seen 9
+sweep run HOURS=0.008: 23:29:03 signatures loaded: 3731 | 23:29:17 END: steps 57778, distinct signatures 5757, best (Phi_H, U) [9, 9], violations 0, max U seen 10
+climb killed with SIGKILL after 45 s; state on disk: steps 8306 elapsed 30 best [13, 19]
+resumed climb: 23:30:02 RESUMED from state: steps 8306, elapsed 30 s | 23:30:17 END: steps 13402, restarts 11, best (Phi_H, U) [13, 19], violations 0, Phi_H = k^2 with U > k^2 at U = []
+SIGTERM after 20 s: 23:30:38 END (stopped): steps 36623, distinct signatures 4535, best (Phi_H, U) [8, 8], violations 0, max U seen 10
+test outputs deleted; remaining: ['selftest416.log']
+
+routine test (rerun with __file__ set; the first attempt above failed before computing):
+23:30:48 # command: python p416/h416.py sweep test_rt 4 1 0   (cwd work/)   pid 112
+p408 k4 #0: U 17 enum 11 milp 11 P415 11 backtrack-consistent True
+p408 k4 #5: U 17 enum 13 milp 13 P415 13 backtrack-consistent True
+p408 k4 #10: U 15 enum 11 milp 11 P415 11 backtrack-consistent True
+p408 k4 #15: U 16 enum 14 milp 14 P415 14 backtrack-consistent True
+p408 k4 #20: U 16 enum 10 milp 10 P415 10 backtrack-consistent True
+p408 k4 #25: U 17 enum 13 milp 13 P415 13 backtrack-consistent True
+p408 k4 #30: U 19 enum n/a (U > 18) milp 13 P415 13 backtrack-consistent True
+p408 k4 #35: U 19 enum n/a (U > 18) milp 13 P415 13 backtrack-consistent True
+p408 k4 #40: U 19 enum n/a (U > 18) milp 11 P415 11 backtrack-consistent True
+p408 k4 #45: U 18 enum 10 milp 10 P415 10 backtrack-consistent True
+p408 k4 #50: U 12 enum 12 milp 12 P415 12 backtrack-consistent True
+p408 k4 #55: U 20 enum n/a (U > 18) milp 12 P415 12 backtrack-consistent True
+p408 k4 #60: U 15 enum 11 milp 11 P415 11 backtrack-consistent True
+p408 k4 #65: U 17 enum 15 milp 15 P415 15 backtrack-consistent True
+p408 k4 #70: U 17 enum 13 milp 13 P415 13 backtrack-consistent True
+p408 k4 #75: U 21 enum n/a (U > 18) milp 13 P415 13 backtrack-consistent True
+p408 k4 #80: U 19 enum n/a (U > 18) milp 13 P415 13 backtrack-consistent True
+p408 k4 #85: U 16 enum 14 milp 14 P415 14 backtrack-consistent True
+p408 k4 #90: U 12 enum 8 milp 8 P415 8 backtrack-consistent True
+p408 k4 #95: U 16 enum 12 milp 12 P415 12 backtrack-consistent True
+ROUTINES mismatches: 0

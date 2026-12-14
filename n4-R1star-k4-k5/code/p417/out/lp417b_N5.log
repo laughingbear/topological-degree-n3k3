@@ -1,0 +1,4 @@
+# cmd: code/lp417b.py 5 out/all5.sample --log out/lp417b_N5.log
+records all5.sample N 5 (384 chirotopes): {'S_trivial': 384, 'X_trivial': 384}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at chi=2c2 ; top of histogram {'-4': 276, '-2': 72, '0': 36}
+   X    : max exact certified bound - B(n)   = 0 at chi=2c2 ; top of histogram {'-2': 276, '-1': 72, '0': 36}

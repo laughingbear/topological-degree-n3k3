@@ -1,0 +1,15 @@
+# command: python p410/sum410.py   (cwd work/)
+thmC: 4 paths, 4 optimal, 0 NOT optimal (time limit: no bound recorded) | control c1 violations total 0
+   Theorem C: k 3: Phi_edge 9 (k^2 9), k 4: Phi_edge 16 (k^2 16), k 5: Phi_edge 25 (k^2 25), k 6: Phi_edge 36 (k^2 36)
+rand3: 200 paths, 200 optimal, 0 NOT optimal (time limit: no bound recorded) | control c1 violations total 0
+   random k = 3: max Phi_edge 7 over 200 (Theorem 29.6: <= 9)
+game: no json yet (still running)
+s911: 1 paths, 0 optimal, 1 NOT optimal (time limit: no bound recorded) | control c1 violations total 0
+   p403/out/p401_certs.json:0: k 10 U 103 | Phi_edge 1 NOT optimal (k^2 100)
+p408_k4: 61 paths, 61 optimal, 0 NOT optimal (time limit: no bound recorded) | control c1 violations total 0
+   k 4: Phi_edge > k^2 on 0; max Phi_edge - k^2 = -3; Phi_edge - Phi_true: [(0, 41), (2, 20)]
+p408_k5: 69 paths, 69 optimal, 0 NOT optimal (time limit: no bound recorded) | control c1 violations total 0
+   k 5: Phi_edge > k^2 on 0; max Phi_edge - k^2 = -3; Phi_edge - Phi_true: [(0, 31), (2, 35), (4, 3)]
+p408_k6: 23 paths, 23 optimal, 0 NOT optimal (time limit: no bound recorded) | control c1 violations total 0
+   k 6: Phi_edge > k^2 on 0; max Phi_edge - k^2 = -7; Phi_edge - Phi_true: [(0, 7), (2, 9), (4, 6), (6, 1)]
+TOTAL optimal test paths with U > k^2 and Phi_edge > k^2: 0

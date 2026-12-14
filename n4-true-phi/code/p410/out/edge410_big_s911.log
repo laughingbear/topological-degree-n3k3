@@ -1,0 +1,2 @@
+# command: python p410/edge410.py paths big_s911 p403/out/p401_certs.json:0   (cwd work/)
+p403/out/p401_certs.json:0: k 10 N 22 | U 103 (U - k^2 +3) | positive 4-sets 1163, cycles 46583 (len>=4: 28919) | control c1 (200 random h) violations 0 | Phi_edge 1 (MILP status 1, NOT optimal: value is only a feasible lower bound; dual upper bound 71.00) -> Phi_edge - k^2 = -99  | 3625 s

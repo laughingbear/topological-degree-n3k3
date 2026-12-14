@@ -1,0 +1,13 @@
+[
+{
+"name": "p405/fable/out/g3cert_k9.json",
+"k": 9,
+"U": 86,
+"npos": 793,
+"ncyc": 24842,
+"c1_bad": 0,
+"phi_edge": 12,
+"status": 1,
+"ub": 56.0
+}
+]

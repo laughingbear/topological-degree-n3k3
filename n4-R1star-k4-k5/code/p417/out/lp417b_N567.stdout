@@ -1,0 +1,13 @@
+# cmd: 2026-12-13T01:44:59Z  /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/lp417b.py 5 out/all5.sample --log out/lp417b_N5.log && /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/lp417b.py 6 out/all6.sample --log out/lp417b_N6.log && /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/lp417b.py 7 out/dump7.eq out/dump7.sample --log out/lp417b_N7.log  > out/lp417b_N567.stdout
+# cmd: code/lp417b.py 5 out/all5.sample --log out/lp417b_N5.log
+records all5.sample N 5 (384 chirotopes): {'S_trivial': 384, 'X_trivial': 384}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at chi=2c2 ; top of histogram {'-4': 276, '-2': 72, '0': 36}
+   X    : max exact certified bound - B(n)   = 0 at chi=2c2 ; top of histogram {'-2': 276, '-1': 72, '0': 36}
+# cmd: code/lp417b.py 6 out/all6.sample --log out/lp417b_N6.log
+records all6.sample N 6 (23808 chirotopes): {'S_trivial': 23594, 'X_trivial': 23806, 'S_lp': 214, 'S_cert_equals_lp': 214, 'X_lp': 2, 'X_cert_equals_lp': 2}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at chi=a6662 ; top of histogram {'-4': 3100, '-3': 2532, '-2': 2258, '-1': 768, '0': 108}
+   X    : max exact certified bound - B(n)   = 0 at chi=206c2 ; top of histogram {'-4': 13270, '-3': 4706, '-2': 4572, '-1': 1038, '0': 222}
+# cmd: code/lp417b.py 7 out/dump7.eq out/dump7.sample --log out/lp417b_N7.log
+records dump7.eq,dump7.sample N 7 (109939 chirotopes): {'S_lp': 8631, 'S_cert_equals_lp': 8631, 'X_trivial': 109131, 'X_lp': 808, 'X_cert_equals_lp': 808, 'S_trivial': 101308}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at chi=57522b6c2 ; top of histogram {'-4': 9951, '-3': 3830, '-2': 10096, '-1': 2530, '0': 2728}
+   X    : max exact certified bound - B(n)   = 0 at chi=1406aa462 ; top of histogram {'-4': 24434, '-3': 10462, '-2': 5387, '-1': 1475, '0': 10068}

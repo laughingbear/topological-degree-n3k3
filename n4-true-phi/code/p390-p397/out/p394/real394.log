@@ -1,0 +1,12 @@
+# command: python3 real394.py data/census_real_idx.json p394/out/real394.log
+real census states: 6625 (of 14696)
+D_row  real: tested 6625 fail 74 tight 25
+D_col  real: tested 6625 fail 0 tight 72
+X_row  real: tested 3644 fail 0 tight 20
+X_col  real: tested 3405 fail 0 tight 21
+L_row  real: tested 6625 fail 313 tight 595
+L_col  real: tested 6625 fail 577 tight 341
+(L_iso)-tight real: 2
+first D_row failures (real): ['census#3454', 'census#8196', 'census#8198', 'census#8200', 'census#8202']
+P395 real: 455 states; min(R1,Rk) > 0 on 96; gP1+R1 > 0 on 0; gPk+Rk > 0 on 2; both > 0 on 0
+P396 real: 6625 states; G_row > 0 on 229; G_col > 0 on 427; both > 0 on 108; first: [('census#3454', 6, -1, 1, 1), ('census#3622', 7, -1, 1, 1), ('census#3624', 7, -1, 1, 1)]

@@ -1,0 +1,21 @@
+control N=5 K=0: 192 models (expected 192) OK, U histogram [(0, 138), (1, 36), (2, 18)], 0.0 s, complete True
+control N=6 K=0: 11904 models (expected 11904) OK, U histogram [(0, 6635), (1, 2353), (2, 2286), (3, 518), (4, 111), (5, 1)], 1.5 s, complete True
+control N=7 K=7: 404 models (expected 404) OK, U histogram [(7, 384), (8, 20)], 0.0 s, complete True
+control N=8 K=10: 28985 models (expected 28,985), U histogram [(10, 27997), (11, 823), (12, 164), (13, 1)], 6.2 s, complete True; same SET as the referee list: True
+N=8 K=10: 139 distinct crossing tables in 0.1 s (complete True); (U, block packing >= need): [((10, False), 23), ((10, True), 93), ((11, True), 17), ((12, False), 4), ((12, True), 1), ((13, False), 1)]
+N=9 K=13 chirotope-level enumeration CANCELLED at > 200,000 models after 622 s (incomplete; partial list kept as sat_n9_PARTIAL.txt)
+N=9 K=13: 2639 distinct crossing tables in 1.8 s (complete True); (U, block packing >= need): [((13, True), 1884), ((14, True), 575), ((15, True), 136), ((16, True), 36), ((17, True), 6), ((18, True), 2)]
+N=10 K=17: 49147 distinct crossing tables in 145.6 s (complete True); (U, block packing >= need): [((17, False), 411), ((17, True), 32975), ((18, False), 15), ((18, True), 11050), ((19, False), 241), ((19, True), 2992), ((20, False), 30), ((20, True), 1044), ((21, False), 63), ((21, True), 211), ((22, False), 11), ((22, True), 78), ((23, False), 17), ((23, True), 3), ((24, False), 4), ((24, True), 1), ((25, False), 1)]
+(a) partial N=9 list: 209480 chirotopes, 463 distinct tables, all in the 2,639: True
+    random 300: exact grid-gadget packing (lib421, exact certificate) >= need and = table block packing on 300 of 300
+(b) N=8: 28 failing tables hold 152 chirotopes; equal as a set to the 152 grid-only failures of cell 2b: True
+(c) stored N=10 structures with U >= 17: 76; table in the 49,147: 76 (those with chi(012) = -: global sign flip keeps the table)
+failing N=10 tables: 793
+probe: 20 failing tables -> 759 chirotopes in 0.1 s (per table (U, count): [(19, 88), (19, 9), (17, 8), (17, 9), (23, 11), (17, 9), (17, 120), (17, 132), (17, 22), (17, 12), (21, 1), (17, 1), (17, 51), (21, 11), (19, 99), (17, 120), (19, 2), (19, 24), (17, 18), (17, 12)]); certify 67 chirotopes in 0.5 s: tiers {'pack': 67}, all ok True
+N=10: the 793 failing tables hold 28649 chirotopes (chi(012)=+), enumerated in 2.3 s; per table: min 1, max 1341; by U: [(17, 18286), (18, 37), (19, 5503), (20, 139), (21, 3396), (22, 32), (23, 1231), (24, 24), (25, 1)]
+certified in 97 s: tiers {'pack': 28648, 'lp': 1}; all ok: True; failures of (E_LP): 0; failures of (P_pack) (nu < need): 1
+(U, need, nu) over the hard chirotopes: [((17, 1, 0), 1), ((17, 1, 1), 2097), ((17, 1, 2), 13782), ((17, 1, 3), 2406), ((18, 1, 2), 2), ((18, 1, 3), 35), ((19, 2, 2), 40), ((19, 2, 3), 3367), ((19, 2, 4), 2096), ((20, 2, 3), 5), ((20, 2, 4), 132), ((20, 2, 5), 2), ((21, 3, 4), 2374), ((21, 3, 5), 1022), ((22, 3, 5), 32), ((23, 4, 5), 1231), ((24, 4, 6), 24), ((25, 5, 6), 1)]
+max packing bound U - 2 nu - 16 over the hard chirotopes: 1
+  P_pack FAIL {'chi': '+-+-+-+-+-+-++-+-+--++-++-+--+++--++-+-+--+-+-++--+--+-++---++--+-+-+-+-+-++-+-+-++-+-+-+--+-+-+--+-+-+-+-++-+-+--+-+-+-', 'U': 17, 'need': 1, 'nu': 0, 'bound': 17, 'tier': 'lp', 'lp_bound': '15', 'lp_primal': '15', 'ok': True}
+cross-check N=9 (glucose4, sequential counter): 2639 tables, 1.5 s, complete True; same set as CaDiCaL/totalizer: True
+cross-check N=10 (glucose4, sequential counter): 49147 tables, 57.0 s, complete True; same set as CaDiCaL/totalizer: True

@@ -1,0 +1,6 @@
+# command: python p411/circ411.py fails p408:4:7,13,47,50   (cwd work/)
+p408_k4_#7: arcs with piercings 9; invariant combinations found (over all j): 1 distinct; involving an N window: 1
+     x1  1*N_B = 0
+p408_k4_#13: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+p408_k4_#47: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+p408_k4_#50: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0

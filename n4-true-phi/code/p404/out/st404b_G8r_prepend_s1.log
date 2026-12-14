@@ -1,0 +1,5 @@
+# command: python p404/stack404.py CERT:p404/out/p404_certs.json:0:r prepend 1 12000 p404/out/st404b_G8r_prepend_s1.json p404/out/st404b_G8r_prepend_s1.log
+# started 2026-12-12 16:20:35
+seed CERT:p404/out/p404_certs.json:0:r N 18 exact game (reviewed) 2 own 2 U0 2
+done: evals 12000  time 367.0 s  best float game 2  hist {-15: 329, -14: 311, -13: 248, -12: 280, -11: 847, -10: 401, -9: 458, -8: 489, -7: 467, -6: 342, -5: 941, -4: 614, -3: 874, -2: 872, -1: 1865, 0: 1135, 1: 1515, 2: 12}  hits(game>=2) 0
+best state exact: reviewed 2 own {'own': 2, 'U0': 2}

@@ -1,0 +1,26 @@
+# cmd: 2026-12-13T01:36:46Z  /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/walkE417.py E 10 600 41723 out/starts417_nokill.json out/walkE_N10_s41723  > out/walkE_N10_s41723.stdout
+# cmd: code/walkE417.py E 10 600 41723 out/starts417_nokill.json out/walkE_N10_s41723
+# walkE417 mode E: N 10, 282 starts, wall 600 s, seed 41723, stale 300
+restart 20 (p407_20): end score (-3, 10) | evals 2581, accepted 733 mut + 63 reo, capped 0, 14 s | best so far (0, 16)
+restart 40 (p407_171): end score (0, 16) | evals 4497, accepted 1232 mut + 84 reo, capped 0, 24 s | best so far (0, 16)
+restart 60 (p407_101): end score (-3, 10) | evals 6262, accepted 1718 mut + 130 reo, capped 0, 33 s | best so far (0, 16)
+restart 80 (p407_5): end score (-3, 9) | evals 8206, accepted 2195 mut + 160 reo, capped 0, 44 s | best so far (0, 16)
+restart 100 (p408_27): end score (-3, 16) | evals 10365, accepted 2839 mut + 215 reo, capped 0, 56 s | best so far (0, 23)
+restart 120 (p407_150): end score (-2, 14) | evals 12423, accepted 3330 mut + 250 reo, capped 0, 67 s | best so far (0, 23)
+restart 140 (p407_124): end score (0, 16) | evals 14370, accepted 3872 mut + 299 reo, capped 0, 84 s | best so far (0, 23)
+restart 160 (p407_114): end score (-3, 10) | evals 16181, accepted 4303 mut + 333 reo, capped 0, 98 s | best so far (0, 23)
+restart 180 (p408_92): end score (-1, 18) | evals 18704, accepted 5071 mut + 395 reo, capped 0, 112 s | best so far (0, 23)
+Traceback (most recent call last):
+  File "/sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute/workdirs/wd_s2hybcdxbbzvx002vvqyr3xzwf/p417/code/walkE417.py", line 81, in <module>
+    sc = evaluate(c2); evals += 1
+  File "/sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute/workdirs/wd_s2hybcdxbbzvx002vvqyr3xzwf/p417/code/walkE417.py", line 48, in evaluate
+    s = cs(chi); t = n - 1; a = raw(s, t)
+  File "/sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute/workdirs/wd_s2hybcdxbbzvx002vvqyr3xzwf/p417/code/walkE417.py", line 36, in raw
+    r = subprocess.run([EXE, MODE, str(t), '50000000'], input='%d\n%s\n' % (N, s), capture_output=True, text=True); return r.stdout[:3]
+  File "/usr/lib/python3.10/subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "/usr/lib/python3.10/subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/usr/lib/python3.10/subprocess.py", line 1863, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+PermissionError: [Errno 13] Permission denied: '/sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute/workdirs/wd_s2hybcdxbbzvx002vvqyr3xzwf/p417/code/bb417'

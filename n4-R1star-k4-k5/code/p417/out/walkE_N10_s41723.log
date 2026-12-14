@@ -1,0 +1,11 @@
+# cmd: code/walkE417.py E 10 600 41723 out/starts417_nokill.json out/walkE_N10_s41723
+# walkE417 mode E: N 10, 282 starts, wall 600 s, seed 41723, stale 300
+restart 20 (p407_20): end score (-3, 10) | evals 2581, accepted 733 mut + 63 reo, capped 0, 14 s | best so far (0, 16)
+restart 40 (p407_171): end score (0, 16) | evals 4497, accepted 1232 mut + 84 reo, capped 0, 24 s | best so far (0, 16)
+restart 60 (p407_101): end score (-3, 10) | evals 6262, accepted 1718 mut + 130 reo, capped 0, 33 s | best so far (0, 16)
+restart 80 (p407_5): end score (-3, 9) | evals 8206, accepted 2195 mut + 160 reo, capped 0, 44 s | best so far (0, 16)
+restart 100 (p408_27): end score (-3, 16) | evals 10365, accepted 2839 mut + 215 reo, capped 0, 56 s | best so far (0, 23)
+restart 120 (p407_150): end score (-2, 14) | evals 12423, accepted 3330 mut + 250 reo, capped 0, 67 s | best so far (0, 23)
+restart 140 (p407_124): end score (0, 16) | evals 14370, accepted 3872 mut + 299 reo, capped 0, 84 s | best so far (0, 23)
+restart 160 (p407_114): end score (-3, 10) | evals 16181, accepted 4303 mut + 333 reo, capped 0, 98 s | best so far (0, 23)
+restart 180 (p408_92): end score (-1, 18) | evals 18704, accepted 5071 mut + 395 reo, capped 0, 112 s | best so far (0, 23)

@@ -1,0 +1,11 @@
+# command: python p412/famH412.py xcheck_game paths referee-batch15/referee-batch15-2026-12-12/inputs/kill398_k6.json referee-batch15/referee-batch15-2026-12-12/inputs/g2cert_k7.json   (cwd math-lab/)
+kill398_k6.json: k 6 N 14 U 37 (k^2 36) | cells with >= 4 crossing pairs: 13 | Phi_H 27 (status 0) -> Phi_H - k^2 = -9  | 0.0 s
+g2cert_k7.json: k 7 N 16 U 53 (k^2 49) | cells with >= 4 crossing pairs: 22 | Phi_H 35 (status 0) -> Phi_H - k^2 = -14  | 0.0 s
+SUMMARY xcheck_game: 2 paths | Phi_H > k^2 on 0 [] | max Phi_H - k^2 = -9 | Phi_H == k^2 on 0 | not optimal 0
+cell types (gap pattern | cyclic order of the crossing pairs, relative labels): count
+   1-111 | 0123 0134 0145 2345 : 4
+   11-11 | 0134 0145 1245 1234 : 25
+   111-1 | 0123 0145 1245 2345 : 3
+   11111 | 0123 0145 1245 1234 : 1
+   11111 | 0134 0145 1245 1234 : 1
+   11111 | 0134 0145 2345 1234 : 1

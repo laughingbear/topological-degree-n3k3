@@ -1,0 +1,2 @@
+# command: python p412/omdel412.py p408_7 p408/out/samples408_k4.json 7   (cwd math-lab/)   OM_TLIM=75.0
+samples408_k4.json#7: N 10 U 18 | D1om 3 (c_n 4; status 0, dual ub 3.0) all [3, 3, 3, 4, 6, 4, 4, 5, 5, 3] X 10 | D2om 5 (n-2 7; status 0, dual ub 5.0) all [6, 5, 6, 6, 8, 6, 6, 5, 5] X 10 | witnesses obey the edge rule: True True | 74 s

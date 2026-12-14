@@ -1,0 +1,5 @@
+# command: python p411/sum411.py   (cwd work/)
+thmC: 3 paths, 27 (path, arc) cases; single-window invariants (a window sum identically constant): {}; multi-window invariants: 0 []
+fails: 4 paths, 36 (path, arc) cases; single-window invariants (a window sum identically constant): {('N_B', '0'): 1}; multi-window invariants: 0 []
+p408k4: 100 paths, 900 (path, arc) cases; single-window invariants (a window sum identically constant): {('N_B', '0'): 2, ('N_F', '0'): 1, ('W2_F', '0'): 1}; multi-window invariants: 0 []
+rand10: 100 paths, 886 (path, arc) cases; single-window invariants (a window sum identically constant): {('N_F', '0'): 2, ('W2_F', '0'): 1, ('A_F', '0'): 3, ('W2_B', '0'): 2, ('W1_F', '0'): 1}; multi-window invariants: 0 []

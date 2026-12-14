@@ -1,0 +1,37 @@
+python p392/exact392.py p392/out/w392_N20_s405.json p392/out/ex392_N20_s405.json 1500
+0 {'i': 0, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+1 {'i': 1, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+2 {'i': 2, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+3 {'i': 3, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+4 {'i': 4, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 27, 'secs': 0.0}
+5 {'i': 5, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 27, 'secs': 0.0}
+6 {'i': 6, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 27, 'secs': 0.0}
+7 {'i': 7, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 27, 'secs': 0.0}
+8 {'i': 8, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 27, 'secs': 0.0}
+9 {'i': 9, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+10 {'i': 10, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+11 {'i': 11, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+12 {'i': 12, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+13 {'i': 13, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+14 {'i': 14, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+15 {'i': 15, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+16 {'i': 16, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+17 {'i': 17, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+18 {'i': 18, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+19 {'i': 19, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 28, 'secs': 0.0}
+20 {'i': 20, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+21 {'i': 21, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+22 {'i': 22, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+23 {'i': 23, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+24 {'i': 24, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+25 {'i': 25, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+26 {'i': 26, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+27 {'i': 27, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+28 {'i': 28, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+29 {'i': 29, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+30 {'i': 30, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+31 {'i': 31, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+32 {'i': 32, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+33 {'i': 33, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+34 {'i': 34, 'status': 'done', 'k': 9, 'U0': 0, 'ub': 0, 'game': -2, 'ntaus': 26, 'secs': 0.0}
+SUMMARY {"input": "p392/out/w392_N20_s405.json", "N": 20, "n_todo": 35, "n_done": 35, "game_hist": {"-2": 35}, "U0_hist": {"0": 35}, "kills": [], "other": {}}

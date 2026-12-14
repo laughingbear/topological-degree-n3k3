@@ -1,0 +1,7 @@
+# command: python p402/wind402.py p402/out/wind402.log
+g401_N22_s911      k 10 | U 103 (odd) | k^2 100 (even) | winding w = -1 (odd) |w|<=k True | U - k^2 = 3 | game 1 | parity LP 101.000
+g401_N22_s912      k 10 | U 107 (odd) | k^2 100 (even) | winding w = -1 (odd) |w|<=k True | U - k^2 = 7 | game 1 | parity LP 101.000
+g401_N24_s913      k 11 | U 128 (even) | k^2 121 (odd) | winding w =  2 (even) |w|<=k True | U - k^2 = 7 | game 1 | parity LP 122.000
+g401_N24_s914      k 11 | U 126 (even) | k^2 121 (odd) | winding w = -2 (even) |w|<=k True | U - k^2 = 5 | game 1 | parity LP 122.000
+P398 k6 kill       k  6 | U  37 (odd) | k^2  36 (even) | winding w =  1 (odd) |w|<=k True | U - k^2 = 1 | game 1 | parity LP 37.000
+batch14 k9 cert0   k  9 | U  86 (even) | k^2  81 (odd) | winding w =  0 (even) |w|<=k True | U - k^2 = 5 | game 1 | parity LP 82.000

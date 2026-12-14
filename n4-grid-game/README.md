@@ -4,6 +4,9 @@
 > batches 10–13 (`records/register-batch*.md`; the referees' reports and code are in `referee/`), which win over the frozen records
 > in `records/`. A separate cold review of this write-up (`referee/`) found it ready after fixes, which are applied. §7 reports evidence only and is labelled as such.
 > `python verify31.py` reruns the key finite checks (§9).
+>
+> **Erratum (2026-12-13):** "game ≤ 0" (and ≤ 1, ≤ 2) and Conjecture P are **false**: real paths have exact game 1, 2 and 3. R1\* is
+> not affected. See §7 of the thirty-second addendum, [n4-true-phi/](../n4-true-phi/README.md).
 
 Thirty-first addendum. **The main open question stays open: we do not know whether the game value below is ≤ 0 for every path.** The
 thirtieth addendum ([n4-parity-faces/](../n4-parity-faces/README.md)) showed that Conjecture R1\* — which would give the conjectured

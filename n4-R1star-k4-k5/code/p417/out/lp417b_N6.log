@@ -1,0 +1,4 @@
+# cmd: code/lp417b.py 6 out/all6.sample --log out/lp417b_N6.log
+records all6.sample N 6 (23808 chirotopes): {'S_trivial': 23594, 'X_trivial': 23806, 'S_lp': 214, 'S_cert_equals_lp': 214, 'X_lp': 2, 'X_cert_equals_lp': 2}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at chi=a6662 ; top of histogram {'-4': 3100, '-3': 2532, '-2': 2258, '-1': 768, '0': 108}
+   X    : max exact certified bound - B(n)   = 0 at chi=206c2 ; top of histogram {'-4': 13270, '-3': 4706, '-2': 4572, '-1': 1038, '0': 222}

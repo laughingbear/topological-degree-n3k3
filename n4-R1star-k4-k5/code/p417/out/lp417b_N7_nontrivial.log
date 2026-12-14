@@ -1,0 +1,4 @@
+# cmd: code/lp417b.py 7 out/nontriv7.eq --log out/lp417b_N7_nontrivial.log
+records nontriv7.eq N 7 (9496 chirotopes): {'S_lp': 9496, 'S_cert_equals_lp': 9496, 'X_trivial': 8688, 'X_lp': 808, 'X_cert_equals_lp': 808}
+   (A+Z): max exact certified bound - 2(n-2) = -1 at chi=656c20ec2 ; top of histogram {'-3': 888, '-2': 6768, '-1': 1840}
+   X    : max exact certified bound - B(n)   = 0 at chi=1406aa462 ; top of histogram {'-2': 40, '-1': 1656, '0': 7800}

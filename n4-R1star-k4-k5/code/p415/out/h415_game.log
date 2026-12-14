@@ -1,0 +1,10 @@
+# command: python p415/h415.py game game   (cwd work/)
+K6: k 6 U 37 | cells(>=4 crossing) 13 | Phi_H 27 (status 0) | k^2 36 | Phi_H - k^2 -9  | 0.1 s
+game2_k7: k 7 U 53 | cells(>=4 crossing) 22 | Phi_H 35 (status 0) | k^2 49 | Phi_H - k^2 -14  | 0.2 s
+game2_k8: k 8 U 68 | cells(>=4 crossing) 24 | Phi_H 48 (status 0) | k^2 64 | Phi_H - k^2 -16  | 0.3 s
+game3_k9: k 9 U 86 | cells(>=4 crossing) 32 | Phi_H 60 (status 0) | k^2 81 | Phi_H - k^2 -21  | 0.5 s
+K9c0: k 9 U 86 | cells(>=4 crossing) 26 | Phi_H 62 (status 0) | k^2 81 | Phi_H - k^2 -19  | 0.5 s
+s911: k 10 U 103 | cells(>=4 crossing) 31 | Phi_H 73 (status 0) | k^2 100 | Phi_H - k^2 -27  | 1.0 s
+s912: k 10 U 107 | cells(>=4 crossing) 29 | Phi_H 83 (status 0) | k^2 100 | Phi_H - k^2 -17  | 1.0 s
+s913: k 11 U 128 | cells(>=4 crossing) 29 | Phi_H 98 (status 0) | k^2 121 | Phi_H - k^2 -23  | 1.5 s
+s914: k 11 U 126 | cells(>=4 crossing) 32 | Phi_H 96 (status 0) | k^2 121 | Phi_H - k^2 -25  | 1.5 s

@@ -4,6 +4,9 @@
 > batches 6, 8 and 9 (`records/register-batch*.md`; the referees' reports and code are in `referee/`), which win over the frozen records
 > in `records/`. A separate cold review of this write-up (`referee/`) found it ready after fixes, which are applied.
 > `python verify30.py` reruns the key finite checks (§9).
+>
+> **Erratum (2026-12-13):** Conjecture P and its strengthenings P′ and P‴ stated here are **false** (Φ_P = 37 > 36 at k = 6 on a real
+> path). R1\* is not affected. See §7 of the thirty-second addendum, [n4-true-phi/](../n4-true-phi/README.md).
 
 Thirtieth addendum. The twenty-eighth addendum ([n4-vertex-calculus/](../n4-vertex-calculus/README.md), Corollary 28.10(c)) shows that
 **Conjecture R1\*** (x_v ≤ k² at every vertex, odd V = 2k + 3) would give the conjectured constant 1/8 for the degree on C(V,4). The

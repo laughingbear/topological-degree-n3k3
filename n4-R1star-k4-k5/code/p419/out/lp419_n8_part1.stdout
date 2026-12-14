@@ -1,0 +1,4 @@
+# cmd: p418/fable/code/lp417b.py 8 p419/out/n8_part1.dump --log p419/out/lp419_n8_part1.log
+records n8_part1.dump N 8 (7496 chirotopes): {'S_lp': 7496, 'S_cert_equals_lp': 7496, 'X_lp': 7496, 'X_cert_equals_lp': 7496}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at chi=5535659539d138 ; top of histogram {'-3': 215, '-2': 6031, '-4/3': 46, '-1': 1182, '0': 22}
+   X    : max exact certified bound - B(n)   = -2 at chi=ab4b59694aec48 ; top of histogram {'-3': 7327, '-5/2': 22, '-2': 147}

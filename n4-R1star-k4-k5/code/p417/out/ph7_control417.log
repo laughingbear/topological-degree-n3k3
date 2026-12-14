@@ -1,0 +1,8 @@
+# cmd: ph7_control417.py /mnt/user-data/folders/math-lab out/ph7_control417.log
+p408 k = 4: 100 paths, 100 with stored exact Phi_true; histogram of (certified LP bound - Phi_true): {0: 62, 1: 3, '4/3': 1, '8/5': 1, 2: 32, '14/5': 1}; histogram of (certified LP bound - exact Phi_edge): {0: 94, '4/5': 1, 1: 3, '4/3': 1, '8/5': 1}
+p407 k = 4: 180 paths, 180 with stored exact Phi_true; histogram of (certified LP bound - Phi_true): {0: 176, 1: 1, 2: 3}; histogram of (certified LP bound - exact Phi_edge): {0: 179, 1: 1}
+p408 k = 5: 100 paths, 100 with stored exact Phi_true; histogram of (certified LP bound - Phi_true): {0: 42, '2/3': 1, 1: 3, '3/2': 1, 2: 46, '5/2': 1, '20/7': 1, '32/9': 1, '31/8': 1, 4: 3}
+p407 k = 5: 180 paths, 180 with stored exact Phi_true; histogram of (certified LP bound - Phi_true): {0: 159, 1: 1, '4/3': 1, '8/5': 1, 2: 17, 4: 1}
+p408 k = 6: 40 paths, 40 with stored exact Phi_true; histogram of (certified LP bound - Phi_true): {0: 9, '3/2': 1, '8/5': 1, 2: 16, 3: 2, 4: 9, 6: 2}
+certificate rows by number of crossing members among the 4: {0: 2, 1: 7, 2: 61, 3: 212, 4: 1194} ; multipliers: {'1': 1189, '1/2': 93, '1/5': 35, '1/4': 32, '1/3': 25, '2/9': 18, '2/5': 15, '3/5': 11}
+# paths with a certified bound below Phi_true or Phi_edge: 0

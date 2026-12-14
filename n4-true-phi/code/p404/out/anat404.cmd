@@ -1,0 +1,1 @@
+python p404/anat404.py p404/out/anat404.json p404/out/anat404.log  (cwd work/, python = /sessions/mcp-5ebc7f6199a34bc8e1cfba4a/.claude-science/hosted/state/cc/454b5c165b2d7d41/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python)

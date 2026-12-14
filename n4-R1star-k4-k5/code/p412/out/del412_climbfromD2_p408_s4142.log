@@ -1,0 +1,6 @@
+# command: python p412/del412.py climbfrom climbfromD2_p408_s4142 4142 150 p408/out/samples408_k4.json   (cwd math-lab/)
+BEST (obj D2) (-3, -1, 14) from start #42 at step 1 restart 1 (0 s)
+BEST (obj D2) (-1, -2, 14) from start #85 at step 41 restart 2 (8 s)
+BEST (obj D2) (-1, 0, 18) from start #44 at step 84 restart 3 (18 s)
+BEST (obj D2) (-1, 1, 16) from start #32 at step 270 restart 7 (113 s)
+climbfrom seed 4142: 476 steps, 13 restarts, best (D1 - c_n, D2 - (n-2), U) = (-1, 1, 16)

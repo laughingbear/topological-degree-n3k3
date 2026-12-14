@@ -1,0 +1,8 @@
+python p404/flip404.py p404/out/g2cert_k7.json p404/out/flip404_k7.json p404/out/flip404_k7.log  (cwd work/)
+python p404/flip404.py p404/out/g2cert_k8.json p404/out/flip404_k8.json p404/out/flip404_k8.log  (cwd work/)
+python p404/flip404.py p404/out/g1cert_s911.json p404/out/flip404d_s911.json p404/out/flip404d_s911.log 1  (cwd work/)
+python p404/flip404.py p404/out/g1cert_K9c0.json p404/out/flip404d_K9c0.json p404/out/flip404d_K9c0.log 2  (cwd work/)
+python p404/flip404.py p404/out/g1cert_s914.json p404/out/flip404d_s914.json p404/out/flip404d_s914.log 2  (cwd work/)
+python p404/flip404.py p404/out/g1cert_K9c0.json p404/out/flip404d2_K9c0.json p404/out/flip404d2_K9c0.log 2  (cwd work/; rerun with retrying gordan)
+python p404/flip404.py p404/out/g1cert_s914.json p404/out/flip404d2_s914.json p404/out/flip404d2_s914.log 2  (cwd work/; rerun with retrying gordan)
+python p404/flip404.py p404/out/g3cert_k9.json p404/out/flip404_k9.json p404/out/flip404_k9.log 2  (cwd work/; game-3 path, U = 86)

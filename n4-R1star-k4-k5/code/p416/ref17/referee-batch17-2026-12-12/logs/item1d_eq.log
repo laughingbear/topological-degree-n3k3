@@ -1,0 +1,11 @@
+control P408 k4 #0: U 17 exact Phi_true 9, stored 9 OK
+control P408 k4 #7: U 18 exact Phi_true 12, stored 12 OK
+control P408 k4 #13: U 17 exact Phi_true 11, stored 11 OK
+control P408 k4 #32: U 16 exact Phi_true 12, stored 12 OK
+control P408 k4 #67: U 19 exact Phi_true 13, stored 13 OK
+equality path (s4161 entry 6): N 10 U 18 (k^2 = 16) | Phi_H exact 16 | own Phi_edge MILP 12 (status 0, dual bound 12.0)
+   no pattern with 0 flips is realisable (all 1 excluded by exact certificates)
+   no pattern with 1 flips is realisable (all 18 excluded by exact certificates)
+   no pattern with 2 flips is realisable (all 153 excluded by exact certificates)
+   exact Phi_true = 12 (witness h exact, every sign rechecked); so Phi_true < Phi_edge <= Phi_H = k^2 here
+   witness h = ['1000000', '-644855', '-112768', '684471', '1000000', '-124743', '-1000000', '1000000', '-453433', '601584']

@@ -1,0 +1,29 @@
+[
+{
+"name": "g2cert_k8.json",
+"k": 8,
+"N": 18,
+"U": 68,
+"ncell": 24,
+"phi_H": 48,
+"st": 0
+},
+{
+"name": "g3cert_k9.json",
+"k": 9,
+"N": 20,
+"U": 86,
+"ncell": 32,
+"phi_H": 60,
+"st": 0
+},
+{
+"name": "g1cert_s911.json",
+"k": 10,
+"N": 22,
+"U": 103,
+"ncell": 31,
+"phi_H": 73,
+"st": 0
+}
+]

@@ -1,0 +1,13 @@
+06:12:05 # command: python t423.py 10
+06:12:06 level u = 17 (need 1): 15 block certificates, 411 hard tables, 1 s
+06:12:06 level u = 18 (need 1): 15 block certificates, 15 hard tables, 0 s
+06:12:08 level u = 19 (need 2): 37 block certificates, 241 hard tables, 1 s
+06:12:08 level u = 20 (need 2): 25 block certificates, 30 hard tables, 0 s
+06:12:08 level u = 21 (need 3): 21 block certificates, 63 hard tables, 0 s
+06:12:09 level u = 22 (need 3): 12 block certificates, 11 hard tables, 0 s
+06:12:09 level u = 23 (need 4): 1 block certificates, 17 hard tables, 0 s
+06:12:09 level u = 24 (need 4): 1 block certificates, 4 hard tables, 0 s
+06:12:09 level u = 25 (need 5): 0 block certificates, 1 hard tables, 0 s
+06:12:09 level u = 26: UNSAT at once -> no table with U >= 26? checking atleast
+06:12:09 no table with U >= 26: done with levels
+06:12:09 t423p1: phase 1 only, exit

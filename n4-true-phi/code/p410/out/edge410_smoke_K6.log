@@ -1,0 +1,2 @@
+# command: python p410/edge410.py paths smoke_K6 p406/ref15/referee-batch15-2026-12-12/inputs/kill398_k6.json   (cwd work/)
+p406/ref15/referee-batch15-2026-12-12/inputs/kill398_k6.json: k 6 N 14 | U 37 (U - k^2 +1) | positive 4-sets 185, cycles 2144 (len>=4: 1338) | control c1 (200 random h) violations 0 | Phi_edge 25 (MILP status 0) -> Phi_edge - k^2 = -11  | 18 s

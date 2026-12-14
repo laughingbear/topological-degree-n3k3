@@ -1,0 +1,7 @@
+# cmd: code/ph6_lpmm417.py out/starts417.json out/ph6_lpmm417.log -+-+-+-+-+-+--+--+-+-+-+-++-+-+-++--+-+-++--+-+-+-+-+--+-+-+--+++-+--++-++++---++++---+-+--+-+-+--+++-+-+-++---+--+++--+
+obj R N 8 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-5.0: 37, -4.0: 17, -3.0: 16, -2.0: 32, -1.0: 101, 0.0: 85}
+obj R N 9 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-2.0: 54, -1.5: 1, -1.0: 52, -0.667: 2, -0.5: 1, 0.0: 103}
+obj R N 10 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-4.0: 4, -3.0: 33, -2.0: 37, -1.5: 1, -1.0: 90, 0.0: 62}
+obj V N 8 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-5.0: 42, -4.0: 13, -3.0: 16, -2.0: 32, -1.0: 96, 0.0: 89}
+obj V N 9 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-1.5: 1, -1.0: 48, -0.667: 2, -0.6: 1, -0.5: 2, 0.0: 103}
+obj V N 10 (288 chirotopes): max LP max-min - (n-2) = 0.0000 at thmC4; top of histogram {-1.5: 6, -1.333: 2, -1.286: 1, -1.25: 1, -1.0: 78, 0.0: 65}

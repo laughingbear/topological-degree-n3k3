@@ -1,0 +1,4 @@
+# command: python p409/peel409.py thmC:5 thmC_k5 3000   (cwd math-lab/)
+#0 thmC N 12: U 25 Phi 25 (B 25) | drop-last U 20 Phi 20 | drop-first U 20 Phi 20 | c 5 | P1end True P1start True | col n: m 5 T 5 e +0 slack 0 | row 1: m 5 T 5 e +0 slack 0 | 0.1 s
+summary thmC_k5: 1 paths solved; P1end fails 0, P1start fails 0, P1min fails 0
+done

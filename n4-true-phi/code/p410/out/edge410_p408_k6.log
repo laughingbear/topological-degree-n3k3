@@ -1,0 +1,25 @@
+# command: python p410/edge410.py p408 p408_k6 6   (cwd work/)
+p408_k6_#1: k 6 N 14 | U 37 (U - k^2 +1) | positive 4-sets 178, cycles 2072 (len>=4: 1369) | control c1 (200 random h) violations 0 | Phi_edge 25 (MILP status 0) -> Phi_edge - k^2 = -11 (Phi_true 25) | 48 s
+p408_k6_#4: k 6 N 14 | U 38 (U - k^2 +2) | positive 4-sets 184, cycles 2134 (len>=4: 1381) | control c1 (200 random h) violations 0 | Phi_edge 24 (MILP status 0) -> Phi_edge - k^2 = -12 (Phi_true 22) | 18 s
+p408_k6_#5: k 6 N 14 | U 37 (U - k^2 +1) | positive 4-sets 174, cycles 2032 (len>=4: 1253) | control c1 (200 random h) violations 0 | Phi_edge 23 (MILP status 0) -> Phi_edge - k^2 = -13 (Phi_true 23) | 18 s
+p408_k6_#9: k 6 N 14 | U 39 (U - k^2 +3) | positive 4-sets 187, cycles 2164 (len>=4: 1410) | control c1 (200 random h) violations 0 | Phi_edge 29 (MILP status 0) -> Phi_edge - k^2 = -7 (Phi_true 27) | 103 s
+p408_k6_#10: k 6 N 14 | U 38 (U - k^2 +2) | positive 4-sets 176, cycles 2052 (len>=4: 1383) | control c1 (200 random h) violations 0 | Phi_edge 24 (MILP status 0) -> Phi_edge - k^2 = -12 (Phi_true 20) | 23 s
+p408_k6_#11: k 6 N 14 | U 38 (U - k^2 +2) | positive 4-sets 184, cycles 2134 (len>=4: 1326) | control c1 (200 random h) violations 0 | Phi_edge 24 (MILP status 0) -> Phi_edge - k^2 = -12 (Phi_true 24) | 13 s
+p408_k6_#12: k 6 N 14 | U 38 (U - k^2 +2) | positive 4-sets 185, cycles 2144 (len>=4: 1390) | control c1 (200 random h) violations 0 | Phi_edge 24 (MILP status 0) -> Phi_edge - k^2 = -12 (Phi_true 20) | 241 s
+p408_k6_#14: k 6 N 14 | U 38 (U - k^2 +2) | positive 4-sets 179, cycles 2083 (len>=4: 1368) | control c1 (200 random h) violations 0 | Phi_edge 26 (MILP status 0) -> Phi_edge - k^2 = -10 (Phi_true 22) | 3 s
+p408_k6_#15: k 6 N 14 | U 37 (U - k^2 +1) | positive 4-sets 181, cycles 2103 (len>=4: 1388) | control c1 (200 random h) violations 0 | Phi_edge 27 (MILP status 0) -> Phi_edge - k^2 = -9 (Phi_true 25) | 22 s
+p408_k6_#17: k 6 N 14 | U 39 (U - k^2 +3) | positive 4-sets 165, cycles 1939 (len>=4: 1333) | control c1 (200 random h) violations 0 | Phi_edge 27 (MILP status 0) -> Phi_edge - k^2 = -9 (Phi_true 25) | 22 s
+p408_k6_#18: k 6 N 14 | U 40 (U - k^2 +4) | positive 4-sets 183, cycles 2124 (len>=4: 1348) | control c1 (200 random h) violations 0 | Phi_edge 26 (MILP status 0) -> Phi_edge - k^2 = -10 (Phi_true 26) | 14 s
+p408_k6_#19: k 6 N 14 | U 39 (U - k^2 +3) | positive 4-sets 174, cycles 2031 (len>=4: 1300) | control c1 (200 random h) violations 0 | Phi_edge 25 (MILP status 0) -> Phi_edge - k^2 = -11 (Phi_true 23) | 32 s
+p408_k6_#21: k 6 N 14 | U 39 (U - k^2 +3) | positive 4-sets 178, cycles 2073 (len>=4: 1304) | control c1 (200 random h) violations 0 | Phi_edge 23 (MILP status 0) -> Phi_edge - k^2 = -13 (Phi_true 21) | 6 s
+p408_k6_#22: k 6 N 14 | U 40 (U - k^2 +4) | positive 4-sets 180, cycles 2092 (len>=4: 1322) | control c1 (200 random h) violations 0 | Phi_edge 26 (MILP status 0) -> Phi_edge - k^2 = -10 (Phi_true 22) | 52 s
+p408_k6_#24: k 6 N 14 | U 41 (U - k^2 +5) | positive 4-sets 185, cycles 2144 (len>=4: 1344) | control c1 (200 random h) violations 0 | Phi_edge 25 (MILP status 0) -> Phi_edge - k^2 = -11 (Phi_true 23) | 16 s
+p408_k6_#25: k 6 N 14 | U 39 (U - k^2 +3) | positive 4-sets 186, cycles 2154 (len>=4: 1378) | control c1 (200 random h) violations 0 | Phi_edge 27 (MILP status 0) -> Phi_edge - k^2 = -9 (Phi_true 23) | 54 s
+p408_k6_#27: k 6 N 14 | U 42 (U - k^2 +6) | positive 4-sets 183, cycles 2124 (len>=4: 1402) | control c1 (200 random h) violations 0 | Phi_edge 26 (MILP status 0) -> Phi_edge - k^2 = -10 (Phi_true 26) | 17 s
+p408_k6_#29: k 6 N 14 | U 41 (U - k^2 +5) | positive 4-sets 186, cycles 2154 (len>=4: 1408) | control c1 (200 random h) violations 0 | Phi_edge 27 (MILP status 0) -> Phi_edge - k^2 = -9 (Phi_true 27) | 35 s
+p408_k6_#30: k 6 N 14 | U 41 (U - k^2 +5) | positive 4-sets 187, cycles 2164 (len>=4: 1405) | control c1 (200 random h) violations 0 | Phi_edge 25 (MILP status 0) -> Phi_edge - k^2 = -11 (Phi_true 23) | 75 s
+p408_k6_#31: k 6 N 14 | U 41 (U - k^2 +5) | positive 4-sets 177, cycles 2063 (len>=4: 1323) | control c1 (200 random h) violations 0 | Phi_edge 25 (MILP status 0) -> Phi_edge - k^2 = -11 (Phi_true 19) | 32 s
+p408_k6_#32: k 6 N 14 | U 44 (U - k^2 +8) | positive 4-sets 171, cycles 2001 (len>=4: 1356) | control c1 (200 random h) violations 0 | Phi_edge 24 (MILP status 0) -> Phi_edge - k^2 = -12 (Phi_true 24) | 26 s
+p408_k6_#34: k 6 N 14 | U 42 (U - k^2 +6) | positive 4-sets 182, cycles 2113 (len>=4: 1377) | control c1 (200 random h) violations 0 | Phi_edge 26 (MILP status 0) -> Phi_edge - k^2 = -10 (Phi_true 24) | 12 s
+p408_k6_#38: k 6 N 14 | U 44 (U - k^2 +8) | positive 4-sets 178, cycles 2073 (len>=4: 1413) | control c1 (200 random h) violations 0 | Phi_edge 28 (MILP status 0) -> Phi_edge - k^2 = -8 (Phi_true 24) | 3 s
+p408 k 6: 23 paths with U > k^2; Phi_edge > k^2 on 0; max Phi_edge - k^2 = -7; Phi_edge - Phi_true: [0, 2, 4, 6]

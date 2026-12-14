@@ -1,0 +1,47 @@
+# command: python p407/exact407.py p407/out/samples407_k5.json 3 4 3000   (cwd work/)
+#3 R None: U 5 (e -20) | Phi_true 5 (s 20) EXACT | R^4 5 | certs 0 | 0.1 s
+#7 R None: U 3 (e -22) | Phi_true 3 (s 22) EXACT | R^4 3 | certs 0 | 0.1 s
+#11 R None: U 4 (e -21) | Phi_true 4 (s 21) EXACT | R^4 4 | certs 0 | 0.1 s
+#15 R None: U 7 (e -18) | Phi_true 7 (s 18) EXACT | R^4 7 | certs 0 | 0.1 s
+#19 R None: U 6 (e -19) | Phi_true 6 (s 19) EXACT | R^4 6 | certs 0 | 0.1 s
+#23 R None: U 5 (e -20) | Phi_true 5 (s 20) EXACT | R^4 5 | certs 0 | 0.1 s
+#27 R None: U 2 (e -23) | Phi_true 2 (s 23) EXACT | R^4 2 | certs 0 | 0.1 s
+#31 R None: U 5 (e -20) | Phi_true 5 (s 20) EXACT | R^4 5 | certs 0 | 0.1 s
+#35 R None: U 3 (e -22) | Phi_true 3 (s 22) EXACT | R^4 3 | certs 0 | 0.1 s
+#39 R None: U 3 (e -22) | Phi_true 3 (s 22) EXACT | R^4 3 | certs 0 | 0.1 s
+#43 R None: U 7 (e -18) | Phi_true 5 (s 20) EXACT | R^4 5 | certs 1 | 0.1 s
+#47 R None: U 8 (e -17) | Phi_true 8 (s 17) EXACT | R^4 8 | certs 0 | 0.1 s
+#51 R None: U 7 (e -18) | Phi_true 7 (s 18) EXACT | R^4 7 | certs 0 | 0.1 s
+#55 R None: U 11 (e -14) | Phi_true 11 (s 14) EXACT | R^4 11 | certs 0 | 0.1 s
+#59 R None: U 4 (e -21) | Phi_true 4 (s 21) EXACT | R^4 4 | certs 0 | 0.1 s
+#63 S {'lam': 1.0, 'X_float': 15}: U 25 (e +0) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 32 | 1.0 s
+#67 S {'lam': 1.0, 'X_float': 14}: U 20 (e -5) | Phi_true 14 (s 11) EXACT | R^4 14 | certs 15 | 0.5 s
+#71 S {'lam': 1.0, 'X_float': 17}: U 23 (e -2) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 9 | 0.4 s
+#75 S {'lam': 1.0, 'X_float': 16}: U 20 (e -5) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 5 | 0.2 s
+#79 S {'lam': 1.0, 'X_float': 15}: U 29 (e +4) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 102 | 2.2 s
+#83 S {'lam': 1.0, 'X_float': 17}: U 27 (e +2) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 63 | 1.0 s
+#87 S {'lam': 1.0, 'X_float': 18}: U 18 (e -7) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 0 | 0.0 s
+#91 S {'lam': 1.0, 'X_float': 16}: U 18 (e -7) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 1 | 0.0 s
+#95 S {'lam': 1.0, 'X_float': 17}: U 25 (e +0) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 28 | 0.3 s
+#99 S {'lam': 1.0, 'X_float': 15}: U 15 (e -10) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 0 | 0.0 s
+#103 S {'lam': 1.0, 'X_float': 17}: U 23 (e -2) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 17 | 0.2 s
+#107 S {'lam': 1.0, 'X_float': 16}: U 24 (e -1) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 21 | 0.3 s
+#111 S {'lam': 1.0, 'X_float': 15}: U 23 (e -2) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 21 | 0.2 s
+#115 S {'lam': 1.0, 'X_float': 14}: U 26 (e +1) | Phi_true 14 (s 11) EXACT | R^4 14 | certs 93 | 1.0 s
+#119 S {'lam': 1.0, 'X_float': 16}: U 22 (e -3) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 4 | 0.1 s
+#123 C {'scale': 0.1}: U 15 (e -10) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 0 | 0.0 s
+#127 C {'scale': 0.1}: U 18 (e -7) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 0 | 0.0 s
+#131 C {'scale': 0.1}: U 16 (e -9) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 0 | 0.0 s
+#135 C {'scale': 0.1}: U 19 (e -6) | Phi_true 19 (s 6) EXACT | R^4 19 | certs 0 | 0.0 s
+#139 C {'scale': 0.1}: U 21 (e -4) | Phi_true 21 (s 4) EXACT | R^4 21 | certs 0 | 0.0 s
+#143 C {'scale': 0.1}: U 23 (e -2) | Phi_true 23 (s 2) EXACT | R^4 23 | certs 0 | 0.0 s
+#147 C {'scale': 0.1}: U 20 (e -5) | Phi_true 20 (s 5) EXACT | R^4 20 | certs 0 | 0.0 s
+#151 C {'scale': 0.1}: U 20 (e -5) | Phi_true 20 (s 5) EXACT | R^4 20 | certs 0 | 0.0 s
+#155 C {'scale': 0.1}: U 18 (e -7) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 0 | 0.0 s
+#159 C {'scale': 0.1}: U 22 (e -3) | Phi_true 22 (s 3) EXACT | R^4 22 | certs 0 | 0.0 s
+#163 C {'scale': 0.1}: U 18 (e -7) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 0 | 0.0 s
+#167 C {'scale': 0.1}: U 18 (e -7) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 0 | 0.0 s
+#171 C {'scale': 0.1}: U 18 (e -7) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 0 | 0.0 s
+#175 C {'scale': 0.1}: U 14 (e -11) | Phi_true 14 (s 11) EXACT | R^4 14 | certs 0 | 0.0 s
+#179 C {'scale': 0.1}: U 24 (e -1) | Phi_true 24 (s 1) EXACT | R^4 24 | certs 0 | 0.0 s
+done

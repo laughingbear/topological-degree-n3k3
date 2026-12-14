@@ -1,0 +1,4 @@
+# command: python p412/real412.py N9a p412/out/del412_climb_N9_s4122.json 11 D1 4140 3000   (cwd math-lab/)
+(a) LP status 2 (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible)): the stored witness eta is NOT a height pattern (float LP, not an exact certificate)
+(b) search: 3000 restarts, seed 4140, 34 s; local-max histogram of min_l D_l: [(-2, 21), (-1, 132), (0, 2239), (1, 384), (2, 224)]; best h exact: D = [2, 4, 3, 4, 4, 2, 2, 4, 4], min 2 vs budget 3 -> no realisable violation found; X(h) = 6
+    best h = ['0x1.dc68c4aea47eap+3', '0x1.1217b47850400p-8', '0x1.54b90d8daca86p+1', '-0x1.13441192d5865p+1', '0x1.7b5c2fbc9531cp+1', '-0x1.4d48ee0e1de9cp+3', '0x1.cec55bf766387p+2', '-0x1.aa5da3f0dd130p+0', '-0x1.09630b491a0cdp+2']

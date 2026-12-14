@@ -1,0 +1,5 @@
+# command: python p404/stack404.py K6 replace 1 200 p404/out/smoke404.json p404/out/smoke404.log
+# started 2026-12-12 16:12:46
+seed K6 N 14 exact game (reviewed) 1 own 1 U0 1
+done: evals 198  time 0.7 s  best float game -1  hist {-12: 7, -11: 6, -10: 10, -9: 3, -8: 8, -7: 7, -6: 22, -5: 17, -4: 45, -3: 36, -2: 8, -1: 29}  hits(game>=2) 0
+best state exact: reviewed -1 own {'own': -1, 'U0': -1}

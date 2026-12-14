@@ -1,0 +1,2 @@
+uniform rank-3 chirotopes on 6 labels: 23808 (of 2^20), 0.3 s
+N = 6, all chirotopes: max (D2 - (n-2)) = 0 [(V2) HOLDS; equality on 6]; max (D1 - c_n) = 0 [(V1) HOLDS; equality on 10]; max (Phi_edge - k^2) = 0; max (Phi_H - k^2) = 0; 18 s

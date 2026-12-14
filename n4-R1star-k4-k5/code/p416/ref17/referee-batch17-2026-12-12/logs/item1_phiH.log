@@ -1,0 +1,51 @@
+# item 1(b): exact Phi_H (integer branch and bound, phiH.c) and own MILP
+K6        k  6 N 14 U  37 cells 13 | Phi_H exact  27  MILP  27  claimed  27  k^2  36 | Phi_G(P412 def)  27 (claimed  27)  Phi_G(any 2x2)  27 | nodes 18  0.0 s
+game2_k7  k  7 N 16 U  53 cells 22 | Phi_H exact  35  MILP  35  claimed  35  k^2  49 | Phi_G(P412 def)  35 (claimed  35)  Phi_G(any 2x2)  35 | nodes 136  0.0 s
+game2_k8  k  8 N 18 U  68 cells 24 | Phi_H exact  48  MILP  48  claimed  48  k^2  64 | Phi_G(P412 def)  48 (claimed  48)  Phi_G(any 2x2)  48 | nodes 34  0.0 s
+game3_k9  k  9 N 20 U  86 cells 32 | Phi_H exact  60  MILP  60  claimed  60  k^2  81 | Phi_G(P412 def)  60 (claimed  60)  Phi_G(any 2x2)  60 | nodes 46  0.0 s
+K9c0      k  9 N 20 U  86 cells 26 | Phi_H exact  62  MILP  62  claimed  62  k^2  81 | Phi_G(P412 def)  64 (claimed  64)  Phi_G(any 2x2)  62 | nodes 320  0.0 s
+s911      k 10 N 22 U 103 cells 31 | Phi_H exact  73  MILP  73  claimed  73  k^2 100 | Phi_G(P412 def)  73 (claimed  73)  Phi_G(any 2x2)  73 | nodes 167  0.1 s
+s912      k 10 N 22 U 107 cells 29 | Phi_H exact  83  MILP  83  claimed  83  k^2 100 | Phi_G(P412 def)  85 (claimed  85)  Phi_G(any 2x2)  83 | nodes 355  0.1 s
+s913      k 11 N 24 U 128 cells 29 | Phi_H exact  98  MILP  98  claimed  98  k^2 121 | Phi_G(P412 def) 100 (claimed 100)  Phi_G(any 2x2)  98 | nodes 52  0.1 s
+s914      k 11 N 24 U 126 cells 32 | Phi_H exact  96  MILP  96  claimed  96  k^2 121 | Phi_G(P412 def)  98 (claimed  98)  Phi_G(any 2x2)  96 | nodes 267  0.1 s
+thmC k 3: N 8 U 9 cells 3 Phi_H exact 9 MILP 9 (k^2 9)  0.0 s
+thmC k 4: N 10 U 16 cells 5 Phi_H exact 16 MILP 16 (k^2 16)  0.0 s
+thmC k 5: N 12 U 25 cells 7 Phi_H exact 25 MILP 25 (k^2 25)  0.0 s
+thmC k 6: N 14 U 36 cells 9 Phi_H exact 36 MILP 36 (k^2 36)  0.0 s
+thmC k 7: N 16 U 49 cells 11 Phi_H exact 49 MILP 49 (k^2 49)  0.0 s
+thmC k 8: N 18 U 64 cells 13 Phi_H exact 64 MILP 64 (k^2 64)  0.0 s
+  sharpness p407_k4_#111: U 23 Phi_true 13 Phi_H 13 Phi_G(P412 def) 17 Phi_G(any 2x2 block) 13 [claimed P412: 17/18/17]
+p407 k 4: 180 paths | Phi_H > k^2 on 0 | = k^2 on 41 | differs from P412 json on 0 | exact != own MILP on 0 | Phi_H - Phi_true histogram {0: 173, 2: 7} | = k^2 with U > k^2: []
+p407 k 5: 180 paths | Phi_H > k^2 on 0 | = k^2 on 34 | differs from P412 json on 0 | exact != own MILP on 0 | Phi_H - Phi_true histogram {0: 155, 2: 24, 4: 1} | = k^2 with U > k^2: []
+  sharpness p408_k4_#67: U 19 Phi_true 13 Phi_H 15 Phi_G(P412 def) 17 Phi_G(any 2x2 block) 17 [claimed P412: 17/18/17]
+  sharpness p408_k4_#86: U 24 Phi_true 12 Phi_H 12 Phi_G(P412 def) 18 Phi_G(any 2x2 block) 12 [claimed P412: 17/18/17]
+p408 k 4: 100 paths | Phi_H > k^2 on 0 | = k^2 on 0 | differs from P412 json on 0 | exact != own MILP on 0 | Phi_H - Phi_true histogram {0: 56, 2: 40, 4: 4} | = k^2 with U > k^2: []
+p408 k 5: 100 paths | Phi_H > k^2 on 0 | = k^2 on 0 | differs from P412 json on 0 | exact != own MILP on 0 | Phi_H - Phi_true histogram {0: 41, 2: 40, 4: 16, 6: 3} | = k^2 with U > k^2: []
+p408 k 6: 40 paths | Phi_H > k^2 on 0 | = k^2 on 0 | differs from P412 json on 0 | exact != own MILP on 0 | Phi_H - Phi_true histogram {0: 7, 2: 14, 4: 14, 6: 5} | = k^2 with U > k^2: []
+TOTAL sample paths 600; Phi_H > k^2 on 0; = k^2 on 75
+# item 1(d): /home/claude/pkg/batch17-review-2026-12-12/run/p412/out/famH412_climbfrom_p408k4_s4161.json
+  entry 0: stored score [-8, 16] | U 16 Phi_H exact 8 MILP 8
+  entry 1: stored score [-7, 15] | U 15 Phi_H exact 9 MILP 9
+  entry 2: stored score [-6, 14] | U 14 Phi_H exact 10 MILP 10
+  entry 3: stored score [-3, 17] | U 17 Phi_H exact 13 MILP 13
+  entry 4: stored score [-1, 17] | U 17 Phi_H exact 15 MILP 15
+  entry 5: stored score [-1, 19] | U 19 Phi_H exact 15 MILP 15
+  entry 6: stored score [0, 18] | U 18 Phi_H exact 16 MILP 16
+# item 1(c): H-cells by shape; cyclic orders (positions inside T, up to rotation/reflection) per crossing subset
+  shape (2, 4): 1 crossing subsets seen; subsets with more than one cyclic order: 0
+     subset ((0, 1, 2, 3), (0, 1, 3, 4), (0, 1, 4, 5), (2, 3, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 3, 4), (0, 1, 4, 5), (2, 3, 4, 5))]
+  shape (3, 3): 1 crossing subsets seen; subsets with more than one cyclic order: 0
+     subset ((0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 3, 4), (1, 2, 4, 5)) -> orders [((0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 4, 5), (1, 2, 3, 4))]
+  shape (4, 2): 1 crossing subsets seen; subsets with more than one cyclic order: 0
+     subset ((0, 1, 2, 3), (0, 1, 4, 5), (1, 2, 4, 5), (2, 3, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 4, 5), (1, 2, 4, 5), (2, 3, 4, 5))]
+  shape (6,): 10 crossing subsets seen; subsets with more than one cyclic order: 0
+     subset ((0, 1, 2, 3), (0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 4, 5))]
+     subset ((0, 1, 2, 3), (0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 4, 5), (2, 3, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 4, 5), (2, 3, 4, 5))]
+     subset ((0, 1, 2, 3), (0, 1, 3, 4), (0, 1, 4, 5), (2, 3, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 3, 4), (0, 1, 4, 5), (2, 3, 4, 5))]
+     subset ((0, 1, 2, 3), (0, 1, 3, 4), (1, 2, 4, 5), (2, 3, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 3, 4), (2, 3, 4, 5), (1, 2, 4, 5))]
+     subset ((0, 1, 2, 3), (0, 1, 4, 5), (1, 2, 3, 4), (1, 2, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 4, 5), (1, 2, 4, 5), (1, 2, 3, 4))]
+     subset ((0, 1, 2, 3), (0, 1, 4, 5), (1, 2, 3, 4), (2, 3, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 4, 5), (2, 3, 4, 5), (1, 2, 3, 4))]
+     subset ((0, 1, 2, 3), (0, 1, 4, 5), (1, 2, 4, 5), (2, 3, 4, 5)) -> orders [((0, 1, 2, 3), (0, 1, 4, 5), (1, 2, 4, 5), (2, 3, 4, 5))]
+     subset ((0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 3, 4), (1, 2, 4, 5)) -> orders [((0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 4, 5), (1, 2, 3, 4))]
+     subset ((0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 3, 4), (2, 3, 4, 5)) -> orders [((0, 1, 3, 4), (0, 1, 4, 5), (2, 3, 4, 5), (1, 2, 3, 4))]
+     subset ((0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 4, 5), (2, 3, 4, 5)) -> orders [((0, 1, 3, 4), (0, 1, 4, 5), (1, 2, 4, 5), (2, 3, 4, 5))]

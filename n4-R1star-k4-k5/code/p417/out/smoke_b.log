@@ -1,0 +1,56 @@
+# cmd: code/walk417.py b 6 1 out/starts417_nokill.json out/smoke_b 50
+# walk417 mode b: N 10, 282 starts (2 priority), wall 6 s, seed 1, stale 50
+start thmC4: score (0, 16) info 16
+restart 1 (thmC4): end score (0, 16) | evals 15, accepted 0 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 0 s | best so far (0, 16)
+start eq_s4161_U18: score (-4, 18) info 12
+restart 2 (eq_s4161_U18): end score (-4, 20) | evals 33, accepted 3 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1 s | best so far (0, 16)
+start p407_44: score (-12, 4) info 4
+restart 3 (p407_44): end score (-11, 5) | evals 53, accepted 10 mut + 6 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1 s | best so far (0, 16)
+start p407_122: score (0, 16) info 16
+restart 4 (p407_122): end score (0, 16) | evals 63, accepted 10 mut + 6 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1 s | best so far (0, 16)
+start p407_103: score (-6, 18) info 10
+restart 5 (p407_103): end score (-6, 18) | evals 74, accepted 11 mut + 6 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1 s | best so far (0, 16)
+start p408_17: score (-6, 18) info 10
+restart 6 (p408_17): end score (-6, 18) | evals 86, accepted 14 mut + 6 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 2 s | best so far (0, 16)
+start p407_53: score (-14, 2) info 2
+restart 7 (p407_53): end score (-12, 4) | evals 102, accepted 19 mut + 7 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 2 s | best so far (0, 16)
+start p407_63: score (-6, 16) info 10
+restart 8 (p407_63): end score (-6, 16) | evals 116, accepted 26 mut + 8 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 2 s | best so far (0, 16)
+start p408_76: score (-6, 18) info 10
+restart 9 (p408_76): end score (-5, 17) | evals 138, accepted 29 mut + 8 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 2 s | best so far (0, 16)
+start p407_133: score (0, 16) info 16
+restart 10 (p407_133): end score (0, 16) | evals 149, accepted 29 mut + 8 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 3 s | best so far (0, 16)
+start p407_14: score (-16, 0) info 0
+restart 11 (p407_14): end score (-14, 2) | evals 174, accepted 44 mut + 16 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 3 s | best so far (0, 16)
+start p407_105: score (-4, 16) info 12
+restart 12 (p407_105): end score (-4, 16) | evals 192, accepted 46 mut + 16 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 3 s | best so far (0, 16)
+start p408_38: score (-4, 18) info 12
+restart 13 (p408_38): end score (-4, 18) | evals 205, accepted 49 mut + 16 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 3 s | best so far (0, 16)
+start p407_118: score (-5, 19) info 11
+restart 14 (p407_118): end score (-5, 19) | evals 221, accepted 54 mut + 16 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 3 s | best so far (0, 16)
+start p407_15: score (-13, 3) info 3
+restart 15 (p407_15): end score (-8, 10) | evals 250, accepted 67 mut + 18 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, 16)
+start p407_13: score (-16, 0) info 0
+restart 16 (p407_13): end score (-6, 10) | evals 280, accepted 74 mut + 23 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, 16)
+start p407_116: score (-4, 14) info 12
+restart 17 (p407_116): end score (-4, 14) | evals 295, accepted 82 mut + 23 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, 16)
+start p407_159: score (-3, 13) info 13
+restart 18 (p407_159): end score (-3, 13) | evals 305, accepted 84 mut + 23 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, 16)
+start p408_71: score (-5, 15) info 11
+restart 19 (p408_71): end score (-5, 15) | evals 317, accepted 87 mut + 23 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, 16)
+start p407_102: score (-1, 15) info 15
+restart 20 (p407_102): end score (-1, 15) | evals 326, accepted 90 mut + 23 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, 16)
+start p407_138: score (0, 16) info 16
+restart 21 (p407_138): end score (0, 16) | evals 341, accepted 90 mut + 23 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 5 s | best so far (0, 16)
+start p407_49: score (-12, 4) info 4
+restart 22 (p407_49): end score (-8, 8) | evals 362, accepted 96 mut + 31 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 5 s | best so far (0, 16)
+start p407_78: score (-6, 14) info 10
+restart 23 (p407_78): end score (-4, 14) | evals 384, accepted 102 mut + 31 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 5 s | best so far (0, 16)
+start p408_6: score (-5, 17) info 11
+restart 24 (p408_6): end score (-5, 17) | evals 403, accepted 106 mut + 31 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 5 s | best so far (0, 16)
+start p408_12: score (-6, 16) info 10
+restart 25 (p408_12): end score (-6, 16) | evals 420, accepted 112 mut + 31 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 6 s | best so far (0, 16)
+start p407_58: score (-14, 2) info 2
+restart 26 (p407_58): end score (-13, 3) | evals 424, accepted 113 mut + 33 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 6 s | best so far (0, 16)
+# done mode b seed 1: 26 restarts, 424 evaluations, accepted 113 mutations + 33 reorientations, discarded {'status': 0, 'recheck': 0, 'cells': 0}, violation candidates 0, accepted states with score >= 0: 0; histogram of first score component {-16: 16, -15: 3, -14: 24, -13: 13, -12: 32, -11: 17, -10: 29, -9: 28, -8: 69, -7: 53, -6: 59, -5: 23, -4: 35, -3: 4, -2: 5, -1: 10, 0: 4}; best (0, 16) from thmC4 info 16
+# best chirotope (triples in lex order): +-+-+-+-+-+-+-++-+-+-+-+-++-+-+-++-+-+-+-+--+-+-+-+-+--+-+-+--+-+-+-+-+-+-++-+-+-++-+-+-+--+-+-+--+-+-+-+-++-+-+--+-+-+-

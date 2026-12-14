@@ -1,0 +1,14 @@
+23:30:55 # command: python p416/h416.py climb B2 4 4164 2 samples   (cwd work/)   pid 13
+23:30:55 fresh start
+23:30:55 start paths: 280 sample paths
+23:30:55 record: Phi_H 9 (k^2 16), U 15, step 1, restart 1
+23:30:55 record: Phi_H 11 (k^2 16), U 17, step 3, restart 1
+23:30:55 record: Phi_H 12 (k^2 16), U 16, step 23, restart 1
+23:30:55 record: Phi_H 13 (k^2 16), U 17, step 56, restart 1
+23:31:00 record: Phi_H 13 (k^2 16), U 19, step 286, restart 1
+23:31:26 record: Phi_H 14 (k^2 16), U 14, step 1761, restart 3
+23:31:26 record: Phi_H 15 (k^2 16), U 15, step 1764, restart 3
+23:34:22 record: Phi_H 15 (k^2 16), U 17, step 16945, restart 22
+23:34:25 Phi_H = k^2 with U = 18 (> k^2)
+23:34:25 record: Phi_H 16 (k^2 16), U 18, step 17079, restart 22
+01:30:55 END: steps 786558, restarts 893, best (Phi_H, U) [16, 18], violations 0, Phi_H = k^2 with U > k^2 at U = [18]

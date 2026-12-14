@@ -1,0 +1,8 @@
+# command: python dend424.py sum 1   (cwd work/p423)
+tables done 793 of 793 (twice: 0); chirotopes 28649 (expected 28,649)
+(D-end) failures (no end with Phi_LP(g) - Phi_LP(minor) <= 7): 0
+largest min(dL, dR) 6.333333 (chi 0x55ab5168cd4ae97354b46697353338, table 780); chirotopes with dL or dR within 1e-4 of 7: 2076
+ends that work: some 28649, both 28649, left 28649
+rule R_small (every chosen end works): 28649; (some chosen end works): 28649
+rule R_outer (every chosen end works): 28649; (some chosen end works): 28649
+histogram of min(dL, dR): 3.0:1016, 3.333:4, 3.667:24, 4.0:7092, 4.25:2, 4.333:82, 4.5:18, 4.667:2831, 4.8:2, 4.857:18, 5.0:5962, 5.143:24, 5.2:2, 5.333:139, 5.4:24, 5.5:418, 5.6:4, 5.667:283, 5.833:224, 6.0:10359, 6.333:121

@@ -1,0 +1,38 @@
+[
+{
+"name": "g1cert_s912.json",
+"k": 10,
+"N": 22,
+"U": 107,
+"ncell": 29,
+"phi_H": 83,
+"st": 0
+},
+{
+"name": "g1cert_s913.json",
+"k": 11,
+"N": 24,
+"U": 128,
+"ncell": 29,
+"phi_H": 98,
+"st": 0
+},
+{
+"name": "g1cert_s914.json",
+"k": 11,
+"N": 24,
+"U": 126,
+"ncell": 32,
+"phi_H": 96,
+"st": 0
+},
+{
+"name": "g1cert_K9c0.json",
+"k": 9,
+"N": 20,
+"U": 86,
+"ncell": 26,
+"phi_H": 62,
+"st": 0
+}
+]

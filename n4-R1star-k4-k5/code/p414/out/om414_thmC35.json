@@ -1,0 +1,38 @@
+[
+{
+"name": "ThmC_k3",
+"k": 3,
+"U": 9,
+"phi_true": 9,
+"phi_edge": null,
+"phi_om": 9,
+"status": 0,
+"ub": 9.0,
+"c1p": 0,
+"edge_viol": 0
+},
+{
+"name": "ThmC_k4",
+"k": 4,
+"U": 16,
+"phi_true": 16,
+"phi_edge": null,
+"phi_om": 16,
+"status": 0,
+"ub": 16.0,
+"c1p": 0,
+"edge_viol": 0
+},
+{
+"name": "ThmC_k5",
+"k": 5,
+"U": 25,
+"phi_true": 25,
+"phi_edge": null,
+"phi_om": 25,
+"status": 0,
+"ub": 25.0,
+"c1p": 0,
+"edge_viol": 0
+}
+]

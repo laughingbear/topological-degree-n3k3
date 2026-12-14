@@ -1,0 +1,13 @@
+# command: python p415/h415.py gridsep grid   (cwd work/)   GRID_SEPARATE=1
+P408 k4 #67: Phi_G 17 (grid cells 1, status 0) | k^2 16
+P408 k4 #86: Phi_G 18 (grid cells 10, status 0) | k^2 16
+P407 k4 #111: Phi_G 17 (grid cells 8, status 0) | k^2 16
+K6: Phi_G 27 (grid cells 9, status 0) | k^2 36
+game2_k7: Phi_G 35 (grid cells 16, status 0) | k^2 49
+game2_k8: Phi_G 48 (grid cells 17, status 0) | k^2 64
+game3_k9: Phi_G 60 (grid cells 24, status 0) | k^2 81
+K9c0: Phi_G 64 (grid cells 23, status 0) | k^2 81
+s911: Phi_G 73 (grid cells 29, status 0) | k^2 100
+s912: Phi_G 85 (grid cells 24, status 0) | k^2 100
+s913: Phi_G 100 (grid cells 26, status 0) | k^2 121
+s914: Phi_G 98 (grid cells 29, status 0) | k^2 121

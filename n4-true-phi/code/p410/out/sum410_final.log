@@ -1,0 +1,16 @@
+# command: python p410/sum410_final.py   (cwd work/)
+thmC: 4 paths, 4 optimal | control c1 violations 0
+rand3: 200 paths, 200 optimal | control c1 violations 0
+   Theorem C: k 3: Phi_edge 9 = k^2, k 4: Phi_edge 16 = k^2, k 5: Phi_edge 25 = k^2, k 6: Phi_edge 36 = k^2
+   random k = 3: max Phi_edge 7 over 200
+p408_k4: 61 paths (U > k^2), 61 optimal | c1 violations 0 | Phi_edge > k^2 on 0 | max Phi_edge - k^2 = -3 | Phi_edge - Phi_true: [(0, 41), (2, 20)]
+p408_k5: 69 paths (U > k^2), 69 optimal | c1 violations 0 | Phi_edge > k^2 on 0 | max Phi_edge - k^2 = -3 | Phi_edge - Phi_true: [(0, 31), (2, 35), (4, 3)]
+p408_k6+late: 25 paths (U > k^2), 25 optimal | c1 violations 0 | Phi_edge > k^2 on 0 | max Phi_edge - k^2 = -7 | Phi_edge - Phi_true: [(0, 7), (2, 10), (4, 6), (6, 2)]
+game-era and s911 paths (best of the 600 s run and the 3600 s rerun):
+   p406/ref15/referee-batch15-2026-12-12/inputs/kill398_k6.json: k 6 U 37 | Phi_edge = 25 OPTIMAL | k^2 - Phi_edge = 11
+   p405/fable/out/g2cert_k7.json: k 7 U 53 | Phi_edge = 33 OPTIMAL | k^2 - Phi_edge = 16
+   p405/fable/out/g2cert_k8.json: k 8 U 68 | 16 <= Phi_edge <= 44 (time limit; dual bound) | k^2 - upper bound = 20
+   p405/fable/out/g3cert_k9.json: k 9 U 86 | 12 <= Phi_edge <= 56 (time limit; dual bound) | k^2 - upper bound = 25
+   p403/out/p401_certs.json:0: k 10 U 103 | 1 <= Phi_edge <= 71 (time limit; dual bound) | k^2 - upper bound = 29
+Paths where the edge rule does NOT certify Phi <= k^2: none
+TOTAL optimal test paths with Phi_edge > k^2: 0

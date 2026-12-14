@@ -1,0 +1,5 @@
+PASS 1 Lemma 33.2 (4-term form)  8176 cyclic sequences, lengths 4..12
+PASS 2 chirotopes on 5 labels; positive 4-subsets per 5-set in {0, 2}  384 chirotopes, counts [0, 2]
+PASS 3 chirotopes on 6 labels  23808 (11904 with chi(012) = +); every 5-set has 0 or 2 positive 4-subsets
+PASS 4 B(2k+1) = k^2, B(n) - B(n-2) = n - 2
+ALL CHECKS PASSED

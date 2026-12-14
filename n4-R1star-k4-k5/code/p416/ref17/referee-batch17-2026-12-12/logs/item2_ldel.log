@@ -1,0 +1,5 @@
+(a) uniform rank-3 chirotopes on 5 labels: 384 of 1024 sign vectors satisfy the 3-term GP relations
+    violations of (count: 0 or 2 positive 4-subsets per 5-set; <= 2 of the three pairs) or (signs): 0
+    pattern histogram (case, which of (j,l),(j,l+1),(j,ch) cross): {('A', (False, False, False)): 276, ('A', (False, False, True)): 24, ('A', (False, True, False)): 24, ('A', (False, True, True)): 12, ('A', (True, False, False)): 24, ('A', (True, False, True)): 12, ('A', (True, True, False)): 12, ('B', (False, False, False)): 276, ('B', (False, False, True)): 24, ('B', (False, True, False)): 24, ('B', (False, True, True)): 12, ('B', (True, False, False)): 24, ('B', (True, False, True)): 12, ('B', (True, True, False)): 12}
+(b) random paths N = 6..12 (420): cases 14280, violations 0; exactly one of three crossing: 2654 cases, of which 1863 at an arc j that is not a path end
+    600 sample paths: cases 36320, violations 0; exactly one crossing: 15668, of which 11916 at non-end arcs

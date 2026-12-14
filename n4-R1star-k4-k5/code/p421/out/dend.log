@@ -1,0 +1,8 @@
+N=7 (U>=7): 808 structures (808 with U > B) in scope; all LP values exact (certificate = primal) on 808 | (D-end) some-end fails: 0 (U > B: 0) | both-ends fails: 0 (U > B: 0) | max over U > B of min-end difference - (n-2): -1
+stored N<=10: 288 structures (76 with U > B) in scope; all LP values exact (certificate = primal) on 288 | (D-end) some-end fails: 0 (U > B: 0) | both-ends fails: 1 (U > B: 0) | max over U > B of min-end difference - (n-2): 0
+31 s
+stored N=12: 280 structures (78 with U > B) in scope; all LP values exact (certificate = primal) on 280 | (D-end) some-end fails: 0 (U > B: 0) | both-ends fails: 1 (U > B: 1) | max over U > B of min-end difference - (n-2): 0
+N=8 (U>=10): 28985 structures (28985 with U > B) in scope; all LP values exact (certificate = primal) on 28985 | (D-end) some-end fails: 0 (U > B: 0) | both-ends fails: 0 (U > B: 0) | max over U > B of min-end difference - (n-2): 0
+324 s
+N=8: histogram of (min-end difference - (n-2)): [('-1', 14678), ('-1/2', 112), ('-2', 14038), ('-3', 76), ('0', 81)]
+N=8: histogram of (max-end difference - (n-2)): [('-1', 28720), ('-1/2', 112), ('-2', 46), ('0', 107)]

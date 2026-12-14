@@ -1,6 +1,23 @@
 # The maximal topological degree for n = k = 3
 
-> **New (2026-12-11, thirty-first addendum): the grid game — Conjecture P reduces to a finite labelling game.** Proposition R:
+> **New (2026-12-13, thirty-third addendum): R1\* is proved at V = 11 and V = 13 (k = 4, 5).** Conjecture R1\* (x_v ≤ k² at every
+> vertex; at every odd V it would give the constant 1/8 on C(V,4)) now holds at V = 7, 9, 11 and 13. The proof goes through a chain of
+> relaxations of the true quantity down to a linear program (E_LP), with three short lemmas (the edge rule is the ±1 points of a
+> polytope; LP duality gives exact certificates; the LP passes to minors), and is then exhaustive over all uniform rank-3 chirotopes on
+> 10 and 12 labels: every UNSAT has a DRAT proof checked by drat-trim and every LP bound an exact rational certificate. Also: the
+> deletion lemma, a three-shape classification of cells, and four refuted stronger statements. No new degree values (deg ≤ D(V) was
+> already known for V ≤ 15). Cold-reviewed in four batches; write-up reviewed. No novelty is claimed. See
+> [n4-R1star-k4-k5/](n4-R1star-k4-k5/README.md).
+
+> **New (2026-12-13, thirty-second addendum): Conjecture P and "game ≤ 0" are false; R1\* survives on every counterexample; erratum
+> to the thirtieth and thirty-first addenda.** On real paths the parity LP exceeds k² (Φ_P = 37 > 36 at k = 6) and the grid game reaches
+> exact values 1, 2 and 3, so neither relaxation can prove R1\*. On every one of these paths the true quantity Φ_true is at most k² by
+> exact certificates (Φ_true = 21 against k² = 36 at k = 6). Φ_true ≤ k² + 1 for every path would already give the constant 1/8, and
+> the edge rule is proved to be a valid relaxation, which the thirty-third addendum builds on. Cold-reviewed in three batches;
+> write-up reviewed. No novelty is claimed. See [n4-true-phi/](n4-true-phi/README.md).
+
+> **New (2026-12-11, thirty-first addendum): the grid game — Conjecture P reduces to a finite labelling game.** *(Erratum 2026-12-13:
+> "game ≤ 0" and Conjecture P are false; see the thirty-second addendum.)* Proposition R:
 > for every generic planar path of N = 2k + 2 vectors (and every uniform rank-3 chirotope), the parity-face LP Φ_P is at most
 > k² + (value of a grid game), whose cost is read from two finite tables, each exhaustive over all 23,808 face chirotopes. So "game
 > value ≤ 0 for every path" would imply Conjecture P, R1\* and the constant 1/8 on cyclic 4-polytopes. The window row of the game
@@ -11,7 +28,7 @@
 > [n4-grid-game/](n4-grid-game/README.md).
 
 > **New (2026-12-11, thirtieth addendum): parity faces — R1\* on the family Z_k for every k, two new proofs at V = 9, and the local
-> layer of a grid argument.** Conjecture R1\* (x_v ≤ k² at every vertex) would give the constant 1/8 on C(V,4). It is proved on the
+> layer of a grid argument.** *(Erratum 2026-12-13: Conjecture P is false; see the thirty-second addendum.)* Conjecture R1\* (x_v ≤ k² at every vertex) would give the constant 1/8 on C(V,4). It is proved on the
 > family Z_k for every k (the family with the most crossing pairs known; bound k² − k + 1), and at V = 9 by two short lists of
 > weight-1 linear certificates. The bounding LP can be restricted to one "parity face" per tile; two parity faces share at most one
 > facet, and only grid neighbours do (Lemma G), so a proof of R1\* becomes a pricing rule on a k × k grid. The local layer of such an

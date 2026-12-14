@@ -1,0 +1,19 @@
+# command: python p404/stack404.py CERT:p404/out/p404_certs.json:0 prepend 3 12000 p404/out/st404b_G8_prepend_s3.json p404/out/st404b_G8_prepend_s3.log
+# started 2026-12-12 16:34:52
+seed CERT:p404/out/p404_certs.json:0 N 18 exact game (reviewed) 2 own 2 U0 2
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5130
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5133
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5134
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5142
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5145
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5146
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5175
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5176
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5183
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5195
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5196
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5206
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5229
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5234
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5239
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5250

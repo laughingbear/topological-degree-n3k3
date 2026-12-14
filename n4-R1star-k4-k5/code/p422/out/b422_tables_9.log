@@ -1,0 +1,3 @@
+# command: python b422.py tables 9   (cwd p422/)
+N = 9: 2639 crossing tables with U > 12 (2 s; 10417 GP clauses + crossing clauses, solver cadical153, cardinality seqcounter)
+(b) N = 9: own 2639, P421 2639, equal as sets: True (only own 0, only P421 0)

@@ -1,0 +1,35 @@
+# command: python p404/stack404.py CERT:p404/out/p404_certs.json:0 prepend 2 12000 p404/out/st404b_G8_prepend_s2.json p404/out/st404b_G8_prepend_s2.log
+# started 2026-12-12 16:26:43
+seed CERT:p404/out/p404_certs.json:0 N 18 exact game (reviewed) 2 own 2 U0 2
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5878
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5915
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5924
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5929
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 5943
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6001
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6002
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6036
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6047
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6051
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6086
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6088
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6098
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6100
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6118
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6168
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6196
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6221
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6255
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 6258
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7543
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7559
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7561
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7566
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7576
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7577
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7597
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7603
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7608
+HIT float game 3 exact reviewed 3 own {'own': 3, 'U0': 3} at eval 7613
+done: evals 12000  time 442.5 s  best float game 3  hist {-15: 832, -14: 341, -13: 224, -12: 218, -11: 547, -10: 442, -9: 306, -8: 414, -7: 535, -6: 614, -5: 754, -4: 483, -3: 876, -2: 1198, -1: 1043, 0: 1169, 1: 491, 2: 1344, 3: 169}  hits(game>=2) 30
+best state exact: reviewed 3 own {'own': 3, 'U0': 3}

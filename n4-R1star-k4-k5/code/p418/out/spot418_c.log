@@ -1,0 +1,10 @@
+# command: python p418/spot418.py c   (cwd work/)
+N 9: (i) chirotope of the realisation equals the logged string: True (len 84)
+N 9: (ii) crossing pairs equal: True; iota signs equal: True; U 12; positive 4-sets 30; cells 74
+N 9: (iii) edge-rule eta with the logged m exists: True; max sign changes over 74 cells (direct count) 2; fixed values kept True
+N 9: (iv) A = 7, Z = 7, X = 10, budget n - 2 = 6 -> R-end violated: True
+N 10: (i) chirotope of the realisation equals the logged string: True (len 120)
+N 10: (ii) crossing pairs equal: True; iota signs equal: True; U 18; positive 4-sets 48; cells 179
+N 10: (iii) edge-rule eta with the logged m exists: True; max sign changes over 179 cells (direct count) 2; fixed values kept True
+N 10: (iv) A = 8, Z = 8, X = 12, budget n - 2 = 7 -> R-end violated: True
+done

@@ -1,0 +1,9 @@
+13:00:45 # command: python t423e.py 12 40 0
+13:00:46 checkpoint out/t423e_12_part0.jsonl: 0 tables already done
+13:00:46 part 0/40: 903 hard tables
+13:00:46   hard table 1/903: chirotopes certified 1 (solver calls 1), 0 s
+13:12:21   hard table 201/903: chirotopes certified 15462 (solver calls 15462), 696 s
+13:16:35   hard table 401/903: chirotopes certified 20990 (solver calls 20990), 950 s
+13:20:20   hard table 601/903: chirotopes certified 25735 (solver calls 25735), 1174 s
+13:23:26   hard table 801/903: chirotopes certified 29570 (solver calls 29570), 1360 s
+13:24:44 N = 12: hard-table chirotope classes certified 31199 (solver calls 31199); max exact LP bound 22 (chi 0xaa9ac535a9b4e769d652b258caaad4da7352b258caab56a952ab52a, U 26); LP > B(n) = 25 on 0; 1439 s

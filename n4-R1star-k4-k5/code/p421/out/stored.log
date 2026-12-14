@@ -1,0 +1,32 @@
+kill           N 10: 5 structures, 5 with need>0 | P_pack fails 0 | grid-only fails 5 | A-only fails 5 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 1, min nu-need 1 | U-2nu* = LP on 5 of 5
+samples408_k4  N 10: 100 structures, 61 with need>0 | P_pack fails 0 | grid-only fails 1 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 2 / 2 | max need 4, min nu-need 0 | U-2nu* = LP on 97 of 100
+samples407_k4  N 10: 180 structures, 9 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 4, min nu-need 0 | U-2nu* = LP on 180 of 180
+samples408_k5  N 12: 100 structures, 69 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 2 / 2 | max need 5, min nu-need 0 | U-2nu* = LP on 87 of 100
+samples407_k5  N 12: 180 structures, 9 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 3, min nu-need 0 | U-2nu* = LP on 177 of 180
+Rend_viol_N10  N 10: 1 structures, 1 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 1, min nu-need 2 | U-2nu* = LP on 1 of 1
+Rend_viol_N9   N 9: 1 structures, 0 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 1 / 0 | max need 0, min nu-need 1 | U-2nu* = LP on 1 of 1
+S_viol_N10     N 10: 1 structures, 0 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 0, min nu-need 2 | U-2nu* = LP on 1 of 1
+samples408_k6  N 14: 40 structures, 25 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 4, min nu-need 0 | U-2nu* = LP on 0 of 0
+K6             N 14: 1 structures, 1 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 1, min nu-need 4 | U-2nu* = LP on 0 of 1
+game2k7        N 16: 1 structures, 1 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 2, min nu-need 7 | U-2nu* = LP on 0 of 1
+game2k8        N 18: 1 structures, 1 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 2, min nu-need 8 | U-2nu* = LP on 0 of 1
+s911           N 22: 1 structures, 1 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 2, min nu-need 13 | U-2nu* = LP on 0 of 1
+s913           N 24: 1 structures, 1 with need>0 | P_pack fails 0 | grid-only fails 0 | A-only fails 0 | I2 exists fails (all / need>0) 0 / 0 | I2b fails 0 / 0 | max need 4, min nu-need 13 | U-2nu* = LP on 0 of 1
+{'tag': 'K6', 'N': 14, 'U': 37, 'B': 36, 'need': 1, 'nu': 5, 'nA': 11, 'nB': 14, 'nu_grid': 5, 'nu_A': 5, 'nustar': ('11/2', 'None'), 'a_e01': 13, 'nu_e01': 3, 'a_enn': 13, 'nu_enn': 4, 'lp_bound': '25 (referee)'} gap U-2nu*-LP: 1
+{'tag': 'game2k7', 'N': 16, 'U': 53, 'B': 49, 'need': 2, 'nu': 9, 'nA': 20, 'nB': 19, 'nu_grid': 9, 'nu_A': 9, 'nustar': ('19/2', 'None'), 'a_e01': 16, 'nu_e01': 5, 'a_enn': 17, 'nu_enn': 6, 'lp_bound': '33 (referee)'} gap U-2nu*-LP: 1
+{'tag': 'game2k8', 'N': 18, 'U': 68, 'B': 64, 'need': 2, 'nu': 10, 'nA': 21, 'nB': 24, 'nu_grid': 10, 'nu_A': 10, 'nustar': ('21/2', '21/2'), 'a_e01': 15, 'nu_e01': 9, 'a_enn': 19, 'nu_enn': 6, 'lp_bound': '137/3 (referee)'} gap U-2nu*-LP: 4/3
+{'tag': 's911', 'N': 22, 'U': 103, 'B': 100, 'need': 2, 'nu': 15, 'nA': 31, 'nB': 14, 'nu_grid': 15, 'nu_A': 15, 'nustar': ('15', 'None'), 'a_e01': 24, 'nu_e01': 10, 'a_enn': 19, 'nu_enn': 11, 'lp_bound': '71 (referee)'} gap U-2nu*-LP: 2
+{'tag': 's913', 'N': 24, 'U': 128, 'B': 121, 'need': 4, 'nu': 17, 'nA': 29, 'nB': 25, 'nu_grid': 15, 'nu_A': 15, 'nustar': ('17', 'None'), 'a_e01': 21, 'nu_e01': 14, 'a_enn': 22, 'nu_enn': 14, 'lp_bound': '19604/215 (referee)'} gap U-2nu*-LP: 606/215
+structures with U-2nu* != LP: 24
+    samples408_k4#58 U 20 nu 4 nu* ('4', '4') LP 58/5 primal 58/5
+    samples408_k4#65 U 17 nu 1 nu* ('1', '1') LP 13 primal 13
+    samples408_k4#67 U 19 nu 2 nu* ('2', '2') LP 13 primal 13
+    samples408_k5#19 U 26 nu 4 nu* ('4', '4') LP 17 primal 17
+    samples408_k5#28 U 23 nu 2 nu* ('2', '2') LP 167/9 primal 167/9
+    samples408_k5#36 U 24 nu 2 nu* ('2', '2') LP 18 primal 18
+    samples408_k5#51 U 24 nu 2 nu* ('2', '2') LP 143/8 primal 143/8
+    samples408_k5#53 U 27 nu 3 nu* ('3', '3') LP 19 primal 19
+    samples408_k5#55 U 29 nu 5 nu* ('5', '5') LP 125/7 primal 125/7
+    samples408_k5#56 U 26 nu 4 nu* ('23/5', '23/5') LP 50/3 primal 50/3
+    samples408_k5#66 U 28 nu 5 nu* ('5', 'None') LP 33/2 primal 33/2
+    samples408_k5#68 U 26 nu 3 nu* ('3', '3') LP 18 primal 18

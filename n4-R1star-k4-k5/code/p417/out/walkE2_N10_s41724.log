@@ -1,0 +1,22 @@
+# cmd: code/walkE417.py E 10 600 41724 out/starts417_nokill.json out/walkE2_N10_s41724
+# walkE417 mode E: N 10, 282 starts, wall 600 s, seed 41724, stale 300
+restart 20 (p408_6): end score (-2, 17) | evals 2138, accepted 554 mut + 50 reo, capped 0, 34 s | best so far (0, 16)
+restart 40 (p407_124): end score (0, 16) | evals 4105, accepted 974 mut + 84 reo, capped 0, 63 s | best so far (0, 19)
+restart 60 (p408_71): end score (-1, 15) | evals 5954, accepted 1510 mut + 127 reo, capped 0, 92 s | best so far (0, 19)
+restart 80 (p407_11): end score (-3, 10) | evals 8273, accepted 2126 mut + 172 reo, capped 0, 127 s | best so far (0, 19)
+restart 100 (p407_153): end score (0, 16) | evals 10550, accepted 2703 mut + 226 reo, capped 0, 162 s | best so far (0, 19)
+restart 120 (p407_168): end score (0, 16) | evals 12515, accepted 3263 mut + 264 reo, capped 0, 193 s | best so far (0, 19)
+restart 140 (p407_6): end score (-1, 12) | evals 14422, accepted 3836 mut + 305 reo, capped 0, 222 s | best so far (0, 19)
+restart 160 (p407_69): end score (-1, 12) | evals 16583, accepted 4446 mut + 341 reo, capped 0, 256 s | best so far (0, 19)
+restart 180 (p408_50): end score (-1, 12) | evals 18338, accepted 4860 mut + 367 reo, capped 0, 281 s | best so far (0, 19)
+restart 200 (p407_62): end score (-1, 12) | evals 20555, accepted 5506 mut + 430 reo, capped 0, 315 s | best so far (0, 19)
+restart 220 (p407_66): end score (-2, 16) | evals 22854, accepted 6117 mut + 473 reo, capped 0, 350 s | best so far (0, 19)
+restart 240 (p407_70): end score (-1, 11) | evals 25256, accepted 6867 mut + 533 reo, capped 0, 387 s | best so far (0, 19)
+restart 260 (p408_39): end score (-1, 19) | evals 27269, accepted 7384 mut + 562 reo, capped 0, 418 s | best so far (0, 23)
+restart 280 (p407_29): end score (-3, 14) | evals 29270, accepted 7936 mut + 591 reo, capped 0, 449 s | best so far (0, 23)
+restart 300 (p408_56): end score (0, 15) | evals 31831, accepted 8601 mut + 645 reo, capped 0, 488 s | best so far (0, 23)
+restart 320 (p407_116): end score (-2, 14) | evals 33564, accepted 9027 mut + 671 reo, capped 0, 513 s | best so far (0, 23)
+restart 340 (p407_178): end score (0, 16) | evals 35610, accepted 9527 mut + 695 reo, capped 0, 544 s | best so far (0, 23)
+restart 360 (p407_91): end score (-2, 11) | evals 37716, accepted 10059 mut + 738 reo, capped 0, 576 s | best so far (0, 23)
+# done mode E N 10 seed 41724: 375 restarts, 39179 evaluations, accepted 10503 mutations + 776 reorientations, capped 0, violations 0, accepted states with score >= 0: 488; histogram of Q - (n-2) {-7: 3156, -6: 2000, -5: 3591, -4: 6326, -3: 10276, -2: 7311, -1: 5637, 0: 882}; best (0, 23) from p407_111
+# best chirotope (triples in lex order): +-+-+-+--+-++++--+-+-+-+-+--+-+-+--++-+-+--++-+-+-+-+-++-+-+-++---+-+-+-+-+--+-+-+--++-+-+++-+-+-++---+-+-+--++-++----+-

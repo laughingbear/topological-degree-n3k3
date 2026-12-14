@@ -1,0 +1,9 @@
+# command: python code/item8_phitrue.py p404 4000 inputs/g2cert_k7.json inputs/g2cert_k8.json inputs/g3cert_k9.json
+== inputs/g2cert_k7.json: k 7, U 53, k^2 49 | MILP+greedy lower bound X(h) = 29 (exact; R^4 recount x = 29) [MILP (0, 41.0)]
+      iter 0: cuts 1, current MILP optimum 53, lower 29
+      iter 200: cuts 201, current MILP optimum 43, lower 29
+      iter 400: cuts 401, current MILP optimum 41, lower 29
+      iter 600: cuts 601, current MILP optimum 37, lower 29
+      iter 800: cuts 801, current MILP optimum 37, lower 29
+      iter 1000: cuts 1001, current MILP optimum 35, lower 29
+# STOPPED by the referee after iteration ~1000 (> 40 min): last MILP optimum (upper bound, solver-dependent) 35, exact lower bound 29

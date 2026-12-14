@@ -1,0 +1,18 @@
+# cmd: 2026-12-13T01:37:54Z  code/chiro417b 7 2 0 out/exb7_p0 1000000  > out/exb7_p0.log
+N 7 part 0/2: bases (chirotopes on 6 labels) 23808, chirotopes processed 1743360, anomalies 0, edge-rule patterns 104446800
+budget n-2 = 4, B(n) = 6
+hist M2-(n-2): -4:1143034 -3:420850 -2:173162 -1:6058 0:256
+hist Phi_edge-B(n): -6:720218 -5:298716 -4:453214 -3:190016 -2:76072 -1:4868 0:256
+hist V2opt-(n-2): -4:1143034 -3:420850 -2:173162 -1:6058 0:256
+hist Vmin-(n-2): -6:23184 -5:111182 -4:1194104 -3:297082 -2:112008 -1:5544 0:256
+hist U: 0:720218 1:298716 2:429454 3:182056 4:95034 5:12444 6:5034 7:384 8:20
+hist P: 0:599280 4:225120 6:433440 8:364560 10:120960
+rule failures (patterns / chirotopes): R-end 0 / 0 ; R-A weak 0 / 0 ; R-A strong 0 / 0
+pair maxima of D2_l + D2_l' - 2(n-2) (l <= l'; diagonal = 2 (max D2_l - (n-2))):
+   2    1    1    0    2    0 
+   .    2    2    1    2    2 
+   .    .    2    1    1    0 
+   .    .    .    2    2    1 
+   .    .    .    .    2    1 
+   .    .    .    .    .    2 
+max sum_l D2_l - n(n-2) = 2 ; chirotopes with max_eta (A+Z) > 2(n-2): 0 ; chirotopes with max_eta A > n-2: 200

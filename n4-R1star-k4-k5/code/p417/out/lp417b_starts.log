@@ -1,0 +1,34 @@
+# cmd: code/lp417b.py starts out/starts417.json --log out/lp417b_starts.log --detail kill416_0
+   kill416_0 objective S: U 17, LP float 14.000000, exact certified bound 14 (budget 14); certificate rows (y, sign, cell, the 4 members p,q,r,s with p - q + r - s):
+      y = 1  -  cell 012345 : c0123 n0125 c1245 c0134
+      y = 1  -  cell 012567 : n0125 n0127 c1267 c0156
+      y = 1  -  cell 012789 : n0127 c0178 c0189 c1289
+   kill416_0 objective X: U 17, LP float 13.000000, exact certified bound 13 (budget 16); certificate rows (y, sign, cell, the 4 members p,q,r,s with p - q + r - s):
+      y = 1  -  cell 012389 : c0123 n0138 c0189 c1289
+      y = 1  +  cell 013478 : c0134 n0138 c0178 c3478
+      y = 1  +  cell 234589 : c2345 c2389 c3489 n3458
+      y = 1  -  cell 345678 : c3456 n3458 c5678 c4567
+starts N 10 (287 chirotopes): {'S_trivial': 189, 'X_trivial': 211, 'S_lp': 98, 'S_cert_equals_lp': 98, 'X_lp': 76, 'X_cert_equals_lp': 76}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at thmC4 ; top of histogram {'-4': 25, '-3': 37, '-2': 51, '-1': 35, '0': 66}
+   X    : max exact certified bound - B(n)   = 0 at thmC4 ; top of histogram {'-4': 26, '-3': 40, '-2': 22, '-1': 16, '0': 66}
+thmC k=5 prefix N 6 (1 chirotopes): {'S_trivial': 1, 'X_trivial': 1}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at thmC5[:6] ; top of histogram {'0': 1}
+   X    : max exact certified bound - B(n)   = 0 at thmC5[:6] ; top of histogram {'0': 1}
+thmC k=5 prefix N 7 (1 chirotopes): {'S_trivial': 1, 'X_trivial': 1}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at thmC5[:7] ; top of histogram {'0': 1}
+   X    : max exact certified bound - B(n)   = 0 at thmC5[:7] ; top of histogram {'0': 1}
+thmC k=5 prefix N 8 (1 chirotopes): {'S_trivial': 1, 'X_trivial': 1}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at thmC5[:8] ; top of histogram {'0': 1}
+   X    : max exact certified bound - B(n)   = 0 at thmC5[:8] ; top of histogram {'0': 1}
+thmC k=5 prefix N 9 (1 chirotopes): {'S_trivial': 1, 'X_trivial': 1}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at thmC5[:9] ; top of histogram {'0': 1}
+   X    : max exact certified bound - B(n)   = 0 at thmC5[:9] ; top of histogram {'0': 1}
+thmC k=5 prefix N 10 (1 chirotopes): {'S_trivial': 1, 'X_trivial': 1}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at thmC5[:10] ; top of histogram {'0': 1}
+   X    : max exact certified bound - B(n)   = 0 at thmC5[:10] ; top of histogram {'0': 1}
+thmC k=5 prefix N 11 (1 chirotopes): {'S_trivial': 1, 'X_trivial': 1}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at thmC5[:11] ; top of histogram {'0': 1}
+   X    : max exact certified bound - B(n)   = 0 at thmC5[:11] ; top of histogram {'0': 1}
+thmC k=5 prefix N 12 (1 chirotopes): {'S_trivial': 1, 'X_trivial': 1}
+   (A+Z): max exact certified bound - 2(n-2) = 0 at thmC5[:12] ; top of histogram {'0': 1}
+   X    : max exact certified bound - B(n)   = 0 at thmC5[:12] ; top of histogram {'0': 1}

@@ -1,0 +1,19 @@
+[
+{
+"name": "referee-batch15/referee-batch15-2026-12-12/inputs/g2cert_k7.json",
+"k": 7,
+"U": 53,
+"npos": 316,
+"phi_edge_p410": null,
+"phi_H": 35,
+"st_H": 0,
+"ub_H": 35.0,
+"nvar_H": 53,
+"ncyc_H": 22,
+"phi_dom": null,
+"st_dom": -1,
+"ub_dom": null,
+"nvar_dom": 0,
+"ncyc_dom": 0
+}
+]

@@ -1,0 +1,10 @@
+# command: python p412/avg412.py searchN9s1 p409/out/search409_N9_s1.json   (cwd math-lab/)
+search409_N9_s1.json#0: N 9 n 8 U 8 | S2max 42 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [4, 4, 6, 4, 6, 6, 7, 5], X 8) | S1max 33 (D1 [2, 4, 3, 4, 5, 4, 5, 4, 2], X 8) | status [0, 0] | 0.0 s
+search409_N9_s1.json#1: N 9 n 8 U 7 | S2max 34 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 3, 3, 3, 3, 6, 6, 7], X 7) | S1max 28 (D1 [2, 3, 2, 3, 3, 2, 5, 6, 2], X 7) | status [0, 0] | 0.0 s
+search409_N9_s1.json#2: N 9 n 8 U 7 | S2max 33 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 4, 4, 4, 4, 4, 5, 5], X 7) | S1max 32 (D1 [2, 4, 4, 4, 4, 2, 3, 5, 4], X 7) | status [0, 0] | 0.0 s
+search409_N9_s1.json#3: N 9 n 8 U 7 | S2max 36 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 4, 5, 5, 3, 4, 6, 6], X 7) | S1max 31 (D1 [2, 4, 2, 3, 3, 2, 5, 6, 4], X 7) | status [0, 0] | 0.0 s
+search409_N9_s1.json#4: N 9 n 8 U 9 | S2max 45 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [4, 4, 6, 7, 5, 7, 6, 6], X 9) | S1max 37 (D1 [2, 4, 4, 4, 5, 5, 4, 6, 3], X 9) | status [0, 0] | 0.0 s
+search409_N9_s1.json#5: N 9 n 8 U 8 | S2max 35 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 5, 5, 4, 4, 4, 5, 5], X 6) | S1max 26 (D1 [1, 3, 3, 3, 4, 2, 5, 4, 1], X 6) | status [0, 0] | 0.0 s
+search409_N9_s1.json#6: N 9 n 8 U 6 | S2max 32 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [4, 4, 5, 4, 4, 2, 4, 5], X 6) | S1max 27 (D1 [1, 4, 4, 4, 4, 0, 2, 4, 4], X 6) | status [0, 0] | 0.0 s
+search409_N9_s1.json#7: N 9 n 8 U 7 | S2max 35 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 4, 3, 3, 3, 5, 7, 7], X 7) | S1max 27 (D1 [2, 2, 2, 3, 2, 2, 5, 6, 3], X 7) | status [0, 0] | 0.0 s
+SUMMARY searchN9s1: 8 paths | (AV2) S2max > n(n-2) on 0 [] | (AV2w) S2max > n(n-1)-1 on 0 | max S2max - n(n-2) = -3 | S2max == n(n-2) on 0 | not optimal 0

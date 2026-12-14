@@ -1,0 +1,5 @@
+(d) P408 k4 #0: U 17 | own Phi_OM 11 (status 0, dual bound 11.0; witness: tables violated 0, edge-rule max changes 2, X 11) | own Phi_edge 11 | exact Phi_true 9 | P414: OM 11 edge 11 true 9 | 6 s
+(d) P408 k4 #16: U 19 | own Phi_OM 11 (status 0, dual bound 11.0; witness: tables violated 0, edge-rule max changes 2, X 11) | own Phi_edge 13 | exact Phi_true 11 | P414: OM 11 edge 13 true 11 | 10 s
+(d) P408 k4 #44: U 20 | own Phi_OM 10 (status 0, dual bound 10.0; witness: tables violated 0, edge-rule max changes 2, X 10) | own Phi_edge 12 | exact Phi_true 10 | P414: OM 10 edge 12 true 10 | 57 s
+(d) Theorem C k = 5 (k = 5, N 12, U 25): own Phi_OM 25 (status 0, dual bound 25.0); witness tables violated 0, edge-rule max changes 2 | 4 s
+(d) P408 k5 #0 (k = 5, N 12, U 26): own Phi_OM 18 (status 0, dual bound 18.0); witness tables violated 0, edge-rule max changes 2 | 7 s

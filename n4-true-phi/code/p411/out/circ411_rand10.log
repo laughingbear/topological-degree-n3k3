@@ -1,0 +1,110 @@
+# command: python p411/circ411.py rand10 rand:10:100:4110   (cwd work/)
+rand_N10_0: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_1: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_2: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_3: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_4: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_5: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_6: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_7: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_8: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_9: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_10: arcs with piercings 9; invariant combinations found (over all j): 1 distinct; involving an N window: 1
+     x1  1*N_F = 0
+rand_N10_11: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_12: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_13: arcs with piercings 9; invariant combinations found (over all j): 1 distinct; involving an N window: 0
+     x1  1*W2_F = 0
+rand_N10_14: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_15: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_16: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_17: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_18: arcs with piercings 9; invariant combinations found (over all j): 1 distinct; involving an N window: 0
+     x1  1*A_F = 0
+rand_N10_19: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_20: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_21: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_22: arcs with piercings 8; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_23: arcs with piercings 7; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_24: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_25: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_26: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_27: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_28: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_29: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_30: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_31: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_32: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_33: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_34: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_35: arcs with piercings 8; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_36: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_37: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_38: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_39: arcs with piercings 8; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_40: arcs with piercings 7; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_41: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_42: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_43: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_44: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_45: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_46: arcs with piercings 8; invariant combinations found (over all j): 1 distinct; involving an N window: 0
+     x1  1*A_F = 0
+rand_N10_47: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_48: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_49: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_50: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_51: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_52: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_53: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_54: arcs with piercings 9; invariant combinations found (over all j): 1 distinct; involving an N window: 0
+     x1  1*W2_B = 0
+rand_N10_55: arcs with piercings 7; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_56: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_57: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_58: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_59: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_60: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_61: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_62: arcs with piercings 7; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_63: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_64: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_65: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_66: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_67: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_68: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_69: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_70: arcs with piercings 8; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_71: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_72: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_73: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_74: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_75: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_76: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_77: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_78: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_79: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_80: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_81: arcs with piercings 8; invariant combinations found (over all j): 1 distinct; involving an N window: 0
+     x1  1*W2_B = 0
+rand_N10_82: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_83: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_84: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_85: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_86: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_87: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_88: arcs with piercings 9; invariant combinations found (over all j): 1 distinct; involving an N window: 0
+     x1  1*A_F = 0
+rand_N10_89: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_90: arcs with piercings 9; invariant combinations found (over all j): 1 distinct; involving an N window: 1
+     x1  1*N_F = 0
+rand_N10_91: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_92: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_93: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_94: arcs with piercings 9; invariant combinations found (over all j): 1 distinct; involving an N window: 0
+     x1  1*W1_F = 0
+rand_N10_95: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_96: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_97: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_98: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0
+rand_N10_99: arcs with piercings 9; invariant combinations found (over all j): 0 distinct; involving an N window: 0

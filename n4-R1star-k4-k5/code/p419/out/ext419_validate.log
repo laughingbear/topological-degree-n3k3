@@ -1,0 +1,9 @@
+# command: p419/ext419 validate   (cwd work/)
+N 3: 2 chirotopes
+N 4: 16 chirotopes
+N 5: 384 chirotopes
+N 6: 23808 chirotopes
+N 7: 3486720 chirotopes
+U histogram at N = 7: 0:1440436 1:597432 2:858908 3:364112 4:190068 5:24888 6:10068 7:768 8:40
+4.58user 0.00system 0:04.59elapsed 99%CPU (0avgtext+0avgdata 1536maxresident)k
+0inputs+0outputs (0major+81minor)pagefaults 0swaps

@@ -1,0 +1,3 @@
+# command: python p414/om414.py p408 p408k6 6   (cwd work/)   OM_TLIM=300.0
+p408 k 6: 18 gap paths (U > k^2)
+p408_k6_#4: k 6 U 38 | Phi_true 22 | Phi_edge 24 | Phi_OM None (status 1, ub n/a) | k^2 36 | c1p 0 | edge-rule cycles violated by the OM optimum None | 312 s

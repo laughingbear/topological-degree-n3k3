@@ -1,0 +1,4 @@
+# command: python p406/search406.py 5 1 900   (cwd work/)
+done: 585 restarts, 462489 steps, 900 s; best X found 25 (k^2 = 25)
+accepted-state histogram of X - k^2 (top): [(-5, 2767), (-4, 2102), (-3, 2649), (-2, 4015), (-1, 9309), (0, 33250)]
+(X, U) with X >= k^2 and U > k^2 or X > k^2: []

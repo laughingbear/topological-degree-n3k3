@@ -1,0 +1,6 @@
+chi=132 U=0 P=0 cells=0 phi=0 M2=0 v2opt=0 vmin=0 nfeas=1 fe=0 fAw=0 fAs=0 wit=
+chi=d4 U=0 P=2 cells=0 phi=0 M2=0 v2opt=0 vmin=0 nfeas=4 fe=0 fAw=0 fAs=0 wit=++
+chi=1ed U=0 P=0 cells=0 phi=0 M2=0 v2opt=0 vmin=0 nfeas=1 fe=0 fAw=0 fAs=0 wit=
+chi=2ed U=0 P=0 cells=0 phi=0 M2=0 v2opt=0 vmin=0 nfeas=1 fe=0 fAw=0 fAs=0 wit=
+chi=8f U=1 P=2 cells=0 phi=1 M2=1 v2opt=1 vmin=1 nfeas=4 fe=0 fAw=0 fAs=0 wit=-+
+chi=25f U=0 P=0 cells=0 phi=0 M2=0 v2opt=0 vmin=0 nfeas=1 fe=0 fAw=0 fAs=0 wit=

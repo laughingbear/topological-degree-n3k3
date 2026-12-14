@@ -1,0 +1,5 @@
+# command: python p410/edge410.py paths game p406/ref15/referee-batch15-2026-12-12/inputs/kill398_k6.json p405/fable/out/g2cert_k7.json p405/fable/out/g2cert_k8.json p405/fable/out/g3cert_k9.json   (cwd work/)
+p406/ref15/referee-batch15-2026-12-12/inputs/kill398_k6.json: k 6 N 14 | U 37 (U - k^2 +1) | positive 4-sets 185, cycles 2144 (len>=4: 1338) | control c1 (200 random h) violations 0 | Phi_edge 25 (MILP status 0) -> Phi_edge - k^2 = -11  | 37 s
+p405/fable/out/g2cert_k7.json: k 7 N 16 | U 53 (U - k^2 +4) | positive 4-sets 316, cycles 5411 (len>=4: 3350) | control c1 (200 random h) violations 0 | Phi_edge 33 (MILP status 0) -> Phi_edge - k^2 = -16  | 501 s
+p405/fable/out/g2cert_k8.json: k 8 N 18 | U 68 (U - k^2 +4) | positive 4-sets 517, cycles 12242 (len>=4: 7587) | control c1 (200 random h) violations 0 | Phi_edge 12 (MILP status 1, NOT optimal) -> Phi_edge - k^2 = -52  | 605 s
+p405/fable/out/g3cert_k9.json: k 9 N 20 | U 86 (U - k^2 +5) | positive 4-sets 793, cycles 24842 (len>=4: 15408) | control c1 (200 random h) violations 0 | Phi_edge 2 (MILP status 1, NOT optimal) -> Phi_edge - k^2 = -79  | 624 s

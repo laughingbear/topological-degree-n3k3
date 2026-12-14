@@ -1,0 +1,18 @@
+# hunt N 10 seed 1002 wall 600 s start random
+restart 1: end score (-1, -3, 13) (D2 - (n-2), -#l at the min, U), U 13, D2_l [7, 7, 7, 6, 8, 8, 8, 6, 6], total steps 1342, 44 s
+restart 2: end score (-2, -2, 13) (D2 - (n-2), -#l at the min, U), U 13, D2_l [5, 7, 6, 5, 6, 6, 6, 6, 6], total steps 2366, 76 s
+restart 3: end score (-1, -1, 12) (D2 - (n-2), -#l at the min, U), U 12, D2_l [7, 8, 6, 7, 8, 8, 7, 8, 7], total steps 3829, 113 s
+restart 4: end score (-1, -2, 12) (D2 - (n-2), -#l at the min, U), U 12, D2_l [6, 8, 8, 8, 8, 6, 7, 8, 7], total steps 5426, 148 s
+restart 5: end score (-2, -1, 10) (D2 - (n-2), -#l at the min, U), U 10, D2_l [5, 8, 6, 6, 6, 6, 6, 6, 6], total steps 6485, 167 s
+restart 6: end score (-1, -1, 15) (D2 - (n-2), -#l at the min, U), U 15, D2_l [6, 8, 7, 8, 7, 7, 8, 7, 7], total steps 7933, 209 s
+restart 7: end score (-2, -1, 10) (D2 - (n-2), -#l at the min, U), U 10, D2_l [5, 6, 6, 6, 6, 6, 6, 6, 6], total steps 9713, 243 s
+restart 8: end score (-1, -5, 11) (D2 - (n-2), -#l at the min, U), U 11, D2_l [6, 7, 7, 6, 8, 6, 7, 6, 6], total steps 10614, 268 s
+restart 9: end score (-1, -4, 15) (D2 - (n-2), -#l at the min, U), U 15, D2_l [6, 8, 6, 7, 8, 6, 6, 10, 7], total steps 13442, 334 s
+restart 10: end score (-2, -1, 13) (D2 - (n-2), -#l at the min, U), U 13, D2_l [6, 7, 6, 7, 8, 6, 6, 7, 5], total steps 14356, 358 s
+restart 11: end score (-1, -4, 13) (D2 - (n-2), -#l at the min, U), U 13, D2_l [6, 6, 7, 6, 8, 6, 7, 7, 7], total steps 15566, 382 s
+restart 12: end score (-1, -2, 16) (D2 - (n-2), -#l at the min, U), U 16, D2_l [7, 7, 6, 7, 7, 6, 8, 9, 7], total steps 16747, 433 s
+restart 13: end score (-2, -3, 11) (D2 - (n-2), -#l at the min, U), U 11, D2_l [6, 7, 6, 5, 7, 7, 5, 6, 5], total steps 18329, 494 s
+restart 14: end score (-1, -5, 15) (D2 - (n-2), -#l at the min, U), U 15, D2_l [7, 7, 7, 6, 7, 6, 6, 6, 6], total steps 19233, 528 s
+restart 15: end score (-1, -3, 12) (D2 - (n-2), -#l at the min, U), U 12, D2_l [6, 9, 7, 7, 6, 6, 7, 7, 7], total steps 20970, 586 s
+restart 16: end score (-2, -1, 11) (D2 - (n-2), -#l at the min, U), U 11, D2_l [7, 7, 8, 6, 8, 7, 6, 6, 5], total steps 21703, 600 s
+# done: 21703 evaluations, best (-1, -1, 15) (U 15, D2_l [6, 8, 7, 8, 7, 7, 8, 7, 7])

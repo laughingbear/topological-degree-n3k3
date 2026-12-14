@@ -1,0 +1,23 @@
+# command: python p416/sum416.py   (cwd work/)
+A1: steps 16883465, elapsed 7200 s, best [9, 9], violation lines 0, result-line types {'record': 10}, stderr bytes 0
+A2: steps 16882398, elapsed 7200 s, best [9, 9], violation lines 0, result-line types {'record': 6}, stderr bytes 0
+B1: steps 1715579, elapsed 7200 s, best [17, 17], violation lines 473, result-line types {'record': 20, 'equality_U_gt_k2': 1, 'VIOLATION_CANDIDATE': 473}, stderr bytes 0
+B2: steps 786558, elapsed 7200 s, best [16, 18], violation lines 0, result-line types {'record': 9, 'equality_U_gt_k2': 1}, stderr bytes 0
+k = 3 sweep (A1 + A2): distinct crossing-table signatures 32545; max Phi_H 9; signatures with Phi_H = 9: 27
+  by U: U 0: n 1, max Phi_H 0; U 1: n 30, max Phi_H 1; U 2: n 360, max Phi_H 2; U 3: n 1922, max Phi_H 3; U 4: n 5317, max Phi_H 4; U 5: n 8800, max Phi_H 5; U 6: n 8069, max Phi_H 6; U 7: n 5254, max Phi_H 7; U 8: n 2115, max Phi_H 8; U 9: n 523, max Phi_H 9; U 10: n 136, max Phi_H 8; U 11: n 15, max Phi_H 7; U 12: n 3, max Phi_H 6
+  U > 9 with Phi_H = 9: 0
+B1 violations: 473 lines, 473 distinct paths, (Phi_H, U) {(17, 17): 473}, second routine confirms {True: 473}, first 00:36:43 last 00:37:01
+--- kill416.log
+  candidates 473; picked indices [0, 118, 236, 354, 472] (saved to p416/out/kill416_candidates.json)
+  candidate #0: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 48 s
+  candidate #118: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 41 s
+  candidate #236: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 23 s
+  candidate #354: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 45 s
+  candidate #472: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 48 s
+--- xref416.log
+  control Theorem C k = 4: referee Phi_H 16 U 16 (expect 16)
+  candidate 0: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+  candidate 1: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+  candidate 2: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+  candidate 3: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True
+  candidate 4: referee U 17, H-cells 4 (sizes [4, 4, 4, 4]), referee Phi_H 17 | crossing sets equal to edgecore: True

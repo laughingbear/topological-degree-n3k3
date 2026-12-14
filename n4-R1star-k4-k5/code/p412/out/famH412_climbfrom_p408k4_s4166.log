@@ -1,0 +1,4 @@
+# command: python p412/famH412.py climbfrom_p408k4_s4166 climbfrom 4166 150 p408/out/samples408_k4.json   (cwd math-lab/)
+BEST (Phi_H - k^2, U) = (-1, 15) (start 62) at step 1 restart 1 (0 s)
+BEST (Phi_H - k^2, U) = (-1, 19) (start 67) at step 326 restart 6 (4 s)
+climbfrom seed 4166: 10157 steps, 131 restarts, best (Phi_H - k^2, U) = (-1, 19)

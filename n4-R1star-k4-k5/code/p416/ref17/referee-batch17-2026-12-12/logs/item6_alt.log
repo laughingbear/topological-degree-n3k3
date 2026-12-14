@@ -1,0 +1,7 @@
+k 2 N  6: chi*(-1)^(a+b+c) takes values {-1} -> ALTERNATING up to (-1)^i; zigzag chirotope = negated; U 4 (zigzag U 4) = k^2 True; min |det| 5.51e-01
+k 3 N  8: chi*(-1)^(a+b+c) takes values {-1} -> ALTERNATING up to (-1)^i; zigzag chirotope = negated; U 9 (zigzag U 9) = k^2 True; min |det| 1.62e-01
+k 4 N 10: chi*(-1)^(a+b+c) takes values {-1} -> ALTERNATING up to (-1)^i; zigzag chirotope = negated; U 16 (zigzag U 16) = k^2 True; min |det| 5.59e-02
+k 5 N 12: chi*(-1)^(a+b+c) takes values {-1} -> ALTERNATING up to (-1)^i; zigzag chirotope = negated; U 25 (zigzag U 25) = k^2 True; min |det| 2.22e-02
+k 6 N 14: chi*(-1)^(a+b+c) takes values {-1} -> ALTERNATING up to (-1)^i; zigzag chirotope = negated; U 36 (zigzag U 36) = k^2 True; min |det| 9.89e-03
+k 7 N 16: chi*(-1)^(a+b+c) takes values {-1} -> ALTERNATING up to (-1)^i; zigzag chirotope = negated; U 49 (zigzag U 49) = k^2 True; min |det| 4.82e-03
+k 8 N 18: chi*(-1)^(a+b+c) takes values {-1} -> ALTERNATING up to (-1)^i; zigzag chirotope = negated; U 64 (zigzag U 64) = k^2 True; min |det| 2.53e-03

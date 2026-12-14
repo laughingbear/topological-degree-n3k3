@@ -1,0 +1,14 @@
+[
+{
+"name": "ThmC_k6",
+"k": 6,
+"U": 36,
+"phi_true": 36,
+"phi_edge": null,
+"phi_om": null,
+"status": 1,
+"ub": null,
+"c1p": 0,
+"edge_viol": null
+}
+]

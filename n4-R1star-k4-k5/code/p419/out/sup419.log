@@ -1,0 +1,10 @@
+02:50:16 # command: python p419/sup419.py   (cwd work/)   pid 9
+02:50:16 launched B1 (attempt 1) pid 10
+02:50:16 launched B2 (attempt 1) pid 11
+02:50:16 launched B3 (attempt 1) pid 12
+02:50:16 launched B4 (walkLP417 X 12, wall 10800 s) pid 13
+03:02:32 B4 finished rc 1
+05:50:27 B1 finished rc 0
+05:50:27 B2 finished rc 0
+05:50:27 B3 finished rc 0
+05:50:27 all workers finished

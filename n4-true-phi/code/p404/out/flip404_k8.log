@@ -1,0 +1,5 @@
+# command: python p404/flip404.py p404/out/g2cert_k8.json p404/out/flip404_k8.json p404/out/flip404_k8.log
+path p404/out/g2cert_k8.json  N 18  k 8  U 68  k^2 64  (U - 2 = 66, U - 4 = 64)
+all-iota pattern: unrealisable certificate True
+one-flip patterns: 68 of 68 unrealisable (exact certificates); 0 realised exactly: []
+=> Phi_true <= U - 4 = 64  (k^2 = 64): R1* HOLDS on this path

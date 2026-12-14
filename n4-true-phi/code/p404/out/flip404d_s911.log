@@ -1,0 +1,5 @@
+# command: python p404/flip404.py p404/out/g1cert_s911.json p404/out/flip404d_s911.json p404/out/flip404d_s911.log 1
+path p404/out/g1cert_s911.json  N 22  k 10  U 103  k^2 100  (U - 2 = 101, U - 4 = 99)
+all-iota pattern: unrealisable certificate True
+1-flip patterns: 103 of 103 unrealisable (exact certificates)
+=> Phi_true <= U - 2*(MAXF+1) = 99  (k^2 = 100): R1* HOLDS on this path

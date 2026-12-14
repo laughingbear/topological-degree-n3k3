@@ -1,0 +1,38 @@
+# command: python3 sum396.py p394/out/sum396.log p394/out/rowgame396_part0.json,p394/out/rowgame396_part1.json p394/out/ends394_part0.json,p394/out/ends394_part1.json
+== census: 14696 states
+  checks: two-way G_row agreement fails 0; G_row < game 0; G_col < game 0
+  (a) G_row > 0: 611 (max 2); (b) G_col > 0: 1616 (max 4); (c) min > 0: 401
+  (d) G_row - game: [(0, 12533), (2, 1933), (4, 167), (5, 50), (6, 13)]
+      G_col - game: [(0, 11811), (1, 50), (2, 2701), (4, 134)]
+      min - game:   [(0, 13808), (1, 50), (2, 818), (4, 20)]
+  (e) game = 0 states 5255: G_row = game 5083, G_col = game 4300, either 5168
+  (e) (L_iso)-tight states 302: G_row = game 302, G_col = game 302, either 302
+  (f) largest row chain R_s 3; largest column chain C_t 2
+  BOTH >0: census#3454 k=6 game=-1 G_row=1 G_col=1 Rs=[2, 2, -1, 0, -2] Cs=[1, 0, 1, 0, -1]
+  BOTH >0: census#3622 k=7 game=-1 G_row=1 G_col=1 Rs=[1, 1, 0, 0, 0, -1] Cs=[2, 1, 0, -1, 0, -1]
+  BOTH >0: census#3624 k=7 game=-1 G_row=1 G_col=1 Rs=[1, 1, 0, 0, 0, -1] Cs=[2, 1, 0, -1, 0, -1]
+== kill: 16 states
+  checks: two-way G_row agreement fails 0; G_row < game 0; G_col < game 0
+  (a) G_row > 0: 16 (max 1); (b) G_col > 0: 16 (max 1); (c) min > 0: 16
+  (d) G_row - game: [(2, 16)]
+      G_col - game: [(2, 16)]
+      min - game:   [(2, 16)]
+  (f) largest row chain R_s 2; largest column chain C_t 1
+  BOTH >0: kill#1 k=6 game=-1 G_row=1 G_col=1 Rs=[2, 2, -2, 1, -2] Cs=[1, 0, 1, 0, -1]
+  BOTH >0: kill#3 k=6 game=-1 G_row=1 G_col=1 Rs=[2, 2, -2, 1, -2] Cs=[1, 0, 1, 0, -1]
+  BOTH >0: kill#5 k=6 game=-1 G_row=1 G_col=1 Rs=[2, 2, -2, 1, -2] Cs=[1, 0, 1, 0, -1]
+== bound: 360 states
+  checks: two-way G_row agreement fails 0; G_row < game 0; G_col < game 0
+  (a) G_row > 0: 0 (max 0); (b) G_col > 0: 25 (max 2); (c) min > 0: 0
+  (d) G_row - game: [(0, 205), (2, 141), (4, 14)]
+      G_col - game: [(2, 239), (4, 107), (6, 14)]
+      min - game:   [(0, 205), (2, 141), (4, 14)]
+  (e) game = 0 states 25: G_row = game 25, G_col = game 0, either 25
+  (f) largest row chain R_s 4; largest column chain C_t 2
+== ref: 651 states
+  checks: two-way G_row agreement fails 0; G_row < game 0; G_col < game 0
+  (a) G_row > 0: 0 (max -1); (b) G_col > 0: 0 (max -1); (c) min > 0: 0
+  (d) G_row - game: [(0, 603), (2, 47), (4, 1)]
+      G_col - game: [(0, 636), (2, 14), (4, 1)]
+      min - game:   [(0, 649), (2, 2)]
+  (f) largest row chain R_s 3; largest column chain C_t 4

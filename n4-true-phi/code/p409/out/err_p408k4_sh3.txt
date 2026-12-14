@@ -1,0 +1,28 @@
+# command: python p409/peel409.py p408/out/samples408_k4.json p408k4 3000 3 4   (cwd math-lab/)
+#3 E N 10: U 17 Phi 11 (B 16) | drop-last U 12 Phi 8 | drop-first U 13 Phi 9 | c 4 | P1end True P1start True | col n: m 5 T 5 e +1 slack 2 | row 1: m 4 T 2 e -2 slack 0 | 0.6 s
+#7 E N 10: U 18 Phi 12 (B 16) | drop-last U 13 Phi 7 | drop-first U 13 Phi 7 | c 4 | P1end False P1start False | col n: m 5 T 5 e +1 slack 0 | row 1: m 5 T 5 e +1 slack 0 | 1.2 s
+#11 E N 10: U 14 Phi 10 (B 16) | drop-last U 10 Phi 8 | drop-first U 10 Phi 8 | c 4 | P1end True P1start True | col n: m 4 T 4 e +0 slack 2 | row 1: m 4 T 4 e +0 slack 2 | 0.3 s
+#15 E N 10: U 16 Phi 10 (B 16) | drop-last U 12 Phi 8 | drop-first U 11 Phi 9 | c 4 | P1end True P1start True | col n: m 4 T 4 e +0 slack 2 | row 1: m 5 T 3 e -1 slack 2 | 0.5 s
+#19 E N 10: U 17 Phi 9 (B 16) | drop-last U 13 Phi 9 | drop-first U 13 Phi 9 | c 4 | P1end True P1start True | col n: m 4 T 2 e -2 slack 2 | row 1: m 4 T 2 e -2 slack 2 | 0.9 s
+#23 E N 10: U 16 Phi 8 (B 16) | drop-last U 12 Phi 8 | drop-first U 12 Phi 8 | c 4 | P1end True P1start True | col n: m 4 T 2 e -2 slack 2 | row 1: m 4 T 4 e +0 slack 4 | 0.8 s
+#27 E N 10: U 16 Phi 10 (B 16) | drop-last U 12 Phi 8 | drop-first U 12 Phi 8 | c 4 | P1end True P1start True | col n: m 4 T 4 e +0 slack 2 | row 1: m 4 T 4 e +0 slack 2 | 0.6 s
+#31 E N 10: U 12 Phi 8 (B 16) | drop-last U 8 Phi 6 | drop-first U 8 Phi 6 | c 4 | P1end True P1start True | col n: m 4 T 4 e +0 slack 2 | row 1: m 4 T 2 e -2 slack 0 | 0.3 s
+#35 E N 10: U 19 Phi 13 (B 16) | drop-last U 14 Phi 8 | drop-first U 14 Phi 8 | c 4 | P1end False P1start False | col n: m 5 T 5 e +1 slack 0 | row 1: m 5 T 5 e +1 slack 0 | 0.8 s
+#39 E N 10: U 19 Phi 11 (B 16) | drop-last U 14 Phi 10 | drop-first U 14 Phi 8 | c 4 | P1end True P1start True | col n: m 5 T 3 e -1 slack 2 | row 1: m 5 T 3 e -1 slack 0 | 1.2 s
+#43 E N 10: U 18 Phi 8 (B 16) | drop-last U 12 Phi 6 | drop-first U 13 Phi 7 | c 4 | P1end True P1start True | col n: m 6 T 4 e +0 slack 2 | row 1: m 5 T 1 e -3 slack 0 | 1.9 s
+#47 E N 10: U 16 Phi 10 (B 16) | drop-last U 10 Phi 6 | drop-first U 13 Phi 9 | c 4 | P1end True P1start True | col n: m 6 T 4 e +0 slack 0 | row 1: m 3 T 3 e -1 slack 2 | 0.6 s
+#51 E N 10: U 13 Phi 13 (B 16) | drop-last U 8 Phi 8 | drop-first U 10 Phi 10 | c 4 | P1end False P1start True | col n: m 5 T 5 e +1 slack 0 | row 1: m 3 T 3 e -1 slack 0 | 0.2 s
+#55 E N 10: U 20 Phi 10 (B 16) | drop-last U 14 Phi 8 | drop-first U 15 Phi 9 | c 4 | P1end True P1start True | col n: m 6 T 4 e +0 slack 2 | row 1: m 5 T 3 e -1 slack 2 | 2.7 s
+#59 E N 10: U 16 Phi 12 (B 16) | drop-last U 12 Phi 8 | drop-first U 10 Phi 8 | c 4 | P1end True P1start True | col n: m 4 T 4 e +0 slack 0 | row 1: m 6 T 4 e +0 slack 0 | 0.4 s
+#63 E N 10: U 17 Phi 11 (B 16) | drop-last U 12 Phi 8 | drop-first U 13 Phi 9 | c 4 | P1end True P1start True | col n: m 5 T 5 e +1 slack 2 | row 1: m 4 T 2 e -2 slack 0 | 0.8 s
+#67 E N 10: U 19 Phi 13 (B 16) | drop-last U 13 Phi 9 | drop-first U 13 Phi 9 | c 4 | P1end True P1start True | col n: m 6 T 6 e +2 slack 2 | row 1: m 6 T 4 e +0 slack 0 | 0.9 s
+#71 E N 10: U 15 Phi 9 (B 16) | drop-last U 11 Phi 7 | drop-first U 12 Phi 8 | c 4 | P1end True P1start True | col n: m 4 T 2 e -2 slack 0 | row 1: m 3 T 3 e -1 slack 2 | 0.7 s
+#75 E N 10: U 21 Phi 11 (B 16) | drop-last U 16 Phi 8 | drop-first U 14 Phi 8 | c 4 | P1end True P1start True | col n: m 5 T 3 e -1 slack 0 | row 1: m 7 T 3 e -1 slack 0 | 2.7 s
+#79 E N 10: U 21 Phi 11 (B 16) | drop-last U 17 Phi 7 | drop-first U 16 Phi 8 | c 4 | P1end True P1start True | col n: m 4 T 4 e +0 slack 0 | row 1: m 5 T 3 e -1 slack 0 | 2.6 s
+#83 E N 10: U 16 Phi 10 (B 16) | drop-last U 13 Phi 9 | drop-first U 12 Phi 6 | c 4 | P1end True P1start True | col n: m 3 T 3 e -1 slack 2 | row 1: m 4 T 4 e +0 slack 0 | 0.4 s
+#87 E N 10: U 19 Phi 11 (B 16) | drop-last U 14 Phi 8 | drop-first U 14 Phi 8 | c 4 | P1end True P1start True | col n: m 5 T 5 e +1 slack 2 | row 1: m 5 T 3 e -1 slack 0 | 0.9 s
+#91 E N 10: U 19 Phi 11 (B 16) | drop-last U 13 Phi 9 | drop-first U 14 Phi 8 | c 4 | P1end True P1start True | col n: m 6 T 2 e -2 slack 0 | row 1: m 5 T 5 e +1 slack 2 | 0.7 s
+#95 E N 10: U 16 Phi 12 (B 16) | drop-last U 11 Phi 7 | drop-first U 12 Phi 10 | c 4 | P1end False P1start True | col n: m 5 T 5 e +1 slack 0 | row 1: m 4 T 2 e -2 slack 0 | 0.3 s
+#99 E N 10: U 20 Phi 12 (B 16) | drop-last U 14 Phi 8 | drop-first U 15 Phi 11 | c 4 | P1end True P1start True | col n: m 6 T 6 e +2 slack 2 | row 1: m 5 T 1 e -3 slack 0 | 0.3 s
+summary p408k4: 25 paths solved; P1end fails 4, P1start fails 2, P1min fails 2
+done

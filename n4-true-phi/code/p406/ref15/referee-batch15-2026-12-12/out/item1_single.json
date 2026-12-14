@@ -1,0 +1,125 @@
+[
+{
+"file": "inputs/g2cert_k7.json",
+"idx": null,
+"N": 16,
+"k": 7,
+"k2": 49,
+"min_norm_det": 0.0005136925990207084,
+"U": 53,
+"w": 1,
+"games": {
+"path": 2,
+"rev": 2,
+"mirror": 2,
+"rev+mirror": 2
+},
+"U0": 2,
+"iso_B3": [
+[
+1,
+4
+],
+[
+1,
+5
+],
+[
+3,
+7
+],
+[
+4,
+7
+],
+[
+5,
+7
+]
+],
+"portfree_B3": [],
+"stored_game": null,
+"lp_float": 51.0,
+"lp_lower": "51",
+"lp_upper": "51",
+"eta_feasible": true
+},
+{
+"file": "inputs/g2cert_k8.json",
+"idx": null,
+"N": 18,
+"k": 8,
+"k2": 64,
+"min_norm_det": 0.00016110385628508882,
+"U": 68,
+"w": 0,
+"games": {
+"path": 2,
+"rev": 2,
+"mirror": 2,
+"rev+mirror": 2
+},
+"U0": 2,
+"iso_B3": [
+[
+1,
+8
+],
+[
+4,
+8
+],
+[
+5,
+8
+]
+],
+"portfree_B3": [],
+"stored_game": null,
+"lp_float": 66.0,
+"lp_lower": "66",
+"lp_upper": "66",
+"eta_feasible": true
+},
+{
+"file": "inputs/g3cert_k9.json",
+"idx": null,
+"N": 20,
+"k": 9,
+"k2": 81,
+"min_norm_det": 9.957986760719417e-05,
+"U": 86,
+"w": 2,
+"games": {
+"path": 3,
+"rev": 3,
+"mirror": 3,
+"rev+mirror": 3
+},
+"U0": 3,
+"iso_B3": [
+[
+1,
+9
+],
+[
+2,
+9
+],
+[
+5,
+9
+],
+[
+6,
+9
+]
+],
+"portfree_B3": [],
+"stored_game": null,
+"lp_float": 84.0,
+"lp_lower": "84",
+"lp_upper": "84",
+"eta_feasible": true
+}
+]

@@ -1,0 +1,20 @@
+# command: python p408/sum408.py    (cwd work/)
+rows 238, unsolved 0, MILP-only 0, R^4 mismatch 0
+k 4: 100 solved, 61 with U > k^2 (U - k^2 from 1 to 8)
+  R1* (Phi <= k^2) violations: 0 | (T) (U > k^2 and Phi = k^2): 0 | J2 (Phi <= k^2 - 2) violations: 0 | J3 (Phi <= k^2 - 3) violations: 0
+  min slack k^2 - Phi over U > k^2: 3
+  max Phi - k^2 per U - k^2 (U > k^2): [(1, -5), (2, -4), (3, -3), (4, -4), (5, -5), (8, -4)]
+  slack histogram over U > k^2: [(3, 5), (4, 7), (5, 27), (6, 18), (7, 3), (8, 1)]
+  U <= k^2: 39 paths, max Phi - U = 0 (Phi <= U always)
+k 5: 100 solved, 69 with U > k^2 (U - k^2 from 1 to 9)
+  R1* (Phi <= k^2) violations: 0 | (T) (U > k^2 and Phi = k^2): 0 | J2 (Phi <= k^2 - 2) violations: 0 | J3 (Phi <= k^2 - 3) violations: 0
+  min slack k^2 - Phi over U > k^2: 5
+  max Phi - k^2 per U - k^2 (U > k^2): [(1, -5), (2, -6), (3, -5), (4, -8), (5, -7), (6, -8), (7, -9), (8, -8), (9, -7)]
+  slack histogram over U > k^2: [(5, 3), (6, 2), (7, 13), (8, 18), (9, 22), (10, 6), (11, 5)]
+  U <= k^2: 31 paths, max Phi - U = 0 (Phi <= U always)
+k 6: 38 solved, 23 with U > k^2 (U - k^2 from 1 to 8)
+  R1* (Phi <= k^2) violations: 0 | (T) (U > k^2 and Phi = k^2): 0 | J2 (Phi <= k^2 - 2) violations: 0 | J3 (Phi <= k^2 - 3) violations: 0
+  min slack k^2 - Phi over U > k^2: 9
+  max Phi - k^2 per U - k^2 (U > k^2): [(1, -11), (2, -12), (3, -9), (4, -10), (5, -9), (6, -10), (8, -12)]
+  slack histogram over U > k^2: [(9, 2), (10, 2), (11, 3), (12, 4), (13, 5), (14, 3), (15, 1), (16, 2), (17, 1)]
+  U <= k^2: 15 paths, max Phi - U = 0 (Phi <= U always)

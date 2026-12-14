@@ -1,0 +1,2 @@
+# command: python code/item2_certs.py check k8
+inputs/g2cert_k8.json: k 8 U 68 k^2 64 | 11/11 supports give an exact positive certificate (no LP used) | DFS over flip sets of size <= 1: none survives (10 nodes) => Phi_true <= U - 2(m+1) = 64 (k^2 +0)   [0 s]

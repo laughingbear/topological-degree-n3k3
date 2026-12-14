@@ -1,0 +1,73 @@
+# command: python p412/fam412.py thmC thmC 3 5   (cwd math-lab/)
+ThmC_k3: k 3 U 9 (k^2 9) pos 20 | Phi_H 9 (status 0, ub 9.0; 3 cycles) | Phi_dom 9 (status 0, ub 9.0; 20 sets, 20 cycles) | Phi_edge(P410) 9 | 0 s
+ThmC_k4: k 4 U 16 (k^2 16) pos 50 | Phi_H 16 (status 0, ub 16.0; 5 cycles) | Phi_dom 16 (status 0, ub 16.0; 49 sets, 115 cycles) | Phi_edge(P410) 16 | 0 s
+ThmC_k5: k 5 U 25 (k^2 25) pos 105 | Phi_H 25 (status 0, ub 25.0; 7 cycles) | Phi_dom 25 (status 0, ub 25.0; 99 sets, 395 cycles) | Phi_edge(P410) 25 | 0 s
+SUMMARY thmC: 3 paths | Phi_H > k^2 on 0, max Phi_H - k^2 0 | Phi_dom > k^2 on 0, max Phi_dom - k^2 0 | Phi_dom == Phi_edge(P410) on 3 of 3 | Phi_H == Phi_edge on 3 | not optimal 0
+# command: python p412/fam412.py p408 p408_k4 4   (cwd math-lab/)
+p408_k4_#0: k 4 U 17 (k^2 16) pos 44 | Phi_H 11 (status 0, ub 11.0; 11 cycles) | Phi_dom 11 (status 0, ub 11.0; 41 sets, 104 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#1: k 4 U 17 (k^2 16) pos 46 | Phi_H 11 (status 0, ub 11.0; 3 cycles) | Phi_dom 11 (status 0, ub 11.0; 45 sets, 112 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#2: k 4 U 17 (k^2 16) pos 44 | Phi_H 13 (status 0, ub 13.0; 5 cycles) | Phi_dom 11 (status 0, ub 11.0; 41 sets, 92 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#3: k 4 U 17 (k^2 16) pos 44 | Phi_H 13 (status 0, ub 13.0; 5 cycles) | Phi_dom 13 (status 0, ub 13.0; 43 sets, 112 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#5: k 4 U 17 (k^2 16) pos 44 | Phi_H 13 (status 0, ub 13.0; 11 cycles) | Phi_dom 13 (status 0, ub 13.0; 41 sets, 105 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#6: k 4 U 17 (k^2 16) pos 43 | Phi_H 11 (status 0, ub 11.0; 9 cycles) | Phi_dom 11 (status 0, ub 11.0; 42 sets, 103 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#7: k 4 U 18 (k^2 16) pos 45 | Phi_H 12 (status 0, ub 12.0; 7 cycles) | Phi_dom 12 (status 0, ub 12.0; 44 sets, 102 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#9: k 4 U 17 (k^2 16) pos 44 | Phi_H 11 (status 0, ub 11.0; 6 cycles) | Phi_dom 11 (status 0, ub 11.0; 43 sets, 111 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#13: k 4 U 17 (k^2 16) pos 43 | Phi_H 11 (status 0, ub 11.0; 9 cycles) | Phi_dom 11 (status 0, ub 11.0; 41 sets, 100 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#14: k 4 U 17 (k^2 16) pos 39 | Phi_H 11 (status 0, ub 11.0; 10 cycles) | Phi_dom 11 (status 0, ub 11.0; 37 sets, 93 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#16: k 4 U 19 (k^2 16) pos 45 | Phi_H 13 (status 0, ub 13.0; 9 cycles) | Phi_dom 13 (status 0, ub 13.0; 44 sets, 107 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#17: k 4 U 18 (k^2 16) pos 46 | Phi_H 12 (status 0, ub 12.0; 10 cycles) | Phi_dom 10 (status 0, ub 10.0; 41 sets, 93 cycles) | Phi_edge(P410) 10 | 0 s
+p408_k4_#19: k 4 U 17 (k^2 16) pos 43 | Phi_H 9 (status 0, ub 9.0; 9 cycles) | Phi_dom 9 (status 0, ub 9.0; 40 sets, 96 cycles) | Phi_edge(P410) 9 | 0 s
+p408_k4_#21: k 4 U 17 (k^2 16) pos 47 | Phi_H 13 (status 0, ub 13.0; 7 cycles) | Phi_dom 13 (status 0, ub 13.0; 44 sets, 96 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#22: k 4 U 18 (k^2 16) pos 45 | Phi_H 12 (status 0, ub 12.0; 10 cycles) | Phi_dom 10 (status 0, ub 10.0; 43 sets, 97 cycles) | Phi_edge(P410) 10 | 1 s
+p408_k4_#25: k 4 U 17 (k^2 16) pos 44 | Phi_H 13 (status 0, ub 13.0; 6 cycles) | Phi_dom 11 (status 0, ub 11.0; 43 sets, 109 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#26: k 4 U 17 (k^2 16) pos 44 | Phi_H 11 (status 0, ub 11.0; 8 cycles) | Phi_dom 11 (status 0, ub 11.0; 43 sets, 101 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#28: k 4 U 18 (k^2 16) pos 41 | Phi_H 10 (status 0, ub 10.0; 11 cycles) | Phi_dom 10 (status 0, ub 10.000000000000004; 37 sets, 89 cycles) | Phi_edge(P410) 10 | 0 s
+p408_k4_#30: k 4 U 19 (k^2 16) pos 45 | Phi_H 13 (status 0, ub 13.0; 12 cycles) | Phi_dom 13 (status 0, ub 13.0; 44 sets, 117 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#34: k 4 U 18 (k^2 16) pos 44 | Phi_H 12 (status 0, ub 12.0; 8 cycles) | Phi_dom 12 (status 0, ub 12.0; 42 sets, 103 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#35: k 4 U 19 (k^2 16) pos 44 | Phi_H 13 (status 0, ub 13.0; 12 cycles) | Phi_dom 13 (status 0, ub 13.0; 42 sets, 110 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#36: k 4 U 19 (k^2 16) pos 44 | Phi_H 13 (status 0, ub 13.0; 12 cycles) | Phi_dom 13 (status 0, ub 13.0; 43 sets, 115 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#38: k 4 U 18 (k^2 16) pos 45 | Phi_H 12 (status 0, ub 12.0; 10 cycles) | Phi_dom 12 (status 0, ub 12.0; 44 sets, 108 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#39: k 4 U 19 (k^2 16) pos 43 | Phi_H 11 (status 0, ub 11.0; 10 cycles) | Phi_dom 11 (status 0, ub 11.0; 42 sets, 103 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#40: k 4 U 19 (k^2 16) pos 46 | Phi_H 11 (status 0, ub 11.0; 12 cycles) | Phi_dom 11 (status 0, ub 11.0; 45 sets, 119 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#41: k 4 U 17 (k^2 16) pos 47 | Phi_H 13 (status 0, ub 13.0; 8 cycles) | Phi_dom 11 (status 0, ub 11.0; 46 sets, 110 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#43: k 4 U 18 (k^2 16) pos 46 | Phi_H 10 (status 0, ub 10.0; 10 cycles) | Phi_dom 10 (status 0, ub 10.0; 43 sets, 102 cycles) | Phi_edge(P410) 10 | 1 s
+p408_k4_#44: k 4 U 20 (k^2 16) pos 46 | Phi_H 12 (status 0, ub 12.0; 11 cycles) | Phi_dom 12 (status 0, ub 12.0; 45 sets, 112 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#45: k 4 U 18 (k^2 16) pos 43 | Phi_H 10 (status 0, ub 10.0; 13 cycles) | Phi_dom 10 (status 0, ub 10.0; 40 sets, 90 cycles) | Phi_edge(P410) 10 | 1 s
+p408_k4_#48: k 4 U 19 (k^2 16) pos 44 | Phi_H 11 (status 0, ub 11.0; 11 cycles) | Phi_dom 11 (status 0, ub 11.0; 42 sets, 99 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#49: k 4 U 18 (k^2 16) pos 45 | Phi_H 12 (status 0, ub 12.0; 7 cycles) | Phi_dom 12 (status 0, ub 12.000000000000004; 42 sets, 89 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#52: k 4 U 19 (k^2 16) pos 43 | Phi_H 13 (status 0, ub 13.0; 13 cycles) | Phi_dom 13 (status 0, ub 13.0; 42 sets, 101 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#54: k 4 U 18 (k^2 16) pos 45 | Phi_H 10 (status 0, ub 10.0; 9 cycles) | Phi_dom 10 (status 0, ub 10.0; 42 sets, 91 cycles) | Phi_edge(P410) 10 | 0 s
+p408_k4_#55: k 4 U 20 (k^2 16) pos 43 | Phi_H 12 (status 0, ub 12.0; 15 cycles) | Phi_dom 12 (status 0, ub 12.0; 41 sets, 98 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#56: k 4 U 17 (k^2 16) pos 44 | Phi_H 11 (status 0, ub 11.0; 5 cycles) | Phi_dom 11 (status 0, ub 11.0; 43 sets, 110 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#57: k 4 U 19 (k^2 16) pos 48 | Phi_H 13 (status 0, ub 13.0; 12 cycles) | Phi_dom 13 (status 0, ub 13.000000000000002; 47 sets, 112 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#58: k 4 U 20 (k^2 16) pos 48 | Phi_H 12 (status 0, ub 12.0; 11 cycles) | Phi_dom 10 (status 0, ub 10.0; 46 sets, 107 cycles) | Phi_edge(P410) 10 | 0 s
+p408_k4_#61: k 4 U 20 (k^2 16) pos 40 | Phi_H 10 (status 0, ub 10.0; 16 cycles) | Phi_dom 10 (status 0, ub 10.0; 38 sets, 91 cycles) | Phi_edge(P410) 10 | 0 s
+p408_k4_#63: k 4 U 17 (k^2 16) pos 43 | Phi_H 11 (status 0, ub 11.0; 7 cycles) | Phi_dom 11 (status 0, ub 11.0; 42 sets, 90 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#64: k 4 U 18 (k^2 16) pos 47 | Phi_H 14 (status 0, ub 14.0; 6 cycles) | Phi_dom 12 (status 0, ub 12.0; 44 sets, 96 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#65: k 4 U 17 (k^2 16) pos 45 | Phi_H 15 (status 0, ub 15.0; 4 cycles) | Phi_dom 13 (status 0, ub 13.0; 44 sets, 108 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#66: k 4 U 18 (k^2 16) pos 43 | Phi_H 10 (status 0, ub 10.0; 11 cycles) | Phi_dom 10 (status 0, ub 10.0; 41 sets, 108 cycles) | Phi_edge(P410) 10 | 0 s
+p408_k4_#67: k 4 U 19 (k^2 16) pos 49 | Phi_H 15 (status 0, ub 15.0; 8 cycles) | Phi_dom 13 (status 0, ub 13.0; 48 sets, 112 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#69: k 4 U 20 (k^2 16) pos 40 | Phi_H 10 (status 0, ub 10.0; 16 cycles) | Phi_dom 10 (status 0, ub 10.0; 38 sets, 91 cycles) | Phi_edge(P410) 10 | 1 s
+p408_k4_#70: k 4 U 17 (k^2 16) pos 44 | Phi_H 13 (status 0, ub 13.0; 6 cycles) | Phi_dom 13 (status 0, ub 13.0; 41 sets, 93 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#72: k 4 U 21 (k^2 16) pos 47 | Phi_H 13 (status 0, ub 13.0; 17 cycles) | Phi_dom 11 (status 0, ub 10.999999999999998; 45 sets, 103 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#73: k 4 U 20 (k^2 16) pos 43 | Phi_H 12 (status 0, ub 12.0; 13 cycles) | Phi_dom 12 (status 0, ub 12.0; 42 sets, 107 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#75: k 4 U 21 (k^2 16) pos 46 | Phi_H 13 (status 0, ub 13.0; 16 cycles) | Phi_dom 13 (status 0, ub 13.0; 44 sets, 112 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#76: k 4 U 18 (k^2 16) pos 40 | Phi_H 10 (status 0, ub 10.0; 11 cycles) | Phi_dom 10 (status 0, ub 10.0; 38 sets, 94 cycles) | Phi_edge(P410) 10 | 0 s
+p408_k4_#79: k 4 U 21 (k^2 16) pos 45 | Phi_H 11 (status 0, ub 11.0; 18 cycles) | Phi_dom 11 (status 0, ub 11.0; 44 sets, 107 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#80: k 4 U 19 (k^2 16) pos 44 | Phi_H 13 (status 0, ub 13.0; 11 cycles) | Phi_dom 13 (status 0, ub 13.0; 42 sets, 104 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#82: k 4 U 19 (k^2 16) pos 44 | Phi_H 11 (status 0, ub 11.0; 11 cycles) | Phi_dom 11 (status 0, ub 11.0; 42 sets, 99 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#86: k 4 U 24 (k^2 16) pos 46 | Phi_H 12 (status 0, ub 12.0; 23 cycles) | Phi_dom 12 (status 0, ub 12.0; 45 sets, 110 cycles) | Phi_edge(P410) 12 | 1 s
+p408_k4_#87: k 4 U 19 (k^2 16) pos 45 | Phi_H 13 (status 0, ub 13.0; 12 cycles) | Phi_dom 13 (status 0, ub 13.0; 44 sets, 113 cycles) | Phi_edge(P410) 13 | 0 s
+p408_k4_#88: k 4 U 20 (k^2 16) pos 40 | Phi_H 10 (status 0, ub 10.0; 16 cycles) | Phi_dom 10 (status 0, ub 10.0; 38 sets, 91 cycles) | Phi_edge(P410) 10 | 1 s
+p408_k4_#91: k 4 U 19 (k^2 16) pos 46 | Phi_H 11 (status 0, ub 11.0; 8 cycles) | Phi_dom 11 (status 0, ub 11.0; 45 sets, 101 cycles) | Phi_edge(P410) 11 | 0 s
+p408_k4_#92: k 4 U 18 (k^2 16) pos 44 | Phi_H 12 (status 0, ub 12.0; 6 cycles) | Phi_dom 12 (status 0, ub 12.0; 43 sets, 107 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#93: k 4 U 20 (k^2 16) pos 43 | Phi_H 12 (status 0, ub 12.0; 11 cycles) | Phi_dom 12 (status 0, ub 12.0; 42 sets, 100 cycles) | Phi_edge(P410) 12 | 1 s
+p408_k4_#97: k 4 U 18 (k^2 16) pos 44 | Phi_H 12 (status 0, ub 12.0; 9 cycles) | Phi_dom 12 (status 0, ub 12.0; 43 sets, 109 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#98: k 4 U 20 (k^2 16) pos 47 | Phi_H 12 (status 0, ub 12.0; 11 cycles) | Phi_dom 12 (status 0, ub 12.0; 45 sets, 106 cycles) | Phi_edge(P410) 12 | 0 s
+p408_k4_#99: k 4 U 20 (k^2 16) pos 43 | Phi_H 12 (status 0, ub 12.0; 13 cycles) | Phi_dom 12 (status 0, ub 12.0; 42 sets, 107 cycles) | Phi_edge(P410) 12 | 0 s
+SUMMARY p408_k4: 61 paths | Phi_H > k^2 on 0, max Phi_H - k^2 -1 | Phi_dom > k^2 on 0, max Phi_dom - k^2 -3 | Phi_dom == Phi_edge(P410) on 61 of 61 | Phi_H == Phi_edge on 51 | not optimal 0
+# command: python p412/fam412.py paths game p406/ref15/referee-batch15-2026-12-12/inputs/kill398_k6.json p405/fable/out/g2cert_k7.json   (cwd math-lab/)
+Traceback (most recent call last):
+  File "/sessions/rcw-01edit5zs5a3ovlxaxae4d7m/mnt/math-lab/p412/fam412.py", line 41, in <module>
+    fn, _, idx = spec.partition(':'); d = json.load(open(fn))
+FileNotFoundError: [Errno 2] No such file or directory: 'p406/ref15/referee-batch15-2026-12-12/inputs/kill398_k6.json'

@@ -1,0 +1,145 @@
+[
+{
+"name": "zigzag",
+"k": 4,
+"U": 16,
+"phi_true": 16,
+"verified": true,
+"duet_true": 16,
+"phi_om": 16,
+"om_t3": 16,
+"edge_t3": 16
+},
+{
+"name": "pert0.3_0",
+"k": 4,
+"U": 10,
+"phi_true": 6,
+"verified": true,
+"duet_true": 6,
+"phi_om": 6,
+"om_t3": 6,
+"edge_t3": 8
+},
+{
+"name": "pert0.3_1",
+"k": 4,
+"U": 4,
+"phi_true": 4,
+"verified": true,
+"duet_true": 4,
+"phi_om": 4,
+"om_t3": 4,
+"edge_t3": 4
+},
+{
+"name": "pert0.3_2",
+"k": 4,
+"U": 13,
+"phi_true": 11,
+"verified": true,
+"duet_true": 11,
+"phi_om": 11,
+"om_t3": 11,
+"edge_t3": 11
+},
+{
+"name": "pert0.3_3",
+"k": 4,
+"U": 11,
+"phi_true": 7,
+"verified": true,
+"duet_true": 7,
+"phi_om": 7,
+"om_t3": 7,
+"edge_t3": 7
+},
+{
+"name": "pert0.3_4",
+"k": 4,
+"U": 7,
+"phi_true": 5,
+"verified": true,
+"duet_true": 5,
+"phi_om": 5,
+"om_t3": 5,
+"edge_t3": 5
+},
+{
+"name": "pert0.3_5",
+"k": 4,
+"U": 5,
+"phi_true": 5,
+"verified": true,
+"duet_true": 5,
+"phi_om": 5,
+"om_t3": 5,
+"edge_t3": 5
+},
+{
+"name": "sphere0",
+"k": 4,
+"U": 14,
+"phi_true": 10,
+"verified": true,
+"duet_true": 10,
+"phi_om": 10,
+"om_t3": 10,
+"edge_t3": 12
+},
+{
+"name": "sphere1",
+"k": 4,
+"U": 14,
+"phi_true": 8,
+"verified": true,
+"duet_true": 8,
+"phi_om": 8,
+"om_t3": 8,
+"edge_t3": 10
+},
+{
+"name": "sphere2",
+"k": 4,
+"U": 15,
+"phi_true": 11,
+"verified": true,
+"duet_true": 11,
+"phi_om": 11,
+"om_t3": 11,
+"edge_t3": 11
+},
+{
+"name": "sphere3",
+"k": 4,
+"U": 14,
+"phi_true": 10,
+"verified": true,
+"duet_true": 10,
+"phi_om": 10,
+"om_t3": 10,
+"edge_t3": 10
+},
+{
+"name": "sphere4",
+"k": 4,
+"U": 16,
+"phi_true": 10,
+"verified": true,
+"duet_true": 10,
+"phi_om": 10,
+"om_t3": 10,
+"edge_t3": 12
+},
+{
+"name": "sphere5",
+"k": 4,
+"U": 15,
+"phi_true": 9,
+"verified": true,
+"duet_true": 9,
+"phi_om": 9,
+"om_t3": 9,
+"edge_t3": 9
+}
+]

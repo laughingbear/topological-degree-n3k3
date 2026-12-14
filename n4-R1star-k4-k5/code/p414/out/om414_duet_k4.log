@@ -1,0 +1,15 @@
+# command: python p414/om414.py duet duet_k4   (cwd work/)   OM_TLIM=300.0
+# (functions of om414 loaded by) python p414/duet414.py 4 7 6   (cwd work/)
+k=4 zigzag: U 16 | exact Phi_true 16 (verified True) | Duet height-MILP Phi_true 16 | Phi_OM om414 16 (status 0) | Phi_OM t3 16 | Phi_edge t3 16 | k^2 16 | 73 s
+k=4 pert0.3_0: U 10 | exact Phi_true 6 (verified True) | Duet height-MILP Phi_true 6 | Phi_OM om414 6 (status 0) | Phi_OM t3 6 | Phi_edge t3 8 | k^2 16 | 66 s
+k=4 pert0.3_1: U 4 | exact Phi_true 4 (verified True) | Duet height-MILP Phi_true 4 | Phi_OM om414 4 (status 0) | Phi_OM t3 4 | Phi_edge t3 4 | k^2 16 | 76 s
+k=4 pert0.3_2: U 13 | exact Phi_true 11 (verified True) | Duet height-MILP Phi_true 11 | Phi_OM om414 11 (status 0) | Phi_OM t3 11 | Phi_edge t3 11 | k^2 16 | 73 s
+k=4 pert0.3_3: U 11 | exact Phi_true 7 (verified True) | Duet height-MILP Phi_true 7 | Phi_OM om414 7 (status 0) | Phi_OM t3 7 | Phi_edge t3 7 | k^2 16 | 75 s
+k=4 pert0.3_4: U 7 | exact Phi_true 5 (verified True) | Duet height-MILP Phi_true 5 | Phi_OM om414 5 (status 0) | Phi_OM t3 5 | Phi_edge t3 5 | k^2 16 | 53 s
+k=4 pert0.3_5: U 5 | exact Phi_true 5 (verified True) | Duet height-MILP Phi_true 5 | Phi_OM om414 5 (status 0) | Phi_OM t3 5 | Phi_edge t3 5 | k^2 16 | 29 s
+k=4 sphere0: U 14 | exact Phi_true 10 (verified True) | Duet height-MILP Phi_true 10 | Phi_OM om414 10 (status 0) | Phi_OM t3 10 | Phi_edge t3 12 | k^2 16 | 50 s
+k=4 sphere1: U 14 | exact Phi_true 8 (verified True) | Duet height-MILP Phi_true 8 | Phi_OM om414 8 (status 0) | Phi_OM t3 8 | Phi_edge t3 10 | k^2 16 | 42 s
+k=4 sphere2: U 15 | exact Phi_true 11 (verified True) | Duet height-MILP Phi_true 11 | Phi_OM om414 11 (status 0) | Phi_OM t3 11 | Phi_edge t3 11 | k^2 16 | 44 s
+k=4 sphere3: U 14 | exact Phi_true 10 (verified True) | Duet height-MILP Phi_true 10 | Phi_OM om414 10 (status 0) | Phi_OM t3 10 | Phi_edge t3 10 | k^2 16 | 47 s
+k=4 sphere4: U 16 | exact Phi_true 10 (verified True) | Duet height-MILP Phi_true 10 | Phi_OM om414 10 (status 0) | Phi_OM t3 10 | Phi_edge t3 12 | k^2 16 | 68 s
+k=4 sphere5: U 15 | exact Phi_true 9 (verified True) | Duet height-MILP Phi_true 9 | Phi_OM om414 9 (status 0) | Phi_OM t3 9 | Phi_edge t3 9 | k^2 16 | 43 s

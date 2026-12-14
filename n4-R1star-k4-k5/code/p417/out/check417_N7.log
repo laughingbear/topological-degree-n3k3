@@ -1,0 +1,2 @@
+# cmd: 2026-12-13T01:33:03Z  /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/check417.py 7 out/ex7_all.sample --n-sample 300 --seed 417 --all-of out/ex7_all.eq  > out/check417_N7.log
+check417: N 7, 812 records rechecked (300 sampled with seed 417 from 3506, plus 512 listed), mismatches 0; fields U P cells phi M2 v2opt vmin nfeas

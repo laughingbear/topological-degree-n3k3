@@ -1,0 +1,4 @@
+# command: python p418/spot418.py d   (cwd work/)
+P408 k 4: max min(U, bound) - k^2 = -2 (path #32, U 16) | vs P410 Phi_edge (solved optima, U > k^2 paths): compared 61, bound < Phi_edge on 0, parity-floored bound = Phi_edge on 61, gaps [(0, 61)]
+P408 k 5: max min(U, bound) - k^2 = -3 (path #58, U 28) | vs P410 Phi_edge (solved optima, U > k^2 paths): compared 69, bound < Phi_edge on 0, parity-floored bound = Phi_edge on 69, gaps [(0, 69)]
+done

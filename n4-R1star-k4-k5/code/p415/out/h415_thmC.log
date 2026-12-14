@@ -1,0 +1,6 @@
+# command: python p415/h415.py thmC thmC   (cwd work/)
+ThmC_k3: k 3 U 9 | cells(>=4 crossing) 3 | Phi_H 9 (status 0) | k^2 9 | Phi_H - k^2 +0  | 0.0 s
+ThmC_k4: k 4 U 16 | cells(>=4 crossing) 5 | Phi_H 16 (status 0) | k^2 16 | Phi_H - k^2 +0  | 0.0 s
+ThmC_k5: k 5 U 25 | cells(>=4 crossing) 7 | Phi_H 25 (status 0) | k^2 25 | Phi_H - k^2 +0  | 0.0 s
+ThmC_k6: k 6 U 36 | cells(>=4 crossing) 9 | Phi_H 36 (status 0) | k^2 36 | Phi_H - k^2 +0  | 0.1 s
+ThmC_k7: k 7 U 49 | cells(>=4 crossing) 11 | Phi_H 49 (status 0) | k^2 49 | Phi_H - k^2 +0  | 0.2 s

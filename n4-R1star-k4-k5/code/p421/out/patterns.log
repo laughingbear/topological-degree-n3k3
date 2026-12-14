@@ -1,0 +1,32 @@
+N=8 (every 5th): 43882 gadgets, 67 distinct patterns (labels compressed: gaps > 1 shown as 2; up to path reversal): A 7 patterns, B 60 patterns
+    15802  A  sets 0145 0156 1245 1256
+     5827  A  sets 0123 0134 0145 1245
+     5594  A  sets 0134 0145 1234 1245
+     3273  B  sets 0145 0156 0167 1245 1256 1267  nc 1467
+     2734  B  sets 0134 0145 0156 0167 1267 2367  nc 0136
+     2242  B  sets 0123 0134 0145 0156 1245 1256  nc 1235
+     1058  A  sets 0123 0156 1256 2356
+      611  B  sets 0134 0145 0156 1234 1245 1256  nc 1356
+      491  B  sets 0123 0134 0156 1256 2345 2356  nc 0235
+      474  B  sets 0123 0156 1245 1256 2345 2356  nc 0235
+      459  B  sets 0134 0145 0156 1234 1245 1256  nc 1346
+      459  B  sets 0123 0134 0145 0156 1245 1256  nc 0235
+      352  B  sets 0123 0167 1256 1267 2356 2367  nc 0236
+      281  B  sets 0123 0156 0167 1256 1267 2356  nc 0136
+N=10 stored: 1980 gadgets, 87 distinct patterns (labels compressed: gaps > 1 shown as 2; up to path reversal): A 7 patterns, B 80 patterns
+      539  A  sets 0145 0156 1245 1256
+      142  A  sets 0134 0145 1234 1245
+      120  A  sets 0123 0134 0145 1245
+      118  B  sets 0145 0156 0167 1245 1256 1267  nc 1467
+      109  A  sets 0123 0156 1256 2356
+       57  B  sets 0134 0145 0156 0167 3456 3467  nc 1346
+       51  B  sets 0134 0145 0156 0167 1267 2367  nc 0136
+       50  B  sets 0123 0156 0167 1256 1267 2356  nc 0136
+       46  B  sets 0123 0167 1256 1267 2356 2367  nc 0236
+       40  B  sets 0134 0145 0156 1234 1245 1256  nc 1346
+       40  B  sets 0123 0134 0156 1256 2345 2356  nc 0235
+       39  B  sets 0123 0156 1245 1256 2345 2356  nc 0235
+       39  B  sets 0123 0134 0145 0156 1245 1256  nc 0235
+       38  B  sets 0123 0134 0167 1267 2367 3467  nc 0137
+B patterns at N=10 not seen at N=8 sample: 32 of 80 (by count 199 of 1043)
+A patterns at N=10 not seen at N=8 sample: 0 of 7

@@ -1,0 +1,18 @@
+# command: python p413/sum413.py   (cwd work/)
+Part A: 445 paths; MILP optimal 445; c1 violations total 0; U-mismatch asserts: none (driver would have stopped)
+Phi_edge > k^2: 0 paths []
+Phi_edge < Phi_true (would be a bug): 0
+group             n    max U  max Phi_e  max Phi_e-k^2   #Phi_e=k^2 Phi_edge - Phi_true distribution
+p407 k4 R        60       10          8             -8            0 [(0, 60)]
+p407 k4 S        60       23         15             -1            0 [(0, 57), (2, 3)]
+p407 k4 C        60       16         16              0           41 [(0, 60)]
+p407 k5 R        60       14         11            -14            0 [(0, 59), (2, 1)]
+p407 k5 S        60       30         21             -4            0 [(0, 43), (2, 16), (4, 1)]
+p407 k5 C        60       25         25              0           34 [(0, 60)]
+p408 k4 E        39       16         14             -2            0 [(0, 26), (2, 13)]
+p408 k5 E        31       25         19             -6            0 [(0, 16), (2, 15)]
+p408 k6 E        15       36         28             -8            0 [(0, 4), (2, 8), (4, 3)]
+paths with Phi_edge = k^2: 75; their classes {'C': 75}; all have U = k^2: True; all have Phi_true = k^2: True
+overall Phi_edge - Phi_true: [(0, 385), (2, 56), (4, 4)]; all even: True; max 4
+walk B1: 20 records, max Phi_edge 14 (k^2 16), c1 violations on records 0 | END: 19570 steps, 20 restarts, best (Phi_edge, U) = (14, 16), k^2 16, Phi_edge > k^2 found: no
+walk B2: 1 records, max Phi_edge 16 (k^2 16), c1 violations on records 0 | END: 45485 steps, 114 restarts, best (Phi_edge, U) = (16, 16), k^2 16, Phi_edge > k^2 found: no

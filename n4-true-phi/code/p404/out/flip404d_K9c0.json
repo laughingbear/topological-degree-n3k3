@@ -1,0 +1,36 @@
+{
+ "N": 20,
+ "k": 9,
+ "U": 86,
+ "flips": {
+  "2,17|2,19": {
+   "gordan": "null dim 0 on support 14",
+   "margin": -0.0,
+   "h": null
+  },
+  "2,18|2,19": {
+   "gordan": "null dim 0 on support 14",
+   "margin": -0.0,
+   "h": null
+  },
+  "4,15|5,16": {
+   "gordan": "null dim 0 on support 15",
+   "margin": -0.0,
+   "h": null
+  }
+ },
+ "all_iota_unrealisable": true,
+ "summary": {
+  "1": [
+   86,
+   86
+  ],
+  "2": [
+   3652,
+   3655
+  ]
+ },
+ "realised": [],
+ "maxflips": 2,
+ "bound_if_all_unrealisable": 80
+}

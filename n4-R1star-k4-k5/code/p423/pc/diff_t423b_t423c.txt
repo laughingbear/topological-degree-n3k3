@@ -1,0 +1,33 @@
+8c8
+< usage: python t423b.py N P R   (phase 2 only: hard tables with index % P == R, read from out/t423_N_hard.json)   (cwd = folder with b422.py, p420/lib420.py)   -> out/t423_N.log, out/t423_N_hard.json"""
+---
+> usage: python t423c.py N P R   (phase 2 only: hard tables with index % P == R, read from out/t423_N_hard.json)   (cwd = folder with b422.py, p420/lib420.py)   -> out/t423_N.log, out/t423_N_hard.json"""
+19c19
+< P_, R_ = int(sys.argv[2]), int(sys.argv[3]); L = open('out/t423b_%d_part%d.log' % (N, R_), 'a')
+---
+> P_, R_ = int(sys.argv[2]), int(sys.argv[3]); L = open('out/t423c_%d_part%d.log' % (N, R_), 'a')
+22c22
+< log('# command: python t423b.py ' + ' '.join(sys.argv[1:]))
+---
+> log('# command: python t423c.py ' + ' '.join(sys.argv[1:]))
+33c33,39
+< hard_all = [tuple(t) for k_, t in enumerate(json.load(open('out/t423_%d_hard.json' % N))) if k_ % P_ == R_]
+---
+> hard_idx = [(k_, tuple(t)) for k_, t in enumerate(json.load(open('out/t423_%d_hard.json' % N))) if k_ % P_ == R_]
+> CK = 'out/t423c_%d_part%d.jsonl' % (N, R_); done = {}
+> if os.path.exists(CK):
+>     for ln in open(CK):
+>         if ln.endswith('\n'): d = json.loads(ln); done[d['k']] = d
+> log('checkpoint %s: %d tables already done' % (CK, len(done)))
+> CKf = open(CK, 'a'); hard_all = [t for k_, t in hard_idx]
+39c45,47
+< for k, tab in enumerate(hard_all):
+---
+> for k, (kg, tab) in enumerate(hard_idx):
+>     if kg in done: continue
+>     nchi0, nsolve0, worst_t, bad0 = nchi, nsolve, None, bad
+63a72
+>         if worst_t is None or bnd > worst_t[0]: worst_t = (bnd, hex(mask), len(H))
+70a80,81
+>     CKf.write(json.dumps({'k': kg, 'chi': nchi - nchi0, 'calls': nsolve - nsolve0, 'max': str(worst_t[0]) if worst_t else None,
+>         'mask': worst_t[1] if worst_t else None, 'U': worst_t[2] if worst_t else None, 'bad': bad - bad0}) + '\n'); CKf.flush(); os.fsync(CKf.fileno())

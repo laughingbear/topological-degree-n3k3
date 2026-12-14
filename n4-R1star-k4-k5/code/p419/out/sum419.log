@@ -1,0 +1,6 @@
+# command: python p419/sum419.py   (cwd work/)
+B1 (k = 5, k^2 25): steps 682390, elapsed 10800 s, LPs solved 84395, restarts 433, best (U>k^2, LP, U) [1, 22.0, 28], violations 0, result lines {'record': 22}, LP = k^2 with U > k^2 at U = []
+B2 (k = 5, k^2 25): steps 543374, elapsed 10800 s, LPs solved 192098, restarts 481, best (U>k^2, LP, U) [1, 22.0, 30], violations 0, result lines {'record': 17}, LP = k^2 with U > k^2 at U = []
+B3 (k = 6, k^2 36): steps 155711, elapsed 10800 s, LPs solved 94374, restarts 314, best (U>k^2, LP, U) [1, 32.0, 40], violations 0, result lines {'record': 18}, LP = k^2 with U > k^2 at U = []
+B4 (walkLP417 X 12, P417 code): died at 722 s with "No space left on device" (prereg P419 NOTE 3); last progress line: restart 13440 (p407_k5_167): end score (-7.0, 18) | evals 1266851 (LPs 19526), accepted 329496 mut + 40892 reo, 722 s | best so far (0.0, 25)
+B4 EXCESS lines: 0

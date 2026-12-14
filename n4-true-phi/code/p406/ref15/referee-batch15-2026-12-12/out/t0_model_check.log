@@ -1,0 +1,3 @@
+# command: python code/t0_model_check.py 400
+random rational paths (N in 6..12) with random heights: {'paths': 291, 'pairs': 7824, 'crossing': 1169, 'X_eq_x': 291, 'pair_eq': 291, 'm2d_eq': 291}
+RESULT: X(h) by the pair formula equals the R^4 count x on 291/291 paths; pair-by-pair (s_t = iota*eta, +M in cone <=> alpha.h > 0, non-crossing pairs never hit) on 291/291; model2d.pair_table agrees (crossing set, alpha sign, iota) on 291/291

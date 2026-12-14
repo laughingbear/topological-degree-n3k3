@@ -1,0 +1,10 @@
+23:30:55 # command: python p416/h416.py sweep A2 3 4162 2   (cwd work/)   pid 11
+23:30:55 fresh start
+23:30:55 signatures loaded: 0
+23:30:55 record: Phi_H 2 (k^2 9), U 2, step 1, signatures 1
+23:30:55 record: Phi_H 3 (k^2 9), U 3, step 10, signatures 8
+23:30:55 record: Phi_H 6 (k^2 9), U 8, step 15, signatures 12
+23:30:56 record: Phi_H 7 (k^2 9), U 7, step 914, signatures 424
+23:31:03 record: Phi_H 8 (k^2 9), U 8, step 7306, signatures 1821
+23:31:52 record: Phi_H 9 (k^2 9), U 9, step 87622, signatures 6866
+01:30:55 END: steps 16882398, distinct signatures 30341, best (Phi_H, U) [9, 9], violations 0, max U seen 12

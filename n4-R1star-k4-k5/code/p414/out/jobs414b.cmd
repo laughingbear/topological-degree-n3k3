@@ -1,0 +1,5 @@
+( echo "# command: python p414/om414.py p413 p413gap4 gap4   (cwd work/)" ; python p414/om414.py p413 p413gap4 gap4 ) > p414/out/run_gap4.txt 2>&1
+( echo "# command: python p414/duet/t1.py   (cwd work/)" ; python p414/duet/t1.py ) > p414/out/duet_t1.log 2>&1 ; ( echo "# command: python p414/duet/t2.py   (cwd work/)" ; python p414/duet/t2.py ) > p414/out/duet_t2.log 2>&1 ; ( echo "# command: python p414/duet/t2b.py   (cwd work/)" ; python p414/duet/t2b.py ) > p414/out/duet_t2b.log 2>&1
+( echo "# command: python p414/duet/t3.py 3 7 6   (cwd work/)" ; python p414/duet/t3.py 3 7 6 ) > p414/out/duet_t3_k3.log 2>&1 ; ( echo "# command: python p414/duet/t3.py 4 7 6   (cwd work/)" ; python p414/duet/t3.py 4 7 6 ) > p414/out/duet_t3_k4.log 2>&1
+( echo "# command: python p414/duet414.py 3 7 6   (cwd work/)" ; python p414/duet414.py 3 7 6 ) > p414/out/run_duet414_k3.txt 2>&1 ; ( echo "# command: python p414/duet414.py 4 7 6   (cwd work/)" ; python p414/duet414.py 4 7 6 ) > p414/out/run_duet414_k4.txt 2>&1
+   (launched 13:59 PT after P414 NOTE 2; OM_TLIM 300)

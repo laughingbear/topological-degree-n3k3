@@ -1,0 +1,4 @@
+# command: python p409/peel409.py p408/out/samples408_k4.json p408k4 3000 73 100   (cwd math-lab/)
+#73 E N 10: U 20 Phi 12 (B 16) | drop-last U 15 Phi 11 | drop-first U 14 Phi 8 | c 4 | P1end True P1start True | col n: m 5 T 1 e -3 slack 0 | row 1: m 6 T 6 e +2 slack 2 | 0.3 s
+summary p408k4: 1 paths solved; P1end fails 0, P1start fails 0, P1min fails 0
+done

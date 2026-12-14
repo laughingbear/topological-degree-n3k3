@@ -1,0 +1,18 @@
+# command: python code/item2_flip.py s912s913 0 3 200000 inputs/g1cert_s912.json inputs/g1cert_s913.json
+== inputs/g1cert_s912.json[None]: k 10, N 22, U 107, k^2 100, U - k^2 = 7; X(h) = U - 2 #flips, so Phi_true <= k^2 needs every pattern with <= 3 flips unrealisable (bound U - 2(m+1) = 99)
+   root certificate (all-iota unrealisable): support 17 pairs: (2, 4):0.7251, (2, 15):0.2212, (3, 9):0.0006144, (3, 14):0.0001887, (3, 17):0.01889, (3, 19):0.0006196, (3, 20):0.0006222, (4, 7):5.874e-06, (4, 20):0.0009162, (5, 13):0.00022, (5, 16):0.01898, (6, 14):5.264e-06, (8, 12):4.16e-05, (9, 16):0.01101, (12, 15):1.429e-06, (12, 20):0.0009722, (14, 18):0.0005836
+    tree depth 0: 1 nodes: 1 certified unrealisable, 0 realisable, 0 undecided (LPs so far 2)
+    tree depth 1: 17 nodes: 17 certified unrealisable, 0 realisable, 0 undecided (LPs so far 19)
+    tree depth 2: 207 nodes: 207 certified unrealisable, 0 realisable, 0 undecided (LPs so far 226)
+    tree depth 3: 2210 nodes: 2210 certified unrealisable, 0 realisable, 0 undecided (LPs so far 2451)
+   TREE: every node up to depth 3 certified (no realisable pattern found; depth cap) => Phi_true <= 99 (k^2 -1)
+   (58 s, 2451 LPs)
+== inputs/g1cert_s913.json[None]: k 11, N 24, U 128, k^2 121, U - k^2 = 7; X(h) = U - 2 #flips, so Phi_true <= k^2 needs every pattern with <= 3 flips unrealisable (bound U - 2(m+1) = 120)
+   root certificate (all-iota unrealisable): support 22 pairs: (1, 11):0.006388, (1, 15):0.03594, (2, 17):0.01319, (3, 14):0.002237, (3, 17):0.1152, (3, 22):0.001988, (4, 19):0.35, (5, 8):0.002786, (5, 9):0.1089, (5, 13):0.03044, (6, 17):0.06089, (7, 23):0.004189, (9, 13):0.02953, (10, 15):0.01486, (10, 17):0.008697, (11, 15):0.009689, (11, 19):0.01054, (11, 20):0.005401, (12, 23):0.03703, (14, 21):0.0008693, (16, 18):0.04204, (19, 23):0.1092
+    tree depth 0: 1 nodes: 1 certified unrealisable, 0 realisable, 0 undecided (LPs so far 2)
+    tree depth 1: 22 nodes: 22 certified unrealisable, 0 realisable, 0 undecided (LPs so far 24)
+    tree depth 2: 350 nodes: 350 certified unrealisable, 0 realisable, 0 undecided (LPs so far 374)
+    tree depth 3: 4634 nodes: 4634 certified unrealisable, 0 realisable, 0 undecided (LPs so far 5008)
+   TREE: every node up to depth 3 certified (no realisable pattern found; depth cap) => Phi_true <= 120 (k^2 -1)
+   (196 s, 5008 LPs)
+SUMMARY by (k, U): k 10 U 107: 1 paths, bound(s) [99], all <= k^2: True; k 11 U 128: 1 paths, bound(s) [120], all <= k^2: True

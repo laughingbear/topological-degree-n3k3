@@ -1,0 +1,42 @@
+[
+{
+"name": "ThmC_k4_prefix10",
+"N": 10,
+"U": 16,
+"D1om_st": 0,
+"D1om_ub": 4.0,
+"D1om_bud": 4,
+"D1om": 4,
+"D1om_all": [
+4,
+5,
+5,
+5,
+5,
+5,
+5,
+5,
+5,
+4
+],
+"D1om_edge_ok": true,
+"D1om_X": 12,
+"D2om_st": 0,
+"D2om_ub": 7.0,
+"D2om_bud": 7,
+"D2om": 7,
+"D2om_all": [
+7,
+7,
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
+"D2om_edge_ok": true,
+"D2om_X": 16
+}
+]

@@ -1,0 +1,11 @@
+# command: python p412/famH412.py G_climb_k3_s4172 climb 8 4172 140   (cwd math-lab/)   FAMH_TYPES=11-11
+BEST (Phi_H - k^2, U) = (-5, 4) (start -1) at step 1 restart 1 (0 s)
+BEST (Phi_H - k^2, U) = (-3, 6) (start -1) at step 32 restart 1 (0 s)
+BEST (Phi_H - k^2, U) = (-3, 8) (start -1) at step 140 restart 1 (0 s)
+BEST (Phi_H - k^2, U) = (-2, 9) (start -1) at step 152 restart 1 (1 s)
+BEST (Phi_H - k^2, U) = (-1, 10) (start -1) at step 551 restart 2 (3 s)
+BEST (Phi_H - k^2, U) = (0, 9) (start -1) at step 1016 restart 3 (6 s)
+BEST (Phi_H - k^2, U) = (0, 11) (start -1) at step 1985 restart 6 (10 s)
+BEST (Phi_H - k^2, U) = (1, 10) (start -1) at step 3525 restart 12 (16 s)
+BEST (Phi_H - k^2, U) = (1, 12) (start -1) at step 5038 restart 17 (21 s)
+climb seed 4172: 38017 steps, 128 restarts, best (Phi_H - k^2, U) = (1, 12)

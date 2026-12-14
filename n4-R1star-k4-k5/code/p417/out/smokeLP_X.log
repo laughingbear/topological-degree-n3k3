@@ -1,0 +1,16 @@
+# cmd: code/walkLP417.py X 10 4 1 out/starts417.json out/smokeLP_X 100
+# walkLP417 obj X: N 10, bound 16, 287 starts, wall 4 s, seed 1, stale 100
+restart 20 (p408_2): end score (-1.0, 15) | evals 664 (LPs 24), accepted 173 mut + 28 reo, 0 s | best so far (0.0, 16)
+restart 40 (p407_71): end score (-2.0, 14) | evals 1295 (LPs 45), accepted 344 mut + 82 reo, 1 s | best so far (0.0, 16)
+restart 60 (p408_97): end score (0.0, 16) | evals 1958 (LPs 74), accepted 520 mut + 108 reo, 1 s | best so far (0.0, 16)
+restart 80 (p408_21): end score (0.0, 16) | evals 2577 (LPs 93), accepted 712 mut + 129 reo, 2 s | best so far (0.0, 16)
+restart 100 (p407_102): end score (-1.0, 15) | evals 3267 (LPs 111), accepted 904 mut + 157 reo, 2 s | best so far (0.0, 16)
+restart 120 (p408_28): end score (0.0, 16) | evals 3991 (LPs 139), accepted 1119 mut + 182 reo, 2 s | best so far (0.0, 16)
+restart 140 (p407_70): end score (-7.0, 9) | evals 4584 (LPs 152), accepted 1295 mut + 212 reo, 2 s | best so far (0.0, 16)
+restart 160 (p407_48): end score (-7.0, 9) | evals 5472 (LPs 160), accepted 1577 mut + 294 reo, 3 s | best so far (0.0, 16)
+restart 180 (p407_41): end score (-5.0, 11) | evals 6155 (LPs 173), accepted 1760 mut + 329 reo, 3 s | best so far (0.0, 16)
+restart 200 (p407_65): end score (-1.0, 15) | evals 6833 (LPs 185), accepted 1971 mut + 375 reo, 3 s | best so far (0.0, 16)
+restart 220 (p408_65): end score (0.0, 16) | evals 7470 (LPs 205), accepted 2164 mut + 410 reo, 4 s | best so far (0.0, 16)
+restart 240 (p407_57): end score (-4.0, 12) | evals 8136 (LPs 212), accepted 2348 mut + 431 reo, 4 s | best so far (0.0, 16)
+# done obj X N 10 seed 1: 246 restarts, 8281 evaluations (219 LPs solved, 6 fractional LP values), accepted 2389 mutations + 440 reorientations, violation candidates 0, accepted states with score >= 0: 400; histogram of LP - bound (top) {-4.667: 1, -4.4: 2, -4.333: 2, -4.0: 722, -3.0: 472, -2.0: 601, -1.0: 372, 0.0: 400}; best (0.0, 16) from p407_125
+# best chirotope (triples in lex order): -+-+-+-+-+-+-+--+-+-+-+-+--+-+-+--+-+-+-+-++-+-+-+-+-++-+-+-++-+-+-+-+-+-+--+-+-+--+-+-+-++-+-+-++-+-+-+-+--+-+-++-+-+-+

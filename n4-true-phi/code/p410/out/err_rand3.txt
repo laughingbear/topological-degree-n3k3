@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute/workdirs/wd_90c46fy9watzs1z9ekzrg0jjf5/work/p410/edge410.py", line 119, in <module>
+    try: r = run([tuple(Fr(float(z)) for z in row) for row in Gf], 'rand3_%d' % cnt)
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute/workdirs/wd_90c46fy9watzs1z9ekzrg0jjf5/work/p410/edge410.py", line 94, in run
+    val, st, bd = phi_edge(pos, H, cycles)
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute/workdirs/wd_90c46fy9watzs1z9ekzrg0jjf5/work/p410/edge410.py", line 84, in phi_edge
+    res = milp(cobj, constraints=LinearConstraint(A.tocsr(), np.array(lo), np.array(hi)),
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/lib/python3.10/site-packages/scipy/optimize/_milp.py", line 369, in milp
+    args_iv = _milp_iv(c, integrality, bounds, constraints, options)
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/lib/python3.10/site-packages/scipy/optimize/_milp.py", line 84, in _milp_iv
+    raise ValueError(message)
+ValueError: `c` must be a one-dimensional array of finite numbers with at least one element.

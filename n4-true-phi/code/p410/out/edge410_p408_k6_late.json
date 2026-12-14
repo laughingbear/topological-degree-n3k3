@@ -1,0 +1,26 @@
+[
+{
+"name": "p408_k6_#35",
+"k": 6,
+"U": 44,
+"npos": 192,
+"ncyc": 2214,
+"c1_bad": 0,
+"phi_edge": 28,
+"status": 0,
+"ub": 28.0,
+"phi_true": 22
+},
+{
+"name": "p408_k6_#39",
+"k": 6,
+"U": 41,
+"npos": 178,
+"ncyc": 2072,
+"c1_bad": 0,
+"phi_edge": 23,
+"status": 0,
+"ub": 23.0,
+"phi_true": 21
+}
+]

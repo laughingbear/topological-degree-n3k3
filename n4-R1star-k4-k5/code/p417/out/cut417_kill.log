@@ -1,0 +1,121 @@
+# cmd: code/cut417.py out/starts417.json kill416_ out/cut417_kill.log 30
+
+=== kill416_0: U 17, positive 4-sets 48 (non-crossing 31), cells 179; crossing pairs (arcs i,j with iota): (1, 3)- (1, 4)+ (1, 6)+ (1, 8)+ (1, 9)- (2, 5)- (2, 7)- (2, 9)+ (3, 5)+ (3, 7)+ (3, 9)- (4, 6)- (4, 8)- (4, 9)+ (5, 7)+ (6, 8)- (6, 9)+
+Phi: no cells 17 | H-cells only (4 cells, crossing variables only) 17 | H-cells with all their positive sets 17 | Phi_dom (47 domino-containing positive sets, all cells, subsequence rule) 13 | all cells, all variables (Phi_edge) 13
+cells by number of crossing pairs: {0: 19, 1: 87, 2: 55, 3: 14, 4: 4}
+   Phi with the cells holding >= 0 crossing pairs (179 cells): 13
+   Phi with the cells holding >= 1 crossing pairs (160 cells): 13
+   Phi with the cells holding >= 2 crossing pairs (73 cells): 13
+   Phi with the cells holding >= 3 crossing pairs (18 cells): 13
+   Phi with the cells holding >= 4 crossing pairs (4 cells): 17
+(A) cells that make eta = iota impossible (X >= U infeasible): 30 deletion-filter runs, sizes of the irredundant systems {2: 18, 3: 9, 4: 1, 5: 2}; union 24 cells, common to all runs 0
+   smallest system found (2 cells):
+     012389 shape (4, 2), 6 positive (4 crossing): (1, 3)- n0138 (1, 9)- (2, 9)+ (3, 9)- n0239
+     013478 shape (2, 2, 2), 6 positive (3 crossing): (1, 4)+ n0138 (1, 8)+ n1478 (4, 8)- n0347
+   non-crossing positive sets shared by >= 2 of its cells: {'0138': 2}
+   cells of the system with <= 3 crossing pairs: 1 of 2
+(B) cells that force X <= Phi_edge (X >= Phi_edge + 2 infeasible): 30 deletion-filter runs, sizes of the irredundant systems {4: 8, 5: 20, 8: 1, 9: 1}; union 18 cells, common to all runs 0
+   smallest system found (4 cells):
+     012367 shape (4, 2), 6 positive (3 crossing): (1, 3)- n0127 (2, 7)- (3, 7)+ n0367 n0136
+     012789 shape (3, 3), 5 positive (3 crossing): n0127 (1, 8)+ (1, 9)- (2, 9)+ n1279
+     234567 shape (6,), 6 positive (4 crossing): (3, 5)+ n2347 (3, 7)+ n2567 (5, 7)+ (4, 6)-
+     234789 shape (3, 3), 5 positive (3 crossing): n2347 n2379 (3, 9)- (4, 9)+ (4, 8)-
+   non-crossing positive sets shared by >= 2 of its cells: {'0127': 2, '2347': 2}
+   cells of the system with <= 3 crossing pairs: 3 of 4
+flip sets of size 2 (crossing pairs with eta = -iota) that are edge-rule feasible: 9 of 136: {(1, 3),(3, 9)} ; {(1, 8),(3, 9)} ; {(1, 8),(4, 6)} ; {(1, 8),(4, 9)} ; {(1, 9),(3, 9)} ; {(1, 9),(4, 6)} ; {(1, 9),(4, 9)} ; {(2, 9),(4, 6)} ; {(2, 9),(4, 9)}
+
+=== kill416_1: U 17, positive 4-sets 48 (non-crossing 31), cells 179; crossing pairs (arcs i,j with iota): (1, 3)- (1, 4)+ (1, 6)+ (1, 8)+ (1, 9)- (2, 5)- (2, 7)- (2, 9)+ (3, 5)+ (3, 7)+ (3, 9)- (4, 6)- (4, 8)- (4, 9)+ (5, 7)+ (6, 8)- (6, 9)+
+Phi: no cells 17 | H-cells only (4 cells, crossing variables only) 17 | H-cells with all their positive sets 17 | Phi_dom (47 domino-containing positive sets, all cells, subsequence rule) 13 | all cells, all variables (Phi_edge) 13
+cells by number of crossing pairs: {0: 19, 1: 87, 2: 55, 3: 14, 4: 4}
+   Phi with the cells holding >= 0 crossing pairs (179 cells): 13
+   Phi with the cells holding >= 1 crossing pairs (160 cells): 13
+   Phi with the cells holding >= 2 crossing pairs (73 cells): 13
+   Phi with the cells holding >= 3 crossing pairs (18 cells): 13
+   Phi with the cells holding >= 4 crossing pairs (4 cells): 17
+(A) cells that make eta = iota impossible (X >= U infeasible): 30 deletion-filter runs, sizes of the irredundant systems {2: 18, 3: 9, 4: 1, 5: 2}; union 24 cells, common to all runs 0
+   smallest system found (2 cells):
+     012389 shape (4, 2), 6 positive (4 crossing): (1, 3)- n0138 (1, 9)- (2, 9)+ (3, 9)- n0239
+     013478 shape (2, 2, 2), 6 positive (3 crossing): (1, 4)+ n0138 (1, 8)+ n1478 (4, 8)- n0347
+   non-crossing positive sets shared by >= 2 of its cells: {'0138': 2}
+   cells of the system with <= 3 crossing pairs: 1 of 2
+(B) cells that force X <= Phi_edge (X >= Phi_edge + 2 infeasible): 30 deletion-filter runs, sizes of the irredundant systems {4: 8, 5: 20, 8: 1, 9: 1}; union 18 cells, common to all runs 0
+   smallest system found (4 cells):
+     012367 shape (4, 2), 6 positive (3 crossing): (1, 3)- n0127 (2, 7)- (3, 7)+ n0367 n0136
+     012789 shape (3, 3), 5 positive (3 crossing): n0127 (1, 8)+ (1, 9)- (2, 9)+ n1279
+     234567 shape (6,), 6 positive (4 crossing): (3, 5)+ n2347 (3, 7)+ n2567 (5, 7)+ (4, 6)-
+     234789 shape (3, 3), 5 positive (3 crossing): n2347 n2379 (3, 9)- (4, 9)+ (4, 8)-
+   non-crossing positive sets shared by >= 2 of its cells: {'0127': 2, '2347': 2}
+   cells of the system with <= 3 crossing pairs: 3 of 4
+flip sets of size 2 (crossing pairs with eta = -iota) that are edge-rule feasible: 9 of 136: {(1, 3),(3, 9)} ; {(1, 8),(3, 9)} ; {(1, 8),(4, 6)} ; {(1, 8),(4, 9)} ; {(1, 9),(3, 9)} ; {(1, 9),(4, 6)} ; {(1, 9),(4, 9)} ; {(2, 9),(4, 6)} ; {(2, 9),(4, 9)}
+
+=== kill416_2: U 17, positive 4-sets 49 (non-crossing 32), cells 182; crossing pairs (arcs i,j with iota): (1, 3)- (1, 4)+ (1, 6)+ (1, 8)+ (1, 9)- (2, 5)- (2, 7)- (2, 9)+ (3, 5)+ (3, 7)+ (3, 9)- (4, 6)- (4, 8)- (4, 9)+ (5, 7)+ (6, 8)- (6, 9)+
+Phi: no cells 17 | H-cells only (4 cells, crossing variables only) 17 | H-cells with all their positive sets 17 | Phi_dom (46 domino-containing positive sets, all cells, subsequence rule) 13 | all cells, all variables (Phi_edge) 13
+cells by number of crossing pairs: {0: 22, 1: 87, 2: 55, 3: 14, 4: 4}
+   Phi with the cells holding >= 0 crossing pairs (182 cells): 13
+   Phi with the cells holding >= 1 crossing pairs (160 cells): 13
+   Phi with the cells holding >= 2 crossing pairs (73 cells): 13
+   Phi with the cells holding >= 3 crossing pairs (18 cells): 13
+   Phi with the cells holding >= 4 crossing pairs (4 cells): 17
+(A) cells that make eta = iota impossible (X >= U infeasible): 30 deletion-filter runs, sizes of the irredundant systems {2: 15, 3: 9, 5: 4, 6: 2}; union 27 cells, common to all runs 0
+   smallest system found (2 cells):
+     234589 shape (4, 2), 6 positive (3 crossing): (3, 5)+ n2459 n2589 (3, 9)- (4, 9)+ n3458
+     345678 shape (6,), 6 positive (4 crossing): (4, 6)- n3458 (4, 8)- n3678 (6, 8)- (5, 7)+
+   non-crossing positive sets shared by >= 2 of its cells: {'3458': 2}
+   cells of the system with <= 3 crossing pairs: 1 of 2
+(B) cells that force X <= Phi_edge (X >= Phi_edge + 2 infeasible): 30 deletion-filter runs, sizes of the irredundant systems {4: 12, 5: 13, 6: 2, 7: 1, 8: 2}; union 21 cells, common to all runs 0
+   smallest system found (4 cells):
+     012389 shape (4, 2), 6 positive (4 crossing): (1, 3)- n0138 (1, 9)- (2, 9)+ (3, 9)- n0239
+     013478 shape (2, 2, 2), 6 positive (3 crossing): (1, 4)+ n0138 (1, 8)+ n1478 (4, 8)- n0347
+     234589 shape (4, 2), 6 positive (3 crossing): (3, 5)+ n2459 n2589 (3, 9)- (4, 9)+ n3458
+     345678 shape (6,), 6 positive (4 crossing): (4, 6)- n3458 (4, 8)- n3678 (6, 8)- (5, 7)+
+   non-crossing positive sets shared by >= 2 of its cells: {'0138': 2, '3458': 2}
+   cells of the system with <= 3 crossing pairs: 2 of 4
+flip sets of size 2 (crossing pairs with eta = -iota) that are edge-rule feasible: 7 of 136: {(1, 3),(3, 9)} ; {(1, 8),(3, 9)} ; {(1, 8),(4, 6)} ; {(1, 8),(4, 9)} ; {(1, 9),(3, 9)} ; {(1, 9),(4, 6)} ; {(1, 9),(4, 9)}
+
+=== kill416_3: U 17, positive 4-sets 50 (non-crossing 33), cells 185; crossing pairs (arcs i,j with iota): (1, 3)- (1, 4)+ (1, 6)+ (1, 8)+ (1, 9)- (2, 5)- (2, 7)- (2, 9)+ (3, 5)+ (3, 7)+ (3, 9)- (4, 6)- (4, 8)- (4, 9)+ (5, 7)+ (6, 8)- (6, 9)+
+Phi: no cells 17 | H-cells only (4 cells, crossing variables only) 17 | H-cells with all their positive sets 17 | Phi_dom (46 domino-containing positive sets, all cells, subsequence rule) 13 | all cells, all variables (Phi_edge) 13
+cells by number of crossing pairs: {0: 25, 1: 87, 2: 55, 3: 14, 4: 4}
+   Phi with the cells holding >= 0 crossing pairs (185 cells): 13
+   Phi with the cells holding >= 1 crossing pairs (160 cells): 13
+   Phi with the cells holding >= 2 crossing pairs (73 cells): 13
+   Phi with the cells holding >= 3 crossing pairs (18 cells): 13
+   Phi with the cells holding >= 4 crossing pairs (4 cells): 17
+(A) cells that make eta = iota impossible (X >= U infeasible): 30 deletion-filter runs, sizes of the irredundant systems {2: 19, 3: 6, 4: 2, 5: 2, 6: 1}; union 25 cells, common to all runs 0
+   smallest system found (2 cells):
+     012389 shape (4, 2), 6 positive (4 crossing): (1, 3)- n0138 (1, 9)- (2, 9)+ (3, 9)- n0239
+     013478 shape (2, 2, 2), 6 positive (3 crossing): (1, 4)+ n0138 (1, 8)+ n1478 (4, 8)- n0347
+   non-crossing positive sets shared by >= 2 of its cells: {'0138': 2}
+   cells of the system with <= 3 crossing pairs: 1 of 2
+(B) cells that force X <= Phi_edge (X >= Phi_edge + 2 infeasible): 30 deletion-filter runs, sizes of the irredundant systems {4: 8, 5: 15, 6: 3, 7: 2, 8: 1, 13: 1}; union 29 cells, common to all runs 0
+   smallest system found (4 cells):
+     012367 shape (4, 2), 6 positive (3 crossing): (1, 3)- n0127 (2, 7)- (3, 7)+ n0367 n0136
+     012789 shape (3, 3), 6 positive (3 crossing): n0127 (1, 8)+ (1, 9)- (2, 9)+ n2789 n0279
+     234589 shape (4, 2), 6 positive (3 crossing): (3, 5)+ n2459 n2589 (3, 9)- (4, 9)+ n3458
+     345678 shape (6,), 6 positive (4 crossing): (4, 6)- n3458 (4, 8)- n3678 (6, 8)- (5, 7)+
+   non-crossing positive sets shared by >= 2 of its cells: {'0127': 2, '3458': 2}
+   cells of the system with <= 3 crossing pairs: 3 of 4
+flip sets of size 2 (crossing pairs with eta = -iota) that are edge-rule feasible: 5 of 136: {(1, 3),(3, 9)} ; {(1, 8),(3, 9)} ; {(1, 8),(4, 9)} ; {(1, 9),(3, 9)} ; {(1, 9),(4, 9)}
+
+=== kill416_4: U 17, positive 4-sets 48 (non-crossing 31), cells 179; crossing pairs (arcs i,j with iota): (1, 3)- (1, 4)+ (1, 6)+ (1, 8)+ (1, 9)- (2, 5)- (2, 7)- (2, 9)+ (3, 5)+ (3, 7)+ (3, 9)- (4, 6)- (4, 8)- (4, 9)+ (5, 7)+ (6, 8)- (6, 9)+
+Phi: no cells 17 | H-cells only (4 cells, crossing variables only) 17 | H-cells with all their positive sets 17 | Phi_dom (47 domino-containing positive sets, all cells, subsequence rule) 13 | all cells, all variables (Phi_edge) 13
+cells by number of crossing pairs: {0: 19, 1: 87, 2: 55, 3: 14, 4: 4}
+   Phi with the cells holding >= 0 crossing pairs (179 cells): 13
+   Phi with the cells holding >= 1 crossing pairs (160 cells): 13
+   Phi with the cells holding >= 2 crossing pairs (73 cells): 13
+   Phi with the cells holding >= 3 crossing pairs (18 cells): 13
+   Phi with the cells holding >= 4 crossing pairs (4 cells): 17
+(A) cells that make eta = iota impossible (X >= U infeasible): 30 deletion-filter runs, sizes of the irredundant systems {2: 18, 3: 9, 4: 1, 5: 2}; union 24 cells, common to all runs 0
+   smallest system found (2 cells):
+     012389 shape (4, 2), 6 positive (4 crossing): (1, 3)- n0138 (1, 9)- (2, 9)+ (3, 9)- n0239
+     013478 shape (2, 2, 2), 6 positive (3 crossing): (1, 4)+ n0138 (1, 8)+ n1478 (4, 8)- n0347
+   non-crossing positive sets shared by >= 2 of its cells: {'0138': 2}
+   cells of the system with <= 3 crossing pairs: 1 of 2
+(B) cells that force X <= Phi_edge (X >= Phi_edge + 2 infeasible): 30 deletion-filter runs, sizes of the irredundant systems {4: 8, 5: 20, 8: 1, 9: 1}; union 18 cells, common to all runs 0
+   smallest system found (4 cells):
+     012367 shape (4, 2), 6 positive (3 crossing): (1, 3)- n0127 (2, 7)- (3, 7)+ n0367 n0136
+     012789 shape (3, 3), 5 positive (3 crossing): n0127 (1, 8)+ (1, 9)- (2, 9)+ n1279
+     234567 shape (6,), 6 positive (4 crossing): (3, 5)+ n2347 (3, 7)+ n2567 (5, 7)+ (4, 6)-
+     234789 shape (3, 3), 5 positive (3 crossing): n2347 n2379 (3, 9)- (4, 9)+ (4, 8)-
+   non-crossing positive sets shared by >= 2 of its cells: {'0127': 2, '2347': 2}
+   cells of the system with <= 3 crossing pairs: 3 of 4
+flip sets of size 2 (crossing pairs with eta = -iota) that are edge-rule feasible: 9 of 136: {(1, 3),(3, 9)} ; {(1, 8),(3, 9)} ; {(1, 8),(4, 6)} ; {(1, 8),(4, 9)} ; {(1, 9),(3, 9)} ; {(1, 9),(4, 6)} ; {(1, 9),(4, 9)} ; {(2, 9),(4, 6)} ; {(2, 9),(4, 9)}

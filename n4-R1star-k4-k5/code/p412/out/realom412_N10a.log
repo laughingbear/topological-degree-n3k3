@@ -1,0 +1,2 @@
+# command: python p412/realom412.py N10a p412/out/omdel412_N10a.json 0 p412/out/del412_climbfromD2_p408_s4142.json -1   (cwd math-lab/)
+del412_climbfromD2_p408_s4142.json#-1: N 10, 210 circuits; LP status 2 (The problem is infeasible.) -> the OM witness is NOT a height pattern (float LP, not an exact certificate)

@@ -1,0 +1,22 @@
+# command: python p414/om414.py p408 p408k4 4   (cwd work/)   OM_TLIM=300.0
+p408 k 4: 20 gap paths (U > k^2)
+p408_k4_#0: k 4 U 17 | Phi_true 9 | Phi_edge 11 | Phi_OM 11 (status 0, ub 11.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 19 s
+p408_k4_#3: k 4 U 17 | Phi_true 11 | Phi_edge 13 | Phi_OM 13 (status 0, ub 13.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 25 s
+p408_k4_#5: k 4 U 17 | Phi_true 11 | Phi_edge 13 | Phi_OM 13 (status 0, ub 13.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 18 s
+p408_k4_#16: k 4 U 19 | Phi_true 11 | Phi_edge 13 | Phi_OM 11 (status 0, ub 11.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 37 s
+p408_k4_#21: k 4 U 17 | Phi_true 11 | Phi_edge 13 | Phi_OM 13 (status 0, ub 13.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 22 s
+p408_k4_#30: k 4 U 19 | Phi_true 11 | Phi_edge 13 | Phi_OM 13 (status 0, ub 13.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 29 s
+p408_k4_#38: k 4 U 18 | Phi_true 10 | Phi_edge 12 | Phi_OM 12 (status 0, ub 12.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 27 s
+p408_k4_#41: k 4 U 17 | Phi_true 9 | Phi_edge 11 | Phi_OM 9 (status 0, ub 9.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 48 s
+p408_k4_#43: k 4 U 18 | Phi_true 8 | Phi_edge 10 | Phi_OM 10 (status 0, ub 10.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 45 s
+p408_k4_#44: k 4 U 20 | Phi_true 10 | Phi_edge 12 | Phi_OM 10 (status 0, ub 10.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 57 s
+p408_k4_#49: k 4 U 18 | Phi_true 10 | Phi_edge 12 | Phi_OM 10 (status 0, ub 10.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 53 s
+p408_k4_#55: k 4 U 20 | Phi_true 10 | Phi_edge 12 | Phi_OM 12 (status 0, ub 12.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 40 s
+p408_k4_#64: k 4 U 18 | Phi_true 10 | Phi_edge 12 | Phi_OM 12 (status 0, ub 12.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 30 s
+p408_k4_#65: k 4 U 17 | Phi_true 11 | Phi_edge 13 | Phi_OM 11 (status 0, ub 11.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 57 s
+p408_k4_#70: k 4 U 17 | Phi_true 11 | Phi_edge 13 | Phi_OM 11 (status 0, ub 11.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 13 s
+p408_k4_#75: k 4 U 21 | Phi_true 11 | Phi_edge 13 | Phi_OM 13 (status 0, ub 13.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 46 s
+p408_k4_#80: k 4 U 19 | Phi_true 11 | Phi_edge 13 | Phi_OM 13 (status 0, ub 13.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 53 s
+p408_k4_#87: k 4 U 19 | Phi_true 11 | Phi_edge 13 | Phi_OM 13 (status 0, ub 13.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 46 s
+p408_k4_#92: k 4 U 18 | Phi_true 10 | Phi_edge 12 | Phi_OM 12 (status 0, ub 12.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 23 s
+p408_k4_#98: k 4 U 20 | Phi_true 10 | Phi_edge 12 | Phi_OM 10 (status 0, ub 10.00) | k^2 16 | c1p 0 | edge-rule cycles violated by the OM optimum 0 | 63 s

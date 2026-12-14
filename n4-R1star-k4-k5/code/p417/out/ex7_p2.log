@@ -1,0 +1,10 @@
+# cmd: 2026-12-13T01:32:38Z  code/chiro417 7 4 2 out/ex7_p2 1000  > out/ex7_p2.log
+N 7 part 2/4: bases (chirotopes on 6 labels) 23808, chirotopes processed 871680, anomalies 0, edge-rule patterns 52212196
+budget n-2 = 4, B(n) = 6
+hist M2-(n-2): -4:573962 -3:209278 -2:85387 -1:2943 0:110
+hist Phi_edge-B(n): -6:361259 -5:150107 -4:226305 -3:94067 -2:37482 -1:2350 0:110
+hist V2opt-(n-2): -4:573962 -3:209278 -2:85387 -1:2943 0:110
+hist Vmin-(n-2): -6:11979 -5:56554 -4:597541 -3:147785 -2:55037 -1:2674 0:110
+hist U: 0:361259 1:150107 2:214640 3:90178 4:46845 5:6059 6:2398 7:180 8:14
+hist P: 0:300042 4:112162 6:217466 8:181088 10:60922
+rule failures (patterns / chirotopes): R-end 0 / 0 ; R-A weak 0 / 0 ; R-A strong 0 / 0

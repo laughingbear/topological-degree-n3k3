@@ -1,0 +1,5 @@
+# command: python p414/om414.py p413 p413gap56 gap56   (cwd work/)   OM_TLIM=300.0
+p413 gap56: 44 paths
+p407_k5_#62_S: k 5 U 18 | Phi_true 14 | Phi_edge 16 | Phi_OM None (status 1, ub n/a) | k^2 25 | c1p 0 | edge-rule cycles violated by the OM optimum None | 305 s
+p407_k5_#70_S: k 5 U 23 | Phi_true 15 | Phi_edge 17 | Phi_OM None (status 1, ub n/a) | k^2 25 | c1p 0 | edge-rule cycles violated by the OM optimum None | 305 s
+p407_k5_#74_S: k 5 U 19 | Phi_true 15 | Phi_edge 17 | Phi_OM None (status 1, ub n/a) | k^2 25 | c1p 0 | edge-rule cycles violated by the OM optimum None | 305 s

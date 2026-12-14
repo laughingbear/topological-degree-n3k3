@@ -1,0 +1,24 @@
+g = [(344, -1884, -645), (-19, 1563, 1281), (-986, -1197, -1296), (1961, 433, -230), (281, -971, 1750), (-623, 1494, -1104), (-400, 13, 1981), (101, 274, -2000), (-1069, 798, -1438), (1328, -1223, 909)]
+chi = +-+-+-+-+-+-++-+-+--+++-+--+-+++--++-+-+--+-+-++---+-++-+---++--+-+--+++-+--+-+++--++--+-++-----++--+++-++--++--++--+-+-
+  U 17, B(n) 16, need 1, nu 1 (A 2, B 3 gadgets), nu* ('1', '1')
+  end e01: 8 crossing pairs through its two arcs, budget 7, new gadgets required ceil((a-c)/2) = 1, nu(gamma) - nu(minor) = 1 - 1 = 0
+  end enn: 8 crossing pairs through its two arcs, budget 7, new gadgets required ceil((a-c)/2) = 1, nu(gamma) - nu(minor) = 1 - 1 = 0
+  (I1 some, I1 both, I2 some, I2 both) = (False, False, False, False)
+  exact LP: Phi_LP(gamma) = 13 (primal 13); end minors 7, 7; differences 6, 6; budget n-2 = 7; (D-end) some end: True
+  general 0/1 dual: U - S_int = 13, components [[3, 3], [3, 3, 2]]
+g = [(344, -1884, -645), (-19, 1563, 1281), (-986, -1197, -1296), (1961, 433, -230), (-19, -971, 1750), (-623, 1574, -1104), (-400, 13, 1981), (96, 274, -2000), (-1069, 798, -1518), (1328, -1223, 909)]
+chi = +-+-+-+-+-+-++-+-+--+++++--+-+++--++-+-+--+-+-++---+-++-+---++--+-+--+++-+--+-+++--++--+-++--+--++---++-++--++--++--+-+-
+  U 17, B(n) 16, need 1, nu 1 (A 2, B 3 gadgets), nu* ('1', '1')
+  end e01: 8 crossing pairs through its two arcs, budget 7, new gadgets required ceil((a-c)/2) = 1, nu(gamma) - nu(minor) = 1 - 1 = 0
+  end enn: 8 crossing pairs through its two arcs, budget 7, new gadgets required ceil((a-c)/2) = 1, nu(gamma) - nu(minor) = 1 - 1 = 0
+  (I1 some, I1 both, I2 some, I2 both) = (False, False, False, False)
+  exact LP: Phi_LP(gamma) = 13 (primal 13); end minors 7, 7; differences 6, 6; budget n-2 = 7; (D-end) some end: True
+  general 0/1 dual: U - S_int = 13, components [[3, 3], [3, 3, 2]]
+g = [(348, -1964, -645), (41, 1583, 1281), (-1066, -1197, -1296), (1961, 438, -230), (286, -968, 1750), (-923, 1574, -1099), (-379, 13, 1961), (97, 274, -2005), (-1066, 798, -1540), (1328, -1223, 929)]
+chi = +-+-+-+-+-+-++-+-+--+++-+--+-+++--++-+-+--+-+-++---+-++-+---++--+-+--+++-+--+++++--++--+-++--+--++---++-++--++--++--+-+-
+  U 17, B(n) 16, need 1, nu 1 (A 2, B 3 gadgets), nu* ('1', '1')
+  end e01: 8 crossing pairs through its two arcs, budget 7, new gadgets required ceil((a-c)/2) = 1, nu(gamma) - nu(minor) = 1 - 1 = 0
+  end enn: 8 crossing pairs through its two arcs, budget 7, new gadgets required ceil((a-c)/2) = 1, nu(gamma) - nu(minor) = 1 - 1 = 0
+  (I1 some, I1 both, I2 some, I2 both) = (False, False, False, False)
+  exact LP: Phi_LP(gamma) = 13 (primal 13); end minors 7, 7; differences 6, 6; budget n-2 = 7; (D-end) some end: True
+  general 0/1 dual: U - S_int = 13, components [[3, 3], [3, 3, 2]]

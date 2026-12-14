@@ -1,0 +1,1053 @@
+# cmd: 2026-12-13T01:42:24Z  /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/walk417.py b 1200 41703 out/starts417.json out/walk2b_s41703 300  > out/walk2b_s41703.stdout
+# cmd: code/walk417.py b 1200 41703 out/starts417.json out/walk2b_s41703 300
+# walk417 mode b: N 10, 287 starts (7 priority), wall 1200 s, seed 41703, stale 300
+start thmC4: score (0, 16) info 16
+restart 1 (thmC4): end score (0, 16) | evals 65, accepted 0 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1 s | best so far (0, 16)
+start eq_s4161_U18: score (-4, 18) info 12
+restart 2 (eq_s4161_U18): end score (-3, 19) | evals 203, accepted 35 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 5 s | best so far (0, 16)
+start kill416_0: score (-3, 17) info 13
+restart 3 (kill416_0): end score (-3, 17) | evals 266, accepted 41 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 7 s | best so far (0, 16)
+start kill416_1: score (-3, 17) info 13
+restart 4 (kill416_1): end score (-3, 17) | evals 326, accepted 55 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 8 s | best so far (0, 16)
+start kill416_2: score (-3, 17) info 13
+restart 5 (kill416_2): end score (-3, 17) | evals 389, accepted 66 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 9 s | best so far (0, 16)
+start kill416_3: score (-3, 17) info 13
+restart 6 (kill416_3): end score (-1, 15) | evals 481, accepted 71 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 11 s | best so far (0, 16)
+start kill416_4: score (-3, 17) info 13
+restart 7 (kill416_4): end score (-1, 15) | evals 593, accepted 91 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 14 s | best so far (0, 16)
+start p407_4: score (-13, 3) info 3
+restart 8 (p407_4): end score (-6, 10) | evals 684, accepted 126 mut + 7 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 15 s | best so far (0, 16)
+start p407_23: score (-11, 5) info 5
+restart 9 (p407_23): end score (-6, 12) | evals 826, accepted 173 mut + 20 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 18 s | best so far (0, 16)
+start p408_0: score (-5, 17) info 11
+restart 10 (p408_0): end score (-4, 16) | evals 963, accepted 210 mut + 20 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 21 s | best so far (0, 16)
+start p407_91: score (-7, 11) info 9
+restart 11 (p407_91): end score (-7, 11) | evals 1032, accepted 232 mut + 28 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 22 s | best so far (0, 16)
+start p407_176: score (0, 16) info 16
+restart 12 (p407_176): end score (0, 16) | evals 1098, accepted 232 mut + 28 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 23 s | best so far (0, 16)
+start p408_87: score (-3, 19) info 13
+restart 13 (p408_87): end score (-3, 19) | evals 1159, accepted 247 mut + 28 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 25 s | best so far (0, 16)
+start p407_67: score (-7, 9) info 9
+restart 14 (p407_67): end score (-4, 14) | evals 1252, accepted 272 mut + 30 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 27 s | best so far (0, 16)
+start p408_53: score (-4, 14) info 12
+restart 15 (p408_53): end score (-4, 14) | evals 1322, accepted 298 mut + 30 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 28 s | best so far (0, 16)
+start p408_94: score (-8, 16) info 8
+restart 16 (p408_94): end score (-6, 12) | evals 1403, accepted 324 mut + 31 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 30 s | best so far (0, 16)
+start p407_72: score (-6, 10) info 10
+restart 17 (p407_72): end score (-4, 12) | evals 1494, accepted 358 mut + 32 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 32 s | best so far (0, 16)
+start p408_88: score (-6, 20) info 10
+restart 18 (p408_88): end score (-3, 17) | evals 1622, accepted 394 mut + 33 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 37 s | best so far (0, 16)
+start p407_173: score (0, 16) info 16
+restart 19 (p407_173): end score (0, 16) | evals 1691, accepted 394 mut + 33 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 38 s | best so far (0, 16)
+start p407_1: score (-12, 4) info 4
+restart 20 (p407_1): end score (-6, 10) | evals 1815, accepted 438 mut + 37 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 40 s | best so far (0, 16)
+start p408_11: score (-4, 14) info 12
+restart 21 (p408_11): end score (-4, 14) | evals 1893, accepted 464 mut + 37 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 42 s | best so far (0, 16)
+start p408_2: score (-5, 17) info 11
+restart 22 (p408_2): end score (-3, 17) | evals 2003, accepted 482 mut + 37 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 44 s | best so far (0, 16)
+start p408_84: score (-4, 14) info 12
+restart 23 (p408_84): end score (-3, 13) | evals 2101, accepted 514 mut + 37 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 46 s | best so far (0, 16)
+start p408_63: score (-5, 17) info 11
+restart 24 (p408_63): end score (-5, 17) | evals 2185, accepted 533 mut + 37 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 47 s | best so far (0, 16)
+start p407_77: score (-4, 16) info 12
+restart 25 (p407_77): end score (-2, 16) | evals 2340, accepted 565 mut + 37 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 50 s | best so far (0, 16)
+start p408_21: score (-3, 17) info 13
+restart 26 (p408_21): end score (-3, 17) | evals 2412, accepted 583 mut + 37 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 51 s | best so far (0, 16)
+start p407_13: score (-16, 0) info 0
+restart 27 (p407_13): end score (-6, 12) | evals 2574, accepted 631 mut + 50 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 54 s | best so far (0, 16)
+start p407_45: score (-8, 10) info 8
+restart 28 (p407_45): end score (-6, 12) | evals 2686, accepted 668 mut + 52 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 56 s | best so far (0, 16)
+start p407_170: score (0, 16) info 16
+restart 29 (p407_170): end score (0, 16) | evals 2736, accepted 668 mut + 52 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 57 s | best so far (0, 16)
+start p407_116: score (-4, 14) info 12
+restart 30 (p407_116): end score (-4, 14) | evals 2813, accepted 690 mut + 52 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 58 s | best so far (0, 16)
+start p407_7: score (-12, 4) info 4
+restart 31 (p407_7): end score (-6, 12) | evals 2949, accepted 746 mut + 61 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 61 s | best so far (0, 16)
+start p407_150: score (-2, 14) info 14
+restart 32 (p407_150): end score (0, 16) | evals 3028, accepted 750 mut + 61 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 62 s | best so far (0, 16)
+start p407_18: score (-11, 5) info 5
+restart 33 (p407_18): end score (-6, 10) | evals 3180, accepted 804 mut + 71 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 64 s | best so far (0, 16)
+start p407_132: score (0, 16) info 16
+restart 34 (p407_132): end score (0, 16) | evals 3251, accepted 804 mut + 71 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 66 s | best so far (0, 16)
+start p407_108: score (-3, 15) info 13
+restart 35 (p407_108): end score (-3, 15) | evals 3324, accepted 824 mut + 71 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 67 s | best so far (0, 16)
+start p408_41: score (-5, 17) info 11
+restart 36 (p408_41): end score (-5, 17) | evals 3397, accepted 844 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 68 s | best so far (0, 16)
+start p407_135: score (-3, 13) info 13
+restart 37 (p407_135): end score (-2, 14) | evals 3508, accepted 869 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 70 s | best so far (0, 16)
+start p408_72: score (-5, 21) info 11
+restart 38 (p408_72): end score (-4, 20) | evals 3593, accepted 883 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 74 s | best so far (0, 16)
+start p408_5: score (-3, 17) info 13
+restart 39 (p408_5): end score (-3, 19) | evals 3708, accepted 924 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 76 s | best so far (0, 16)
+start p407_165: score (0, 16) info 16
+restart 40 (p407_165): end score (0, 16) | evals 3779, accepted 924 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 78 s | best so far (0, 16)
+start p408_76: score (-6, 18) info 10
+restart 41 (p408_76): end score (-5, 17) | evals 3924, accepted 978 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 83 s | best so far (0, 16)
+start p408_17: score (-6, 18) info 10
+restart 42 (p408_17): end score (-6, 18) | evals 4000, accepted 992 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 85 s | best so far (0, 16)
+start p408_7: score (-4, 18) info 12
+restart 43 (p408_7): end score (-4, 18) | evals 4078, accepted 1012 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 86 s | best so far (0, 16)
+start p408_12: score (-6, 16) info 10
+restart 44 (p408_12): end score (-6, 16) | evals 4165, accepted 1026 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 89 s | best so far (0, 16)
+start p407_96: score (-6, 10) info 10
+restart 45 (p407_96): end score (-6, 10) | evals 4248, accepted 1055 mut + 75 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 90 s | best so far (0, 16)
+start p408_91: score (-5, 19) info 11
+restart 46 (p408_91): end score (-4, 14) | evals 4367, accepted 1092 mut + 76 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 93 s | best so far (0, 16)
+start p408_69: score (-6, 20) info 10
+restart 47 (p408_69): end score (-5, 19) | evals 4458, accepted 1117 mut + 76 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 98 s | best so far (0, 16)
+start p407_136: score (0, 16) info 16
+restart 48 (p407_136): end score (0, 16) | evals 4525, accepted 1117 mut + 76 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 99 s | best so far (0, 16)
+start p407_161: score (0, 16) info 16
+restart 49 (p407_161): end score (0, 16) | evals 4574, accepted 1117 mut + 76 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 99 s | best so far (0, 16)
+start p408_30: score (-3, 19) info 13
+restart 50 (p408_30): end score (-3, 19) | evals 4650, accepted 1135 mut + 76 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 101 s | best so far (0, 16)
+start p408_78: score (-4, 16) info 12
+restart 51 (p408_78): end score (-3, 19) | evals 4767, accepted 1161 mut + 78 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 105 s | best so far (0, 16)
+start p408_44: score (-4, 20) info 12
+restart 52 (p408_44): end score (-4, 20) | evals 4834, accepted 1171 mut + 78 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 108 s | best so far (0, 16)
+start p408_33: score (-6, 16) info 10
+restart 53 (p408_33): end score (-6, 16) | evals 4926, accepted 1192 mut + 78 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 111 s | best so far (0, 16)
+start p408_14: score (-5, 17) info 11
+restart 54 (p408_14): end score (-5, 17) | evals 5019, accepted 1225 mut + 78 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 113 s | best so far (0, 16)
+start p408_95: score (-4, 16) info 12
+restart 55 (p408_95): end score (-3, 15) | evals 5132, accepted 1265 mut + 78 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 116 s | best so far (0, 16)
+start p407_144: score (0, 16) info 16
+restart 56 (p407_144): end score (0, 16) | evals 5197, accepted 1265 mut + 78 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 118 s | best so far (0, 16)
+start p407_152: score (0, 16) info 16
+restart 57 (p407_152): end score (0, 16) | evals 5261, accepted 1265 mut + 78 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 119 s | best so far (0, 16)
+start p407_177: score (0, 16) info 16
+restart 58 (p407_177): end score (0, 16) | evals 5333, accepted 1265 mut + 78 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 120 s | best so far (0, 16)
+start p407_2: score (-16, 0) info 0
+restart 59 (p407_2): end score (-8, 8) | evals 5440, accepted 1314 mut + 82 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 122 s | best so far (0, 16)
+start p407_58: score (-14, 2) info 2
+restart 60 (p407_58): end score (-5, 11) | evals 5593, accepted 1376 mut + 90 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 124 s | best so far (0, 16)
+start p407_43: score (-15, 1) info 1
+restart 61 (p407_43): end score (-5, 11) | evals 5716, accepted 1419 mut + 94 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 126 s | best so far (0, 16)
+start p407_42: score (-14, 2) info 2
+restart 62 (p407_42): end score (-7, 9) | evals 5823, accepted 1455 mut + 112 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 128 s | best so far (0, 16)
+start p408_43: score (-6, 18) info 10
+restart 63 (p408_43): end score (-5, 17) | evals 5942, accepted 1486 mut + 112 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 133 s | best so far (0, 16)
+start p407_9: score (-12, 4) info 4
+restart 64 (p407_9): end score (-5, 11) | evals 6055, accepted 1530 mut + 117 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 135 s | best so far (0, 16)
+start p407_109: score (-7, 11) info 9
+restart 65 (p407_109): end score (-5, 11) | evals 6145, accepted 1555 mut + 120 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 137 s | best so far (0, 16)
+start p408_75: score (-3, 21) info 13
+restart 66 (p408_75): end score (-3, 23) | evals 6281, accepted 1576 mut + 120 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 140 s | best so far (0, 16)
+start p408_62: score (-3, 15) info 13
+restart 67 (p408_62): end score (-2, 14) | evals 6417, accepted 1607 mut + 120 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 142 s | best so far (0, 16)
+start p407_89: score (-5, 19) info 11
+restart 68 (p407_89): end score (-4, 20) | evals 6540, accepted 1631 mut + 120 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 146 s | best so far (0, 16)
+start p407_51: score (-12, 4) info 4
+restart 69 (p407_51): end score (-8, 10) | evals 6649, accepted 1667 mut + 123 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 147 s | best so far (0, 16)
+start p408_67: score (-3, 19) info 13
+restart 70 (p408_67): end score (-3, 19) | evals 6729, accepted 1677 mut + 123 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 149 s | best so far (0, 16)
+start p407_155: score (-3, 13) info 13
+restart 71 (p407_155): end score (-1, 15) | evals 6850, accepted 1696 mut + 123 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 151 s | best so far (0, 16)
+start p407_99: score (-4, 16) info 12
+restart 72 (p407_99): end score (-3, 15) | evals 6942, accepted 1722 mut + 123 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 153 s | best so far (0, 16)
+start p407_113: score (-5, 13) info 11
+restart 73 (p407_113): end score (-4, 12) | evals 7041, accepted 1752 mut + 124 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 154 s | best so far (0, 16)
+start p407_140: score (0, 16) info 16
+restart 74 (p407_140): end score (0, 16) | evals 7121, accepted 1752 mut + 124 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 156 s | best so far (0, 16)
+start p407_149: score (0, 16) info 16
+restart 75 (p407_149): end score (0, 16) | evals 7189, accepted 1752 mut + 124 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 157 s | best so far (0, 16)
+start p408_31: score (-6, 12) info 10
+restart 76 (p408_31): end score (-5, 13) | evals 7318, accepted 1789 mut + 127 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 160 s | best so far (0, 16)
+start p408_59: score (-4, 16) info 12
+restart 77 (p408_59): end score (-4, 16) | evals 7400, accepted 1805 mut + 127 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 163 s | best so far (0, 16)
+start p407_154: score (0, 16) info 16
+restart 78 (p407_154): end score (0, 16) | evals 7463, accepted 1805 mut + 127 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 164 s | best so far (0, 16)
+start p407_57: score (-14, 2) info 2
+restart 79 (p407_57): end score (-4, 12) | evals 7583, accepted 1853 mut + 133 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 166 s | best so far (0, 16)
+start p407_17: score (-14, 2) info 2
+restart 80 (p407_17): end score (-7, 11) | evals 7717, accepted 1901 mut + 144 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 168 s | best so far (0, 16)
+start p407_147: score (-3, 13) info 13
+restart 81 (p407_147): end score (0, 16) | evals 7811, accepted 1907 mut + 144 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 170 s | best so far (0, 16)
+start p407_98: score (-4, 16) info 12
+restart 82 (p407_98): end score (-4, 16) | evals 7889, accepted 1930 mut + 144 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 171 s | best so far (0, 16)
+start p408_8: score (-5, 13) info 11
+restart 83 (p408_8): end score (-5, 13) | evals 7954, accepted 1948 mut + 144 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 173 s | best so far (0, 16)
+start p407_164: score (0, 16) info 16
+restart 84 (p407_164): end score (0, 16) | evals 8024, accepted 1948 mut + 144 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 174 s | best so far (0, 16)
+start p407_59: score (-14, 2) info 2
+restart 85 (p407_59): end score (-7, 9) | evals 8155, accepted 1998 mut + 150 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 177 s | best so far (0, 16)
+start p407_120: score (0, 16) info 16
+restart 86 (p407_120): end score (0, 16) | evals 8217, accepted 1998 mut + 150 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 178 s | best so far (0, 16)
+start p407_22: score (-12, 4) info 4
+restart 87 (p407_22): end score (-7, 11) | evals 8321, accepted 2032 mut + 157 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 179 s | best so far (0, 16)
+start p407_21: score (-14, 2) info 2
+restart 88 (p407_21): end score (-6, 12) | evals 8424, accepted 2069 mut + 167 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 181 s | best so far (0, 16)
+start p407_169: score (0, 16) info 16
+restart 89 (p407_169): end score (0, 16) | evals 8488, accepted 2069 mut + 167 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 182 s | best so far (0, 16)
+start p407_160: score (0, 16) info 16
+restart 90 (p407_160): end score (0, 16) | evals 8563, accepted 2069 mut + 167 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 183 s | best so far (0, 16)
+start p408_92: score (-4, 18) info 12
+restart 91 (p408_92): end score (-4, 18) | evals 8658, accepted 2092 mut + 167 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 187 s | best so far (0, 16)
+start p407_167: score (-4, 12) info 12
+restart 92 (p407_167): end score (-2, 14) | evals 8737, accepted 2120 mut + 167 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 189 s | best so far (0, 16)
+start p408_58: score (-6, 20) info 10
+restart 93 (p408_58): end score (-5, 19) | evals 8806, accepted 2137 mut + 167 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 192 s | best so far (0, 16)
+start p407_52: score (-9, 7) info 7
+restart 94 (p407_52): end score (-8, 8) | evals 8888, accepted 2161 mut + 172 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 194 s | best so far (0, 16)
+start p408_27: score (-6, 16) info 10
+restart 95 (p408_27): end score (-6, 16) | evals 8964, accepted 2192 mut + 172 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 198 s | best so far (0, 16)
+start p408_28: score (-6, 18) info 10
+restart 96 (p408_28): end score (-6, 18) | evals 9046, accepted 2219 mut + 172 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 201 s | best so far (0, 16)
+start p407_102: score (-1, 15) info 15
+restart 97 (p407_102): end score (-1, 15) | evals 9114, accepted 2225 mut + 172 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 202 s | best so far (0, 16)
+start p407_6: score (-14, 2) info 2
+restart 98 (p407_6): end score (-8, 8) | evals 9212, accepted 2262 mut + 181 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 203 s | best so far (0, 16)
+start p407_44: score (-12, 4) info 4
+restart 99 (p407_44): end score (-6, 12) | evals 9349, accepted 2305 mut + 190 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 206 s | best so far (0, 16)
+start p408_40: score (-5, 19) info 11
+restart 100 (p408_40): end score (-3, 19) | evals 9464, accepted 2341 mut + 190 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 208 s | best so far (0, 16)
+start p407_36: score (-14, 2) info 2
+restart 101 (p407_36): end score (-8, 10) | evals 9603, accepted 2389 mut + 205 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 210 s | best so far (0, 16)
+start p407_55: score (-16, 0) info 0
+restart 102 (p407_55): end score (-7, 11) | evals 9684, accepted 2413 mut + 214 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 211 s | best so far (0, 16)
+start p407_141: score (0, 16) info 16
+restart 103 (p407_141): end score (0, 16) | evals 9748, accepted 2413 mut + 214 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 212 s | best so far (0, 16)
+start p408_9: score (-5, 17) info 11
+restart 104 (p408_9): end score (-5, 17) | evals 9818, accepted 2427 mut + 214 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 214 s | best so far (0, 16)
+start p407_87: score (-9, 11) info 7
+restart 105 (p407_87): end score (-6, 10) | evals 9906, accepted 2471 mut + 219 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 215 s | best so far (0, 16)
+start p408_50: score (-4, 12) info 12
+restart 106 (p408_50): end score (-4, 12) | evals 9976, accepted 2495 mut + 219 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 217 s | best so far (0, 16)
+start p407_123: score (-2, 14) info 14
+restart 107 (p407_123): end score (-2, 14) | evals 10033, accepted 2505 mut + 219 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 218 s | best so far (0, 16)
+start p407_110: score (-5, 13) info 11
+restart 108 (p407_110): end score (-5, 13) | evals 10111, accepted 2530 mut + 219 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 219 s | best so far (0, 16)
+start p408_36: score (-3, 19) info 13
+restart 109 (p408_36): end score (-3, 19) | evals 10186, accepted 2545 mut + 219 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 220 s | best so far (0, 16)
+start p407_28: score (-12, 4) info 4
+restart 110 (p407_28): end score (-5, 13) | evals 10344, accepted 2602 mut + 227 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 223 s | best so far (0, 16)
+start p407_90: score (-5, 11) info 11
+restart 111 (p407_90): end score (-5, 11) | evals 10418, accepted 2619 mut + 227 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 224 s | best so far (0, 16)
+start p407_115: score (-4, 12) info 12
+restart 112 (p407_115): end score (-4, 12) | evals 10502, accepted 2650 mut + 227 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 226 s | best so far (0, 16)
+start p407_82: score (-3, 15) info 13
+restart 113 (p407_82): end score (-3, 15) | evals 10585, accepted 2665 mut + 227 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 227 s | best so far (0, 16)
+start p407_69: score (-5, 11) info 11
+restart 114 (p407_69): end score (-4, 12) | evals 10750, accepted 2721 mut + 228 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 230 s | best so far (0, 16)
+start p407_27: score (-13, 3) info 3
+restart 115 (p407_27): end score (-7, 9) | evals 10842, accepted 2751 mut + 236 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 231 s | best so far (0, 16)
+start p407_61: score (-6, 10) info 10
+restart 116 (p407_61): end score (-6, 10) | evals 10919, accepted 2776 mut + 238 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 233 s | best so far (0, 16)
+start p407_20: score (-12, 4) info 4
+restart 117 (p407_20): end score (-4, 12) | evals 11043, accepted 2817 mut + 245 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 234 s | best so far (0, 16)
+start p408_54: score (-6, 18) info 10
+restart 118 (p408_54): end score (-4, 18) | evals 11143, accepted 2834 mut + 245 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 237 s | best so far (0, 16)
+start p407_124: score (0, 16) info 16
+restart 119 (p407_124): end score (0, 16) | evals 11206, accepted 2834 mut + 245 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 238 s | best so far (0, 16)
+start p407_24: score (-15, 1) info 1
+restart 120 (p407_24): end score (-7, 11) | evals 11330, accepted 2876 mut + 251 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 241 s | best so far (0, 16)
+start p408_51: score (-3, 13) info 13
+restart 121 (p408_51): end score (-3, 13) | evals 11401, accepted 2902 mut + 251 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 242 s | best so far (0, 16)
+start p407_158: score (0, 16) info 16
+restart 122 (p407_158): end score (0, 16) | evals 11461, accepted 2902 mut + 251 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 244 s | best so far (0, 16)
+start p408_61: score (-6, 20) info 10
+restart 123 (p408_61): end score (-6, 20) | evals 11538, accepted 2931 mut + 251 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 250 s | best so far (0, 16)
+start p408_37: score (-5, 13) info 11
+restart 124 (p408_37): end score (-5, 13) | evals 11604, accepted 2952 mut + 256 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 251 s | best so far (0, 16)
+start p407_100: score (-3, 19) info 13
+restart 125 (p407_100): end score (-3, 19) | evals 11665, accepted 2971 mut + 256 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 252 s | best so far (0, 16)
+start p407_63: score (-6, 16) info 10
+restart 126 (p407_63): end score (-5, 15) | evals 11788, accepted 3005 mut + 258 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 256 s | best so far (0, 16)
+start p407_97: score (-4, 14) info 12
+restart 127 (p407_97): end score (-4, 14) | evals 11880, accepted 3038 mut + 260 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 258 s | best so far (0, 16)
+start p407_88: score (-4, 16) info 12
+restart 128 (p407_88): end score (-4, 18) | evals 11993, accepted 3066 mut + 260 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 261 s | best so far (0, 16)
+start p407_153: score (0, 16) info 16
+restart 129 (p407_153): end score (0, 16) | evals 12064, accepted 3066 mut + 260 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 262 s | best so far (0, 16)
+start p407_130: score (0, 16) info 16
+restart 130 (p407_130): end score (0, 16) | evals 12128, accepted 3066 mut + 260 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 263 s | best so far (0, 16)
+start p407_175: score (-2, 14) info 14
+restart 131 (p407_175): end score (-2, 14) | evals 12188, accepted 3074 mut + 260 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 264 s | best so far (0, 16)
+start p407_83: score (-6, 10) info 10
+restart 132 (p407_83): end score (-6, 10) | evals 12266, accepted 3098 mut + 262 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 266 s | best so far (0, 16)
+start p407_70: score (-7, 9) info 9
+restart 133 (p407_70): end score (-7, 9) | evals 12341, accepted 3132 mut + 262 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 267 s | best so far (0, 16)
+start p407_159: score (-3, 13) info 13
+restart 134 (p407_159): end score (-1, 15) | evals 12425, accepted 3146 mut + 262 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 269 s | best so far (0, 16)
+start p407_73: score (-8, 10) info 8
+restart 135 (p407_73): end score (-6, 10) | evals 12553, accepted 3201 mut + 268 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 272 s | best so far (0, 16)
+start p408_55: score (-4, 20) info 12
+restart 136 (p408_55): end score (-4, 20) | evals 12627, accepted 3217 mut + 268 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 275 s | best so far (0, 16)
+start p408_23: score (-8, 16) info 8
+restart 137 (p408_23): end score (-7, 13) | evals 12725, accepted 3247 mut + 269 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 278 s | best so far (0, 16)
+start p408_83: score (-6, 16) info 10
+restart 138 (p408_83): end score (-6, 16) | evals 12814, accepted 3285 mut + 269 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 280 s | best so far (0, 16)
+start p407_37: score (-14, 2) info 2
+restart 139 (p407_37): end score (-6, 12) | evals 12949, accepted 3336 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 282 s | best so far (0, 16)
+start p408_81: score (-4, 16) info 12
+restart 140 (p408_81): end score (-4, 16) | evals 13026, accepted 3369 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 284 s | best so far (0, 16)
+start p408_98: score (-4, 20) info 12
+restart 141 (p408_98): end score (-4, 20) | evals 13093, accepted 3377 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 286 s | best so far (0, 16)
+start p408_18: score (-4, 16) info 12
+restart 142 (p408_18): end score (-3, 15) | evals 13203, accepted 3403 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 288 s | best so far (0, 16)
+start p408_38: score (-4, 18) info 12
+restart 143 (p408_38): end score (-4, 18) | evals 13289, accepted 3431 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 290 s | best so far (0, 16)
+start p407_134: score (-1, 15) info 15
+restart 144 (p407_134): end score (-1, 15) | evals 13369, accepted 3436 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 292 s | best so far (0, 16)
+start p408_34: score (-4, 18) info 12
+restart 145 (p408_34): end score (-3, 17) | evals 13489, accepted 3471 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 295 s | best so far (0, 16)
+start p408_47: score (-6, 16) info 10
+restart 146 (p408_47): end score (-5, 15) | evals 13593, accepted 3507 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 297 s | best so far (0, 16)
+start p407_122: score (0, 16) info 16
+restart 147 (p407_122): end score (0, 16) | evals 13666, accepted 3507 mut + 282 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 298 s | best so far (0, 16)
+start p408_90: score (-8, 12) info 8
+restart 148 (p408_90): end score (-7, 13) | evals 13822, accepted 3544 mut + 294 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 302 s | best so far (0, 16)
+start p407_62: score (-5, 11) info 11
+restart 149 (p407_62): end score (-4, 12) | evals 13965, accepted 3589 mut + 296 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 304 s | best so far (0, 16)
+start p408_4: score (-4, 14) info 12
+restart 150 (p408_4): end score (-4, 14) | evals 14034, accepted 3608 mut + 296 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 306 s | best so far (0, 16)
+start p407_78: score (-6, 14) info 10
+restart 151 (p407_78): end score (-4, 14) | evals 14163, accepted 3646 mut + 296 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 311 s | best so far (0, 16)
+start p408_56: score (-5, 17) info 11
+restart 152 (p408_56): end score (-4, 18) | evals 14279, accepted 3679 mut + 296 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 315 s | best so far (0, 16)
+start p408_89: score (-4, 14) info 12
+restart 153 (p408_89): end score (-4, 14) | evals 14364, accepted 3700 mut + 296 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 317 s | best so far (0, 16)
+start p407_145: score (0, 16) info 16
+restart 154 (p407_145): end score (0, 16) | evals 14420, accepted 3700 mut + 296 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 318 s | best so far (0, 16)
+start p407_112: score (-5, 17) info 11
+restart 155 (p407_112): end score (-5, 17) | evals 14501, accepted 3723 mut + 296 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 320 s | best so far (0, 16)
+start p408_26: score (-5, 17) info 11
+restart 156 (p408_26): end score (-4, 14) | evals 14583, accepted 3750 mut + 297 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 322 s | best so far (0, 16)
+start p407_48: score (-14, 2) info 2
+restart 157 (p407_48): end score (-7, 11) | evals 14744, accepted 3815 mut + 312 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 325 s | best so far (0, 16)
+start p408_24: score (-6, 14) info 10
+restart 158 (p408_24): end score (-6, 14) | evals 14823, accepted 3837 mut + 312 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 327 s | best so far (0, 16)
+start p408_74: score (-4, 16) info 12
+restart 159 (p408_74): end score (-4, 16) | evals 14902, accepted 3853 mut + 312 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 329 s | best so far (0, 16)
+start p407_32: score (-15, 1) info 1
+restart 160 (p407_32): end score (-5, 13) | evals 15022, accepted 3889 mut + 316 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 333 s | best so far (0, 16)
+start p407_106: score (-5, 15) info 11
+restart 161 (p407_106): end score (-5, 15) | evals 15110, accepted 3915 mut + 316 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 334 s | best so far (0, 16)
+start p408_80: score (-3, 19) info 13
+restart 162 (p408_80): end score (-3, 19) | evals 15189, accepted 3939 mut + 316 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 337 s | best so far (0, 16)
+start p407_179: score (-5, 11) info 11
+restart 163 (p407_179): end score (0, 16) | evals 15303, accepted 3947 mut + 316 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 339 s | best so far (0, 16)
+start p407_8: score (-10, 6) info 6
+restart 164 (p407_8): end score (-6, 10) | evals 15466, accepted 4018 mut + 335 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 341 s | best so far (0, 16)
+start p407_79: score (-4, 14) info 12
+restart 165 (p407_79): end score (-4, 14) | evals 15529, accepted 4035 mut + 335 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 342 s | best so far (0, 16)
+start p408_45: score (-6, 18) info 10
+restart 166 (p408_45): end score (-4, 16) | evals 15599, accepted 4052 mut + 336 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 345 s | best so far (0, 16)
+start p408_82: score (-5, 19) info 11
+restart 167 (p408_82): end score (-5, 19) | evals 15678, accepted 4076 mut + 336 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 347 s | best so far (0, 16)
+start p408_3: score (-3, 17) info 13
+restart 168 (p408_3): end score (-3, 17) | evals 15752, accepted 4099 mut + 336 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 349 s | best so far (0, 16)
+start p408_71: score (-5, 15) info 11
+restart 169 (p408_71): end score (-5, 15) | evals 15829, accepted 4114 mut + 336 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 351 s | best so far (0, 16)
+start p407_38: score (-13, 3) info 3
+restart 170 (p407_38): end score (-7, 9) | evals 15957, accepted 4146 mut + 345 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 352 s | best so far (0, 16)
+start p407_121: score (0, 16) info 16
+restart 171 (p407_121): end score (0, 16) | evals 16017, accepted 4146 mut + 345 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 353 s | best so far (0, 16)
+start p407_64: score (-5, 15) info 11
+restart 172 (p407_64): end score (-5, 15) | evals 16099, accepted 4166 mut + 345 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 356 s | best so far (0, 16)
+start p407_131: score (-7, 9) info 9
+restart 173 (p407_131): end score (-6, 10) | evals 16191, accepted 4194 mut + 350 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 357 s | best so far (0, 16)
+start p407_29: score (-12, 4) info 4
+restart 174 (p407_29): end score (-4, 12) | evals 16462, accepted 4283 mut + 363 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 362 s | best so far (0, 16)
+start p407_126: score (0, 16) info 16
+restart 175 (p407_126): end score (0, 16) | evals 16529, accepted 4283 mut + 363 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 363 s | best so far (0, 16)
+start p408_68: score (-5, 15) info 11
+restart 176 (p408_68): end score (-5, 15) | evals 16620, accepted 4302 mut + 363 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 365 s | best so far (0, 16)
+start p407_3: score (-13, 3) info 3
+restart 177 (p407_3): end score (-7, 9) | evals 16716, accepted 4337 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 367 s | best so far (0, 16)
+start p407_162: score (0, 16) info 16
+restart 178 (p407_162): end score (0, 16) | evals 16787, accepted 4337 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 368 s | best so far (0, 16)
+start p408_6: score (-5, 17) info 11
+restart 179 (p408_6): end score (-5, 17) | evals 16863, accepted 4353 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 369 s | best so far (0, 16)
+start p407_156: score (0, 16) info 16
+restart 180 (p407_156): end score (0, 16) | evals 16930, accepted 4353 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 371 s | best so far (0, 16)
+start p408_48: score (-5, 19) info 11
+restart 181 (p408_48): end score (-5, 19) | evals 17009, accepted 4375 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 375 s | best so far (0, 16)
+start p407_95: score (-4, 12) info 12
+restart 182 (p407_95): end score (-4, 12) | evals 17086, accepted 4404 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 376 s | best so far (0, 16)
+start p408_85: score (-4, 16) info 12
+restart 183 (p408_85): end score (-4, 16) | evals 17155, accepted 4424 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 378 s | best so far (0, 16)
+start p407_127: score (-3, 13) info 13
+restart 184 (p407_127): end score (-3, 13) | evals 17231, accepted 4456 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 379 s | best so far (0, 16)
+start p408_15: score (-4, 16) info 12
+restart 185 (p408_15): end score (-4, 16) | evals 17321, accepted 4492 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 381 s | best so far (0, 16)
+start p407_111: score (-3, 23) info 13
+restart 186 (p407_111): end score (-3, 23) | evals 17397, accepted 4499 mut + 367 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 384 s | best so far (0, 16)
+start p407_92: score (-6, 10) info 10
+restart 187 (p407_92): end score (-6, 10) | evals 17488, accepted 4539 mut + 368 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 386 s | best so far (0, 16)
+start p408_73: score (-4, 20) info 12
+restart 188 (p408_73): end score (-4, 20) | evals 17567, accepted 4550 mut + 368 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 389 s | best so far (0, 16)
+start p407_68: score (-5, 17) info 11
+restart 189 (p407_68): end score (-4, 18) | evals 17662, accepted 4586 mut + 368 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 392 s | best so far (0, 16)
+start p407_138: score (0, 16) info 16
+restart 190 (p407_138): end score (0, 16) | evals 17715, accepted 4586 mut + 368 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 393 s | best so far (0, 16)
+start p407_86: score (-5, 13) info 11
+restart 191 (p407_86): end score (-5, 13) | evals 17788, accepted 4611 mut + 368 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 394 s | best so far (0, 16)
+start p408_60: score (-5, 15) info 11
+restart 192 (p408_60): end score (-5, 15) | evals 17875, accepted 4639 mut + 368 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 395 s | best so far (0, 16)
+start p408_52: score (-3, 19) info 13
+restart 193 (p408_52): end score (-3, 19) | evals 17950, accepted 4656 mut + 368 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 396 s | best so far (0, 16)
+start p408_39: score (-5, 19) info 11
+restart 194 (p408_39): end score (-5, 19) | evals 18026, accepted 4679 mut + 368 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 398 s | best so far (0, 16)
+start p408_20: score (-6, 16) info 10
+restart 195 (p408_20): end score (-5, 13) | evals 18137, accepted 4712 mut + 369 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 400 s | best so far (0, 16)
+start p407_39: score (-12, 4) info 4
+restart 196 (p407_39): end score (-6, 12) | evals 18313, accepted 4785 mut + 377 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 403 s | best so far (0, 16)
+start p407_30: score (-16, 0) info 0
+restart 197 (p407_30): end score (-5, 11) | evals 18553, accepted 4875 mut + 395 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 407 s | best so far (0, 16)
+start p407_157: score (0, 16) info 16
+restart 198 (p407_157): end score (0, 16) | evals 18604, accepted 4875 mut + 395 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 408 s | best so far (0, 16)
+start p408_35: score (-3, 19) info 13
+restart 199 (p408_35): end score (-3, 19) | evals 18676, accepted 4895 mut + 395 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 410 s | best so far (0, 16)
+start p407_128: score (0, 16) info 16
+restart 200 (p407_128): end score (0, 16) | evals 18732, accepted 4895 mut + 395 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 411 s | best so far (0, 16)
+start p407_34: score (-11, 5) info 5
+restart 201 (p407_34): end score (-4, 18) | evals 18890, accepted 4943 mut + 405 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 413 s | best so far (0, 16)
+start p407_10: score (-16, 0) info 0
+restart 202 (p407_10): end score (-7, 9) | evals 19052, accepted 5006 mut + 416 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 416 s | best so far (0, 16)
+start p407_81: score (-7, 13) info 9
+restart 203 (p407_81): end score (-5, 13) | evals 19158, accepted 5045 mut + 418 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 418 s | best so far (0, 16)
+start p408_19: score (-7, 17) info 9
+restart 204 (p408_19): end score (-6, 16) | evals 19250, accepted 5074 mut + 418 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 421 s | best so far (0, 16)
+start p407_84: score (-4, 14) info 12
+restart 205 (p407_84): end score (-4, 14) | evals 19328, accepted 5091 mut + 418 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 423 s | best so far (0, 16)
+start p408_46: score (-4, 14) info 12
+restart 206 (p408_46): end score (-3, 13) | evals 19444, accepted 5129 mut + 418 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 426 s | best so far (0, 16)
+start p407_101: score (-6, 10) info 10
+restart 207 (p407_101): end score (-3, 13) | evals 19606, accepted 5171 mut + 420 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 429 s | best so far (0, 16)
+start p407_137: score (0, 16) info 16
+restart 208 (p407_137): end score (0, 16) | evals 19671, accepted 5171 mut + 420 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 430 s | best so far (0, 16)
+start p408_57: score (-3, 19) info 13
+restart 209 (p408_57): end score (-3, 19) | evals 19735, accepted 5181 mut + 420 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 432 s | best so far (0, 16)
+start p407_94: score (-2, 14) info 14
+restart 210 (p407_94): end score (-2, 14) | evals 19806, accepted 5198 mut + 420 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 434 s | best so far (0, 16)
+start p407_33: score (-16, 0) info 0
+restart 211 (p407_33): end score (-8, 8) | evals 19929, accepted 5244 mut + 427 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 436 s | best so far (0, 16)
+start p407_41: score (-14, 2) info 2
+restart 212 (p407_41): end score (-6, 10) | evals 20056, accepted 5287 mut + 437 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 438 s | best so far (0, 16)
+start p407_31: score (-16, 0) info 0
+restart 213 (p407_31): end score (-7, 9) | evals 20150, accepted 5319 mut + 454 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 439 s | best so far (0, 16)
+start p407_129: score (0, 16) info 16
+restart 214 (p407_129): end score (0, 16) | evals 20223, accepted 5319 mut + 454 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 441 s | best so far (0, 16)
+start p407_104: score (-6, 14) info 10
+restart 215 (p407_104): end score (-6, 14) | evals 20298, accepted 5346 mut + 454 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 442 s | best so far (0, 16)
+start p407_105: score (-4, 16) info 12
+restart 216 (p407_105): end score (-3, 17) | evals 20393, accepted 5365 mut + 454 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 444 s | best so far (0, 16)
+start p407_11: score (-16, 0) info 0
+restart 217 (p407_11): end score (-7, 9) | evals 20482, accepted 5398 mut + 458 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 446 s | best so far (0, 16)
+start p407_148: score (0, 16) info 16
+restart 218 (p407_148): end score (0, 16) | evals 20557, accepted 5398 mut + 458 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 448 s | best so far (0, 16)
+start p407_19: score (-11, 5) info 5
+restart 219 (p407_19): end score (-8, 10) | evals 20658, accepted 5430 mut + 463 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 450 s | best so far (0, 16)
+start p407_163: score (-3, 13) info 13
+restart 220 (p407_163): end score (-3, 13) | evals 20728, accepted 5444 mut + 463 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 451 s | best so far (0, 16)
+start p408_22: score (-6, 18) info 10
+restart 221 (p408_22): end score (-5, 17) | evals 20810, accepted 5470 mut + 463 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 453 s | best so far (0, 16)
+start p407_35: score (-14, 2) info 2
+restart 222 (p407_35): end score (-5, 11) | evals 20943, accepted 5504 mut + 468 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 456 s | best so far (0, 16)
+start p407_76: score (-6, 16) info 10
+restart 223 (p407_76): end score (-3, 15) | evals 21037, accepted 5531 mut + 469 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 458 s | best so far (0, 16)
+start p408_99: score (-4, 20) info 12
+restart 224 (p408_99): end score (-3, 19) | evals 21133, accepted 5559 mut + 469 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 460 s | best so far (0, 16)
+start p408_10: score (-5, 15) info 11
+restart 225 (p408_10): end score (-5, 15) | evals 21201, accepted 5578 mut + 469 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 462 s | best so far (0, 16)
+start p407_46: score (-12, 4) info 4
+restart 226 (p407_46): end score (-5, 11) | evals 21433, accepted 5633 mut + 482 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 466 s | best so far (0, 16)
+start p407_93: score (-5, 19) info 11
+restart 227 (p407_93): end score (-4, 16) | evals 21502, accepted 5654 mut + 483 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 467 s | best so far (0, 16)
+start p408_79: score (-5, 21) info 11
+restart 228 (p408_79): end score (-5, 21) | evals 21563, accepted 5663 mut + 483 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 470 s | best so far (0, 16)
+start p408_97: score (-4, 18) info 12
+restart 229 (p408_97): end score (-4, 18) | evals 21647, accepted 5688 mut + 483 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 472 s | best so far (0, 16)
+start p407_49: score (-12, 4) info 4
+restart 230 (p407_49): end score (-8, 10) | evals 21735, accepted 5720 mut + 489 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 473 s | best so far (0, 16)
+start p407_125: score (0, 16) info 16
+restart 231 (p407_125): end score (0, 16) | evals 21806, accepted 5720 mut + 489 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 474 s | best so far (0, 16)
+start p407_114: score (-6, 10) info 10
+restart 232 (p407_114): end score (-6, 10) | evals 21895, accepted 5750 mut + 489 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 476 s | best so far (0, 16)
+start p407_103: score (-6, 18) info 10
+restart 233 (p407_103): end score (-6, 18) | evals 21975, accepted 5778 mut + 489 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 480 s | best so far (0, 16)
+start p408_29: score (-5, 13) info 11
+restart 234 (p408_29): end score (-5, 13) | evals 22047, accepted 5802 mut + 489 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 481 s | best so far (0, 16)
+start p407_85: score (-6, 12) info 10
+restart 235 (p407_85): end score (-6, 12) | evals 22130, accepted 5830 mut + 489 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 483 s | best so far (0, 16)
+start p407_143: score (-3, 13) info 13
+restart 236 (p407_143): end score (-3, 13) | evals 22209, accepted 5846 mut + 489 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 484 s | best so far (0, 16)
+start p407_118: score (-5, 19) info 11
+restart 237 (p407_118): end score (-5, 19) | evals 22283, accepted 5864 mut + 489 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 486 s | best so far (0, 16)
+start p407_80: score (-6, 12) info 10
+restart 238 (p407_80): end score (-5, 13) | evals 22439, accepted 5919 mut + 493 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 490 s | best so far (0, 16)
+start p408_16: score (-3, 19) info 13
+restart 239 (p408_16): end score (-3, 19) | evals 22517, accepted 5939 mut + 493 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 492 s | best so far (0, 16)
+start p407_139: score (-2, 14) info 14
+restart 240 (p407_139): end score (0, 16) | evals 22628, accepted 5943 mut + 493 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 495 s | best so far (0, 16)
+start p407_60: score (-4, 14) info 12
+restart 241 (p407_60): end score (-4, 14) | evals 22707, accepted 5965 mut + 493 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 497 s | best so far (0, 16)
+start p407_15: score (-13, 3) info 3
+restart 242 (p407_15): end score (-7, 11) | evals 22891, accepted 6031 mut + 502 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 501 s | best so far (0, 16)
+start p407_26: score (-16, 0) info 0
+restart 243 (p407_26): end score (-7, 9) | evals 23084, accepted 6099 mut + 513 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 504 s | best so far (0, 16)
+start p408_1: score (-5, 17) info 11
+restart 244 (p408_1): end score (-4, 16) | evals 23169, accepted 6126 mut + 513 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 506 s | best so far (0, 16)
+start p407_71: score (-8, 12) info 8
+restart 245 (p407_71): end score (-4, 14) | evals 23296, accepted 6165 mut + 514 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 508 s | best so far (0, 16)
+start p407_5: score (-16, 0) info 0
+restart 246 (p407_5): end score (-6, 10) | evals 23471, accepted 6228 mut + 531 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 512 s | best so far (0, 16)
+start p407_47: score (-12, 4) info 4
+restart 247 (p407_47): end score (-8, 10) | evals 23634, accepted 6281 mut + 541 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 515 s | best so far (0, 16)
+start p407_25: score (-16, 0) info 0
+restart 248 (p407_25): end score (-6, 12) | evals 23780, accepted 6337 mut + 547 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 518 s | best so far (0, 16)
+start p407_12: score (-12, 4) info 4
+restart 249 (p407_12): end score (-5, 13) | evals 23895, accepted 6381 mut + 555 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 521 s | best so far (0, 16)
+start p407_74: score (-5, 19) info 11
+restart 250 (p407_74): end score (-5, 19) | evals 23976, accepted 6403 mut + 555 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 525 s | best so far (0, 16)
+start p408_77: score (-4, 14) info 12
+restart 251 (p408_77): end score (-4, 14) | evals 24061, accepted 6422 mut + 555 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 526 s | best so far (0, 16)
+start p407_107: score (-8, 12) info 8
+restart 252 (p407_107): end score (-6, 12) | evals 24295, accepted 6499 mut + 558 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 530 s | best so far (0, 16)
+start p407_119: score (-4, 14) info 12
+restart 253 (p407_119): end score (-4, 14) | evals 24378, accepted 6524 mut + 558 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 532 s | best so far (0, 16)
+start p408_70: score (-3, 17) info 13
+restart 254 (p408_70): end score (-3, 17) | evals 24458, accepted 6544 mut + 558 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 533 s | best so far (0, 16)
+start p407_146: score (0, 16) info 16
+restart 255 (p407_146): end score (0, 16) | evals 24526, accepted 6544 mut + 558 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 534 s | best so far (0, 16)
+start p407_151: score (-3, 13) info 13
+restart 256 (p407_151): end score (-3, 13) | evals 24603, accepted 6553 mut + 560 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 536 s | best so far (0, 16)
+start p408_64: score (-4, 18) info 12
+restart 257 (p408_64): end score (-4, 18) | evals 24677, accepted 6575 mut + 560 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 540 s | best so far (0, 16)
+start p407_174: score (-1, 15) info 15
+restart 258 (p407_174): end score (0, 16) | evals 24784, accepted 6580 mut + 560 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 542 s | best so far (0, 16)
+start p407_0: score (-11, 7) info 5
+restart 259 (p407_0): end score (-4, 14) | evals 24915, accepted 6618 mut + 562 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 545 s | best so far (0, 16)
+start p407_75: score (-5, 13) info 11
+restart 260 (p407_75): end score (-5, 13) | evals 24993, accepted 6658 mut + 562 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 548 s | best so far (0, 16)
+start p407_56: score (-14, 2) info 2
+restart 261 (p407_56): end score (-7, 9) | evals 25118, accepted 6704 mut + 569 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 550 s | best so far (0, 16)
+start p408_25: score (-5, 17) info 11
+restart 262 (p408_25): end score (-5, 17) | evals 25192, accepted 6720 mut + 569 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 553 s | best so far (0, 16)
+start p407_50: score (-15, 1) info 1
+restart 263 (p407_50): end score (-5, 11) | evals 25388, accepted 6790 mut + 586 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 557 s | best so far (0, 16)
+start p407_168: score (0, 16) info 16
+restart 264 (p407_168): end score (0, 16) | evals 25445, accepted 6790 mut + 586 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 558 s | best so far (0, 16)
+start p408_13: score (-5, 17) info 11
+restart 265 (p408_13): end score (-5, 17) | evals 25510, accepted 6817 mut + 586 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 560 s | best so far (0, 16)
+start p407_40: score (-12, 4) info 4
+restart 266 (p407_40): end score (-3, 15) | evals 25893, accepted 6957 mut + 598 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 568 s | best so far (0, 16)
+start p407_66: score (-5, 15) info 11
+restart 267 (p407_66): end score (-5, 15) | evals 25973, accepted 6976 mut + 598 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 570 s | best so far (0, 16)
+start p407_14: score (-16, 0) info 0
+restart 268 (p407_14): end score (-5, 11) | evals 26103, accepted 7027 mut + 609 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 573 s | best so far (0, 16)
+start p408_93: score (-4, 20) info 12
+restart 269 (p408_93): end score (-4, 20) | evals 26181, accepted 7045 mut + 609 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 575 s | best so far (0, 16)
+start p407_53: score (-14, 2) info 2
+restart 270 (p407_53): end score (-7, 11) | evals 26267, accepted 7075 mut + 611 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 577 s | best so far (0, 16)
+start p408_96: score (-7, 15) info 9
+restart 271 (p408_96): end score (-6, 14) | evals 26378, accepted 7108 mut + 616 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 580 s | best so far (0, 16)
+start p407_54: score (-11, 7) info 5
+restart 272 (p407_54): end score (-6, 14) | evals 26463, accepted 7138 mut + 618 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 583 s | best so far (0, 16)
+start p407_16: score (-11, 5) info 5
+restart 273 (p407_16): end score (-8, 10) | evals 26556, accepted 7173 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 585 s | best so far (0, 16)
+start p408_49: score (-4, 18) info 12
+restart 274 (p408_49): end score (-4, 18) | evals 26622, accepted 7189 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 587 s | best so far (0, 16)
+start p407_166: score (-1, 15) info 15
+restart 275 (p407_166): end score (0, 16) | evals 26718, accepted 7190 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 589 s | best so far (0, 16)
+start p408_86: score (-4, 24) info 12
+restart 276 (p408_86): end score (-3, 23) | evals 26783, accepted 7196 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 596 s | best so far (0, 16)
+start p407_171: score (-3, 13) info 13
+restart 277 (p407_171): end score (-3, 13) | evals 26844, accepted 7208 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 597 s | best so far (0, 16)
+start p408_42: score (-4, 14) info 12
+restart 278 (p408_42): end score (-4, 14) | evals 26927, accepted 7230 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 598 s | best so far (0, 16)
+start p407_178: score (0, 16) info 16
+restart 279 (p407_178): end score (0, 16) | evals 26994, accepted 7230 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 600 s | best so far (0, 16)
+start p407_65: score (-1, 15) info 15
+restart 280 (p407_65): end score (-1, 15) | evals 27075, accepted 7249 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 602 s | best so far (0, 16)
+start p407_133: score (0, 16) info 16
+restart 281 (p407_133): end score (0, 16) | evals 27143, accepted 7249 mut + 621 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 603 s | best so far (0, 16)
+start p408_66: score (-6, 18) info 10
+restart 282 (p408_66): end score (-5, 13) | evals 27273, accepted 7293 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 608 s | best so far (0, 16)
+start p407_142: score (0, 16) info 16
+restart 283 (p407_142): end score (0, 16) | evals 27354, accepted 7293 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 610 s | best so far (0, 16)
+start p408_65: score (-3, 17) info 13
+restart 284 (p408_65): end score (-2, 16) | evals 27426, accepted 7306 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 612 s | best so far (0, 16)
+start p407_117: score (-7, 11) info 9
+restart 285 (p407_117): end score (-5, 11) | evals 27650, accepted 7388 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 617 s | best so far (0, 16)
+start p408_32: score (-2, 16) info 14
+restart 286 (p408_32): end score (-2, 16) | evals 27734, accepted 7413 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 620 s | best so far (0, 16)
+start p407_172: score (0, 16) info 16
+restart 287 (p407_172): end score (0, 16) | evals 27795, accepted 7413 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 621 s | best so far (0, 16)
+start thmC4: score (0, 16) info 16
+restart 288 (thmC4): end score (0, 16) | evals 27852, accepted 7413 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 622 s | best so far (0, 16)
+start eq_s4161_U18: score (-4, 18) info 12
+restart 289 (eq_s4161_U18): end score (-3, 17) | evals 27943, accepted 7437 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 626 s | best so far (0, 16)
+start kill416_0: score (-3, 17) info 13
+restart 290 (kill416_0): end score (-2, 16) | evals 28037, accepted 7451 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 631 s | best so far (0, 16)
+start kill416_1: score (-3, 17) info 13
+restart 291 (kill416_1): end score (-3, 17) | evals 28112, accepted 7470 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 633 s | best so far (0, 16)
+start kill416_2: score (-3, 17) info 13
+restart 292 (kill416_2): end score (-2, 16) | evals 28235, accepted 7497 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 637 s | best so far (0, 16)
+start kill416_3: score (-3, 17) info 13
+restart 293 (kill416_3): end score (-3, 17) | evals 28295, accepted 7505 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 639 s | best so far (0, 16)
+start kill416_4: score (-3, 17) info 13
+restart 294 (kill416_4): end score (-2, 16) | evals 28382, accepted 7515 mut + 622 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 641 s | best so far (0, 16)
+start p407_4: score (-13, 3) info 3
+restart 295 (p407_4): end score (-5, 13) | evals 28693, accepted 7617 mut + 632 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 648 s | best so far (0, 16)
+start p407_23: score (-11, 5) info 5
+restart 296 (p407_23): end score (-8, 8) | evals 28773, accepted 7646 mut + 634 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 649 s | best so far (0, 16)
+start p408_0: score (-5, 17) info 11
+restart 297 (p408_0): end score (-5, 17) | evals 28847, accepted 7674 mut + 634 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 652 s | best so far (0, 16)
+start p407_91: score (-7, 11) info 9
+restart 298 (p407_91): end score (-7, 11) | evals 28915, accepted 7696 mut + 642 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 654 s | best so far (0, 16)
+start p407_176: score (0, 16) info 16
+restart 299 (p407_176): end score (0, 16) | evals 28986, accepted 7696 mut + 642 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 656 s | best so far (0, 16)
+start p408_87: score (-3, 19) info 13
+restart 300 (p408_87): end score (-3, 19) | evals 29067, accepted 7710 mut + 642 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 658 s | best so far (0, 16)
+start p407_67: score (-7, 9) info 9
+restart 301 (p407_67): end score (-4, 12) | evals 29207, accepted 7753 mut + 644 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 661 s | best so far (0, 16)
+start p408_53: score (-4, 14) info 12
+restart 302 (p408_53): end score (-4, 14) | evals 29277, accepted 7778 mut + 644 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 662 s | best so far (0, 16)
+start p408_94: score (-8, 16) info 8
+restart 303 (p408_94): end score (-6, 16) | evals 29353, accepted 7796 mut + 645 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 664 s | best so far (0, 16)
+start p407_72: score (-6, 10) info 10
+restart 304 (p407_72): end score (-4, 12) | evals 29477, accepted 7828 mut + 650 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 667 s | best so far (0, 16)
+start p408_88: score (-6, 20) info 10
+restart 305 (p408_88): end score (-6, 20) | evals 29542, accepted 7842 mut + 650 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 673 s | best so far (0, 16)
+start p407_173: score (0, 16) info 16
+restart 306 (p407_173): end score (0, 16) | evals 29601, accepted 7842 mut + 650 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 674 s | best so far (0, 16)
+start p407_1: score (-12, 4) info 4
+restart 307 (p407_1): end score (-5, 13) | evals 29756, accepted 7876 mut + 653 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 678 s | best so far (0, 16)
+start p408_11: score (-4, 14) info 12
+restart 308 (p408_11): end score (-4, 14) | evals 29819, accepted 7894 mut + 653 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 679 s | best so far (0, 16)
+start p408_2: score (-5, 17) info 11
+restart 309 (p408_2): end score (-5, 17) | evals 29910, accepted 7918 mut + 653 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 683 s | best so far (0, 16)
+start p408_84: score (-4, 14) info 12
+restart 310 (p408_84): end score (-4, 14) | evals 29988, accepted 7941 mut + 653 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 685 s | best so far (0, 16)
+start p408_63: score (-5, 17) info 11
+restart 311 (p408_63): end score (-4, 16) | evals 30105, accepted 7973 mut + 653 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 688 s | best so far (0, 16)
+start p407_77: score (-4, 16) info 12
+restart 312 (p407_77): end score (-4, 16) | evals 30177, accepted 7995 mut + 653 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 690 s | best so far (0, 16)
+start p408_21: score (-3, 17) info 13
+restart 313 (p408_21): end score (-3, 17) | evals 30243, accepted 8002 mut + 653 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 691 s | best so far (0, 16)
+start p407_13: score (-16, 0) info 0
+restart 314 (p407_13): end score (-6, 10) | evals 30378, accepted 8057 mut + 662 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 693 s | best so far (0, 16)
+start p407_45: score (-8, 10) info 8
+restart 315 (p407_45): end score (-4, 14) | evals 30559, accepted 8128 mut + 664 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 697 s | best so far (0, 16)
+start p407_170: score (0, 16) info 16
+restart 316 (p407_170): end score (0, 16) | evals 30634, accepted 8128 mut + 664 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 699 s | best so far (0, 16)
+start p407_116: score (-4, 14) info 12
+restart 317 (p407_116): end score (-4, 14) | evals 30712, accepted 8152 mut + 664 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 701 s | best so far (0, 16)
+start p407_7: score (-12, 4) info 4
+restart 318 (p407_7): end score (-6, 12) | evals 30826, accepted 8194 mut + 671 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 703 s | best so far (0, 16)
+start p407_150: score (-2, 14) info 14
+restart 319 (p407_150): end score (-1, 15) | evals 30924, accepted 8205 mut + 671 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 705 s | best so far (0, 16)
+start p407_18: score (-11, 5) info 5
+restart 320 (p407_18): end score (-7, 11) | evals 31070, accepted 8250 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 708 s | best so far (0, 16)
+start p407_132: score (0, 16) info 16
+restart 321 (p407_132): end score (0, 16) | evals 31133, accepted 8250 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 709 s | best so far (0, 16)
+start p407_108: score (-3, 15) info 13
+restart 322 (p407_108): end score (-3, 15) | evals 31217, accepted 8273 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 711 s | best so far (0, 16)
+start p408_41: score (-5, 17) info 11
+restart 323 (p408_41): end score (-5, 17) | evals 31295, accepted 8301 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 714 s | best so far (0, 16)
+start p407_135: score (-3, 13) info 13
+restart 324 (p407_135): end score (-3, 13) | evals 31365, accepted 8322 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 715 s | best so far (0, 16)
+start p408_72: score (-5, 21) info 11
+restart 325 (p408_72): end score (-5, 21) | evals 31433, accepted 8335 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 718 s | best so far (0, 16)
+start p408_5: score (-3, 17) info 13
+restart 326 (p408_5): end score (-3, 17) | evals 31512, accepted 8350 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 720 s | best so far (0, 16)
+start p407_165: score (0, 16) info 16
+restart 327 (p407_165): end score (0, 16) | evals 31578, accepted 8350 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 721 s | best so far (0, 16)
+start p408_76: score (-6, 18) info 10
+restart 328 (p408_76): end score (-5, 17) | evals 31719, accepted 8408 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 725 s | best so far (0, 16)
+start p408_17: score (-6, 18) info 10
+restart 329 (p408_17): end score (-5, 21) | evals 31960, accepted 8476 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 735 s | best so far (0, 16)
+start p408_7: score (-4, 18) info 12
+restart 330 (p408_7): end score (-4, 18) | evals 32041, accepted 8503 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 736 s | best so far (0, 16)
+start p408_12: score (-6, 16) info 10
+restart 331 (p408_12): end score (-6, 16) | evals 32105, accepted 8512 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 738 s | best so far (0, 16)
+start p407_96: score (-6, 10) info 10
+restart 332 (p407_96): end score (-5, 11) | evals 32223, accepted 8557 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 742 s | best so far (0, 16)
+start p408_91: score (-5, 19) info 11
+restart 333 (p408_91): end score (-5, 19) | evals 32313, accepted 8579 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 745 s | best so far (0, 16)
+start p408_69: score (-6, 20) info 10
+restart 334 (p408_69): end score (-6, 20) | evals 32375, accepted 8595 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 750 s | best so far (0, 16)
+start p407_136: score (0, 16) info 16
+restart 335 (p407_136): end score (0, 16) | evals 32445, accepted 8595 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 752 s | best so far (0, 16)
+start p407_161: score (0, 16) info 16
+restart 336 (p407_161): end score (0, 16) | evals 32516, accepted 8595 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 754 s | best so far (0, 16)
+start p408_30: score (-3, 19) info 13
+restart 337 (p408_30): end score (-3, 19) | evals 32590, accepted 8621 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 756 s | best so far (0, 16)
+start p408_78: score (-4, 16) info 12
+restart 338 (p408_78): end score (-4, 16) | evals 32665, accepted 8641 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 758 s | best so far (0, 16)
+start p408_44: score (-4, 20) info 12
+restart 339 (p408_44): end score (-4, 20) | evals 32734, accepted 8652 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 761 s | best so far (0, 16)
+start p408_33: score (-6, 16) info 10
+restart 340 (p408_33): end score (-5, 15) | evals 32822, accepted 8676 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 764 s | best so far (0, 16)
+start p408_14: score (-5, 17) info 11
+restart 341 (p408_14): end score (-5, 17) | evals 32905, accepted 8706 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 767 s | best so far (0, 16)
+start p408_95: score (-4, 16) info 12
+restart 342 (p408_95): end score (-3, 15) | evals 33025, accepted 8745 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 770 s | best so far (0, 16)
+start p407_144: score (0, 16) info 16
+restart 343 (p407_144): end score (0, 16) | evals 33097, accepted 8745 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 771 s | best so far (0, 16)
+start p407_152: score (0, 16) info 16
+restart 344 (p407_152): end score (0, 16) | evals 33161, accepted 8745 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 773 s | best so far (0, 16)
+start p407_177: score (0, 16) info 16
+restart 345 (p407_177): end score (0, 16) | evals 33228, accepted 8745 mut + 675 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 774 s | best so far (0, 16)
+start p407_2: score (-16, 0) info 0
+restart 346 (p407_2): end score (-5, 11) | evals 33337, accepted 8787 mut + 681 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 776 s | best so far (0, 16)
+start p407_58: score (-14, 2) info 2
+restart 347 (p407_58): end score (-7, 9) | evals 33438, accepted 8827 mut + 687 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 777 s | best so far (0, 16)
+start p407_43: score (-15, 1) info 1
+restart 348 (p407_43): end score (-6, 12) | evals 33594, accepted 8883 mut + 694 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 781 s | best so far (0, 16)
+start p407_42: score (-14, 2) info 2
+restart 349 (p407_42): end score (-9, 9) | evals 33696, accepted 8929 mut + 707 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 783 s | best so far (0, 16)
+start p408_43: score (-6, 18) info 10
+restart 350 (p408_43): end score (-5, 17) | evals 33804, accepted 8960 mut + 707 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 789 s | best so far (0, 16)
+start p407_9: score (-12, 4) info 4
+restart 351 (p407_9): end score (-5, 17) | evals 33997, accepted 9033 mut + 713 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 795 s | best so far (0, 16)
+start p407_109: score (-7, 11) info 9
+restart 352 (p407_109): end score (-5, 11) | evals 34076, accepted 9065 mut + 716 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 796 s | best so far (0, 16)
+start p408_75: score (-3, 21) info 13
+restart 353 (p408_75): end score (-3, 23) | evals 34192, accepted 9091 mut + 716 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 802 s | best so far (0, 16)
+start p408_62: score (-3, 15) info 13
+restart 354 (p408_62): end score (-2, 14) | evals 34296, accepted 9124 mut + 716 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 804 s | best so far (0, 16)
+start p407_89: score (-5, 19) info 11
+restart 355 (p407_89): end score (-4, 20) | evals 34428, accepted 9161 mut + 716 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 809 s | best so far (0, 16)
+start p407_51: score (-12, 4) info 4
+restart 356 (p407_51): end score (-5, 11) | evals 34615, accepted 9223 mut + 720 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 813 s | best so far (0, 16)
+start p408_67: score (-3, 19) info 13
+restart 357 (p408_67): end score (-3, 19) | evals 34687, accepted 9226 mut + 720 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 815 s | best so far (0, 16)
+start p407_155: score (-3, 13) info 13
+restart 358 (p407_155): end score (-3, 13) | evals 34772, accepted 9243 mut + 720 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 817 s | best so far (0, 16)
+start p407_99: score (-4, 16) info 12
+restart 359 (p407_99): end score (-4, 16) | evals 34851, accepted 9271 mut + 720 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 820 s | best so far (0, 16)
+start p407_113: score (-5, 13) info 11
+restart 360 (p407_113): end score (-3, 13) | evals 34963, accepted 9308 mut + 721 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 823 s | best so far (0, 16)
+start p407_140: score (0, 16) info 16
+restart 361 (p407_140): end score (0, 16) | evals 35024, accepted 9308 mut + 721 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 825 s | best so far (0, 16)
+start p407_149: score (0, 16) info 16
+restart 362 (p407_149): end score (0, 16) | evals 35100, accepted 9308 mut + 721 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 827 s | best so far (0, 16)
+start p408_31: score (-6, 12) info 10
+restart 363 (p408_31): end score (-5, 13) | evals 35198, accepted 9337 mut + 722 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 830 s | best so far (0, 16)
+start p408_59: score (-4, 16) info 12
+restart 364 (p408_59): end score (-3, 15) | evals 35310, accepted 9364 mut + 722 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 833 s | best so far (0, 16)
+start p407_154: score (0, 16) info 16
+restart 365 (p407_154): end score (0, 16) | evals 35373, accepted 9364 mut + 722 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 835 s | best so far (0, 16)
+start p407_57: score (-14, 2) info 2
+restart 366 (p407_57): end score (-5, 11) | evals 35547, accepted 9433 mut + 735 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 838 s | best so far (0, 16)
+start p407_17: score (-14, 2) info 2
+restart 367 (p407_17): end score (-7, 9) | evals 35646, accepted 9470 mut + 740 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 840 s | best so far (0, 16)
+start p407_147: score (-3, 13) info 13
+restart 368 (p407_147): end score (-3, 13) | evals 35716, accepted 9489 mut + 740 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 841 s | best so far (0, 16)
+start p407_98: score (-4, 16) info 12
+restart 369 (p407_98): end score (-4, 16) | evals 35797, accepted 9517 mut + 740 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 843 s | best so far (0, 16)
+start p408_8: score (-5, 13) info 11
+restart 370 (p408_8): end score (-5, 13) | evals 35866, accepted 9542 mut + 740 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 844 s | best so far (0, 16)
+start p407_164: score (0, 16) info 16
+restart 371 (p407_164): end score (0, 16) | evals 35940, accepted 9542 mut + 740 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 845 s | best so far (0, 16)
+start p407_59: score (-14, 2) info 2
+restart 372 (p407_59): end score (-6, 10) | evals 36126, accepted 9613 mut + 758 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 850 s | best so far (0, 16)
+start p407_120: score (0, 16) info 16
+restart 373 (p407_120): end score (0, 16) | evals 36194, accepted 9613 mut + 758 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 852 s | best so far (0, 16)
+start p407_22: score (-12, 4) info 4
+restart 374 (p407_22): end score (-8, 8) | evals 36318, accepted 9642 mut + 779 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 854 s | best so far (0, 16)
+start p407_21: score (-14, 2) info 2
+restart 375 (p407_21): end score (-4, 14) | evals 36446, accepted 9695 mut + 782 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 856 s | best so far (0, 16)
+start p407_169: score (0, 16) info 16
+restart 376 (p407_169): end score (0, 16) | evals 36520, accepted 9695 mut + 782 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 858 s | best so far (0, 16)
+start p407_160: score (0, 16) info 16
+restart 377 (p407_160): end score (0, 16) | evals 36591, accepted 9695 mut + 782 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 859 s | best so far (0, 16)
+start p408_92: score (-4, 18) info 12
+restart 378 (p408_92): end score (-3, 17) | evals 36690, accepted 9724 mut + 782 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 862 s | best so far (0, 16)
+start p407_167: score (-4, 12) info 12
+restart 379 (p407_167): end score (-1, 15) | evals 36816, accepted 9750 mut + 782 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 864 s | best so far (0, 16)
+start p408_58: score (-6, 20) info 10
+restart 380 (p408_58): end score (-4, 20) | evals 36939, accepted 9775 mut + 782 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 870 s | best so far (0, 16)
+start p407_52: score (-9, 7) info 7
+restart 381 (p407_52): end score (-8, 8) | evals 37027, accepted 9810 mut + 787 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 872 s | best so far (0, 16)
+start p408_27: score (-6, 16) info 10
+restart 382 (p408_27): end score (-6, 16) | evals 37097, accepted 9828 mut + 787 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 874 s | best so far (0, 16)
+start p408_28: score (-6, 18) info 10
+restart 383 (p408_28): end score (-6, 18) | evals 37162, accepted 9849 mut + 787 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 876 s | best so far (0, 16)
+start p407_102: score (-1, 15) info 15
+restart 384 (p407_102): end score (-1, 15) | evals 37249, accepted 9869 mut + 787 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 878 s | best so far (0, 16)
+start p407_6: score (-14, 2) info 2
+restart 385 (p407_6): end score (-8, 8) | evals 37362, accepted 9914 mut + 797 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 880 s | best so far (0, 16)
+start p407_44: score (-12, 4) info 4
+restart 386 (p407_44): end score (-7, 9) | evals 37517, accepted 9971 mut + 806 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 883 s | best so far (0, 16)
+start p408_40: score (-5, 19) info 11
+restart 387 (p408_40): end score (-5, 19) | evals 37593, accepted 9991 mut + 806 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 886 s | best so far (0, 16)
+start p407_36: score (-14, 2) info 2
+restart 388 (p407_36): end score (-7, 13) | evals 37795, accepted 10069 mut + 816 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 890 s | best so far (0, 16)
+start p407_55: score (-16, 0) info 0
+restart 389 (p407_55): end score (-6, 10) | evals 37945, accepted 10140 mut + 824 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 892 s | best so far (0, 16)
+start p407_141: score (0, 16) info 16
+restart 390 (p407_141): end score (0, 16) | evals 38016, accepted 10140 mut + 824 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 894 s | best so far (0, 16)
+start p408_9: score (-5, 17) info 11
+restart 391 (p408_9): end score (-5, 17) | evals 38095, accepted 10159 mut + 824 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 896 s | best so far (0, 16)
+start p407_87: score (-9, 11) info 7
+restart 392 (p407_87): end score (-6, 12) | evals 38197, accepted 10195 mut + 826 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 898 s | best so far (0, 16)
+start p408_50: score (-4, 12) info 12
+restart 393 (p408_50): end score (-4, 12) | evals 38278, accepted 10218 mut + 826 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 899 s | best so far (0, 16)
+start p407_123: score (-2, 14) info 14
+restart 394 (p407_123): end score (-2, 14) | evals 38346, accepted 10228 mut + 826 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 900 s | best so far (0, 16)
+start p407_110: score (-5, 13) info 11
+restart 395 (p407_110): end score (-5, 13) | evals 38436, accepted 10258 mut + 826 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 902 s | best so far (0, 16)
+start p408_36: score (-3, 19) info 13
+restart 396 (p408_36): end score (-3, 19) | evals 38505, accepted 10274 mut + 826 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 904 s | best so far (0, 16)
+start p407_28: score (-12, 4) info 4
+restart 397 (p407_28): end score (-6, 14) | evals 38698, accepted 10345 mut + 832 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 909 s | best so far (0, 16)
+start p407_90: score (-5, 11) info 11
+restart 398 (p407_90): end score (-5, 11) | evals 38791, accepted 10368 mut + 832 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 911 s | best so far (0, 16)
+start p407_115: score (-4, 12) info 12
+restart 399 (p407_115): end score (-4, 12) | evals 38857, accepted 10390 mut + 834 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 913 s | best so far (0, 16)
+start p407_82: score (-3, 15) info 13
+restart 400 (p407_82): end score (-3, 15) | evals 38933, accepted 10402 mut + 834 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 915 s | best so far (0, 16)
+start p407_69: score (-5, 11) info 11
+restart 401 (p407_69): end score (-5, 11) | evals 39004, accepted 10424 mut + 834 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 916 s | best so far (0, 16)
+start p407_27: score (-13, 3) info 3
+restart 402 (p407_27): end score (-9, 9) | evals 39117, accepted 10466 mut + 841 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 918 s | best so far (0, 16)
+start p407_61: score (-6, 10) info 10
+restart 403 (p407_61): end score (-6, 10) | evals 39188, accepted 10490 mut + 850 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 920 s | best so far (0, 16)
+start p407_20: score (-12, 4) info 4
+restart 404 (p407_20): end score (-6, 12) | evals 39344, accepted 10549 mut + 858 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 923 s | best so far (0, 16)
+start p408_54: score (-6, 18) info 10
+restart 405 (p408_54): end score (-4, 18) | evals 39425, accepted 10575 mut + 858 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 926 s | best so far (0, 16)
+start p407_124: score (0, 16) info 16
+restart 406 (p407_124): end score (0, 16) | evals 39492, accepted 10575 mut + 858 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 927 s | best so far (0, 16)
+start p407_24: score (-15, 1) info 1
+restart 407 (p407_24): end score (-8, 10) | evals 39638, accepted 10626 mut + 865 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 929 s | best so far (0, 16)
+start p408_51: score (-3, 13) info 13
+restart 408 (p408_51): end score (-3, 13) | evals 39722, accepted 10664 mut + 865 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 931 s | best so far (0, 16)
+start p407_158: score (0, 16) info 16
+restart 409 (p407_158): end score (0, 16) | evals 39790, accepted 10664 mut + 865 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 933 s | best so far (0, 16)
+start p408_61: score (-6, 20) info 10
+restart 410 (p408_61): end score (-6, 20) | evals 39856, accepted 10687 mut + 865 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 937 s | best so far (0, 16)
+start p408_37: score (-5, 13) info 11
+restart 411 (p408_37): end score (-5, 13) | evals 39925, accepted 10714 mut + 865 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 938 s | best so far (0, 16)
+start p407_100: score (-3, 19) info 13
+restart 412 (p407_100): end score (-3, 19) | evals 39991, accepted 10730 mut + 865 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 940 s | best so far (0, 16)
+start p407_63: score (-6, 16) info 10
+restart 413 (p407_63): end score (-5, 15) | evals 40127, accepted 10772 mut + 865 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 943 s | best so far (0, 16)
+start p407_97: score (-4, 14) info 12
+restart 414 (p407_97): end score (-4, 14) | evals 40199, accepted 10793 mut + 866 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 944 s | best so far (0, 16)
+start p407_88: score (-4, 16) info 12
+restart 415 (p407_88): end score (-4, 16) | evals 40284, accepted 10813 mut + 866 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 946 s | best so far (0, 16)
+start p407_153: score (0, 16) info 16
+restart 416 (p407_153): end score (0, 16) | evals 40335, accepted 10813 mut + 866 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 947 s | best so far (0, 16)
+start p407_130: score (0, 16) info 16
+restart 417 (p407_130): end score (0, 16) | evals 40395, accepted 10813 mut + 866 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 948 s | best so far (0, 16)
+start p407_175: score (-2, 14) info 14
+restart 418 (p407_175): end score (0, 16) | evals 40476, accepted 10814 mut + 866 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 949 s | best so far (0, 16)
+start p407_83: score (-6, 10) info 10
+restart 419 (p407_83): end score (-6, 10) | evals 40557, accepted 10840 mut + 871 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 951 s | best so far (0, 16)
+start p407_70: score (-7, 9) info 9
+restart 420 (p407_70): end score (-7, 9) | evals 40648, accepted 10864 mut + 871 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 953 s | best so far (0, 16)
+start p407_159: score (-3, 13) info 13
+restart 421 (p407_159): end score (-1, 15) | evals 40715, accepted 10873 mut + 871 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 954 s | best so far (0, 16)
+start p407_73: score (-8, 10) info 8
+restart 422 (p407_73): end score (-6, 10) | evals 40828, accepted 10919 mut + 877 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 957 s | best so far (0, 16)
+start p408_55: score (-4, 20) info 12
+restart 423 (p408_55): end score (-4, 20) | evals 40913, accepted 10940 mut + 877 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 960 s | best so far (0, 16)
+start p408_23: score (-8, 16) info 8
+restart 424 (p408_23): end score (-8, 16) | evals 40979, accepted 10960 mut + 877 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 961 s | best so far (0, 16)
+start p408_83: score (-6, 16) info 10
+restart 425 (p408_83): end score (-5, 15) | evals 41067, accepted 10993 mut + 878 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 963 s | best so far (0, 16)
+start p407_37: score (-14, 2) info 2
+restart 426 (p407_37): end score (-5, 11) | evals 41229, accepted 11053 mut + 894 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 966 s | best so far (0, 16)
+start p408_81: score (-4, 16) info 12
+restart 427 (p408_81): end score (-4, 16) | evals 41299, accepted 11076 mut + 894 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 968 s | best so far (0, 16)
+start p408_98: score (-4, 20) info 12
+restart 428 (p408_98): end score (-4, 20) | evals 41380, accepted 11090 mut + 894 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 971 s | best so far (0, 16)
+start p408_18: score (-4, 16) info 12
+restart 429 (p408_18): end score (-3, 15) | evals 41529, accepted 11128 mut + 894 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 975 s | best so far (0, 16)
+start p408_38: score (-4, 18) info 12
+restart 430 (p408_38): end score (-4, 22) | evals 41673, accepted 11165 mut + 894 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 982 s | best so far (0, 16)
+start p407_134: score (-1, 15) info 15
+restart 431 (p407_134): end score (0, 16) | evals 41743, accepted 11166 mut + 894 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 983 s | best so far (0, 16)
+start p408_34: score (-4, 18) info 12
+restart 432 (p408_34): end score (-3, 17) | evals 41827, accepted 11198 mut + 894 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 985 s | best so far (0, 16)
+start p408_47: score (-6, 16) info 10
+restart 433 (p408_47): end score (-6, 16) | evals 41908, accepted 11222 mut + 896 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 987 s | best so far (0, 16)
+start p407_122: score (0, 16) info 16
+restart 434 (p407_122): end score (0, 16) | evals 41992, accepted 11222 mut + 896 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 989 s | best so far (0, 16)
+start p408_90: score (-8, 12) info 8
+restart 435 (p408_90): end score (-7, 13) | evals 42133, accepted 11261 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 993 s | best so far (0, 16)
+start p407_62: score (-5, 11) info 11
+restart 436 (p407_62): end score (-5, 11) | evals 42209, accepted 11286 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 995 s | best so far (0, 16)
+start p408_4: score (-4, 14) info 12
+restart 437 (p408_4): end score (-4, 14) | evals 42289, accepted 11313 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 996 s | best so far (0, 16)
+start p407_78: score (-6, 14) info 10
+restart 438 (p407_78): end score (-6, 14) | evals 42378, accepted 11341 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1000 s | best so far (0, 16)
+start p408_56: score (-5, 17) info 11
+restart 439 (p408_56): end score (-5, 17) | evals 42453, accepted 11366 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1002 s | best so far (0, 16)
+start p408_89: score (-4, 14) info 12
+restart 440 (p408_89): end score (-4, 14) | evals 42517, accepted 11386 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1003 s | best so far (0, 16)
+start p407_145: score (0, 16) info 16
+restart 441 (p407_145): end score (0, 16) | evals 42578, accepted 11386 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1004 s | best so far (0, 16)
+start p407_112: score (-5, 17) info 11
+restart 442 (p407_112): end score (-5, 17) | evals 42656, accepted 11416 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1006 s | best so far (0, 16)
+start p408_26: score (-5, 17) info 11
+restart 443 (p408_26): end score (-4, 16) | evals 42733, accepted 11442 mut + 903 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1007 s | best so far (0, 16)
+start p407_48: score (-14, 2) info 2
+restart 444 (p407_48): end score (-7, 9) | evals 42844, accepted 11487 mut + 907 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1009 s | best so far (0, 16)
+start p408_24: score (-6, 14) info 10
+restart 445 (p408_24): end score (-5, 15) | evals 42978, accepted 11541 mut + 908 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1012 s | best so far (0, 16)
+start p408_74: score (-4, 16) info 12
+restart 446 (p408_74): end score (-4, 16) | evals 43042, accepted 11551 mut + 908 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1014 s | best so far (0, 16)
+start p407_32: score (-15, 1) info 1
+restart 447 (p407_32): end score (-6, 10) | evals 43138, accepted 11589 mut + 916 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1015 s | best so far (0, 16)
+start p407_106: score (-5, 15) info 11
+restart 448 (p407_106): end score (-4, 14) | evals 43231, accepted 11619 mut + 916 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1017 s | best so far (0, 16)
+start p408_80: score (-3, 19) info 13
+restart 449 (p408_80): end score (-3, 19) | evals 43296, accepted 11640 mut + 916 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1019 s | best so far (0, 16)
+start p407_179: score (-5, 11) info 11
+restart 450 (p407_179): end score (-1, 15) | evals 43404, accepted 11664 mut + 916 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1021 s | best so far (0, 16)
+start p407_8: score (-10, 6) info 6
+restart 451 (p407_8): end score (-5, 15) | evals 43633, accepted 11735 mut + 922 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1025 s | best so far (0, 16)
+start p407_79: score (-4, 14) info 12
+restart 452 (p407_79): end score (-4, 14) | evals 43707, accepted 11756 mut + 922 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1027 s | best so far (0, 16)
+start p408_45: score (-6, 18) info 10
+restart 453 (p408_45): end score (-6, 18) | evals 43773, accepted 11779 mut + 922 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1031 s | best so far (0, 16)
+start p408_82: score (-5, 19) info 11
+restart 454 (p408_82): end score (-4, 18) | evals 43849, accepted 11799 mut + 922 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1034 s | best so far (0, 16)
+start p408_3: score (-3, 17) info 13
+restart 455 (p408_3): end score (-3, 17) | evals 43933, accepted 11820 mut + 922 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1036 s | best so far (0, 16)
+start p408_71: score (-5, 15) info 11
+restart 456 (p408_71): end score (-5, 15) | evals 44002, accepted 11841 mut + 922 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1038 s | best so far (0, 16)
+start p407_38: score (-13, 3) info 3
+restart 457 (p407_38): end score (-8, 10) | evals 44118, accepted 11882 mut + 933 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1040 s | best so far (0, 16)
+start p407_121: score (0, 16) info 16
+restart 458 (p407_121): end score (0, 16) | evals 44176, accepted 11882 mut + 933 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1041 s | best so far (0, 16)
+start p407_64: score (-5, 15) info 11
+restart 459 (p407_64): end score (-5, 15) | evals 44270, accepted 11914 mut + 933 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1045 s | best so far (0, 16)
+start p407_131: score (-7, 9) info 9
+restart 460 (p407_131): end score (-4, 12) | evals 44431, accepted 11962 mut + 933 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1048 s | best so far (0, 16)
+start p407_29: score (-12, 4) info 4
+restart 461 (p407_29): end score (-5, 13) | evals 44586, accepted 12012 mut + 941 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1051 s | best so far (0, 16)
+start p407_126: score (0, 16) info 16
+restart 462 (p407_126): end score (0, 16) | evals 44657, accepted 12012 mut + 941 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1052 s | best so far (0, 16)
+start p408_68: score (-5, 15) info 11
+restart 463 (p408_68): end score (-5, 15) | evals 44733, accepted 12037 mut + 941 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1055 s | best so far (0, 16)
+start p407_3: score (-13, 3) info 3
+restart 464 (p407_3): end score (-6, 14) | evals 44957, accepted 12129 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1059 s | best so far (0, 16)
+start p407_162: score (0, 16) info 16
+restart 465 (p407_162): end score (0, 16) | evals 45024, accepted 12129 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1060 s | best so far (0, 16)
+start p408_6: score (-5, 17) info 11
+restart 466 (p408_6): end score (-5, 17) | evals 45114, accepted 12158 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1062 s | best so far (0, 16)
+start p407_156: score (0, 16) info 16
+restart 467 (p407_156): end score (0, 16) | evals 45184, accepted 12158 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1063 s | best so far (0, 16)
+start p408_48: score (-5, 19) info 11
+restart 468 (p408_48): end score (-5, 19) | evals 45270, accepted 12185 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1068 s | best so far (0, 16)
+start p407_95: score (-4, 12) info 12
+restart 469 (p407_95): end score (-4, 12) | evals 45350, accepted 12214 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1069 s | best so far (0, 16)
+start p408_85: score (-4, 16) info 12
+restart 470 (p408_85): end score (-4, 16) | evals 45431, accepted 12231 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1071 s | best so far (0, 16)
+start p407_127: score (-3, 13) info 13
+restart 471 (p407_127): end score (-3, 13) | evals 45503, accepted 12247 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1072 s | best so far (0, 16)
+start p408_15: score (-4, 16) info 12
+restart 472 (p408_15): end score (-4, 16) | evals 45593, accepted 12278 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1074 s | best so far (0, 16)
+start p407_111: score (-3, 23) info 13
+restart 473 (p407_111): end score (-3, 23) | evals 45663, accepted 12288 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1077 s | best so far (0, 16)
+start p407_92: score (-6, 10) info 10
+restart 474 (p407_92): end score (-6, 10) | evals 45747, accepted 12314 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1079 s | best so far (0, 16)
+start p408_73: score (-4, 20) info 12
+restart 475 (p408_73): end score (-4, 20) | evals 45823, accepted 12337 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1083 s | best so far (0, 16)
+start p407_68: score (-5, 17) info 11
+restart 476 (p407_68): end score (-4, 18) | evals 45909, accepted 12360 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1087 s | best so far (0, 16)
+start p407_138: score (0, 16) info 16
+restart 477 (p407_138): end score (0, 16) | evals 45983, accepted 12360 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1088 s | best so far (0, 16)
+start p407_86: score (-5, 13) info 11
+restart 478 (p407_86): end score (-4, 14) | evals 46107, accepted 12391 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1091 s | best so far (0, 16)
+start p408_60: score (-5, 15) info 11
+restart 479 (p408_60): end score (-5, 15) | evals 46181, accepted 12414 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1093 s | best so far (0, 16)
+start p408_52: score (-3, 19) info 13
+restart 480 (p408_52): end score (-3, 19) | evals 46254, accepted 12431 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1095 s | best so far (0, 16)
+start p408_39: score (-5, 19) info 11
+restart 481 (p408_39): end score (-5, 19) | evals 46329, accepted 12448 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1097 s | best so far (0, 16)
+start p408_20: score (-6, 16) info 10
+restart 482 (p408_20): end score (-4, 18) | evals 46407, accepted 12473 mut + 957 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1100 s | best so far (0, 16)
+start p407_39: score (-12, 4) info 4
+restart 483 (p407_39): end score (-6, 10) | evals 46500, accepted 12506 mut + 961 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1102 s | best so far (0, 16)
+start p407_30: score (-16, 0) info 0
+restart 484 (p407_30): end score (-7, 11) | evals 46606, accepted 12545 mut + 964 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1105 s | best so far (0, 16)
+start p407_157: score (0, 16) info 16
+restart 485 (p407_157): end score (0, 16) | evals 46660, accepted 12545 mut + 964 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1106 s | best so far (0, 16)
+start p408_35: score (-3, 19) info 13
+restart 486 (p408_35): end score (-3, 19) | evals 46719, accepted 12556 mut + 964 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1107 s | best so far (0, 16)
+start p407_128: score (0, 16) info 16
+restart 487 (p407_128): end score (0, 16) | evals 46778, accepted 12556 mut + 964 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1108 s | best so far (0, 16)
+start p407_34: score (-11, 5) info 5
+restart 488 (p407_34): end score (-4, 16) | evals 46871, accepted 12585 mut + 970 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1110 s | best so far (0, 16)
+start p407_10: score (-16, 0) info 0
+restart 489 (p407_10): end score (-7, 11) | evals 46972, accepted 12622 mut + 992 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1112 s | best so far (0, 16)
+start p407_81: score (-7, 13) info 9
+restart 490 (p407_81): end score (-5, 11) | evals 47081, accepted 12663 mut + 994 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1113 s | best so far (0, 16)
+start p408_19: score (-7, 17) info 9
+restart 491 (p408_19): end score (-6, 16) | evals 47161, accepted 12693 mut + 994 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1115 s | best so far (0, 16)
+start p407_84: score (-4, 14) info 12
+restart 492 (p407_84): end score (-4, 14) | evals 47258, accepted 12720 mut + 994 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1117 s | best so far (0, 16)
+start p408_46: score (-4, 14) info 12
+restart 493 (p408_46): end score (-3, 13) | evals 47376, accepted 12758 mut + 994 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1120 s | best so far (0, 16)
+start p407_101: score (-6, 10) info 10
+restart 494 (p407_101): end score (-3, 13) | evals 47484, accepted 12791 mut + 996 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1122 s | best so far (0, 16)
+start p407_137: score (0, 16) info 16
+restart 495 (p407_137): end score (0, 16) | evals 47535, accepted 12791 mut + 996 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1123 s | best so far (0, 16)
+start p408_57: score (-3, 19) info 13
+restart 496 (p408_57): end score (-3, 21) | evals 47650, accepted 12816 mut + 996 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1127 s | best so far (0, 16)
+start p407_94: score (-2, 14) info 14
+restart 497 (p407_94): end score (-2, 14) | evals 47733, accepted 12837 mut + 996 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1128 s | best so far (0, 16)
+start p407_33: score (-16, 0) info 0
+restart 498 (p407_33): end score (-7, 9) | evals 47852, accepted 12877 mut + 1006 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1130 s | best so far (0, 16)
+start p407_41: score (-14, 2) info 2
+restart 499 (p407_41): end score (-5, 11) | evals 48077, accepted 12955 mut + 1019 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1134 s | best so far (0, 16)
+start p407_31: score (-16, 0) info 0
+restart 500 (p407_31): end score (-6, 10) | evals 48190, accepted 12991 mut + 1029 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1138 s | best so far (0, 16)
+start p407_129: score (0, 16) info 16
+restart 501 (p407_129): end score (0, 16) | evals 48270, accepted 12991 mut + 1029 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1139 s | best so far (0, 16)
+start p407_104: score (-6, 14) info 10
+restart 502 (p407_104): end score (-6, 14) | evals 48339, accepted 13016 mut + 1029 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1140 s | best so far (0, 16)
+start p407_105: score (-4, 16) info 12
+restart 503 (p407_105): end score (-3, 17) | evals 48458, accepted 13049 mut + 1029 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1143 s | best so far (0, 16)
+start p407_11: score (-16, 0) info 0
+restart 504 (p407_11): end score (-9, 7) | evals 48562, accepted 13091 mut + 1043 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1145 s | best so far (0, 16)
+start p407_148: score (0, 16) info 16
+restart 505 (p407_148): end score (0, 16) | evals 48629, accepted 13091 mut + 1043 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1146 s | best so far (0, 16)
+start p407_19: score (-11, 5) info 5
+restart 506 (p407_19): end score (-6, 10) | evals 48722, accepted 13126 mut + 1047 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1148 s | best so far (0, 16)
+start p407_163: score (-3, 13) info 13
+restart 507 (p407_163): end score (-2, 14) | evals 48803, accepted 13142 mut + 1047 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1149 s | best so far (0, 16)
+start p408_22: score (-6, 18) info 10
+restart 508 (p408_22): end score (-4, 20) | evals 48908, accepted 13172 mut + 1047 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1153 s | best so far (0, 16)
+start p407_35: score (-14, 2) info 2
+restart 509 (p407_35): end score (-6, 12) | evals 49042, accepted 13214 mut + 1059 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1156 s | best so far (0, 16)
+start p407_76: score (-6, 16) info 10
+restart 510 (p407_76): end score (-3, 15) | evals 49123, accepted 13233 mut + 1060 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1158 s | best so far (0, 16)
+start p408_99: score (-4, 20) info 12
+restart 511 (p408_99): end score (-3, 19) | evals 49244, accepted 13268 mut + 1060 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1162 s | best so far (0, 16)
+start p408_10: score (-5, 15) info 11
+restart 512 (p408_10): end score (-4, 12) | evals 49353, accepted 13300 mut + 1061 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1164 s | best so far (0, 16)
+start p407_46: score (-12, 4) info 4
+restart 513 (p407_46): end score (-6, 10) | evals 49474, accepted 13344 mut + 1069 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1166 s | best so far (0, 16)
+start p407_93: score (-5, 19) info 11
+restart 514 (p407_93): end score (-3, 17) | evals 49601, accepted 13386 mut + 1070 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1170 s | best so far (0, 16)
+start p408_79: score (-5, 21) info 11
+restart 515 (p408_79): end score (-3, 23) | evals 49738, accepted 13405 mut + 1070 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1180 s | best so far (0, 16)
+start p408_97: score (-4, 18) info 12
+restart 516 (p408_97): end score (-3, 17) | evals 49866, accepted 13439 mut + 1070 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1183 s | best so far (0, 16)
+start p407_49: score (-12, 4) info 4
+restart 517 (p407_49): end score (-10, 6) | evals 49947, accepted 13468 mut + 1075 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1185 s | best so far (0, 16)
+start p407_125: score (0, 16) info 16
+restart 518 (p407_125): end score (0, 16) | evals 50019, accepted 13468 mut + 1075 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1186 s | best so far (0, 16)
+start p407_114: score (-6, 10) info 10
+restart 519 (p407_114): end score (-6, 10) | evals 50104, accepted 13493 mut + 1075 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1188 s | best so far (0, 16)
+start p407_103: score (-6, 18) info 10
+restart 520 (p407_103): end score (-5, 15) | evals 50236, accepted 13548 mut + 1076 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1193 s | best so far (0, 16)
+start p408_29: score (-5, 13) info 11
+restart 521 (p408_29): end score (-5, 13) | evals 50334, accepted 13568 mut + 1076 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1195 s | best so far (0, 16)
+start p407_85: score (-6, 12) info 10
+restart 522 (p407_85): end score (-6, 12) | evals 50416, accepted 13587 mut + 1076 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1197 s | best so far (0, 16)
+start p407_143: score (-3, 13) info 13
+restart 523 (p407_143): end score (-3, 13) | evals 50492, accepted 13610 mut + 1076 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1198 s | best so far (0, 16)
+start p407_118: score (-5, 19) info 11
+restart 524 (p407_118): end score (-5, 19) | evals 50553, accepted 13624 mut + 1076 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1200 s | best so far (0, 16)
+# done mode b seed 41703: 524 restarts, 50553 evaluations, accepted 13624 mutations + 1076 reorientations, discarded {'status': 0, 'recheck': 0, 'cells': 0}, violation candidates 0, accepted states with score >= 0: 8; histogram of first score component {-16: 117, -15: 46, -14: 259, -13: 342, -12: 1563, -11: 1992, -10: 4562, -9: 5558, -8: 7776, -7: 8874, -6: 5812, -5: 4586, -4: 4297, -3: 2295, -2: 1454, -1: 934, 0: 86}; best (0, 16) from thmC4 info 16
+# best chirotope (triples in lex order): +-+-+-+-+-+-+-++-+-+-+-+-++-+-+-++-+-+-+-+--+-+-+-+-+--+-+-+--+-+-+-+-+-+-++-+-+-++-+-+-+--+-+-+--+-+-+-+-++-+-+--+-+-+-

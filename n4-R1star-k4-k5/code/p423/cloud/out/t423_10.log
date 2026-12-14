@@ -1,0 +1,30 @@
+05:35:09 # command: python t423.py 10
+05:35:10 level u = 17 (need 1): 15 block certificates, 411 hard tables, 1 s
+05:35:10 level u = 18 (need 1): 15 block certificates, 15 hard tables, 0 s
+05:35:11 level u = 19 (need 2): 37 block certificates, 241 hard tables, 1 s
+05:35:11 level u = 20 (need 2): 21 block certificates, 30 hard tables, 0 s
+05:35:12 level u = 21 (need 3): 20 block certificates, 63 hard tables, 0 s
+05:35:12 level u = 22 (need 3): 13 block certificates, 11 hard tables, 0 s
+05:35:12 level u = 23 (need 4): 1 block certificates, 17 hard tables, 0 s
+05:35:12 level u = 24 (need 4): 1 block certificates, 4 hard tables, 0 s
+05:35:12 level u = 25 (need 5): 0 block certificates, 1 hard tables, 0 s
+05:35:12 level u = 26: UNSAT at once -> no table with U >= 26? checking atleast
+05:35:12 no table with U >= 26: done with levels
+05:35:12 N = 10: hard tables 793 (by U: [(17, 411), (18, 15), (19, 241), (20, 30), (21, 63), (22, 11), (23, 17), (24, 4), (25, 1)])
+05:35:12   hard table 1/793: chirotopes certified 8 (solver calls 8), 0 s
+05:35:16   hard table 51/793: chirotopes certified 437 (solver calls 437), 4 s
+05:35:32   hard table 101/793: chirotopes certified 2493 (solver calls 2493), 20 s
+05:35:33   hard table 151/793: chirotopes certified 2688 (solver calls 2688), 21 s
+05:35:36   hard table 201/793: chirotopes certified 3068 (solver calls 3068), 24 s
+05:35:51   hard table 251/793: chirotopes certified 5003 (solver calls 5003), 39 s
+05:35:54   hard table 301/793: chirotopes certified 5419 (solver calls 5419), 42 s
+05:35:58   hard table 351/793: chirotopes certified 5842 (solver calls 5842), 46 s
+05:36:02   hard table 401/793: chirotopes certified 6333 (solver calls 6333), 50 s
+05:36:05   hard table 451/793: chirotopes certified 6640 (solver calls 6640), 53 s
+05:36:08   hard table 501/793: chirotopes certified 7012 (solver calls 7012), 56 s
+05:36:12   hard table 551/793: chirotopes certified 7474 (solver calls 7474), 60 s
+05:36:16   hard table 601/793: chirotopes certified 8003 (solver calls 8003), 64 s
+05:36:20   hard table 651/793: chirotopes certified 8461 (solver calls 8461), 68 s
+05:36:22   hard table 701/793: chirotopes certified 8674 (solver calls 8674), 70 s
+05:36:27   hard table 751/793: chirotopes certified 9255 (solver calls 9255), 75 s
+05:36:29 N = 10: hard-table chirotope classes certified 9564 (solver calls 9564); max exact LP bound 15 (chi 0xaaab556b354aa94caab59a94caccca, U 17); LP > B(n) = 16 on 0; 77 s

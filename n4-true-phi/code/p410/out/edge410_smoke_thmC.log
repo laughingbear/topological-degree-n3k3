@@ -1,0 +1,3 @@
+# command: python p410/edge410.py thmC smoke_thmC 3 4   (cwd work/)
+ThmC_k3: k 3 N 8 | U 9 (U - k^2 +0) | positive 4-sets 20, cycles 28 (len>=4: 20) | control c1 (200 random h) violations 0 | Phi_edge 9 (MILP status 0) -> Phi_edge - k^2 = 0  | 0 s
+ThmC_k4: k 4 N 10 | U 16 (U - k^2 +0) | positive 4-sets 50, cycles 185 (len>=4: 125) | control c1 (200 random h) violations 0 | Phi_edge 16 (MILP status 0) -> Phi_edge - k^2 = 0  | 0 s

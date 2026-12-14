@@ -1,0 +1,5 @@
+# command: python p420/ctl420.py   (cwd work/)
+N = 8 dumps: 28985 chirotopes, 182 s
+(U, exact LP bound) counts: [((10, '6'), 27986), ((10, '7'), 4), ((10, '8'), 7), ((11, '13/2'), 112), ((11, '6'), 125), ((11, '7'), 586), ((12, '6'), 164), ((13, '7'), 1)]
+referee (batch 18 section 2c): (10, 6) 27,986; (10, 7) 4; (10, 8) 7; (11, 6) 125; (11, 13/2) 112; (11, 7) 586; (12, 6) 164; (13, 7) 1
+packing: bound U - 2 nu > 9 on 0; nu = need on 11; packing bound below LP bound on 0 (must be 0); nu histogram [(1, 11), (2, 28809), (3, 165)]

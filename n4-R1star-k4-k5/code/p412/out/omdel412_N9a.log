@@ -1,0 +1,2 @@
+# command: python p412/omdel412.py N9a p412/out/del412_climb_N9_s4122.json 11   (cwd math-lab/)   OM_TLIM=60.0
+del412_climb_N9_s4122.json#11: N 9 U 10 | D1om 2 (c_n 3; status 0, dual ub 2.0) all [2, 4, 3, 4, 4, 2, 2, 4, 4] X 6 | D2om 3 (n-2 6; status 0, dual ub 3.0) all [3, 4, 4, 4, 4, 4, 4, 4] X 6 | witnesses obey the edge rule: True True | 8 s

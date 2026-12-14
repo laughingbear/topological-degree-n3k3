@@ -1,0 +1,2 @@
+# command: python code/item2_certs.py check k9
+inputs/g3cert_k9.json: k 9 U 86 k^2 81 | 190/190 supports give an exact positive certificate (no LP used) | DFS over flip sets of size <= 2: none survives (111 nodes) => Phi_true <= U - 2(m+1) = 80 (k^2 -1)   [2 s]

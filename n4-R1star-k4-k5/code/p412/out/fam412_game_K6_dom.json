@@ -1,0 +1,19 @@
+[
+{
+"name": "referee-batch15/referee-batch15-2026-12-12/inputs/kill398_k6.json",
+"k": 6,
+"U": 37,
+"npos": 185,
+"phi_edge_p410": null,
+"phi_H": null,
+"st_H": -1,
+"ub_H": null,
+"nvar_H": 0,
+"ncyc_H": 0,
+"phi_dom": 25,
+"st_dom": 0,
+"ub_dom": 25.0,
+"nvar_dom": 162,
+"ncyc_dom": 923
+}
+]

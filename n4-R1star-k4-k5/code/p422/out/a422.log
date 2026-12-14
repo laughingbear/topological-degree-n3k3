@@ -1,0 +1,7 @@
+# command: python a422.py   (cwd p422/)
+P421 tabs9: 2639 tables (U > 12); by U: [(13, 1884), (14, 575), (15, 136), (16, 36), (17, 6), (18, 2)]
+P420 exhaustive U >= 15: 53012 chirotopes, 180 distinct tables
+P420 share U >= 13: 83826 chirotopes, 659 distinct tables
+P421 tables with U >= 15: 180
+(a1) P420 U >= 15 tables == P421 U >= 15 tables: True  (only P420: 0, only P421: 0)
+(a2) every share table in tabs9: True (outside: 0)

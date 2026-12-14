@@ -1,0 +1,2 @@
+# command: python p412/omdel412.py thmC10 thmC 4 10   (cwd math-lab/)   OM_TLIM=75.0
+ThmC_k4_prefix10: N 10 U 16 | D1om 4 (c_n 4; status 0, dual ub 4.0) all [4, 5, 5, 5, 5, 5, 5, 5, 5, 4] X 12 | D2om 7 (n-2 7; status 0, dual ub 7.0) all [7, 7, 7, 7, 7, 7, 7, 7, 7] X 16 | witnesses obey the edge rule: True True | 100 s

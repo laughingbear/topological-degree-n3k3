@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute/workdirs/wd_90c46fy9watzs1z9ekzrg0jjf5/work/p406/tight406.py", line 62, in <module>
+    tm = json.load(open(os.path.join(H406, 'in', 'tightmaps_add28.json')))
+FileNotFoundError: [Errno 2] No such file or directory: '/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute/workdirs/wd_90c46fy9watzs1z9ekzrg0jjf5/work/p406/ref15/referee-batch15-2026-12-12/code/in/tightmaps_add28.json'

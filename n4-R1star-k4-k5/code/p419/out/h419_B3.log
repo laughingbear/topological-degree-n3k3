@@ -1,0 +1,21 @@
+02:50:16 # command: python p419/h419.py B3 6 4193 3.0 samples 300   (cwd work/)   pid 12
+02:50:16 start paths: 40 sample paths
+02:50:16 record: U>k^2 0, LP 31.0000 (k^2 36), U 31, step 1, restart 1, LPs solved 0
+02:50:16 record: U>k^2 0, LP 34.0000 (k^2 36), U 34, step 2, restart 1, LPs solved 0
+02:50:23 record: U>k^2 0, LP 36.0000 (k^2 36), U 36, step 197, restart 1, LPs solved 0
+02:50:25 record: U>k^2 1, LP 22.0000 (k^2 36), U 38, step 228, restart 1, LPs solved 1
+02:50:31 record: U>k^2 1, LP 25.0000 (k^2 36), U 38, step 352, restart 1, LPs solved 86
+02:50:32 record: U>k^2 1, LP 26.0000 (k^2 36), U 39, step 356, restart 1, LPs solved 90
+02:50:39 record: U>k^2 1, LP 27.0000 (k^2 36), U 37, step 460, restart 1, LPs solved 179
+02:51:10 record: U>k^2 1, LP 27.6000 (k^2 36), U 38, step 930, restart 2, LPs solved 539
+02:51:19 record: U>k^2 1, LP 28.6000 (k^2 36), U 39, step 1062, restart 2, LPs solved 645
+02:51:24 record: U>k^2 1, LP 29.0000 (k^2 36), U 39, step 1152, restart 2, LPs solved 722
+02:51:26 record: U>k^2 1, LP 29.0000 (k^2 36), U 41, step 1177, restart 2, LPs solved 744
+03:05:39 record: U>k^2 1, LP 29.0000 (k^2 36), U 44, step 12856, restart 28, LPs solved 7023
+03:05:58 record: U>k^2 1, LP 29.0000 (k^2 36), U 45, step 13063, restart 28, LPs solved 7225
+03:06:05 record: U>k^2 1, LP 30.0000 (k^2 36), U 46, step 13138, restart 28, LPs solved 7298
+03:29:54 record: U>k^2 1, LP 31.0000 (k^2 36), U 39, step 35138, restart 76, LPs solved 21489
+03:30:00 record: U>k^2 1, LP 31.0000 (k^2 36), U 41, step 35232, restart 76, LPs solved 21570
+05:41:06 record: U>k^2 1, LP 32.0000 (k^2 36), U 38, step 146865, restart 296, LPs solved 88663
+05:41:16 record: U>k^2 1, LP 32.0000 (k^2 36), U 40, step 147024, restart 296, LPs solved 88784
+05:50:16 END: steps 155711, restarts 314, LPs solved 94374, best (LP, U) [1, 32.0, 40], violations 0, LP = k^2 with U > k^2 at U = []

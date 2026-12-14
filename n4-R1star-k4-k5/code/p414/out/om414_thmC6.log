@@ -1,0 +1,3 @@
+# command: python p414/om414.py thmC thmC6 6 6   (cwd work/)   OM_TLIM=300.0
+ThmC_k6: reoriented triple signs (alternating oriented matroid iff {1} or {-1}): [1]
+ThmC_k6: k 6 U 36 | Phi_true 36 | Phi_edge None | Phi_OM None (status 1, ub n/a) | k^2 36 | c1p 0 | edge-rule cycles violated by the OM optimum None | 312 s

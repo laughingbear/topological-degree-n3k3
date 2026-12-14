@@ -1,0 +1,28 @@
+# command: python p409/ac409.py p408/out/samples408_k4.json p408k4 3000 3 4   (cwd math-lab/)
+#3 E N 10 U 17 | single max_h T_j (j=3..n): [0, 0, 3, 3, 3, 3, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (3, 3), (4, 4), (4, 5), (6, 6), (6, 7)] | AC ok | 0.2 s
+#7 E N 10 U 18 | single max_h T_j (j=3..n): [0, 2, 2, 2, 3, 4, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (2, 3), (2, 4), (5, 5), (5, 6), (5, 7)] | AC ok | 0.2 s
+#11 E N 10 U 14 | single max_h T_j (j=3..n): [1, 1, 2, 2, 2, 2, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (3, 3), (2, 4), (4, 5), (4, 6), (6, 7)] | AC ok | 0.1 s
+#15 E N 10 U 16 | single max_h T_j (j=3..n): [1, 1, 0, 3, 3, 4, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (1, 3), (3, 4), (4, 5), (5, 6), (6, 7)] | AC ok | 0.2 s
+#19 E N 10 U 17 | single max_h T_j (j=3..n): [0, 0, 2, 4, 3, 4, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (2, 3), (4, 4), (5, 5), (5, 6), (4, 7)] | AC ok | 0.3 s
+#23 E N 10 U 16 | single max_h T_j (j=3..n): [0, 0, 3, 3, 2, 4, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (3, 3), (4, 4), (5, 5), (4, 6), (4, 7)] | AC ok | 0.2 s
+#27 E N 10 U 16 | single max_h T_j (j=3..n): [0, 0, 0, 3, 5, 4, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (0, 3), (3, 4), (4, 5), (5, 6), (6, 7)] | AC ok | 0.2 s
+#31 E N 10 U 12 | single max_h T_j (j=3..n): [0, 2, 0, 0, 2, 4, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (2, 3), (0, 4), (2, 5), (6, 6), (6, 7)] | AC ok | 0.1 s
+#35 E N 10 U 19 | single max_h T_j (j=3..n): [0, 0, 3, 3, 3, 5, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (3, 3), (4, 4), (4, 5), (6, 6), (6, 7)] | AC ok | 0.2 s
+#39 E N 10 U 19 | single max_h T_j (j=3..n): [1, 1, 3, 3, 1, 5, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (2, 3), (4, 4), (4, 5), (6, 6), (6, 7)] | AC ok | 0.2 s
+#43 E N 10 U 18 | single max_h T_j (j=3..n): [0, 0, 2, 2, 4, 4, 6] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (2, 3), (2, 4), (4, 5), (6, 6), (6, 7)] | AC ok | 0.2 s
+#47 E N 10 U 16 | single max_h T_j (j=3..n): [0, 0, 0, 1, 3, 6, 6] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (0, 3), (1, 4), (4, 5), (7, 6), (6, 7)] | AC VIOLATED [(8, 7, 6)] | 0.2 s
+#51 E N 10 U 13 | single max_h T_j (j=3..n): [1, 1, 0, 3, 1, 2, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (1, 3), (3, 4), (4, 5), (3, 6), (7, 7)] | AC ok | 0.1 s
+#55 E N 10 U 20 | single max_h T_j (j=3..n): [0, 0, 2, 4, 4, 4, 6] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (2, 3), (4, 4), (4, 5), (4, 6), (6, 7)] | AC ok | 0.2 s
+#59 E N 10 U 16 | single max_h T_j (j=3..n): [1, 1, 3, 3, 2, 2, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (2, 3), (4, 4), (3, 5), (4, 6), (6, 7)] | AC ok | 0.1 s
+#63 E N 10 U 17 | single max_h T_j (j=3..n): [1, 1, 2, 2, 1, 5, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (3, 3), (2, 4), (3, 5), (4, 6), (6, 7)] | AC ok | 0.2 s
+#67 E N 10 U 19 | single max_h T_j (j=3..n): [1, 1, 2, 2, 4, 3, 6] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (3, 3), (4, 4), (4, 5), (5, 6), (7, 7)] | AC ok | 0.2 s
+#71 E N 10 U 15 | single max_h T_j (j=3..n): [1, 0, 2, 2, 2, 4, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(1, 2), (2, 3), (2, 4), (2, 5), (6, 6), (6, 7)] | AC ok | 0.1 s
+#75 E N 10 U 21 | single max_h T_j (j=3..n): [1, 1, 1, 3, 5, 5, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (2, 3), (4, 4), (4, 5), (6, 6), (6, 7)] | AC ok | 0.3 s
+#79 E N 10 U 21 | single max_h T_j (j=3..n): [1, 1, 3, 3, 5, 4, 4] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (2, 3), (4, 4), (4, 5), (5, 6), (4, 7)] | AC ok | 0.2 s
+#83 E N 10 U 16 | single max_h T_j (j=3..n): [0, 0, 0, 4, 4, 5, 3] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (0, 3), (4, 4), (4, 5), (5, 6), (6, 7)] | AC ok | 0.3 s
+#87 E N 10 U 19 | single max_h T_j (j=3..n): [0, 2, 2, 1, 4, 5, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (2, 3), (3, 4), (5, 5), (5, 6), (6, 7)] | AC ok | 0.3 s
+#91 E N 10 U 19 | single max_h T_j (j=3..n): [0, 1, 3, 3, 1, 5, 6] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(1, 2), (2, 3), (4, 4), (4, 5), (6, 6), (7, 7)] | AC ok | 0.2 s
+#95 E N 10 U 16 | single max_h T_j (j=3..n): [0, 0, 3, 0, 3, 5, 5] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(0, 2), (3, 3), (3, 4), (3, 5), (6, 6), (6, 7)] | AC ok | 0.1 s
+#99 E N 10 U 20 | single max_h T_j (j=3..n): [0, 2, 2, 0, 5, 5, 6] | adjacent max_h T_{j-1}+T_j vs j-2 (j=4..n): [(2, 2), (2, 3), (2, 4), (5, 5), (6, 6), (7, 7)] | AC ok | 0.2 s
+summary p408k4: 25 paths; AC violated on 1 paths; unsolved cells 0
+done

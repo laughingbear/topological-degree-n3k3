@@ -1,0 +1,50 @@
+06:06:59 # command: python t423c.py 12 4 0
+06:06:59 checkpoint out/t423c_12_part0.jsonl: 0 tables already done
+06:06:59 part 0/4: 9029 hard tables
+06:06:59   hard table 1/9029: chirotopes certified 1 (solver calls 1), 0 s
+06:16:58   hard table 201/9029: chirotopes certified 11978 (solver calls 11978), 599 s
+06:29:13   hard table 401/9029: chirotopes certified 26077 (solver calls 26077), 1333 s
+06:39:16   hard table 601/9029: chirotopes certified 39649 (solver calls 39649), 1936 s
+06:56:26   hard table 801/9029: chirotopes certified 56461 (solver calls 56461), 2967 s
+07:02:37   hard table 1001/9029: chirotopes certified 62979 (solver calls 62979), 3338 s
+07:24:10   hard table 1201/9029: chirotopes certified 87772 (solver calls 87772), 4631 s
+07:38:51   hard table 1401/9029: chirotopes certified 103010 (solver calls 103010), 5512 s
+07:47:57   hard table 1601/9029: chirotopes certified 114845 (solver calls 114845), 6058 s
+07:58:03   hard table 1801/9029: chirotopes certified 128501 (solver calls 128501), 6664 s
+08:07:54   hard table 2001/9029: chirotopes certified 142248 (solver calls 142248), 7255 s
+08:18:17   hard table 2201/9029: chirotopes certified 156589 (solver calls 156589), 7878 s
+08:23:03   hard table 2401/9029: chirotopes certified 162931 (solver calls 162931), 8164 s
+08:26:02   hard table 2601/9029: chirotopes certified 166985 (solver calls 166985), 8343 s
+08:28:46   hard table 2801/9029: chirotopes certified 170610 (solver calls 170610), 8507 s
+08:34:08   hard table 3001/9029: chirotopes certified 177941 (solver calls 177941), 8829 s
+08:41:40   hard table 3201/9029: chirotopes certified 188063 (solver calls 188063), 9281 s
+08:58:34   hard table 3401/9029: chirotopes certified 211405 (solver calls 211405), 10294 s
+09:02:36   hard table 3601/9029: chirotopes certified 216741 (solver calls 216741), 10537 s
+09:07:49   hard table 3801/9029: chirotopes certified 223515 (solver calls 223515), 10849 s
+09:12:00   hard table 4001/9029: chirotopes certified 229227 (solver calls 229227), 11101 s
+09:18:34   hard table 4201/9029: chirotopes certified 238101 (solver calls 238101), 11495 s
+09:25:08   hard table 4401/9029: chirotopes certified 246846 (solver calls 246846), 11889 s
+09:31:00   hard table 4601/9029: chirotopes certified 254683 (solver calls 254683), 12241 s
+09:36:23   hard table 4801/9029: chirotopes certified 261914 (solver calls 261914), 12563 s
+09:39:52   hard table 5001/9029: chirotopes certified 266539 (solver calls 266539), 12773 s
+09:43:06   hard table 5201/9029: chirotopes certified 270733 (solver calls 270733), 12966 s
+09:47:24   hard table 5401/9029: chirotopes certified 276299 (solver calls 276299), 13225 s
+09:49:50   hard table 5601/9029: chirotopes certified 279449 (solver calls 279449), 13370 s
+09:53:47   hard table 5801/9029: chirotopes certified 284440 (solver calls 284440), 13608 s
+10:07:26   hard table 6001/9029: chirotopes certified 302530 (solver calls 302530), 14427 s
+10:13:26   hard table 6201/9029: chirotopes certified 310218 (solver calls 310218), 14786 s
+10:18:06   hard table 6401/9029: chirotopes certified 316145 (solver calls 316145), 15066 s
+10:25:37   hard table 6601/9029: chirotopes certified 326174 (solver calls 326174), 15518 s
+10:31:15   hard table 6801/9029: chirotopes certified 333375 (solver calls 333375), 15855 s
+10:35:45   hard table 7001/9029: chirotopes certified 339194 (solver calls 339194), 16126 s
+10:39:03   hard table 7201/9029: chirotopes certified 343422 (solver calls 343422), 16324 s
+10:43:08   hard table 7401/9029: chirotopes certified 348544 (solver calls 348544), 16569 s
+10:46:00   hard table 7601/9029: chirotopes certified 352172 (solver calls 352172), 16741 s
+10:52:33   hard table 7801/9029: chirotopes certified 360539 (solver calls 360539), 17134 s
+11:00:15   hard table 8001/9029: chirotopes certified 370221 (solver calls 370221), 17596 s
+11:06:47   hard table 8201/9029: chirotopes certified 378428 (solver calls 378428), 17987 s
+11:14:37   hard table 8401/9029: chirotopes certified 388437 (solver calls 388437), 18457 s
+11:16:57   hard table 8601/9029: chirotopes certified 391345 (solver calls 391345), 18598 s
+11:23:07   hard table 8801/9029: chirotopes certified 399094 (solver calls 399094), 18968 s
+11:27:20   hard table 9001/9029: chirotopes certified 404167 (solver calls 404167), 19220 s
+11:27:46 N = 12: hard-table chirotope classes certified 404690 (solver calls 404690); max exact LP bound 24 (chi 0xaaad52ba95ad5a956a2b52952aaab556ad54aa952aab56a952ab52a, U 26); LP > B(n) = 25 on 0; 19247 s

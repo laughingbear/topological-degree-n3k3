@@ -1,0 +1,5 @@
+# command: python p406/search406.py 6 3 600 random   (cwd work/)
+done: 361 restarts, 489783 steps, 600 s; best X found 31 (k^2 = 36)
+accepted-state histogram of X - k^2 (top): [(-10, 11438), (-9, 3232), (-8, 2120), (-7, 963), (-6, 517), (-5, 244)]
+(X, U) with X >= k^2 and U > k^2 or X > k^2: []
+per-restart best (X - k^2, U - k^2) counts by start kind: [(('random', -9, 1), 1), (('random', -8, -8), 1), (('random', -8, -6), 2), (('random', -8, -4), 1), (('random', -8, -2), 4), (('random', -8, 0), 1), (('random', -8, 2), 1), (('random', -7, -5), 3), (('random', -7, -3), 1), (('random', -6, -4), 3), (('random', -5, -5), 1), (('random', -5, -3), 1)]

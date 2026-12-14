@@ -1,0 +1,2 @@
+task 2a: 27 distinct accepted chirotopes with score >= 0 (MILP); bb417 re-decision (M2>=7, M2>=8): {('YES', 'NO'): 27}; U at these states: {16: 27}; starts they came from: 3 distinct (thmC4, p407_121, p408_32 ...)
+task 2b: 2 distinct accepted chirotopes with score >= 0 (MILP); bb417 re-decision (Phi_edge>=16, Phi_edge>=17): {('YES', 'NO'): 2}; U at these states: {16: 2}; starts they came from: 2 distinct (thmC4, p407_176 ...)

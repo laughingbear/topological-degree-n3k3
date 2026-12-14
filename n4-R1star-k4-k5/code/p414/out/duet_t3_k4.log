@@ -1,0 +1,14 @@
+# command: python p414/duet/t3.py 4 7 6   (cwd work/)
+k=4 zigzag: U=16 k2=16 Phi_true=16 Phi_OM=16 Phi_edge=16 Phi_OM+edge=16 status=(0, 0, 0) 40.4s
+k=4 pert0.3_0: U=10 k2=16 Phi_true=6 Phi_OM=6 Phi_edge=8 Phi_OM+edge=6 status=(0, 0, 0) 63.1s
+k=4 pert0.3_1: U=4 k2=16 Phi_true=4 Phi_OM=4 Phi_edge=4 Phi_OM+edge=4 status=(0, 0, 0) 73.4s
+k=4 pert0.3_2: U=13 k2=16 Phi_true=11 Phi_OM=11 Phi_edge=11 Phi_OM+edge=11 status=(0, 0, 0) 35.4s
+k=4 pert0.3_3: U=11 k2=16 Phi_true=7 Phi_OM=7 Phi_edge=7 Phi_OM+edge=7 status=(0, 0, 0) 88.2s
+k=4 pert0.3_4: U=7 k2=16 Phi_true=5 Phi_OM=5 Phi_edge=5 Phi_OM+edge=5 status=(0, 0, 0) 39.3s
+k=4 pert0.3_5: U=5 k2=16 Phi_true=5 Phi_OM=5 Phi_edge=5 Phi_OM+edge=5 status=(0, 0, 0) 37.1s
+k=4 sphere0: U=14 k2=16 Phi_true=10 Phi_OM=10 Phi_edge=12 Phi_OM+edge=10 status=(0, 0, 0) 31.3s
+k=4 sphere1: U=14 k2=16 Phi_true=8 Phi_OM=8 Phi_edge=10 Phi_OM+edge=8 status=(0, 0, 0) 22.3s
+k=4 sphere2: U=15 k2=16 Phi_true=11 Phi_OM=11 Phi_edge=11 Phi_OM+edge=11 status=(0, 0, 0) 23.0s
+k=4 sphere3: U=14 k2=16 Phi_true=10 Phi_OM=10 Phi_edge=10 Phi_OM+edge=10 status=(0, 0, 0) 43.0s
+k=4 sphere4: U=16 k2=16 Phi_true=10 Phi_OM=10 Phi_edge=12 Phi_OM+edge=10 status=(0, 0, 0) 65.2s
+k=4 sphere5: U=15 k2=16 Phi_true=9 Phi_OM=9 Phi_edge=9 Phi_OM+edge=9 status=(0, 0, 0) 59.3s

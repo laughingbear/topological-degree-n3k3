@@ -1,0 +1,42 @@
+# command: python code/item2_flip.py main 1 2 50000 inputs/kill398_k6.json inputs/g2cert_k7.json inputs/g2cert_k8.json inputs/g3cert_k9.json
+== inputs/kill398_k6.json[None]: k 6, N 14, U 37, k^2 36, U - k^2 = 1; X(h) = U - 2 #flips, so Phi_true <= k^2 needs every pattern with <= 0 flips unrealisable (bound U - 2(m+1) = 35)
+   root certificate (all-iota unrealisable): support 11 pairs: (1, 6):0.004683, (1, 9):0.01627, (1, 12):0.004505, (2, 6):0.0033, (2, 7):0.0004101, (3, 8):0.0004969, (4, 12):0.0001482, (5, 10):0.001198, (6, 11):0.0005247, (8, 12):0.05308, (9, 12):0.9154
+    enumerate: 0-flip patterns: 1 unrealisable (exact certificates), 0 realisable, 0 undecided, of 1
+   BRUTE FORCE: all 1 patterns with <= 0 flips certified unrealisable: True (supports 11..11)  => Phi_true <= 35
+    tree depth 0: 1 nodes: 1 certified unrealisable, 0 realisable, 0 undecided (LPs so far 3)
+    tree depth 1: 11 nodes: 11 certified unrealisable, 0 realisable, 0 undecided (LPs so far 14)
+    tree depth 2: 95 nodes: 95 certified unrealisable, 0 realisable, 0 undecided (LPs so far 109)
+   TREE: every node up to depth 2 certified (no realisable pattern found; depth cap) => Phi_true <= 31 (k^2 -5)
+   (1 s, 109 LPs)
+== inputs/g2cert_k7.json[None]: k 7, N 16, U 53, k^2 49, U - k^2 = 4; X(h) = U - 2 #flips, so Phi_true <= k^2 needs every pattern with <= 1 flips unrealisable (bound U - 2(m+1) = 49)
+   root certificate (all-iota unrealisable): support 12 pairs: (1, 5):0.1887, (1, 6):0.2161, (2, 15):0.04333, (3, 11):0.00694, (4, 7):0.4774, (4, 12):0.003054, (4, 15):0.004219, (5, 10):0.01371, (6, 11):0.01005, (7, 15):0.03119, (10, 12):0.001808, (10, 15):0.003457
+    enumerate: 0-flip patterns: 1 unrealisable (exact certificates), 0 realisable, 0 undecided, of 1
+    enumerate: 1-flip patterns: 53 unrealisable (exact certificates), 0 realisable, 0 undecided, of 53
+   BRUTE FORCE: all 54 patterns with <= 1 flips certified unrealisable: True (supports 9..14)  => Phi_true <= 49
+    tree depth 0: 1 nodes: 1 certified unrealisable, 0 realisable, 0 undecided (LPs so far 56)
+    tree depth 1: 12 nodes: 12 certified unrealisable, 0 realisable, 0 undecided (LPs so far 68)
+    tree depth 2: 115 nodes: 115 certified unrealisable, 0 realisable, 0 undecided (LPs so far 183)
+   TREE: every node up to depth 2 certified (no realisable pattern found; depth cap) => Phi_true <= 47 (k^2 -2)
+   (1 s, 183 LPs)
+== inputs/g2cert_k8.json[None]: k 8, N 18, U 68, k^2 64, U - k^2 = 4; X(h) = U - 2 #flips, so Phi_true <= k^2 needs every pattern with <= 1 flips unrealisable (bound U - 2(m+1) = 64)
+   root certificate (all-iota unrealisable): support 10 pairs: (3, 8):0.0007464, (3, 11):0.006716, (3, 16):0.01091, (4, 8):6.944e-05, (4, 9):0.0003327, (8, 16):0.001091, (10, 14):0.04816, (10, 15):0.002046, (10, 16):0.002633, (11, 14):0.9273
+    enumerate: 0-flip patterns: 1 unrealisable (exact certificates), 0 realisable, 0 undecided, of 1
+    enumerate: 1-flip patterns: 68 unrealisable (exact certificates), 0 realisable, 0 undecided, of 68
+   BRUTE FORCE: all 69 patterns with <= 1 flips certified unrealisable: True (supports 9..14)  => Phi_true <= 64
+    tree depth 0: 1 nodes: 1 certified unrealisable, 0 realisable, 0 undecided (LPs so far 71)
+    tree depth 1: 10 nodes: 10 certified unrealisable, 0 realisable, 0 undecided (LPs so far 81)
+    tree depth 2: 95 nodes: 95 certified unrealisable, 0 realisable, 0 undecided (LPs so far 176)
+   TREE: every node up to depth 2 certified (no realisable pattern found; depth cap) => Phi_true <= 62 (k^2 -2)
+   (1 s, 176 LPs)
+== inputs/g3cert_k9.json[None]: k 9, N 20, U 86, k^2 81, U - k^2 = 5; X(h) = U - 2 #flips, so Phi_true <= k^2 needs every pattern with <= 2 flips unrealisable (bound U - 2(m+1) = 80)
+   root certificate (all-iota unrealisable): support 14 pairs: (1, 5):2.968e-05, (1, 17):0.7243, (1, 18):0.2751, (2, 14):5.444e-05, (2, 17):0.0001276, (5, 9):3.79e-06, (5, 16):2.803e-05, (6, 9):1.802e-06, (6, 18):0.0002259, (7, 14):9.585e-06, (8, 10):1.793e-06, (8, 16):1.048e-05, (9, 14):2.249e-05, (10, 15):1.141e-05
+    enumerate: 0-flip patterns: 1 unrealisable (exact certificates), 0 realisable, 0 undecided, of 1
+    enumerate: 1-flip patterns: 86 unrealisable (exact certificates), 0 realisable, 0 undecided, of 86
+    enumerate: 2-flip patterns: 3655 unrealisable (exact certificates), 0 realisable, 0 undecided, of 3655
+   BRUTE FORCE: all 3742 patterns with <= 2 flips certified unrealisable: True (supports 7..18)  => Phi_true <= 80
+    tree depth 0: 1 nodes: 1 certified unrealisable, 0 realisable, 0 undecided (LPs so far 3754)
+    tree depth 1: 14 nodes: 14 certified unrealisable, 0 realisable, 0 undecided (LPs so far 3768)
+    tree depth 2: 175 nodes: 175 certified unrealisable, 0 realisable, 0 undecided (LPs so far 3946)
+   TREE: every node up to depth 2 certified (no realisable pattern found; depth cap) => Phi_true <= 80 (k^2 -1)
+   (21 s, 3946 LPs)
+SUMMARY by (k, U): k 6 U 37: 1 paths, bound(s) [31], all <= k^2: True; k 7 U 53: 1 paths, bound(s) [47], all <= k^2: True; k 8 U 68: 1 paths, bound(s) [62], all <= k^2: True; k 9 U 86: 1 paths, bound(s) [80], all <= k^2: True

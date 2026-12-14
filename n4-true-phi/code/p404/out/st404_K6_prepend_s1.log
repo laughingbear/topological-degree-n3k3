@@ -1,0 +1,5 @@
+# command: python p404/stack404.py K6 prepend 1 20000 p404/out/st404_K6_prepend_s1.json p404/out/st404_K6_prepend_s1.log
+# started 2026-12-12 16:13:08
+seed K6 N 14 exact game (reviewed) 1 own 1 U0 1
+done: evals 20000  time 165.8 s  best float game 1  hist {-12: 679, -11: 537, -10: 617, -9: 1257, -8: 1522, -7: 973, -6: 1583, -5: 1288, -4: 1716, -3: 2015, -2: 2379, -1: 3181, 0: 1938, 1: 315}  hits(game>=2) 0
+best state exact: reviewed 1 own {'own': 1, 'U0': 1}

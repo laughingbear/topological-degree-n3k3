@@ -1,0 +1,41 @@
+# command: python code/item5_mutation.py inputs/kill398_k6.json inputs/g1cert_K9c0.json inputs/g1cert_s911.json inputs/g1cert_s912.json inputs/g1cert_s913.json inputs/g1cert_s914.json inputs/g2cert_k7.json inputs/g3cert_k9.json
+block table key (c=3, ports on cycle = {}, priced = {}) present: True, value 1; (2,{},{}) 0; (4,{},{}) 0
+== inputs/kill398_k6.json: k 6, game 1; port-free blocks by type {2: 2}; mutable (B2/B4): ['(1,6)c2', '(2,6)c2']
+   m = 1: 2 subsets tried; game increase histogram {1: 2}  (claim: always +1)
+   m = 2: 1 subsets tried; game increase histogram {2: 1}  (claim: always +2)
+   m = all 2 mutable blocks at once: game 1 -> 3 (increase 2)
+== inputs/g1cert_K9c0.json: k 9, game 1; port-free blocks by type {2: 6, 3: 2, 4: 1}; mutable (B2/B4): ['(1,4)c4', '(1,6)c2', '(1,7)c2', '(2,6)c2', '(2,7)c2', '(4,7)c2', '(5,7)c2']
+   m = 1: 7 subsets tried; game increase histogram {1: 7}  (claim: always +1)
+   m = 2: 21 subsets tried; game increase histogram {2: 21}  (claim: always +2)
+   m = 3: 35 subsets tried; game increase histogram {3: 35}  (claim: always +3)
+   m = all 7 mutable blocks at once: game 1 -> 8 (increase 7)
+== inputs/g1cert_s911.json: k 10, game 1; port-free blocks by type {2: 8, 3: 4, 4: 1}; mutable (B2/B4): ['(1,4)c4', '(1,6)c2', '(1,7)c2', '(2,6)c2', '(2,7)c2', '(2,10)c2', '(4,7)c2', '(5,7)c2', '(8,10)c2']
+   m = 1: 9 subsets tried; game increase histogram {1: 9}  (claim: always +1)
+   m = 2: 36 subsets tried; game increase histogram {2: 36}  (claim: always +2)
+   m = 3: 60 subsets tried; game increase histogram {3: 60}  (claim: always +3)
+   m = all 9 mutable blocks at once: game 1 -> 10 (increase 9)
+== inputs/g1cert_s912.json: k 10, game 1; port-free blocks by type {2: 5, 3: 2, 4: 2}; mutable (B2/B4): ['(2,5)c4', '(2,7)c2', '(2,8)c2', '(3,7)c2', '(3,8)c4', '(5,8)c2', '(6,8)c2']
+   m = 1: 7 subsets tried; game increase histogram {1: 7}  (claim: always +1)
+   m = 2: 21 subsets tried; game increase histogram {2: 21}  (claim: always +2)
+   m = 3: 35 subsets tried; game increase histogram {3: 35}  (claim: always +3)
+   m = all 7 mutable blocks at once: game 1 -> 8 (increase 7)
+== inputs/g1cert_s913.json: k 11, game 1; port-free blocks by type {2: 7}; mutable (B2/B4): ['(2,7)c2', '(2,8)c2', '(2,11)c2', '(3,7)c2', '(3,8)c2', '(3,11)c2', '(8,11)c2']
+   m = 1: 7 subsets tried; game increase histogram {1: 7}  (claim: always +1)
+   m = 2: 21 subsets tried; game increase histogram {2: 21}  (claim: always +2)
+   m = 3: 35 subsets tried; game increase histogram {3: 35}  (claim: always +3)
+   m = all 7 mutable blocks at once: game 1 -> 8 (increase 7)
+== inputs/g1cert_s914.json: k 11, game 1; port-free blocks by type {2: 7, 3: 2, 4: 1}; mutable (B2/B4): ['(2,5)c4', '(2,7)c2', '(2,8)c2', '(3,7)c2', '(3,8)c2', '(5,8)c2', '(6,8)c2', '(9,11)c2']
+   m = 1: 8 subsets tried; game increase histogram {1: 8}  (claim: always +1)
+   m = 2: 28 subsets tried; game increase histogram {2: 28}  (claim: always +2)
+   m = 3: 56 subsets tried; game increase histogram {3: 56}  (claim: always +3)
+   m = all 8 mutable blocks at once: game 1 -> 9 (increase 8)
+== inputs/g2cert_k7.json: k 7, game 2; port-free blocks by type {2: 3, 4: 1}; mutable (B2/B4): ['(1,6)c2', '(1,7)c4', '(2,6)c2', '(2,7)c2']
+   m = 1: 4 subsets tried; game increase histogram {1: 4}  (claim: always +1)
+   m = 2: 6 subsets tried; game increase histogram {2: 6}  (claim: always +2)
+   m = 3: 4 subsets tried; game increase histogram {3: 4}  (claim: always +3)
+   m = all 4 mutable blocks at once: game 2 -> 6 (increase 4)
+== inputs/g3cert_k9.json: k 9, game 3; port-free blocks by type {2: 3, 4: 1}; mutable (B2/B4): ['(3,8)c2', '(3,9)c4', '(4,8)c2', '(4,9)c2']
+   m = 1: 4 subsets tried; game increase histogram {1: 4}  (claim: always +1)
+   m = 2: 6 subsets tried; game increase histogram {2: 6}  (claim: always +2)
+   m = 3: 4 subsets tried; game increase histogram {3: 4}  (claim: always +3)
+   m = all 4 mutable blocks at once: game 3 -> 7 (increase 4)

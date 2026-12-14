@@ -1,0 +1,12 @@
+p419/ext419 n8 4 0 p419/out/n8 > p419/out/ext419_n8_part0.log & p419/ext419 n8 4 1 p419/out/n8 > p419/out/ext419_n8_part1.log & p419/ext419 n8 4 2 p419/out/n8 > p419/out/ext419_n8_part2.log & p419/ext419 n8 4 3 p419/out/n8 > p419/out/ext419_n8_part3.log & wait
+2026-12-13T02:46:40Z  [retry; previous line failed in sh before running] bash: for r in 0 1 2 3; do p419/ext419 n8 4 $r p419/out/n8 > p419/out/ext419_n8_part$r.log & done; wait
+2026-12-13T02:46:58Z   p418/fable/code/lp417b.py 8 p419/out/n8_part0.dump --log p419/out/lp419_n8_part0.log
+2026-12-13T02:46:58Z   p418/fable/code/lp417b.py 8 p419/out/n8_part1.dump --log p419/out/lp419_n8_part1.log
+2026-12-13T02:46:58Z   p418/fable/code/lp417b.py 8 p419/out/n8_part2.dump --log p419/out/lp419_n8_part2.log
+2026-12-13T02:46:58Z   p418/fable/code/lp417b.py 8 p419/out/n8_part3.dump --log p419/out/lp419_n8_part3.log
+2026-12-13T02:47:04Z  [the 4 lines above did not run: the shell found no python; rerun with the kernel python below]
+2026-12-13T02:47:04Z  /sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python p418/fable/code/lp417b.py 8 p419/out/n8_part0.dump --log p419/out/lp419_n8_part0.log
+2026-12-13T02:47:04Z  /sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python p418/fable/code/lp417b.py 8 p419/out/n8_part1.dump --log p419/out/lp419_n8_part1.log
+2026-12-13T02:47:04Z  /sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python p418/fable/code/lp417b.py 8 p419/out/n8_part2.dump --log p419/out/lp419_n8_part2.log
+2026-12-13T02:47:04Z  /sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python p418/fable/code/lp417b.py 8 p419/out/n8_part3.dump --log p419/out/lp419_n8_part3.log
+2026-12-13T02:50:16Z  /sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python p418/fable/code/walkLP417.py X 12 10800 41901 p418/fable/out/starts417_k5.json p419/out/walkLPX_N12_s41901 300

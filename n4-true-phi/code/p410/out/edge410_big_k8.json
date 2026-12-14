@@ -1,0 +1,13 @@
+[
+{
+"name": "p405/fable/out/g2cert_k8.json",
+"k": 8,
+"U": 68,
+"npos": 517,
+"ncyc": 12242,
+"c1_bad": 0,
+"phi_edge": 16,
+"status": 1,
+"ub": 44.0
+}
+]

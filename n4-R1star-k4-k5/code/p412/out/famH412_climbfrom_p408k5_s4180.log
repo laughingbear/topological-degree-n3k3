@@ -1,0 +1,9 @@
+# command: python p412/famH412.py climbfrom_p408k5_s4180 climbfrom 4180 150 p408/out/samples408_k5.json   (cwd math-lab/)   FAMH_TYPES=None
+BEST (Phi_H - k^2, U) = (-10, 27) (start 38) at step 1 restart 1 (0 s)
+BEST (Phi_H - k^2, U) = (-9, 26) (start 38) at step 4 restart 1 (0 s)
+BEST (Phi_H - k^2, U) = (-5, 28) (start 39) at step 65 restart 2 (2 s)
+BEST (Phi_H - k^2, U) = (-4, 31) (start 71) at step 125 restart 3 (3 s)
+BEST (Phi_H - k^2, U) = (-3, 24) (start 36) at step 950 restart 12 (19 s)
+BEST (Phi_H - k^2, U) = (-3, 26) (start 23) at step 1461 restart 19 (29 s)
+BEST (Phi_H - k^2, U) = (-3, 28) (start 44) at step 2043 restart 27 (40 s)
+climbfrom seed 4180: 7319 steps, 83 restarts, best (Phi_H - k^2, U) = (-3, 28)

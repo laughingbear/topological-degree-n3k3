@@ -1,0 +1,16 @@
+# command: python p414/sum414.py   (cwd work/)
+control c5 (tables): control c5: 50 random 5-sets; exact table == patterns seen under 2,000 random h: 1 mismatches
+  diagnostic (p414/c5diag414.py): the one mismatch is a thin cell missed by 2,000 samples; with 200,000 more, seen == table (10 = 10)
+Theorem C k 3: Phi_OM 9 (k^2 9), c1p 0, edge violations 0
+Theorem C k 4: Phi_OM 16 (k^2 16), c1p 0, edge violations 0
+Theorem C k 5: Phi_OM 25 (k^2 25), c1p 0, edge violations 0
+zero-gap controls (k = 4): 10 paths, Phi_OM = Phi_true on 10
+k = 4 gap paths (Phi_edge > Phi_true): 36 (20 P408 with U > k^2, 16 P413), optimal 36
+  Phi_OM = Phi_true on 19 of 36; Phi_OM = Phi_edge on 17; total gap 72, closed by OM 38 (53 %)
+  Phi_OM - Phi_true distribution: [(0, 19), (2, 17)]
+  Phi_OM > Phi_edge on 0; Phi_OM > k^2 on 0; c1p total 0; OM optima violating the edge rule: 0
+Duet's t3 configurations (k = 3, 4; seed 7, n 6; 26): exact Phi_true verified on 26; Duet height-MILP == exact on 26; om414 Phi_OM == t3 Phi_OM on 26; Phi_OM == exact Phi_true on 26; Phi_edge > Phi_true on 5
+duet t1: 300 random 5-sets: always 10 patterns; triple form == 10-pattern form; mismatches: 0
+duet t2: total configs 60 total edge-rule violations among OM liftings 0 cycle lengths {3: 12, 4: 8, 0: 31, 5: 9}
+duet t2b: 7 random vectors: OM liftings 8260, realisable 5460
+k >= 5: no feasible point within 300 s on any instance tried (see prereg NOTE 2); not evaluated

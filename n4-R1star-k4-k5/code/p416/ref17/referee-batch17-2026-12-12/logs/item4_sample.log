@@ -1,0 +1,45 @@
+thmC k 2 prefix N  5: U  2 D2 2 (n-2 = 2) all [2, 2, 2, 2] 
+thmC k 2 prefix N  6: U  4 D2 3 (n-2 = 3) all [3, 3, 3, 3, 3] 
+thmC k 3 prefix N  5: U  2 D2 2 (n-2 = 2) all [2, 2, 2, 2] 
+thmC k 3 prefix N  6: U  4 D2 3 (n-2 = 3) all [3, 3, 3, 3, 3] 
+thmC k 3 prefix N  7: U  6 D2 4 (n-2 = 4) all [4, 4, 4, 4, 4, 4] 
+thmC k 3 prefix N  8: U  9 D2 5 (n-2 = 5) all [5, 5, 5, 5, 5, 5, 5] 
+thmC k 4 prefix N  5: U  2 D2 2 (n-2 = 2) all [2, 2, 2, 2] 
+thmC k 4 prefix N  6: U  4 D2 3 (n-2 = 3) all [3, 3, 3, 3, 3] 
+thmC k 4 prefix N  7: U  6 D2 4 (n-2 = 4) all [4, 4, 4, 4, 4, 4] 
+thmC k 4 prefix N  8: U  9 D2 5 (n-2 = 5) all [5, 5, 5, 5, 5, 5, 5] 
+thmC k 4 prefix N  9: U 12 D2 6 (n-2 = 6) all [6, 6, 6, 6, 6, 6, 6, 6] 
+thmC k 4 prefix N 10: U 16 D2 7 (n-2 = 7) all [7, 7, 7, 7, 7, 7, 7, 7, 7] 
+thmC k 5 prefix N  5: U  2 D2 2 (n-2 = 2) all [2, 2, 2, 2] 
+thmC k 5 prefix N  6: U  4 D2 3 (n-2 = 3) all [3, 3, 3, 3, 3] 
+thmC k 5 prefix N  7: U  6 D2 4 (n-2 = 4) all [4, 4, 4, 4, 4, 4] 
+thmC k 5 prefix N  8: U  9 D2 5 (n-2 = 5) all [5, 5, 5, 5, 5, 5, 5] 
+thmC k 5 prefix N  9: U 12 D2 6 (n-2 = 6) all [6, 6, 6, 6, 6, 6, 6, 6] 
+thmC k 5 prefix N 10: U 16 D2 7 (n-2 = 7) all [7, 7, 7, 7, 7, 7, 7, 7, 7] 
+thmC k 5 prefix N 11: U 20 D2 8 (n-2 = 8) all [8, 8, 8, 8, 8, 8, 8, 8, 8, 8] 
+thmC k 5 prefix N 12: U 25 D2 9 (n-2 = 9) all [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9] 
+P408 k4 #0: U 17 D2 4 (budget 7) P412 4 
+P408 k4 #1: U 17 D2 5 (budget 7) P412 5 
+P408 k4 #2: U 17 D2 5 (budget 7) P412 5 
+P408 k4 #3: U 17 D2 6 (budget 7) P412 6 
+P408 k4 #4: U 14 D2 6 (budget 7) P412 6 
+P408 k4 #5: U 17 D2 6 (budget 7) P412 6 
+P408 k4 #6: U 17 D2 5 (budget 7) P412 5 
+P408 k4 #7: U 18 D2 5 (budget 7) P412 5 
+P408 k4 #8: U 13 D2 5 (budget 7) P412 5 
+P408 k4 #9: U 17 D2 6 (budget 7) P412 6 
+P408 k4 #10: U 15 D2 4 (budget 7) P412 4 
+P408 k4 #11: U 14 D2 5 (budget 7) P412 5 
+P408 k4 #12: U 16 D2 4 (budget 7) P412 4 
+P408 k4 #13: U 17 D2 5 (budget 7) P412 5 
+P408 k4 #14: U 17 D2 5 (budget 7) P412 5 
+P408 k4 #15: U 16 D2 6 (budget 7) P412 6 
+P408 k4 #16: U 19 D2 5 (budget 7) P412 5 
+P408 k4 #17: U 18 D2 5 (budget 7) P412 5 
+P408 k4 #18: U 16 D2 6 (budget 7) P412 6 
+P408 k4 #19: U 17 D2 4 (budget 7) P412 4 
+P408 k4 #0-19: own D2 equals P412 on 20 of 20
+random N 8 (50 paths): max D2 - (n-2) = -2
+random N 9 (50 paths): max D2 - (n-2) = -3
+random N 10 (50 paths): max D2 - (n-2) = -4
+(AV2) Theorem C k = 5 (own construction): own MILP max_eta sum_l D2_l = 103 (status 0, dual bound 103.0); witness: edge rule True, D2_l [9, 15, 7, 7, 9, 9, 9, 7, 7, 15, 9], sum 103, X 21; n(n-2) = 99, n(n-1)-1 = 109

@@ -1,0 +1,22 @@
+# command: python p413/edge413.py walk B1 4 4131 1800 rand   (cwd work/)   EDGE_TLIM=600
+record: Phi_edge 4 (k^2 16) U 4 | c1 0 | restart 1 step 1 | 0 s
+record: Phi_edge 5 (k^2 16) U 5 | c1 0 | restart 1 step 33 | 3 s
+record: Phi_edge 6 (k^2 16) U 6 | c1 0 | restart 1 step 37 | 3 s
+record: Phi_edge 7 (k^2 16) U 7 | c1 0 | restart 1 step 56 | 4 s
+record: Phi_edge 8 (k^2 16) U 8 | c1 0 | restart 1 step 94 | 7 s
+record: Phi_edge 8 (k^2 16) U 10 | c1 0 | restart 1 step 135 | 10 s
+record: Phi_edge 10 (k^2 16) U 10 | c1 0 | restart 1 step 155 | 12 s
+record: Phi_edge 10 (k^2 16) U 12 | c1 0 | restart 1 step 258 | 18 s
+record: Phi_edge 11 (k^2 16) U 13 | c1 0 | restart 1 step 267 | 19 s
+record: Phi_edge 11 (k^2 16) U 15 | c1 0 | restart 1 step 270 | 20 s
+record: Phi_edge 12 (k^2 16) U 14 | c1 0 | restart 2 step 809 | 47 s
+record: Phi_edge 12 (k^2 16) U 16 | c1 0 | restart 2 step 1015 | 57 s
+record: Phi_edge 12 (k^2 16) U 18 | c1 0 | restart 2 step 1147 | 67 s
+record: Phi_edge 12 (k^2 16) U 20 | c1 0 | restart 2 step 1517 | 130 s
+record: Phi_edge 13 (k^2 16) U 15 | c1 0 | restart 4 step 3483 | 441 s
+record: Phi_edge 13 (k^2 16) U 17 | c1 0 | restart 5 step 4471 | 492 s
+record: Phi_edge 13 (k^2 16) U 21 | c1 0 | restart 6 step 5900 | 585 s
+record: Phi_edge 13 (k^2 16) U 23 | c1 0 | restart 7 step 7714 | 882 s
+record: Phi_edge 13 (k^2 16) U 25 | c1 0 | restart 7 step 7745 | 890 s
+record: Phi_edge 14 (k^2 16) U 16 | c1 0 | restart 18 step 17578 | 1682 s
+END: 19570 steps, 20 restarts, best (Phi_edge, U) = (14, 16), k^2 16, Phi_edge > k^2 found: no

@@ -1,0 +1,5 @@
+# command: python p404/stack404.py K6r replace 2 20000 p404/out/st404_K6r_replace_s2.json p404/out/st404_K6r_replace_s2.log
+# started 2026-12-12 16:15:54
+seed K6r N 14 exact game (reviewed) 1 own 1 U0 1
+done: evals 20000  time 102.7 s  best float game 1  hist {-12: 677, -11: 436, -10: 676, -9: 1411, -8: 1609, -7: 945, -6: 1552, -5: 903, -4: 974, -3: 2145, -2: 1656, -1: 1421, 0: 894, 1: 4701}  hits(game>=2) 0
+best state exact: reviewed 1 own {'own': 1, 'U0': 1}

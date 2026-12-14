@@ -1,0 +1,11 @@
+# command: python p409/peel409b.py p409/out/search409_N9_s2.json searchN9_s2 3000   (cwd math-lab/)
+#0 search N 9: U 4 Phi 4 | both-ends U 1 Phi 1 | last-two U 0 Phi 0 | first-two U 2 Phi 2 | d2 6 | P2both True P2end True P2start True | 0.0 s
+#1 search N 9: U 7 Phi 7 | both-ends U 1 Phi 1 | last-two U 1 Phi 1 | first-two U 3 Phi 3 | d2 6 | P2both True P2end True P2start True | 0.0 s
+#2 search N 9: U 7 Phi 7 | both-ends U 3 Phi 3 | last-two U 0 Phi 0 | first-two U 5 Phi 5 | d2 6 | P2both True P2end False P2start True | 0.0 s
+#3 search N 9: U 6 Phi 6 | both-ends U 4 Phi 4 | last-two U 3 Phi 3 | first-two U 4 Phi 4 | d2 6 | P2both True P2end True P2start True | 0.0 s
+#4 search N 9: U 12 Phi 8 | both-ends U 6 Phi 4 | last-two U 4 Phi 4 | first-two U 7 Phi 5 | d2 6 | P2both True P2end True P2start True | 0.1 s
+#5 search N 9: U 7 Phi 7 | both-ends U 3 Phi 3 | last-two U 2 Phi 2 | first-two U 3 Phi 3 | d2 6 | P2both True P2end True P2start True | 0.0 s
+#6 search N 9: U 9 Phi 9 | both-ends U 4 Phi 4 | last-two U 4 Phi 4 | first-two U 3 Phi 3 | d2 6 | P2both True P2end True P2start True | 0.0 s
+#7 search N 9: U 6 Phi 6 | both-ends U 0 Phi 0 | last-two U 2 Phi 2 | first-two U 2 Phi 2 | d2 6 | P2both True P2end True P2start True | 0.0 s
+summary searchN9_s2: 8 paths; P2both fails 0, P2end fails 1, P2start fails 0, all three fail 0
+done

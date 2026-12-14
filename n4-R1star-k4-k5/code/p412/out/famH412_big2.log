@@ -1,0 +1,12 @@
+# command: python p412/famH412.py big2 paths referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_s912.json referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_s913.json referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_s914.json referee-batch15/referee-batch15-2026-12-12/inputs/g1cert_K9c0.json   (cwd math-lab/)
+g1cert_s912.json: k 10 N 22 U 107 (k^2 100) | cells with >= 4 crossing pairs: 29 | Phi_H 83 (status 0) -> Phi_H - k^2 = -17  | 0.1 s
+g1cert_s913.json: k 11 N 24 U 128 (k^2 121) | cells with >= 4 crossing pairs: 29 | Phi_H 98 (status 0) -> Phi_H - k^2 = -23  | 0.1 s
+g1cert_s914.json: k 11 N 24 U 126 (k^2 121) | cells with >= 4 crossing pairs: 32 | Phi_H 96 (status 0) -> Phi_H - k^2 = -25  | 0.1 s
+g1cert_K9c0.json: k 9 N 20 U 86 (k^2 81) | cells with >= 4 crossing pairs: 26 | Phi_H 62 (status 0) -> Phi_H - k^2 = -19  | 0.0 s
+SUMMARY big2: 4 paths | Phi_H > k^2 on 0 [] | max Phi_H - k^2 = -17 | Phi_H == k^2 on 0 | not optimal 0
+cell types (gap pattern | cyclic order of the crossing pairs, relative labels): count
+   1-111 | 0123 0134 0145 2345 : 1
+   11-11 | 0134 0145 1245 1234 : 102
+   111-1 | 0123 0145 1245 2345 : 1
+   11111 | 0123 0134 0145 1245 : 4
+   11111 | 0134 0145 1245 1234 : 8

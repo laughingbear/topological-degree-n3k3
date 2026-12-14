@@ -1,0 +1,13 @@
+# command: python p412/avg412.py climbN9 p412/out/del412_climb_N9_s4122.json   (cwd math-lab/)
+del412_climb_N9_s4122.json#1: N 9 n 8 U 3 | S2max 15 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 3, 1, 2, 0, 2, 2, 2], X 3) | S1max 14 (D1 [3, 3, 1, 2, 0, 0, 2, 2, 1], X 3) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#2: N 9 n 8 U 4 | S2max 22 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [2, 3, 1, 4, 2, 4, 3, 3], X 4) | S1max 19 (D1 [2, 2, 1, 2, 2, 2, 3, 3, 2], X 4) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#3: N 9 n 8 U 6 | S2max 34 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [4, 5, 3, 4, 4, 6, 5, 3], X 6) | S1max 26 (D1 [1, 4, 3, 2, 4, 4, 3, 3, 2], X 6) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#4: N 9 n 8 U 9 | S2max 40 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 4, 4, 5, 4, 8, 7, 5], X 7) | S1max 31 (D1 [1, 4, 4, 3, 4, 4, 3, 5, 3], X 7) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#5: N 9 n 8 U 8 | S2max 34 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [2, 4, 5, 5, 7, 6, 3, 2], X 6) | S1max 27 (D1 [2, 2, 2, 4, 5, 4, 3, 3, 2], X 6) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#6: N 9 n 8 U 8 | S2max 35 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 4, 4, 4, 4, 6, 6, 4], X 6) | S1max 29 (D1 [2, 4, 2, 5, 4, 2, 4, 4, 2], X 6) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#7: N 9 n 8 U 10 | S2max 35 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 4, 4, 4, 4, 6, 6, 4], X 6) | S1max 28 (D1 [2, 4, 2, 5, 4, 2, 3, 4, 2], X 6) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#8: N 9 n 8 U 10 | S2max 41 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [3, 6, 4, 6, 4, 6, 6, 6], X 8) | S1max 37 (D1 [3, 4, 4, 5, 4, 4, 3, 6, 4], X 8) | status [0, 0] | 0.4 s
+del412_climb_N9_s4122.json#9: N 9 n 8 U 12 | S2max 43 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [4, 6, 4, 6, 6, 6, 7, 4], X 8) | S1max 34 (D1 [3, 4, 4, 2, 3, 6, 5, 4, 3], X 8) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#10: N 9 n 8 U 12 | S2max 52 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [6, 8, 6, 6, 6, 6, 8, 6], X 10) | S1max 43 (D1 [3, 6, 5, 6, 6, 6, 4, 4, 3], X 10) | status [0, 0] | 0.0 s
+del412_climb_N9_s4122.json#11: N 9 n 8 U 10 | S2max 47 vs n(n-2) = 48, n(n-1)-1 = 55  (D2 [5, 6, 6, 6, 6, 6, 6, 6], X 10) | S1max 43 (D1 [4, 4, 5, 6, 6, 4, 4, 6, 4], X 10) | status [0, 0] | 0.0 s
+SUMMARY climbN9: 12 paths | (AV2) S2max > n(n-2) on 1 ['del412_climb_N9_s4122.json#10'] | (AV2w) S2max > n(n-1)-1 on 0 | max S2max - n(n-2) = 4 | S2max == n(n-2) on 0 | not optimal 0

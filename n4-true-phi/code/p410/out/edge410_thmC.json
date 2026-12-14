@@ -1,0 +1,42 @@
+[
+{
+"name": "ThmC_k3",
+"k": 3,
+"U": 9,
+"npos": 20,
+"ncyc": 28,
+"c1_bad": 0,
+"phi_edge": 9,
+"status": 0
+},
+{
+"name": "ThmC_k4",
+"k": 4,
+"U": 16,
+"npos": 50,
+"ncyc": 185,
+"c1_bad": 0,
+"phi_edge": 16,
+"status": 0
+},
+{
+"name": "ThmC_k5",
+"k": 5,
+"U": 25,
+"npos": 105,
+"ncyc": 742,
+"c1_bad": 0,
+"phi_edge": 25,
+"status": 0
+},
+{
+"name": "ThmC_k6",
+"k": 6,
+"U": 36,
+"npos": 196,
+"ncyc": 2254,
+"c1_bad": 0,
+"phi_edge": 36,
+"status": 0
+}
+]

@@ -1,0 +1,2 @@
+# command: python code/item2_certs.py check k7
+inputs/g2cert_k7.json: k 7 U 53 k^2 49 | 13/13 supports give an exact positive certificate (no LP used) | DFS over flip sets of size <= 1: none survives (10 nodes) => Phi_true <= U - 2(m+1) = 49 (k^2 +0)   [0 s]

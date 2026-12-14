@@ -1,0 +1,42 @@
+[
+{
+"name": "samples408_k4.json#13",
+"N": 10,
+"U": 17,
+"D1om_st": 0,
+"D1om_ub": 3.0,
+"D1om_bud": 4,
+"D1om": 3,
+"D1om_all": [
+3,
+4,
+4,
+4,
+4,
+3,
+5,
+6,
+6,
+5
+],
+"D1om_edge_ok": true,
+"D1om_X": 11,
+"D2om_st": 0,
+"D2om_ub": 5.0,
+"D2om_bud": 7,
+"D2om": 5,
+"D2om_all": [
+6,
+6,
+6,
+7,
+5,
+7,
+6,
+8,
+6
+],
+"D2om_edge_ok": true,
+"D2om_X": 11
+}
+]

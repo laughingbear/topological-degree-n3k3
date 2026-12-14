@@ -1,0 +1,5 @@
+# command: python p401/verify401.py p401/out/verify401.log
+g401_N22_s911: k 10 N 22 | logged game 1 | reviewed game_dp (exact signs) 1 | parity LP 101.000000 (k^2 = 100) | found at 11 s
+g401_N22_s912: k 10 N 22 | logged game 1 | reviewed game_dp (exact signs) 1 | parity LP 101.000000 (k^2 = 100) | found at 803 s
+g401_N24_s913: k 11 N 24 | logged game 1 | reviewed game_dp (exact signs) 1 | parity LP 122.000000 (k^2 = 121) | found at 930 s
+g401_N24_s914: k 11 N 24 | logged game 1 | reviewed game_dp (exact signs) 1 | parity LP 122.000000 (k^2 = 121) | found at 1358 s

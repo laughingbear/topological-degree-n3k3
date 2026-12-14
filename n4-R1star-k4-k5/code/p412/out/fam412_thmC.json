@@ -1,0 +1,53 @@
+[
+{
+"name": "ThmC_k3",
+"k": 3,
+"U": 9,
+"npos": 20,
+"phi_edge_p410": 9,
+"phi_H": 9,
+"st_H": 0,
+"ub_H": 9.0,
+"nvar_H": 9,
+"ncyc_H": 3,
+"phi_dom": 9,
+"st_dom": 0,
+"ub_dom": 9.0,
+"nvar_dom": 20,
+"ncyc_dom": 20
+},
+{
+"name": "ThmC_k4",
+"k": 4,
+"U": 16,
+"npos": 50,
+"phi_edge_p410": 16,
+"phi_H": 16,
+"st_H": 0,
+"ub_H": 16.0,
+"nvar_H": 16,
+"ncyc_H": 5,
+"phi_dom": 16,
+"st_dom": 0,
+"ub_dom": 16.0,
+"nvar_dom": 49,
+"ncyc_dom": 115
+},
+{
+"name": "ThmC_k5",
+"k": 5,
+"U": 25,
+"npos": 105,
+"phi_edge_p410": 25,
+"phi_H": 25,
+"st_H": 0,
+"ub_H": 25.0,
+"nvar_H": 25,
+"ncyc_H": 7,
+"phi_dom": 25,
+"st_dom": 0,
+"ub_dom": 25.0,
+"nvar_dom": 99,
+"ncyc_dom": 395
+}
+]

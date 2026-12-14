@@ -1,0 +1,5 @@
+# command: python p409/peel409b.py rand:10:200:409 rand10 3000   (cwd math-lab/)
+Traceback (most recent call last):
+  File "/sessions/rcw-01edit5wrh5yfpryuwzzrud2/mnt/math-lab/p409/peel409b.py", line 19, in <module>
+    S = json.load(open(SRC)); conv = lambda z: Fr(float.fromhex(z))
+FileNotFoundError: [Errno 2] No such file or directory: 'rand:10:200:409'

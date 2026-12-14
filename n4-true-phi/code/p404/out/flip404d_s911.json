@@ -1,0 +1,16 @@
+{
+ "N": 22,
+ "k": 10,
+ "U": 103,
+ "flips": {},
+ "all_iota_unrealisable": true,
+ "summary": {
+  "1": [
+   103,
+   103
+  ]
+ },
+ "realised": [],
+ "maxflips": 1,
+ "bound_if_all_unrealisable": 99
+}

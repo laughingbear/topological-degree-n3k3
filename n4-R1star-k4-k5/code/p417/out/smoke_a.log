@@ -1,0 +1,36 @@
+# cmd: code/walk417.py a 6 1 out/starts417_nokill.json out/smoke_a 50
+# walk417 mode a: N 10, 282 starts (2 priority), wall 6 s, seed 1, stale 50
+start thmC4: score (0, -9, 16) info [7, 7, 7, 7, 7, 7, 7, 7, 7]
+restart 1 (thmC4): end score (0, -9, 16) | evals 15, accepted 0 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1 s | best so far (0, -9, 16)
+start eq_s4161_U18: score (-2, -2, 18) info [5, 8, 7, 6, 6, 6, 6, 5, 6]
+restart 2 (eq_s4161_U18): end score (-2, -2, 18) | evals 27, accepted 2 mut + 0 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1 s | best so far (0, -9, 16)
+start p407_44: score (-6, -1, 4) info [4, 4, 3, 2, 4, 2, 2, 2, 1]
+restart 3 (p407_44): end score (-3, -2, 10) | evals 42, accepted 6 mut + 1 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 1 s | best so far (0, -9, 16)
+start p407_122: score (0, -9, 16) info [7, 7, 7, 7, 7, 7, 7, 7, 7]
+restart 4 (p407_122): end score (0, -9, 16) | evals 57, accepted 6 mut + 1 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 2 s | best so far (0, -9, 16)
+start p407_103: score (-3, -5, 18) info [4, 4, 4, 4, 5, 6, 6, 6, 4]
+restart 5 (p407_103): end score (-3, -2, 18) | evals 71, accepted 11 mut + 1 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 2 s | best so far (0, -9, 16)
+start p408_17: score (-2, -1, 18) info [6, 6, 6, 6, 5, 6, 6, 6, 6]
+restart 6 (p408_17): end score (-2, -1, 18) | evals 84, accepted 13 mut + 1 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 2 s | best so far (0, -9, 16)
+start p407_53: score (-7, -8, 2) info [0, 0, 0, 0, 1, 0, 0, 0, 0]
+restart 7 (p407_53): end score (-6, -2, 4) | evals 107, accepted 24 mut + 7 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 3 s | best so far (0, -9, 16)
+start p407_63: score (-3, -6, 16) info [6, 6, 4, 4, 6, 4, 4, 4, 4]
+restart 8 (p407_63): end score (-3, -6, 16) | evals 120, accepted 27 mut + 9 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 3 s | best so far (0, -9, 16)
+start p408_76: score (-3, -8, 18) info [4, 6, 4, 4, 4, 4, 4, 4, 4]
+restart 9 (p408_76): end score (-2, -1, 16) | evals 139, accepted 33 mut + 9 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, -9, 16)
+start p407_133: score (0, -9, 16) info [7, 7, 7, 7, 7, 7, 7, 7, 7]
+restart 10 (p407_133): end score (0, -9, 16) | evals 152, accepted 33 mut + 9 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, -9, 16)
+start p407_14: score (-7, -9, 0) info [0, 0, 0, 0, 0, 0, 0, 0, 0]
+restart 11 (p407_14): end score (-5, -1, 8) | evals 171, accepted 38 mut + 12 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 4 s | best so far (0, -9, 16)
+start p407_105: score (-2, -6, 16) info [5, 7, 7, 5, 5, 5, 5, 6, 5]
+restart 12 (p407_105): end score (-2, -6, 16) | evals 185, accepted 40 mut + 12 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 5 s | best so far (0, -9, 16)
+start p408_38: score (-1, -4, 18) info [6, 8, 7, 8, 6, 7, 6, 8, 6]
+restart 13 (p408_38): end score (-1, -4, 18) | evals 201, accepted 45 mut + 12 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 5 s | best so far (0, -9, 16)
+start p407_118: score (-3, -8, 19) info [4, 4, 4, 4, 4, 5, 4, 4, 4]
+restart 14 (p407_118): end score (-3, -5, 14) | evals 214, accepted 49 mut + 13 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 6 s | best so far (0, -9, 16)
+start p407_15: score (-6, -2, 3) info [1, 3, 3, 2, 2, 2, 3, 2, 1]
+restart 15 (p407_15): end score (-4, -3, 7) | evals 236, accepted 54 mut + 15 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 6 s | best so far (0, -9, 16)
+start p407_13: score (-7, -9, 0) info [0, 0, 0, 0, 0, 0, 0, 0, 0]
+restart 16 (p407_13): end score (-6, -3, 3) | evals 242, accepted 55 mut + 18 reo, discarded {'status': 0, 'recheck': 0, 'cells': 0}, 6 s | best so far (0, -9, 16)
+# done mode a seed 1: 16 restarts, 242 evaluations, accepted 55 mutations + 18 reorientations, discarded {'status': 0, 'recheck': 0, 'cells': 0}, violation candidates 0, accepted states with score >= 0: 0; histogram of first score component {-7: 37, -6: 29, -5: 36, -4: 35, -3: 59, -2: 32, -1: 11, 0: 3}; best (0, -9, 16) from thmC4 info [7, 7, 7, 7, 7, 7, 7, 7, 7]
+# best chirotope (triples in lex order): +-+-+-+-+-+-+-++-+-+-+-+-++-+-+-++-+-+-+-+--+-+-+-+-+--+-+-+--+-+-+-+-+-+-++-+-+-++-+-+-+--+-+-+--+-+-+-+-++-+-+--+-+-+-

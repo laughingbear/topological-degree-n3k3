@@ -1,0 +1,5 @@
+# command: python p409/peel409b.py p409/out/prefixes_ac.json prefixes 3000   (cwd math-lab/)
+#0 prefix_p408k4_13_j7 N 8: U 7 Phi 5 | both-ends U 2 Phi 2 | last-two U 1 Phi 1 | first-two U 3 Phi 3 | d2 5 | P2both True P2end True P2start True | 0.0 s
+#1 prefix_p408k4_47_j8 N 9: U 10 Phi 6 | both-ends U 3 Phi 3 | last-two U 1 Phi 1 | first-two U 6 Phi 4 | d2 6 | P2both True P2end True P2start True | 0.1 s
+summary prefixes: 2 paths; P2both fails 0, P2end fails 0, P2start fails 0, all three fail 0
+done

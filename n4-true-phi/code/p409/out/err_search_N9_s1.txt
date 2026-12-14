@@ -1,0 +1,10 @@
+# command: python p409/search409.py 9 1 8 400 p409/out/search409_N9_s1.json   (cwd math-lab/)
+restart 0: float D2 -1 (X 8, X[:-2] 3, bound 6) | float D1 -1 (X[:-1] 6, bound 3) | steps 269 | 4 s
+restart 1: float D2 +1 (X 7, X[:-2] 0, bound 6) | float D1 -1 (X[:-1] 5, bound 3) | steps 330 | 7 s
+restart 2: float D2 -1 (X 7, X[:-2] 2, bound 6) | float D1 +1 (X[:-1] 3, bound 3) | steps 279 | 11 s
+restart 3: float D2 +0 (X 7, X[:-2] 1, bound 6) | float D1 +1 (X[:-1] 3, bound 3) | steps 241 | 13 s
+restart 4: float D2 +0 (X 9, X[:-2] 3, bound 6) | float D1 +0 (X[:-1] 6, bound 3) | steps 255 | 15 s
+restart 5: float D2 -1 (X 6, X[:-2] 1, bound 6) | float D1 -2 (X[:-1] 5, bound 3) | steps 273 | 17 s
+restart 6: float D2 -1 (X 6, X[:-2] 1, bound 6) | float D1 +1 (X[:-1] 2, bound 3) | steps 272 | 19 s
+restart 7: float D2 +1 (X 7, X[:-2] 0, bound 6) | float D1 +0 (X[:-1] 4, bound 3) | steps 400 | 22 s
+done: 8 restarts; float D2 >= 1 on 2

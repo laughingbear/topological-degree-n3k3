@@ -1,0 +1,9 @@
+# command: python p416/kill416.py   (cwd work/)
+candidates 473; picked indices [0, 118, 236, 354, 472] (saved to p416/out/kill416_candidates.json)
+candidate #0: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 48 s
+  cells (crossing pairs in cyclic order, with iota): [0123- 0134+ 2345+ 1245-]; [0123- 0189- 1289+ 2389-]; [2345+ 3456- 4567+ 2367+]; [3456- 4567+ 5678- 3478-]
+candidate #118: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 41 s
+candidate #236: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 23 s
+candidate #354: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 45 s
+candidate #472: U 17 | Phi_H (P415 code) 17 | eta = iota allowed by all 4 cells: True | Phi_edge 13 (status 0, ub 13.00) | Phi_OM 13 (status 0) | exact Phi_true 13 (verified True, R^4 13) | k^2 16 | 48 s
+done

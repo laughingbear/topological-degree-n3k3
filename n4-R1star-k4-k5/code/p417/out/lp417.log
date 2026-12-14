@@ -1,0 +1,31 @@
+# cmd: code/lp417.py out/starts417_nokill.json out/ex7_all.eq out/ex7_all.sample out/lp417.log
+thmC N 6 (1): max LP(A+Z) - 2(n-2) = 0.0000 at ('thmC N6', 4) ; max LP(X) - B(n) = 0.0000 at ('thmC N6', 4)
+    histogram LP(A+Z) - 2(n-2): {0.0: 1}
+    histogram LP(X) - B(n): {0.0: 1}
+thmC N 7 (1): max LP(A+Z) - 2(n-2) = 0.0000 at ('thmC N7', 6) ; max LP(X) - B(n) = 0.0000 at ('thmC N7', 6)
+    histogram LP(A+Z) - 2(n-2): {0.0: 1}
+    histogram LP(X) - B(n): {0.0: 1}
+thmC N 8 (1): max LP(A+Z) - 2(n-2) = 0.0000 at ('thmC N8', 9) ; max LP(X) - B(n) = 0.0000 at ('thmC N8', 9)
+    histogram LP(A+Z) - 2(n-2): {0.0: 1}
+    histogram LP(X) - B(n): {0.0: 1}
+thmC N 9 (1): max LP(A+Z) - 2(n-2) = 0.0000 at ('thmC N9', 12) ; max LP(X) - B(n) = 0.0000 at ('thmC N9', 12)
+    histogram LP(A+Z) - 2(n-2): {0.0: 1}
+    histogram LP(X) - B(n): {0.0: 1}
+thmC N 10 (1): max LP(A+Z) - 2(n-2) = 0.0000 at ('thmC N10', 16) ; max LP(X) - B(n) = 0.0000 at ('thmC N10', 16)
+    histogram LP(A+Z) - 2(n-2): {0.0: 1}
+    histogram LP(X) - B(n): {0.0: 1}
+N7 equality (512) N 7 (512): max LP(A+Z) - 2(n-2) = 0.0000 at ('chi=56ac54ee2', 6) ; max LP(X) - B(n) = 0.0000 at ('chi=56ac54ee2', 6)
+    histogram LP(A+Z) - 2(n-2): {0.0: 512}
+    histogram LP(X) - B(n): {0.0: 512}
+N7 sample N 7 (2000): max LP(A+Z) - 2(n-2) = 0.0000 at ('chi=569d5a955', 6) ; max LP(X) - B(n) = 0.0000 at ('chi=569d5a955', 6)
+    histogram LP(A+Z) - 2(n-2): {-7.0: 196, -6.0: 303, -5.0: 270, -4.0: 246, -3.0: 83, -2.0: 59, -1.0: 10, 0.0: 1}
+    histogram LP(X) - B(n): {-6.0: 832, -5.0: 332, -4.0: 494, -3.0: 233, -2.0: 103, -1.0: 5, 0.0: 1}
+starts N 8 (282): max LP(A+Z) - 2(n-2) = 0.0000 at ('thmC4[:8]', 9) ; max LP(X) - B(n) = 0.0000 at ('thmC4[:8]', 9)
+    histogram LP(A+Z) - 2(n-2): {-7.0: 10, -6.0: 6, -5.0: 7, -4.0: 22, -3.0: 30, -2.0: 67, -1.0: 45, 0.0: 54}
+    histogram LP(X) - B(n): {-7.0: 13, -6.0: 11, -5.0: 27, -4.0: 20, -3.0: 74, -2.0: 45, -1.0: 12, 0.0: 49}
+starts N 9 (282): max LP(A+Z) - 2(n-2) = 0.0000 at ('thmC4[:9]', 12) ; max LP(X) - B(n) = 0.0000 at ('thmC4[:9]', 12)
+    histogram LP(A+Z) - 2(n-2): {-7.0: 6, -6.0: 12, -5.0: 5, -4.0: 25, -3.0: 35, -2.0: 62, -1.0: 30, 0.0: 56}
+    histogram LP(X) - B(n): {-5.0: 13, -4.0: 67, -3.2: 1, -3.0: 42, -2.667: 3, -2.0: 24, -1.0: 11, 0.0: 48}
+starts N 10 (282): max LP(A+Z) - 2(n-2) = 0.0000 at ('thmC4[:10]', 16) ; max LP(X) - B(n) = 0.0000 at ('thmC4[:10]', 16)
+    histogram LP(A+Z) - 2(n-2): {-7.0: 3, -6.0: 9, -5.0: 10, -4.0: 29, -3.0: 37, -2.0: 59, -1.0: 29, 0.0: 46}
+    histogram LP(X) - B(n): {-4.667: 1, -4.4: 1, -4.2: 1, -4.0: 47, -3.0: 30, -2.0: 6, -1.0: 5, 0.0: 42}

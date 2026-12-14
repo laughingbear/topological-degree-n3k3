@@ -1,0 +1,63 @@
+# command: python code/item2c_control.py 150
+(1) Theorem C maps
+  k 3 v 0: x_v (R^4, exact) = 9, k^2 = 9 | planar_data path: U = 9, X(h) = 9 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 9 | certifies Phi_true < k^2: no
+  k 3 v 1: x_v (R^4, exact) = 9, k^2 = 9 | planar_data path: U = 9, X(h) = 9 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 9 | certifies Phi_true < k^2: no
+  k 3 v 3: x_v (R^4, exact) = 9, k^2 = 9 | planar_data path: U = 9, X(h) = 9 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 9 | certifies Phi_true < k^2: no
+    negative control (alpha = dep without the sign sigma): X(h) = 3 (should differ from k^2 = 9)
+  k 4 v 0: x_v (R^4, exact) = 16, k^2 = 16 | planar_data path: U = 16, X(h) = 16 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 16 | certifies Phi_true < k^2: no
+  k 4 v 1: x_v (R^4, exact) = 16, k^2 = 16 | planar_data path: U = 16, X(h) = 16 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 16 | certifies Phi_true < k^2: no
+  k 4 v 4: x_v (R^4, exact) = 16, k^2 = 16 | planar_data path: U = 16, X(h) = 16 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 16 | certifies Phi_true < k^2: no
+    negative control (alpha = dep without the sign sigma): X(h) = 4 (should differ from k^2 = 16)
+  k 5 v 0: x_v (R^4, exact) = 25, k^2 = 25 | planar_data path: U = 25, X(h) = 25 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 25 | certifies Phi_true < k^2: no
+  k 5 v 1: x_v (R^4, exact) = 25, k^2 = 25 | planar_data path: U = 25, X(h) = 25 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 25 | certifies Phi_true < k^2: no
+  k 5 v 5: x_v (R^4, exact) = 25, k^2 = 25 | planar_data path: U = 25, X(h) = 25 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 25 | certifies Phi_true < k^2: no
+    negative control (alpha = dep without the sign sigma): X(h) = 5 (should differ from k^2 = 25)
+  k 6 v 0: x_v (R^4, exact) = 36, k^2 = 36 | planar_data path: U = 36, X(h) = 36 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 36 | certifies Phi_true < k^2: no
+  k 6 v 1: x_v (R^4, exact) = 36, k^2 = 36 | planar_data path: U = 36, X(h) = 36 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 36 | certifies Phi_true < k^2: no
+  k 6 v 6: x_v (R^4, exact) = 36, k^2 = 36 | planar_data path: U = 36, X(h) = 36 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 36 | certifies Phi_true < k^2: no
+    negative control (alpha = dep without the sign sigma): X(h) = 6 (should differ from k^2 = 36)
+  k 7 v 0: x_v (R^4, exact) = 49, k^2 = 49 | planar_data path: U = 49, X(h) = 49 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 49 | certifies Phi_true < k^2: no
+  k 7 v 1: x_v (R^4, exact) = 49, k^2 = 49 | planar_data path: U = 49, X(h) = 49 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 49 | certifies Phi_true < k^2: no
+  k 7 v 7: x_v (R^4, exact) = 49, k^2 = 49 | planar_data path: U = 49, X(h) = 49 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 49 | certifies Phi_true < k^2: no
+    negative control (alpha = dep without the sign sigma): X(h) = 7 (should differ from k^2 = 49)
+  k 8 v 0: x_v (R^4, exact) = 64, k^2 = 64 | planar_data path: U = 64, X(h) = 64 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 64 | certifies Phi_true < k^2: no
+  k 8 v 1: x_v (R^4, exact) = 64, k^2 = 64 | planar_data path: U = 64, X(h) = 64 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 64 | certifies Phi_true < k^2: no
+  k 8 v 8: x_v (R^4, exact) = 64, k^2 = 64 | planar_data path: U = 64, X(h) = 64 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 64 | certifies Phi_true < k^2: no
+    negative control (alpha = dep without the sign sigma): X(h) = 8 (should differ from k^2 = 64)
+  k 9 v 0: x_v (R^4, exact) = 81, k^2 = 81 | planar_data path: U = 81, X(h) = 81 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 81 | certifies Phi_true < k^2: no
+  k 9 v 1: x_v (R^4, exact) = 81, k^2 = 81 | planar_data path: U = 81, X(h) = 81 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 81 | certifies Phi_true < k^2: no
+  k 9 v 9: x_v (R^4, exact) = 81, k^2 = 81 | planar_data path: U = 81, X(h) = 81 (flips 0) | flip tree: first realisable depth 0 => Phi_true = 81 | certifies Phi_true < k^2: no
+    negative control (alpha = dep without the sign sigma): X(h) = 9 (should differ from k^2 = 81)
+(2) perturbed Theorem C maps and random maps: x_v (R^4) == X(h) at every vertex; flip tree never below x_v
+  {'maps': 150, 'vertices': 1676, 'eq': 1676, 'tested': 54, 'sound': 54, 'tight_U_gt': 0}
+RESULT: x_v == X(h) on 1676/1676 vertices; on 54 vertices with x_v >= k^2 - 2 and U > x_v the flip tree found a realisable pattern at depth <= the actual flip count on 54 (0 of these vertices have x_v = k^2 exactly with U > k^2)
+(3) near-tight controls with U > X: perturbed Theorem C planar paths (k = 4, 5; every generic (g, h) is a vertex of some map, Theorem 29.1),
+    heights raised by the exact greedy; when X(h) >= k^2 - 6 and U > X(h), the flip tree must find a realisable pattern at depth
+    <= (U - X)/2, i.e. never certify Phi_true < X(h).  (A control with X = k^2 AND U > k^2 cannot exist at k <= 3: Theorems
+    29.5 and 29.7 force U = k^2 at equality; none was found at k = 4 by code/search_tight.py either.)
+  k 5: U 21, X(h) = 19 (k^2 25, 1 flips); flip tree: first realisable depth 1 => Phi_true = 19 >= X: True
+  k 4: U 12, X(h) = 10 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 10 >= X: True
+  k 4: U 15, X(h) = 13 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 13 >= X: True
+  k 4: U 12, X(h) = 10 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 10 >= X: True
+  k 5: U 23, X(h) = 21 (k^2 25, 1 flips); flip tree: first realisable depth 1 => Phi_true = 21 >= X: True
+  k 4: U 13, X(h) = 11 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 11 >= X: True
+  k 5: U 21, X(h) = 19 (k^2 25, 1 flips); flip tree: first realisable depth 1 => Phi_true = 19 >= X: True
+  k 4: U 14, X(h) = 12 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 12 >= X: True
+  k 4: U 14, X(h) = 12 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 12 >= X: True
+  k 5: U 21, X(h) = 19 (k^2 25, 1 flips); flip tree: first realisable depth 1 => Phi_true = 19 >= X: True
+  k 4: U 12, X(h) = 10 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 10 >= X: True
+  k 4: U 12, X(h) = 10 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 10 >= X: True
+  k 4: U 13, X(h) = 11 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 11 >= X: True
+  k 4: U 16, X(h) = 14 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 14 >= X: True
+  k 4: U 12, X(h) = 10 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 10 >= X: True
+  k 4: U 13, X(h) = 11 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 11 >= X: True
+  k 4: U 13, X(h) = 11 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 11 >= X: True
+  k 4: U 12, X(h) = 10 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 10 >= X: True
+  k 4: U 14, X(h) = 10 (k^2 16, 2 flips); flip tree: first realisable depth 1 => Phi_true = 12 >= X: True
+  k 4: U 13, X(h) = 11 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 11 >= X: True
+  k 4: U 13, X(h) = 11 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 11 >= X: True
+  k 5: U 21, X(h) = 19 (k^2 25, 1 flips); flip tree: first realisable depth 1 => Phi_true = 19 >= X: True
+  k 4: U 12, X(h) = 10 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 10 >= X: True
+  k 4: U 14, X(h) = 10 (k^2 16, 2 flips); flip tree: first realisable depth 1 => Phi_true = 12 >= X: True
+  k 4: U 12, X(h) = 10 (k^2 16, 1 flips); flip tree: first realisable depth 1 => Phi_true = 10 >= X: True
+RESULT (3): 25/25 near-tight controls with U > X consistent (493 random paths tried)

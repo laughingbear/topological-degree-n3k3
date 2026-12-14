@@ -1,0 +1,24 @@
+05:40:09 # command: python t423.py 12
+05:41:20 level u = 26 (need 1): 28 block certificates, 11392 hard tables, 71 s
+05:41:29 level u = 27 (need 1): 28 block certificates, 327 hard tables, 9 s
+05:46:04 level u = 28 (need 2): 239 block certificates, 10732 hard tables, 275 s
+05:46:54 level u = 29 (need 2): 150 block certificates, 609 hard tables, 49 s
+05:49:32 level u = 30 (need 3): 490 block certificates, 7047 hard tables, 158 s
+05:50:16 level u = 31 (need 3): 289 block certificates, 740 hard tables, 44 s
+05:51:01 level u = 32 (need 4): 519 block certificates, 3149 hard tables, 45 s
+05:51:13 level u = 33 (need 4): 234 block certificates, 476 hard tables, 12 s
+05:51:23 level u = 34 (need 5): 247 block certificates, 994 hard tables, 10 s
+05:51:27 level u = 35 (need 5): 152 block certificates, 142 hard tables, 3 s
+05:51:29 level u = 36 (need 6): 77 block certificates, 335 hard tables, 2 s
+05:51:30 level u = 37 (need 6): 36 block certificates, 69 hard tables, 1 s
+05:51:31 level u = 38 (need 7): 8 block certificates, 77 hard tables, 0 s
+05:51:31 level u = 39 (need 7): 2 block certificates, 20 hard tables, 0 s
+05:51:31 level u = 40 (need 8): 1 block certificates, 4 hard tables, 0 s
+05:51:31 level u = 41 (need 8): 0 block certificates, 1 hard tables, 0 s
+05:51:31 level u = 42: UNSAT at once -> no table with U >= 42? checking atleast
+05:51:31 no table with U >= 42: done with levels
+05:51:31 N = 12: hard tables 36114 (by U: [(26, 11392), (27, 327), (28, 10732), (29, 609), (30, 7047), (31, 740), (32, 3149), (33, 476), (34, 994), (35, 142), (36, 335), (37, 69), (38, 77), (39, 20), (40, 4), (41, 1)])
+05:51:32   hard table 1/36114: chirotopes certified 36 (solver calls 36), 1 s
+05:52:31   hard table 51/36114: chirotopes certified 2026 (solver calls 2026), 59 s
+05:53:37   hard table 101/36114: chirotopes certified 4370 (solver calls 4370), 126 s
+05:53:59   hard table 151/36114: chirotopes certified 5075 (solver calls 5075), 147 s

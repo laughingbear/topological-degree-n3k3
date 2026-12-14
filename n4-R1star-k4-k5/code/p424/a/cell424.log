@@ -1,0 +1,10 @@
+# command: python cell424.py   (cloud claude-science kernel, cwd = workdir)
+m = 4: rows 1, <=2-change patterns 14 (Lemma 1 exact check: True); objectives 80; integral (exact dual = integer max) 80; FRACTIONAL (exact primal point beats integer max) 0; 0 s
+m = 5: rows 5, <=2-change patterns 22 (Lemma 1 exact check: True); objectives 242; integral (exact dual = integer max) 242; FRACTIONAL (exact primal point beats integer max) 0; 0 s
+m = 6: rows 15, <=2-change patterns 32 (Lemma 1 exact check: True); objectives 728; integral (exact dual = integer max) 726; FRACTIONAL (exact primal point beats integer max) 2; 1 s
+   first fractional: c (-1, 1, -1, 1, -1, 1), integer max 2, exact point ['0', '1', '0', '1', '0', '1'], value 3
+m = 7: rows 35, <=2-change patterns 44 (Lemma 1 exact check: True); objectives 2186; integral (exact dual = integer max) 2158; FRACTIONAL (exact primal point beats integer max) 28; 3 s
+   first fractional: c (-1, -1, 1, -1, 1, -1, 1), integer max 3, exact point ['-1', '-1', '0', '-1', '0', '-1', '0'], value 4
+m = 8: rows 70, <=2-change patterns 58 (Lemma 1 exact check: True); objectives 6560; integral (exact dual = integer max) 6358; FRACTIONAL (exact primal point beats integer max) 202; 12 s
+   first fractional: c (-1, -1, -1, 1, -1, 1, -1, 1), integer max 4, exact point ['-1', '-1', '-1', '0', '-1', '0', '-1', '0'], value 5
+P424a addendum: number of positive 4-subsets (= cell length m) of 6 random Gaussian vectors in R^3, 20,000 samples, seed 424: [(0, 9891), (3, 4253), (4, 4378), (5, 1351), (6, 127)]

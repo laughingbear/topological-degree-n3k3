@@ -1,0 +1,12 @@
+# cmd: 2026-12-13T01:35:25Z  /sessions/mcp-f1d8ab7c90ccfd2381dd706f/.claude-science/hosted/state/cc/37388a7062084714/compute.envs/gen/4870684ecb2795eeda582d5a6c489b6829832a9074b99e14dff86d6a1196a958/bin/python code/ph1_end417.py out/starts417_nokill.json out/ph1_end417.log 2000 41711  > out/ph1_end417.stdout
+# cmd: code/ph1_end417.py out/starts417_nokill.json out/ph1_end417.log 2000 41711
+thmC N 8 (2 chirotopes): histogram of ME - (n-2): {0: 2}
+thmC N 9 (1 chirotopes): histogram of ME - (n-2): {0: 1}
+thmC N 10 (1 chirotopes): histogram of ME - (n-2): {0: 1}
+starts N 8 (282 chirotopes): histogram of ME - (n-2): {-5: 37, -4: 17, -3: 30, -2: 45, -1: 100, 0: 53}
+starts N 9 (282 chirotopes): histogram of ME - (n-2): {-6: 31, -5: 20, -4: 20, -3: 12, -2: 99, -1: 44, 0: 56}
+starts N 10 (282 chirotopes): histogram of ME - (n-2): {-7: 33, -6: 21, -5: 8, -4: 6, -3: 41, -2: 49, -1: 79, 0: 45}
+random N 8 (2000 chirotopes): histogram of ME - (n-2): {-5: 1073, -4: 552, -3: 317, -2: 49, -1: 8, 0: 1}
+random N 9 (2000 chirotopes): histogram of ME - (n-2): {-6: 955, -5: 582, -4: 369, -3: 73, -2: 19, -1: 2}
+random N 10 (2000 chirotopes): histogram of ME - (n-2): {-7: 824, -6: 556, -5: 451, -4: 129, -3: 38, -2: 2}
+# R-end failures in all: 0

@@ -1,0 +1,9 @@
+# command: python p420/run420.py 1   (cwd work/)
+Traceback (most recent call last):
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute/workdirs/wd_90c46fy9watzs1z9ekzrg0jjf5/work/p420/run420.py", line 10, in <module>
+    mask = int(line.split()[0][4:], 16); o = analyse(9, mask); n += 1
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute/workdirs/wd_90c46fy9watzs1z9ekzrg0jjf5/work/p420/lib420.py", line 109, in analyse
+    ch = Chi(N, mask); pos, H, cells = structure(ch); R = rows_of(cells); U = len(H); B = Bn(N - 1)
+  File "/sessions/mcp-1419026e835ccedc8331c763/.claude-science/hosted/state/cc/751879a682debfc2/compute/workdirs/wd_90c46fy9watzs1z9ekzrg0jjf5/work/p420/lib420.py", line 33, in structure
+    assert all(len(v) == 2 for v in nb.values()), ('not 2-regular', T)
+AssertionError: ('not 2-regular', (0, 1, 2, 4, 5, 6))

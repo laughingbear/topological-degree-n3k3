@@ -1,0 +1,24 @@
+02:50:16 # command: python p419/h419.py B1 5 4191 3.0 rand   (cwd work/)   pid 10
+02:50:16 record: U>k^2 0, LP 4.0000 (k^2 25), U 4, step 1, restart 1, LPs solved 0
+02:50:16 record: U>k^2 0, LP 5.0000 (k^2 25), U 5, step 16, restart 1, LPs solved 0
+02:50:16 record: U>k^2 0, LP 7.0000 (k^2 25), U 7, step 20, restart 1, LPs solved 0
+02:50:16 record: U>k^2 0, LP 9.0000 (k^2 25), U 9, step 21, restart 1, LPs solved 0
+02:50:16 record: U>k^2 0, LP 12.0000 (k^2 25), U 12, step 39, restart 1, LPs solved 0
+02:50:17 record: U>k^2 0, LP 14.0000 (k^2 25), U 14, step 67, restart 1, LPs solved 0
+02:50:17 record: U>k^2 0, LP 16.0000 (k^2 25), U 16, step 133, restart 1, LPs solved 0
+02:50:20 record: U>k^2 0, LP 17.0000 (k^2 25), U 17, step 335, restart 1, LPs solved 0
+02:50:22 record: U>k^2 0, LP 18.0000 (k^2 25), U 18, step 514, restart 1, LPs solved 0
+02:50:51 record: U>k^2 0, LP 19.0000 (k^2 25), U 19, step 2604, restart 3, LPs solved 0
+02:50:52 record: U>k^2 0, LP 20.0000 (k^2 25), U 20, step 2638, restart 3, LPs solved 0
+02:50:53 record: U>k^2 0, LP 21.0000 (k^2 25), U 21, step 2761, restart 3, LPs solved 0
+02:50:54 record: U>k^2 0, LP 22.0000 (k^2 25), U 22, step 2839, restart 3, LPs solved 0
+02:50:56 record: U>k^2 0, LP 23.0000 (k^2 25), U 23, step 2950, restart 3, LPs solved 0
+02:51:03 record: U>k^2 0, LP 25.0000 (k^2 25), U 25, step 3390, restart 3, LPs solved 0
+02:51:05 record: U>k^2 1, LP 17.0000 (k^2 25), U 27, step 3530, restart 3, LPs solved 1
+02:51:05 record: U>k^2 1, LP 18.0000 (k^2 25), U 27, step 3536, restart 3, LPs solved 6
+02:51:06 record: U>k^2 1, LP 18.3333 (k^2 25), U 27, step 3588, restart 3, LPs solved 45
+02:51:11 record: U>k^2 1, LP 19.3333 (k^2 25), U 28, step 3790, restart 3, LPs solved 152
+02:51:13 record: U>k^2 1, LP 20.0000 (k^2 25), U 26, step 3899, restart 3, LPs solved 237
+02:51:44 record: U>k^2 1, LP 21.0000 (k^2 25), U 27, step 5617, restart 4, LPs solved 614
+02:51:47 record: U>k^2 1, LP 22.0000 (k^2 25), U 28, step 5756, restart 4, LPs solved 723
+05:50:16 END: steps 682390, restarts 433, LPs solved 84395, best (LP, U) [1, 22.0, 28], violations 0, LP = k^2 with U > k^2 at U = []

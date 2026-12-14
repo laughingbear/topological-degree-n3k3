@@ -1,0 +1,35 @@
+# command: python p407/exact407.py p408/out/samples408_k5.json 1 3 3000   (cwd work/)
+#1 E {'e': 1, 'X_float': 14}: U 14 (e -11) | Phi_true 14 (s 11) EXACT | R^4 14 | certs 0 | 0.1 s
+#4 E {'e': 1, 'X_float': 16}: U 26 (e +1) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 32 | 1.6 s
+#7 E {'e': 1, 'X_float': 17}: U 23 (e -2) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 10 | 0.5 s
+#10 E {'e': 1, 'X_float': 20}: U 26 (e +1) | Phi_true 20 (s 5) EXACT | R^4 20 | certs 18 | 0.9 s
+#13 E {'e': 1, 'X_float': 15}: U 23 (e -2) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 31 | 1.5 s
+#16 E {'e': 1, 'X_float': 18}: U 26 (e +1) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 21 | 0.9 s
+#19 E {'e': 1, 'X_float': 14}: U 26 (e +1) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 43 | 2.3 s
+#22 E {'e': 2, 'X_float': 18}: U 28 (e +3) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 52 | 2.7 s
+#25 E {'e': 2, 'X_float': 13}: U 25 (e +0) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 57 | 3.7 s
+#28 E {'e': 2, 'X_float': 15}: U 23 (e -2) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 20 | 0.9 s
+#31 E {'e': 2, 'X_float': 16}: U 24 (e -1) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 33 | 1.5 s
+#34 E {'e': 2, 'X_float': 19}: U 27 (e +2) | Phi_true 19 (s 6) EXACT | R^4 19 | certs 39 | 1.5 s
+#37 E {'e': 2, 'X_float': 17}: U 23 (e -2) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 8 | 0.4 s
+#40 E {'e': 3, 'X_float': 14}: U 20 (e -5) | Phi_true 14 (s 11) EXACT | R^4 14 | certs 10 | 0.5 s
+#43 E {'e': 3, 'X_float': 17}: U 27 (e +2) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 42 | 1.9 s
+#46 E {'e': 3, 'X_float': 15}: U 23 (e -2) | Phi_true 19 (s 6) EXACT | R^4 19 | certs 4 | 0.2 s
+#49 E {'e': 3, 'X_float': 16}: U 30 (e +5) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 109 | 5.5 s
+#52 E {'e': 3, 'X_float': 16}: U 28 (e +3) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 96 | 6.0 s
+#55 E {'e': 3, 'X_float': 15}: U 29 (e +4) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 136 | 9.6 s
+#58 E {'e': 3, 'X_float': 20}: U 28 (e +3) | Phi_true 20 (s 5) EXACT | R^4 20 | certs 29 | 1.1 s
+#61 E {'e': 5, 'X_float': 15}: U 23 (e -2) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 35 | 1.2 s
+#64 E {'e': 5, 'X_float': 16}: U 32 (e +7) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 193 | 31.5 s
+#67 E {'e': 5, 'X_float': 12}: U 20 (e -5) | Phi_true 14 (s 11) EXACT | R^4 14 | certs 16 | 0.7 s
+#70 E {'e': 5, 'X_float': 15}: U 29 (e +4) | Phi_true 15 (s 10) EXACT | R^4 15 | certs 131 | 7.5 s
+#73 E {'e': 5, 'X_float': 16}: U 30 (e +5) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 162 | 21.7 s
+#76 E {'e': 5, 'X_float': 12}: U 24 (e -1) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 15 | 0.4 s
+#79 E {'e': 5, 'X_float': 17}: U 31 (e +6) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 97 | 3.6 s
+#82 E {'e': 8, 'X_float': 16}: U 22 (e -3) | Phi_true 18 (s 7) EXACT | R^4 18 | certs 4 | 0.2 s
+#85 E {'e': 8, 'X_float': 14}: U 30 (e +5) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 161 | 20.7 s
+#88 E {'e': 8, 'X_float': 13}: U 33 (e +8) | Phi_true 17 (s 8) EXACT | R^4 17 | certs 213 | 42.5 s
+#91 E {'e': 8, 'X_float': 14}: U 26 (e +1) | Phi_true 14 (s 11) EXACT | R^4 14 | certs 49 | 0.9 s
+#94 E {'e': 8, 'X_float': 16}: U 28 (e +3) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 68 | 2.4 s
+#97 E {'e': 8, 'X_float': 16}: U 24 (e -1) | Phi_true 16 (s 9) EXACT | R^4 16 | certs 13 | 0.4 s
+done

@@ -1,0 +1,13 @@
+2026-12-13 05:54:18 # sup423 start; python 3.10.12
+2026-12-13 05:54:18 S1: python t423p1.py 12
+2026-12-13 06:06:58 S1 rc 0 
+2026-12-13 06:06:58 S1 tables 36114 raw sha ae175a77c299313f2a979632882ee50a4a6c549baa8dcf7b9a08bbff3a3dafe0 sorted-set sha 5e19485a0a25d1be0c4088d2d1aed33ea2d9e3c663329e2bfd1b423604acfc25 cloud raw f4bf008d... False cloud set 5e19485a... True
+2026-12-13 06:06:58 S2 part 0 attempt 1 start; done (0, 9029)
+2026-12-13 06:06:58 S2 part 2 attempt 1 start; done (0, 9028)
+2026-12-13 06:06:58 S2 part 1 attempt 1 start; done (0, 9029)
+2026-12-13 06:06:58 S2 part 3 attempt 1 start; done (0, 9028)
+2026-12-13 11:27:46 S2 part 0 attempt 1 rc 0 done 9029 of 9029
+2026-12-13 11:40:39 S2 part 2 attempt 1 rc 0 done 9028 of 9028
+2026-12-13 11:42:42 S2 part 3 attempt 1 rc 0 done 9028 of 9028
+2026-12-13 12:26:21 S2 part 1 attempt 1 rc 0 done 9029 of 9029
+2026-12-13 12:26:21 # sup423 end
