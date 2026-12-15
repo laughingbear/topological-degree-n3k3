@@ -1,0 +1,7 @@
+slotA cube 55 start 2026-12-15T13:54:34Z cnf_sha 3032401441908c6e
+s UNSATISFIABLE
+Command exited with non-zero status 20
+cadical wall 588.53 s maxrss 767640 KB
+cadical exit 20 (20 = UNSAT) proof_bytes 116589643 2026-12-15T14:04:22Z
+c verification time: 149.096 seconds
+drat-trim wall 149.11 s maxrss 423688 KB

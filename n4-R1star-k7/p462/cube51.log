@@ -1,0 +1,9 @@
+slotD cube 51 start 2026-12-15T15:08:59Z cnf_sha e3a113eecbc7c39f
+s UNSATISFIABLE
+Command exited with non-zero status 20
+cadical wall 898.45 s maxrss 781300 KB
+cadical exit 20 (20 = UNSAT) proof_bytes 178962924 2026-12-15T15:23:57Z
+s VERIFIED
+c verification time: 264.480 seconds
+drat-trim wall 264.50 s maxrss 493764 KB
+VERIFIED 2026-12-15T15:28:22Z

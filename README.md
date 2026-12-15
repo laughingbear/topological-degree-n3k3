@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-15, thirty-sixth addendum): R1\* is proved at V = 17 (k = 7).** Conjecture R1\* (x_v ≤ k² at every vertex; at every
+> odd V it would give the constant 1/8 on C(V,4)) now holds at V = 7, 9, 11, 13, 15 and 17. As at V = 15, the proof bounds the maximum
+> over oriented-matroid liftings, which contains every pattern of real heights, by one SAT question over all chirotopes on 16 labels.
+> The k = 6 bound is added as clauses on every sub-path that drops two neighbouring labels, and the question is split into 64 cases by
+> six signs; all 64 are UNSAT. A cold review with its own encoding confirmed the encoding, re-solved three cases and checked DRAT proofs
+> with drat-trim. No new degree value is claimed. Cold-reviewed; write-up reviewed. No novelty is claimed. See
+> [n4-R1star-k7/](n4-R1star-k7/README.md).
+
 > **New (2026-12-14, thirty-fifth addendum): R1\* is proved at V = 15 (k = 6), without the LP.** Conjecture R1\* (x_v ≤ k² at every
 > vertex; at every odd V it would give the constant 1/8 on C(V,4)) now holds at V = 7, 9, 11, 13 and 15. The proof bounds the maximum
 > over oriented-matroid liftings, which contains every pattern of real heights, by one SAT question over all chirotopes on 14 labels,

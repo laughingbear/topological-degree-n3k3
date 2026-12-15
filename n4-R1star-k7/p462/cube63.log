@@ -1,0 +1,7 @@
+slotB cube 63 start 2026-12-15T13:54:34Z cnf_sha 28ae63a1ebb23e4e
+s UNSATISFIABLE
+Command exited with non-zero status 20
+cadical wall 665.01 s maxrss 781520 KB
+cadical exit 20 (20 = UNSAT) proof_bytes 139510943 2026-12-15T14:05:39Z
+c verification time: 56.394 seconds
+drat-trim wall 56.41 s maxrss 437804 KB
