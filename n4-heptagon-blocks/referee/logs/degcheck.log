@@ -1,0 +1,5 @@
+{'maps': 300, 'deg_u_indep': 300, 'plusC': 0, 'minusC': 0, 'cut_ok': 525, 'partial_ok': 525}
+maps with d0 != 0: 163 ; sign(deg)*sign(S_plusC) values: {np.int64(1)}
+deg == +S_plusC: 300  deg == -S_plusC: 137 of 300
+deg == +-S_minusC: 109 of 300
+max |deg| seen 4

@@ -1,0 +1,6 @@
+c 97435 of 188379 clauses in core                            
+c 3225393 of 7922122 lemmas in core using 213210856 resolution steps
+c 0 RAT lemmas in core; 2263786 redundant literals in core lemmas
+s VERIFIED
+c verification time: 1261.311 seconds
+exit 0 1261 s

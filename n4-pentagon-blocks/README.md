@@ -51,6 +51,10 @@ and ε(i, j) is the piercing sign; equivalently, the cell is a sink of sign ε(i
 vectors C₀, C_i, C_{i+1}, C_j, C_{j+1} has all coefficients of one sign). In the language of those addenda: row i is the i-th triangle of
 the fan from vertex 0, column j is the arc −j → −(j+1), and ε(i, j) is the sink sign of row i in column j.
 
+> **Erratum pointer (2026-12-16).** Here and in §3, the columns should be read with column points **+C_j**, not −C_j: with −C_j the
+> sink signs of the path are not the staircase signs. Theorem 27.1 and its proof are unaffected, because Theorem 26.2(c) holds for every
+> real configuration. See [n4-heptagon-blocks/, §6](../n4-heptagon-blocks/README.md#6-correction-to-addendum-27).
+
 ## 3. Proof of Theorem 27.1
 
 Group the rows in threes. For t = 0, 1, …, rows 3t+1, 3t+2, 3t+3 are the three fan triangles of the **pentagon**
@@ -59,7 +63,7 @@ P_t = (C₀, C_{3t+1}, C_{3t+2}, C_{3t+3}, C_{3t+4}) seen from C₀. The cells o
 - the full columns j = 3t+5, …, V−2 (all three rows present): these are k_t = V − 3t − 6 consecutive columns, i.e. the polygonal path
   −C_{3t+5} → −C_{3t+6} → … → −C_{V−1} of k_t arcs against the pentagon P_t. Every 7-set {C₀, C_{3t+1}, …, C_{3t+4}, C_j, C_{j+1}} is in
   general position, so by **Theorem 26.2(c)** (a pentagon's k consecutive columns gain at most k + 1, for every k ≥ 1) their total is at
-  most k_t + 1;
+  most k_t + 1 (column points: read +C_j, see the erratum pointer in §2);
 - the partial column j = 3t+3 (one cell, row 3t+1) and j = 3t+4 (two cells, rows 3t+1 and 3t+2, which are adjacent). A single cell
   contributes at most 1. Two adjacent rows are never sinks of the same sign in one column (Lemma 23.1(a) of
   [n4-window-law/](../n4-window-law/README.md): a sink of sign g in row i forces χ(C₀, C_{i+1}, C_j, C_{j+1}) = −g, a sink of sign g′ in

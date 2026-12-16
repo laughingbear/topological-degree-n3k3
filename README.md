@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-16, thirty-seventh addendum): heptagon blocks give the constant 23/140.** On a cyclic 4-polytope with V vertices the
+> topological degree is at most (23/140)V² + O(V) ≈ 0.1643·V², better than the constant 1/6 of the twenty-seventh addendum from V = 46 on
+> (1634 against 1649 at V = 101). The proof cuts the staircase into heptagon blocks; a heptagon gains at most 23 on a path of 14 arcs, by
+> SAT in two independently written encodings, each with a DRAT proof checked by drat-trim, and a splitting lemma extends the table to
+> every length. Also: the conjectured heptagon window law is false (16, not 15, on 9 arcs), and a correction to the column points of
+> the twenty-seventh addendum (+C_j, not −C_j; its theorem is unaffected). Cold-reviewed; write-up reviewed. No novelty is claimed. See
+> [n4-heptagon-blocks/](n4-heptagon-blocks/README.md).
+
 > **New (2026-12-15, thirty-sixth addendum): R1\* is proved at V = 17 (k = 7).** Conjecture R1\* (x_v ≤ k² at every vertex; at every
 > odd V it would give the constant 1/8 on C(V,4)) now holds at V = 7, 9, 11, 13, 15 and 17. As at V = 15, the proof bounds the maximum
 > over oriented-matroid liftings, which contains every pattern of real heights, by one SAT question over all chirotopes on 16 labels.

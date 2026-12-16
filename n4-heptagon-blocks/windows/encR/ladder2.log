@@ -1,0 +1,4 @@
+k=9 T=16: s SATISFIABLE [relations checked 7980, violations 0; gain word [3, 1, 2, 1, 2, 1, 2, 1, 3]; total 16] | T=17: s UNSATISFIABLE (5 s) drat-trim: s VERIFIED | cnf 8a74fddc33fbf499
+k=10 T=17: s SATISFIABLE [relations checked 8820, violations 0; gain word [2, 3, 0, 3, 0, 3, 0, 2, 1, 3]; total 17] | T=18: s UNSATISFIABLE (29 s) drat-trim: s VERIFIED | cnf 340a010faf1a68b4
+k=11 T=19: s SATISFIABLE [relations checked 9660, violations 0; gain word [3, 1, 2, 1, 2, 1, 2, 1, 2, 1, 3]; total 19] | T=20: s UNSATISFIABLE (32 s) drat-trim: s VERIFIED | cnf ee18377298d3059d
+k=12 T=20: s SATISFIABLE [relations checked 10500, violations 0; gain word [2, 3, 0, 3, 0, 3, 0, 3, 1, 2, 1, 2]; total 20] | T=21: s UNSATISFIABLE (160 s) drat-trim: s VERIFIED | cnf 42653caed7abf6ef
