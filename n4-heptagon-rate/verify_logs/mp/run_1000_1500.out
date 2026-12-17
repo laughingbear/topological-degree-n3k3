@@ -1,0 +1,7 @@
+file /home/claude/review42/work/c7/leaves_3_2_mp.jsonl sha256 86699eeabe0d512439dc86ec99b09d3b1abf56c5d971f0f2802cab07aca45da8  rate 3/2  FS [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 5], [0, 5, 6], [0, 1, 6], [1, 2, 3], [2, 3, 4], [3, 4, 5], [4, 5, 6]]
+leaves 4779  other lines 0
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [-22, 1] (empty = all 2^35): OK
+state-sign sets used: {0: 0, 1: 4735, 2: 21, 3: 3, 4: 20}
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5
+batch 1200..1219 leaves 20 vars 4145 clauses 65060 cnf-sha 962e4ee51a028325 proof-bytes 1204662 UNSAT VERIFIED t=65s
+RESULT leaves 1000..1499: 500 of 500 verified; partition OK; ALL OK: True; 97s

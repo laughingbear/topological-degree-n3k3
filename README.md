@@ -1,5 +1,15 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-17, thirty-eighth addendum): heptagon blocks give the constant 3/20.** On a cyclic 4-polytope with V vertices the
+> topological degree is at most U38(V) ≤ (3/20)V² + V/20 + 17/5. U38 is below the bound of the thirty-seventh addendum (constant
+> 23/140) for every V ≥ 23, and below that of the twenty-seventh (constant 1/6) for every V ≥ 25 (1526 against 1634 and 1649 at
+> V = 101). In the span-1 relaxation a heptagon gains on average at most 3/2 per column, on windows of every length
+> (2L(k) ≤ 3k + 5). To prove it, the heptagon sign patterns of one half are split into 18,788 cubes, each with an integer
+> potential, and every cube is checked by SAT with a DRAT proof checked by drat-trim. A mirror lemma covers the other half, which
+> also has a direct certificate (giving 3k + 6 there). The rate 3/2 is optimal for this relaxation, so 3/20 is the best constant
+> that heptagon blocks with span-1 window bounds can give. Cold-reviewed; write-up reviewed. No novelty is claimed. See
+> [n4-heptagon-rate/](n4-heptagon-rate/README.md).
+
 > **New (2026-12-16, thirty-seventh addendum): heptagon blocks give the constant 23/140.** On a cyclic 4-polytope with V vertices the
 > topological degree is at most (23/140)V² + O(V) ≈ 0.1643·V², better than the constant 1/6 of the twenty-seventh addendum from V = 46 on
 > (1634 against 1649 at V = 101). The proof cuts the staircase into heptagon blocks; a heptagon gains at most 23 on a path of 14 arcs, by

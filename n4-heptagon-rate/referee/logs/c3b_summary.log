@@ -1,0 +1,8 @@
+leaves checked with referee encoder: 184  distinct: 184
+by file: Counter({'leaves_3_2_pp.jsonl': 106, 'leaves_3_2_pm.jsonl': 78})
+by fs level: Counter({1: 80, 4: 78, 2: 16, 3: 10})
+main result: Counter({('UNSAT', 'VERIFIED'): 184})
+max depth sampled: Counter({('leaves_3_2_pm.jsonl', 27): 24, ('leaves_3_2_pp.jsonl', 28): 9, ('leaves_3_2_pm.jsonl', 28): 8, ('leaves_3_2_pp.jsonl', 27): 5, ('leaves_3_2_pp.jsonl', 29): 4, ('leaves_3_2_pp.jsonl', 34): 4, ('leaves_3_2_pp.jsonl', 30): 3, ('leaves_3_2_pp.jsonl', 33): 2})
+control (P-1): Counter({'SAT': 172, 'UNSAT': 12})
+control SAT models: GP violations total 0 ; cube ok True ; edge values Counter({0: 172}) ; gains Counter({1: 104, 0: 55, 2: 13})
+total main time (s): 855

@@ -1,0 +1,3 @@
+mp: UNSAT VERIFIED 239; other 0; distinct 239; chunks OK 10/10
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [-22, 1] (empty = all 2^35): OK
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5

@@ -1,0 +1,2 @@
+cycle_k2_T3_s1.json: H 23804157237 in leaves_3_2_pp.jsonl leaf #3916 (depth 20, fs 1); gains [3, 0]; phi along cycle [0, 3, 0]; edge values 2g-3+phiJ-phiK = [0, 0] (all 0 = tight); cycle sum at 29/20: 2 > 0 => no potential at rate 29/20 for ANY quotient/cube containing H
+cycle_k4_T6_s5.json: H 21295764907 in leaves_3_2_pp.jsonl leaf #12242 (depth 12, fs 1); gains [2, 0, 1, 3]; phi along cycle [3, 4, 1, 0, 3]; edge values 2g-3+phiJ-phiK = [0, 0, 0, 0] (all 0 = tight); cycle sum at 29/20: 4 > 0 => no potential at rate 29/20 for ANY quotient/cube containing H

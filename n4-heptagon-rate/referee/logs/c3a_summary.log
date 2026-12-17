@@ -1,0 +1,6 @@
+pp: batches UNSAT VERIFIED 701 ; other 0; distinct batch starts 691; chunks ALL OK 28/28; proof bytes 1205167333
+pm: batches UNSAT VERIFIED 249 ; other 0; distinct batch starts 249; chunks ALL OK 10/10; proof bytes 492491581
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [22, 1] (empty = all 2^35): OK
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [22, -1] (empty = all 2^35): OK
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5

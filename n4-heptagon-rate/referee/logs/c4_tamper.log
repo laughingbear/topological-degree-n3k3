@@ -1,0 +1,34 @@
+leaf 8097 (depth 19, fs 1): T2 phi(J-class of tight edge) + 1: project checker ['SAT -'], referee encoder SAT
+leaf 8097 (depth 19, fs 1): T3 class list shortened by one level: project checker ['SAT -'], referee encoder SAT
+leaf 8097: untampered: project checker ['UNSAT VERIFIED'], referee encoder UNSAT
+leaf 7656 (depth 20, fs 1): T1 phi(K-class of tight edge) - 1: project checker ['SAT -'], referee encoder SAT
+leaf 7656 (depth 20, fs 1): T2 phi(J-class of tight edge) + 1: project checker ['SAT -'], referee encoder SAT
+leaf 7656 (depth 20, fs 1): T3 class list shortened by one level: project checker ['SAT -'], referee encoder SAT
+leaf 7656: untampered: project checker ['UNSAT VERIFIED'], referee encoder UNSAT
+leaf 3981 (depth 23, fs 1): T2 phi(J-class of tight edge) + 1: project checker ['SAT -'], referee encoder SAT
+leaf 3981 (depth 23, fs 1): T3 class list shortened by one level: project checker ['SAT -'], referee encoder SAT
+leaf 3981: untampered: project checker ['UNSAT VERIFIED'], referee encoder UNSAT
+leaf 11794 (depth 18, fs 1): T1 phi(K-class of tight edge) - 1: project checker ['SAT -'], referee encoder SAT
+leaf 11794 (depth 18, fs 1): T2 phi(J-class of tight edge) + 1: project checker ['SAT -'], referee encoder SAT
+leaf 11794 (depth 18, fs 1): T3 class list shortened by one level: project checker ['SAT -'], referee encoder SAT
+leaf 11794: untampered: project checker ['UNSAT VERIFIED'], referee encoder UNSAT
+leaf 3593 (depth 18, fs 1): T2 phi(J-class of tight edge) + 1: project checker ['SAT -'], referee encoder SAT
+leaf 3593 (depth 18, fs 1): T3 class list shortened by one level: project checker ['SAT -'], referee encoder SAT
+leaf 3593: untampered: project checker ['UNSAT VERIFIED'], referee encoder UNSAT
+leaf 4580 (depth 27, fs 1): T1 phi(K-class of tight edge) - 1: project checker ['SAT -'], referee encoder SAT
+leaf 4580 (depth 27, fs 1): T2 phi(J-class of tight edge) + 1: project checker ['SAT -'], referee encoder SAT
+leaf 4580 (depth 27, fs 1): T3 class list shortened by one level: project checker ['SAT -'], referee encoder SAT
+leaf 4580: untampered: project checker ['UNSAT VERIFIED'], referee encoder UNSAT
+leaf 4968 (depth 24, fs 1): T1 phi(K-class of tight edge) - 1: project checker ['SAT -'], referee encoder SAT
+leaf 4968 (depth 24, fs 1): T2 phi(J-class of tight edge) + 1: project checker ['SAT -'], referee encoder SAT
+leaf 4968 (depth 24, fs 1): T3 class list shortened by one level: project checker ['SAT -'], referee encoder SAT
+leaf 4968: untampered: project checker ['UNSAT VERIFIED'], referee encoder UNSAT
+leaf 2684 (depth 23, fs 1): T1 phi(K-class of tight edge) - 1: project checker ['SAT -'], referee encoder SAT
+leaf 2684 (depth 23, fs 1): T2 phi(J-class of tight edge) + 1: project checker ['SAT -'], referee encoder SAT
+leaf 2684 (depth 23, fs 1): T3 class list shortened by one level: project checker ['SAT -'], referee encoder SAT
+leaf 2684: untampered: project checker ['UNSAT VERIFIED'], referee encoder UNSAT
+T4 cube widened: project partition check FAILED; referee partition check False
+T5 leaf deleted: project partition check FAILED; referee partition check False
+T6 cube literal flipped: project partition check FAILED; referee partition check False
+T7 leaf duplicated: project partition check FAILED; referee partition check False
+untampered: project partition check OK; referee partition check True

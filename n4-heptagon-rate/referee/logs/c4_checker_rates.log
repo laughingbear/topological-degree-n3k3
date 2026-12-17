@@ -1,0 +1,18 @@
+== c4/leaf_H21295764907_r29_20.jsonl
+batch 0..0 leaves 1 vars 1206 clauses 38434 cnf-sha e4ac9b756d7b5723 proof-bytes 930 SAT - t=0s
+RESULT leaves 0..0: 0 of 1 verified; partition FAILED; ALL OK: False; 0s
+== c4/leaf_H21295764907_r30_20.jsonl
+batch 0..0 leaves 1 vars 1203 clauses 38428 cnf-sha 51b2b7316ebf13f1 proof-bytes 1307820 UNSAT VERIFIED t=1s
+RESULT leaves 0..0: 1 of 1 verified; partition FAILED; ALL OK: False; 1s
+== c4/leaf_H21295764907_r32.jsonl
+batch 0..0 leaves 1 vars 879 clauses 28528 cnf-sha 672697bf81499e3d proof-bytes 252206 UNSAT VERIFIED t=1s
+RESULT leaves 0..0: 1 of 1 verified; partition FAILED; ALL OK: False; 1s
+== c4/leaf_H23804157237_r29_20.jsonl
+batch 0..0 leaves 1 vars 721 clauses 27495 cnf-sha ce2e5f6f8159afed proof-bytes 312 SAT - t=0s
+RESULT leaves 0..0: 0 of 1 verified; partition FAILED; ALL OK: False; 0s
+== c4/leaf_H23804157237_r30_20.jsonl
+batch 0..0 leaves 1 vars 719 clauses 27491 cnf-sha b5aeadd897078978 proof-bytes 448454 UNSAT VERIFIED t=1s
+RESULT leaves 0..0: 1 of 1 verified; partition FAILED; ALL OK: False; 1s
+== c4/leaf_H23804157237_r32.jsonl
+batch 0..0 leaves 1 vars 467 clauses 23441 cnf-sha aa6c58577c6baf26 proof-bytes 213827 UNSAT VERIFIED t=0s
+RESULT leaves 0..0: 1 of 1 verified; partition FAILED; ALL OK: False; 0s

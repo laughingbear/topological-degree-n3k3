@@ -1,0 +1,43 @@
+file cert32/leaves_3_2_pm.jsonl sha256 0a2f46b73c3bab58e7d3231ae0d60d957bfcefb5d5f17ea4f84b634ae00c4e8d  rate 3/2  FS [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 5], [0, 5, 6], [0, 1, 6], [1, 2, 3], [2, 3, 4], [3, 4, 5], [4, 5, 6]]
+leaves 4973  other lines 0
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [22, -1] (empty = all 2^35): OK
+state-sign sets used: {0: 0, 1: 4936, 2: 17, 3: 2, 4: 18}
+file cert32/leaves_3_2_pm.jsonl sha256 0a2f46b73c3bab58e7d3231ae0d60d957bfcefb5d5f17ea4f84b634ae00c4e8d  rate 3/2  FS [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 5], [0, 5, 6], [0, 1, 6], [1, 2, 3], [2, 3, 4], [3, 4, 5], [4, 5, 6]]
+leaves 4973  other lines 0
+file cert32/leaves_3_2_pm.jsonl sha256 0a2f46b73c3bab58e7d3231ae0d60d957bfcefb5d5f17ea4f84b634ae00c4e8d  rate 3/2  FS [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 5], [0, 5, 6], [0, 1, 6], [1, 2, 3], [2, 3, 4], [3, 4, 5], [4, 5, 6]]
+leaves 4973  other lines 0
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [22, -1] (empty = all 2^35): OK
+state-sign sets used: {0: 0, 1: 4936, 2: 17, 3: 2, 4: 18}
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [22, -1] (empty = all 2^35): OK
+state-sign sets used: {0: 0, 1: 4936, 2: 17, 3: 2, 4: 18}
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5
+batch 1200..1219 leaves 20 vars 3658 clauses 58590 cnf-sha 9361da6c8e8c19f4 proof-bytes 1276248 UNSAT VERIFIED t=4s
+batch 2400..2419 leaves 20 vars 4580 clauses 69898 cnf-sha 46b462d8bbedf73c proof-bytes 1123072 UNSAT VERIFIED t=5s
+batch 0..19 leaves 20 vars 8301 clauses 115642 cnf-sha b258575073ec4d3d proof-bytes 1495621 UNSAT VERIFIED t=8s
+batch 400..419 leaves 20 vars 3820 clauses 60894 cnf-sha e27470e16743a8d1 proof-bytes 1336818 UNSAT VERIFIED t=84s
+batch 2800..2819 leaves 20 vars 5728 clauses 84019 cnf-sha df5d297c1a6a4402 proof-bytes 1916117 UNSAT VERIFIED t=126s
+batch 1600..1619 leaves 20 vars 5005 clauses 75929 cnf-sha 0bcf8121b16eecb5 proof-bytes 1691139 UNSAT VERIFIED t=133s
+batch 800..819 leaves 20 vars 5953 clauses 85683 cnf-sha 864717f1e3ddaf68 proof-bytes 1876145 UNSAT VERIFIED t=203s
+batch 2000..2019 leaves 20 vars 6092 clauses 88235 cnf-sha 1d30fec529bc862e proof-bytes 2726557 UNSAT VERIFIED t=263s
+batch 3200..3219 leaves 20 vars 6466 clauses 93248 cnf-sha a29b97d345dc72af proof-bytes 1841625 UNSAT VERIFIED t=287s
+RESULT leaves 0..1199: 1200 of 1200 verified; partition OK; ALL OK: True; 315s
+file cert32/leaves_3_2_pm.jsonl sha256 0a2f46b73c3bab58e7d3231ae0d60d957bfcefb5d5f17ea4f84b634ae00c4e8d  rate 3/2  FS [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 5], [0, 5, 6], [0, 1, 6], [1, 2, 3], [2, 3, 4], [3, 4, 5], [4, 5, 6]]
+leaves 4973  other lines 0
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [22, -1] (empty = all 2^35): OK
+state-sign sets used: {0: 0, 1: 4936, 2: 17, 3: 2, 4: 18}
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5
+RESULT leaves 1200..2399: 1200 of 1200 verified; partition OK; ALL OK: True; 379s
+file cert32/leaves_3_2_pm.jsonl sha256 0a2f46b73c3bab58e7d3231ae0d60d957bfcefb5d5f17ea4f84b634ae00c4e8d  rate 3/2  FS [[0, 1, 2], [0, 2, 3], [0, 3, 4], [0, 4, 5], [0, 5, 6], [0, 1, 6], [1, 2, 3], [2, 3, 4], [3, 4, 5], [4, 5, 6]]
+leaves 4973  other lines 0
+cubes are an exact partition of the heptagon sign vectors satisfying root cube [22, -1] (empty = all 2^35): OK
+state-sign sets used: {0: 0, 1: 4936, 2: 17, 3: 2, 4: 18}
+max phi over all leaves: 5  =>  2*gain(k columns) <= 3*k + 5
+batch 4800..4819 leaves 20 vars 5835 clauses 85510 cnf-sha dd6949a6335e5d2d proof-bytes 1805389 UNSAT VERIFIED t=7s
+RESULT leaves 2400..3599: 1200 of 1200 verified; partition OK; ALL OK: True; 426s
+batch 3600..3619 leaves 20 vars 22287 clauses 773477 cnf-sha 4e3e582179517d91 proof-bytes 29214342 UNSAT VERIFIED t=115s
+batch 4000..4019 leaves 20 vars 4364 clauses 67479 cnf-sha e71a9a54e56089a2 proof-bytes 1915464 UNSAT VERIFIED t=190s
+batch 4400..4419 leaves 20 vars 5695 clauses 83893 cnf-sha c4780907febaba33 proof-bytes 2489501 UNSAT VERIFIED t=287s
+RESULT leaves 4800..4972: 173 of 173 verified; partition OK; ALL OK: True; 248s
+RESULT leaves 3600..4799: 1200 of 1200 verified; partition OK; ALL OK: True; 348s

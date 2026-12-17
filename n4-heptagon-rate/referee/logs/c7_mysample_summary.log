@@ -1,0 +1,1 @@
+41 Counter({(4, 'UNSAT', 'VERIFIED'): 20, (1, 'UNSAT', 'VERIFIED'): 18, (3, 'UNSAT', 'VERIFIED'): 3}) Counter({('SAT', 0, 0): 38, ('UNSAT', None, None): 3})

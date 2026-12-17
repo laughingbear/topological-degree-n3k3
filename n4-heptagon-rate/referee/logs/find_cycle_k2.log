@@ -1,0 +1,4 @@
+Lemma S window test: 127 of 127 sampled span-1 windows (k = 1..4) pass (i)-(iv) + half-space flip; total-gain distribution [(-1, 5), (0, 89), (1, 28), (2, 4), (3, 1)]
+k=2 gains [3, 0] total 3 periodic True GP ok; heptagon mask (rate.c bit order) 23804157237
+k=2 gains [3, 0] total 3 periodic True GP ok; heptagon mask (rate.c bit order) 23804157237
+k=2 gains [3, 0] total 3 periodic True GP ok; heptagon mask (rate.c bit order) 23804157237

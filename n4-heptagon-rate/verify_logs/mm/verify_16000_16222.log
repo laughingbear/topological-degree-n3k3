@@ -1,0 +1,12 @@
+batch 16000..16019 leaves 20 vars 5314 clauses 80211 cnf-sha 2ec2bd0b7f0e6da3 proof-bytes 2716413 UNSAT VERIFIED t=5s
+batch 16020..16039 leaves 20 vars 5147 clauses 77898 cnf-sha f05b0568d72f548a proof-bytes 2216472 UNSAT VERIFIED t=8s
+batch 16040..16059 leaves 20 vars 6479 clauses 93577 cnf-sha ee7e654b1fa4bdc3 proof-bytes 2972794 UNSAT VERIFIED t=14s
+batch 16060..16079 leaves 20 vars 6189 clauses 88925 cnf-sha abb6d252ab7d9051 proof-bytes 1864515 UNSAT VERIFIED t=18s
+batch 16080..16099 leaves 20 vars 10697 clauses 297702 cnf-sha 0c07693bd0df577b proof-bytes 9460219 UNSAT VERIFIED t=31s
+batch 16100..16119 leaves 20 vars 23406 clauses 783819 cnf-sha d841f0b66a78c524 proof-bytes 34358819 UNSAT VERIFIED t=125s
+batch 16120..16139 leaves 20 vars 11844 clauses 315579 cnf-sha ae34fa9bdca44304 proof-bytes 9230291 UNSAT VERIFIED t=148s
+batch 16140..16159 leaves 20 vars 6030 clauses 87326 cnf-sha a301c9e9d728683e proof-bytes 2094803 UNSAT VERIFIED t=154s
+batch 16160..16179 leaves 20 vars 4274 clauses 66392 cnf-sha 70e53adfe6a43198 proof-bytes 1139605 UNSAT VERIFIED t=157s
+batch 16180..16199 leaves 20 vars 6354 clauses 91635 cnf-sha e8741b1afa5ba87d proof-bytes 1795552 UNSAT VERIFIED t=162s
+batch 16200..16219 leaves 20 vars 7518 clauses 117034 cnf-sha b9054c29a58e3dba proof-bytes 2675447 UNSAT VERIFIED t=167s
+batch 16220..16221 leaves 2 vars 636 clauses 25490 cnf-sha 43357d22f20a502a proof-bytes 90048 UNSAT VERIFIED t=168s

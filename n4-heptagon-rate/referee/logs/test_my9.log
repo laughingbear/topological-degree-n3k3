@@ -1,0 +1,5 @@
+real configurations: 300 all GP relations hold exactly + own CNF satisfied; gain distribution [(-1, 34), (0, 234), (1, 31), (2, 1)]
+col9 GP relations vs own: 1260 relations compared over all 64 sign patterns each; mismatches: 0
+col9 sink literals == own sink literals for r = 1..5
+col9.gain_of == own gain on 20000 random sign maps
+HV = lex 4-subsets of 0..6

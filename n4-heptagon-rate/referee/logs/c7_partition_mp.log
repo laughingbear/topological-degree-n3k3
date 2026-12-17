@@ -1,0 +1,4 @@
+var 22 = (0, 2, 3, 4)  var 1 = (0, 1, 2, 3)
+H.bin heptagons: 3486720
+leaves_3_2_mp.jsonl leaves 4779 root [-22, 1] | literals ok: True | overlapping pairs: 0 | volume/2^35 = 1/4 root volume/2^35 = 1/4 | EXACT PARTITION: True
+   GP heptagons in root cube: 871680  covered exactly once: 871680  uncovered: 0  multiply: 0  per-leaf counts == recorded nH: True  leaves with 0 GP heptagons: 600
