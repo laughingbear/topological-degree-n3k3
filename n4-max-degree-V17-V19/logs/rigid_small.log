@@ -1,0 +1,7 @@
+V=5 vertices=all: 1 extremal chirotopes (exhaustive); alternating among them: 1; #negative facets over solutions: [0]
+wrote cnf/rigid_V5_all_blocked.cnf
+V=6 vertices=all: 216 extremal chirotopes (exhaustive); alternating among them: 1; #negative facets over solutions: [0, 1, 2, 3, 4]
+V=7 vertices=all: 1 extremal chirotopes (exhaustive); alternating among them: 1; #negative facets over solutions: [0]
+wrote cnf/rigid_V7_all_blocked.cnf
+V=9 vertices=all: 1 extremal chirotopes (exhaustive); alternating among them: 1; #negative facets over solutions: [0]
+wrote cnf/rigid_V9_all_blocked.cnf

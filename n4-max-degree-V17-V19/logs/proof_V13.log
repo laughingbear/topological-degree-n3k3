@@ -1,0 +1,8 @@
+== V=13 n=12 K=16 gp=w card=seqcounter  Thu Dec 17 10:17:55 UTC 2026
+12 16 w seqcounter 2574 193920
+412973c8867b483232fa6183c5c82ba7955244022b3a7c569956ddda36e33377  cnf/V13_K16_w_seqcounter.cnf
+cadical rc=20 (s UNSATISFIABLE) time=.564410911 s; proof bytes 179542
+s VERIFIED
+c verification time: 0.371 seconds
+drat-trim rc=0 time=.382119460 s
+== end Thu Dec 17 10:17:57 UTC 2026

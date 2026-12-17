@@ -1,0 +1,8 @@
+== V=10 n=9 K=7 gp=w card=seqcounter  Thu Dec 17 10:17:43 UTC 2026
+9 7 w seqcounter 644 31164
+1ac4bbcd9097343030fad889aab33797da0056f5994bea66223dc61fc2b616fb  cnf/V10_K7_w_seqcounter.cnf
+cadical rc=20 (s UNSATISFIABLE) time=.046905995 s; proof bytes 14408
+s VERIFIED
+c verification time: 0.081 seconds
+drat-trim rc=0 time=.087681269 s
+== end Thu Dec 17 10:17:43 UTC 2026

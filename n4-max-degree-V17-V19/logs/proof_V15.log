@@ -1,0 +1,8 @@
+== V=15 n=14 K=22 gp=w card=seqcounter  Thu Dec 17 10:17:59 UTC 2026
+14 22 w seqcounter 5369 488664
+adf16174917bcb7198988e2356e5e2e573cde1082558c56e6e0f8211783b56a3  cnf/V15_K22_w_seqcounter.cnf
+cadical rc=20 (s UNSATISFIABLE) time=6.564467450 s; proof bytes 4593344
+s VERIFIED
+c verification time: 2.497 seconds
+drat-trim rc=0 time=2.513109931 s
+== end Thu Dec 17 10:18:10 UTC 2026

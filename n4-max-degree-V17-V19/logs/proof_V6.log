@@ -1,0 +1,8 @@
+== V=6 n=5 K=2 gp=w card=seqcounter  Thu Dec 17 10:17:42 UTC 2026
+5 2 w seqcounter 26 272
+0466389d99aab01cc2dde0035c7a886ec4eac35e529b3c0b5684b0886ac8640e  cnf/V6_K2_w_seqcounter.cnf
+cadical rc=20 (s UNSATISFIABLE) time=.005311954 s; proof bytes 44
+s VERIFIED
+c verification time: 0.047 seconds
+drat-trim rc=0 time=.053724207 s
+== end Thu Dec 17 10:17:42 UTC 2026

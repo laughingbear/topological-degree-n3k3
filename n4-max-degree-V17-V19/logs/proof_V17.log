@@ -1,0 +1,8 @@
+== V=17 n=16 K=29 gp=w card=seqcounter  Thu Dec 17 10:18:35 UTC 2026
+16 29 w seqcounter 10002 1063804
+9e56ea11a9d12b9052aa4958c0f444289d95c736ecd34aed3c0f8ca8e3da7c94  cnf/V17_K29_w_seqcounter.cnf
+cadical rc=20 (s UNSATISFIABLE) time=87.859432822 s; proof bytes 27863633
+s VERIFIED
+c verification time: 35.224 seconds
+drat-trim rc=0 time=35.237527587 s
+== end Thu Dec 17 10:20:42 UTC 2026

@@ -1,0 +1,12 @@
+V=11 vertices=all: 1 extremal chirotopes (exhaustive); alternating among them: 1; #negative facets over solutions: [0]
+wrote cnf/rigid_V11_all_blocked.cnf
+
+real	0m0.485s
+user	0m0.452s
+sys	0m0.032s
+V=13 vertices=all: 1 extremal chirotopes (exhaustive); alternating among them: 1; #negative facets over solutions: [0]
+wrote cnf/rigid_V13_all_blocked.cnf
+
+real	0m7.388s
+user	0m7.288s
+sys	0m0.068s

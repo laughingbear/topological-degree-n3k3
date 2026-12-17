@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-17, thirty-ninth addendum): the maximal degree is D(V) at V = 17 and V = 19.** On C(17,4) the largest
+> topological degree is exactly 28 and on C(19,4) exactly 36, as the conjecture predicts. The proof is one SAT question per V: the
+> one-vertex count of the twentieth addendum with only the three-term Grassmann–Plücker relations through that vertex, solved with a
+> DRAT proof checked by drat-trim (V = 19: 15 minutes to solve, 5 to check). The exact maximum is now known for every V ≤ 15 and for
+> V = 17, 19; V = 16 and 18 are open. Cold-reviewed with an independent encoder; write-up reviewed. No novelty is claimed
+> beyond the two values at V = 17 and 19. See
+> [n4-max-degree-V17-V19/](n4-max-degree-V17-V19/README.md).
+
 > **New (2026-12-17, thirty-eighth addendum): heptagon blocks give the constant 3/20.** On a cyclic 4-polytope with V vertices the
 > topological degree is at most U38(V) ≤ (3/20)V² + V/20 + 17/5. U38 is below the bound of the thirty-seventh addendum (constant
 > 23/140) for every V ≥ 23, and below that of the twenty-seventh (constant 1/6) for every V ≥ 25 (1526 against 1634 and 1649 at

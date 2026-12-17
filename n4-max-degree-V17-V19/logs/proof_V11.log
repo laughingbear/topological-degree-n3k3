@@ -1,0 +1,8 @@
+== V=11 n=10 K=11 gp=w card=seqcounter  Thu Dec 17 10:17:43 UTC 2026
+10 11 w seqcounter 1049 61996
+7fdb89dc7dad79bb49fd6bfc58c3386b46d2dd77da19843dd6501fd12ce066c9  cnf/V11_K11_w_seqcounter.cnf
+cadical rc=20 (s UNSATISFIABLE) time=.045915361 s; proof bytes 16641
+s VERIFIED
+c verification time: 0.098 seconds
+drat-trim rc=0 time=.104499979 s
+== end Thu Dec 17 10:17:43 UTC 2026

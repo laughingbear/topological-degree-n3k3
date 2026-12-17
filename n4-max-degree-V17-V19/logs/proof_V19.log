@@ -1,0 +1,8 @@
+== V=19 n=18 K=37 gp=w card=seqcounter  Thu Dec 17 10:20:15 UTC 2026
+18 37 w seqcounter 17147 2083176
+818dc358649eb12a12d56f5bcebe03efa7cb184263015d064d523d8bdf503010  cnf/V19_K37_w_seqcounter.cnf
+cadical rc=20 (s UNSATISFIABLE) time=900.351167709 s; proof bytes 185260142
+s VERIFIED
+c verification time: 283.141 seconds
+drat-trim rc=0 time=283.159187522 s
+== end Thu Dec 17 10:40:06 UTC 2026

@@ -1,0 +1,7 @@
+V=6 K=2: all/totalizer/glucose4: UNSAT 0.0s; w/sortnetwrk/minisat22: UNSAT 0.0s; all/seqcounter/cadical153: UNSAT 0.0s; noGP: UNSAT
+V=7 K=4: all/totalizer/glucose4: UNSAT 0.0s; w/sortnetwrk/minisat22: UNSAT 0.0s; all/seqcounter/cadical153: UNSAT 0.0s; noGP: UNSAT
+V=8 K=4: all/totalizer/glucose4: UNSAT 0.0s; w/sortnetwrk/minisat22: UNSAT 0.0s; all/seqcounter/cadical153: UNSAT 0.0s; noGP: SAT
+V=9 K=7: all/totalizer/glucose4: UNSAT 0.0s; w/sortnetwrk/minisat22: UNSAT 0.0s; all/seqcounter/cadical153: UNSAT 0.0s; noGP: SAT
+V=10 K=7: all/totalizer/glucose4: UNSAT 0.1s; w/sortnetwrk/minisat22: UNSAT 0.1s; all/seqcounter/cadical153: UNSAT 0.2s; noGP: SAT
+V=11 K=11: all/totalizer/glucose4: UNSAT 0.2s; w/sortnetwrk/minisat22: UNSAT 0.1s; all/seqcounter/cadical153: UNSAT 0.3s; noGP: SAT
+V=12 K=11: all/totalizer/glucose4: UNSAT 2.8s; w/sortnetwrk/minisat22: UNSAT 5.3s; all/seqcounter/cadical153: UNSAT 4.2s; noGP: SAT

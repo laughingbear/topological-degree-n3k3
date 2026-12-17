@@ -1,0 +1,5 @@
+rigid_V5_all_blocked.cnf sha=67c53f6551e08c7a cadical=s UNSATISFIABLE rc=20 solve=0.0s proof=136B drat-trim='s VERIFIED' check=0.1s
+rigid_V7_all_blocked.cnf sha=33ecea3236f3eafc cadical=s UNSATISFIABLE rc=20 solve=0.0s proof=302B drat-trim='s VERIFIED' check=0.1s
+rigid_V9_all_blocked.cnf sha=3879859f232ff525 cadical=s UNSATISFIABLE rc=20 solve=0.0s proof=1342B drat-trim='s VERIFIED' check=0.1s
+rigid_V11_all_blocked.cnf sha=7c41ae242f9816e6 cadical=s UNSATISFIABLE rc=20 solve=0.1s proof=33584B drat-trim='s VERIFIED' check=0.2s
+rigid_V13_all_blocked.cnf sha=8daf0869494b9a9d cadical=s UNSATISFIABLE rc=20 solve=8.3s proof=3713602B drat-trim='s VERIFIED' check=1.1s

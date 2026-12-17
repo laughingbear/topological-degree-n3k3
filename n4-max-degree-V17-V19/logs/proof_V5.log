@@ -1,0 +1,8 @@
+== V=5 n=4 K=2 gp=w card=seqcounter  Thu Dec 17 10:17:42 UTC 2026
+4 2 w seqcounter 7 7
+c6b692dbdfd24ba82dba70180a9c354c358e9c088b2046a970276ac35da3834d  cnf/V5_K2_w_seqcounter.cnf
+cadical rc=20 (s UNSATISFIABLE) time=.006004831 s; proof bytes 0
+s VERIFIED
+c verification time: 0.047 seconds
+drat-trim rc=1 time=.054326109 s
+== end Thu Dec 17 10:17:42 UTC 2026
