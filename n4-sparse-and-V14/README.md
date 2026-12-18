@@ -235,7 +235,8 @@ upper bound for |S(U)| over all maps. Every class of U, V = 7..16, h ≤ 6 (h �
   path; the size changes by one at a time), and f_b(b+1) = (V−1)(V−3)/8, so the law at the single size h = b + 1 suffices,
   for a hyperplane of one's choice.
 - Even V: the gap of ⌊h/2⌋ for sparse sets with h ≤ b; the value 3b − 2 for half-space triples (the depth law asks 3b − 3).
-- The maxima on C(V,4) for V ≥ 16 (computed but not reviewed: 21 at V = 16, 28 at V = 17).
+- The maxima on C(V,4) for V ≥ 16 (computed but not reviewed: 21 at V = 16, 28 at V = 17). *(Update 2026-12-18: proved, 28 at V = 17 in the thirty-ninth addendum
+  [n4-max-degree-V17-V19/](../n4-max-degree-V17-V19/README.md), 21 at V = 16 in the fortieth [n4-max-degree-V16-V21/](../n4-max-degree-V16-V21/README.md).)*
 
 ## 8. Files
 

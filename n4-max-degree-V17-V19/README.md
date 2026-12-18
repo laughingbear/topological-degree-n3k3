@@ -8,7 +8,8 @@ Thirty-ninth addendum. For every vertex map on the boundary of the cyclic polyto
 |deg| ≤ D(V) at V = 17 and V = 19, and the bound is attained. Together with the earlier addenda this gives the exact maximum for every
 V ≤ 15 and for V = 17, 19. The method is one SAT question per V: the one-vertex count of the twentieth addendum, with only the
 three-term Grassmann–Plücker relations through that vertex. It needs no case split and no symmetry breaking, and every proof is a
-DRAT certificate checked by drat-trim. V = 16 and V = 18 remain open. No novelty is claimed beyond the two values at V = 17 and 19. Found with Claude.
+DRAT certificate checked by drat-trim. V = 16 and V = 18 remain open. *(Update 2026-12-18: V = 16 (21) and V = 21 (45) are settled
+in the fortieth addendum, [n4-max-degree-V16-V21/](../n4-max-degree-V16-V21/README.md).)* No novelty is claimed beyond the two values at V = 17 and 19. Found with Claude.
 
 ## 1. Statement
 
@@ -19,7 +20,8 @@ this is C(m, 2). D(17) = 28, D(19) = 36.
 
 The same certificate re-proves |deg| ≤ D(V) for every V ≤ 15 (known: [n4-sparse-and-V14/](../n4-sparse-and-V14/README.md), Theorem
 M14 and the table there). The sparse-and-V14 addendum listed the maxima at V = 16 and 17 as "computed but not reviewed"; V = 17 is
-now proved, V = 16 is not (see §4).
+now proved; V = 16 is not proved here (see §4; it is proved in the fortieth addendum,
+[n4-max-degree-V16-V21/](../n4-max-degree-V16-V21/README.md)).
 
 **Lower bound.** C_k = (−1)^k(1, k, k², k³), k = 0, …, V − 1, has deg = D(V) (`witness.py`, exact integers, V = 5..23 by default, `python3 witness.py N` for V ≤ N; the same family
 was checked in batch 46 by three independent methods for V = 5..22). Its vectors y_k = (−1)^k C_k lie on the moment curve, so every

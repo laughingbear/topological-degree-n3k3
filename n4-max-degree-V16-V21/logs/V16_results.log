@@ -1,0 +1,17 @@
+2026-12-17T14:13:46Z cube_mmpm sha=b3a2cb0d4c23f670 rc=20 solve=523s proof=145460934B drat='s VERIFIED' check=257s
+2026-12-17T14:16:34Z cube_mmmm sha=8fbab65c92201ec6 rc=20 solve=634s proof=172646589B drat='s VERIFIED' check=314s
+2026-12-17T14:16:54Z cube_mmmp sha=b7914ee2f4fdb16c rc=20 solve=702s proof=168398613B drat='s VERIFIED' check=266s
+2026-12-17T14:18:05Z cube_mmpp sha=3cde1c201f9af84f rc=20 solve=690s proof=178144431B drat='s VERIFIED' check=349s
+2026-12-17T14:26:00Z cube_mpmm sha=93bc38566dd7835c rc=20 solve=457s proof=145969853B drat='s VERIFIED' check=277s
+2026-12-17T14:28:23Z cube_mppm sha=ddb8e058f17a14db rc=20 solve=453s proof=138560646B drat='s VERIFIED' check=236s
+2026-12-17T14:29:28Z cube_mpmp sha=bbc8fd2a5cb05b92 rc=20 solve=499s proof=147890124B drat='s VERIFIED' check=275s
+2026-12-17T14:33:21Z cube_mppp sha=a7a3b43c3337571e rc=20 solve=588s proof=167663809B drat='s VERIFIED' check=328s
+2026-12-17T14:41:54Z cube_pmmm sha=b8fd1e91dd53fb0c rc=20 solve=589s proof=166173459B drat='s VERIFIED' check=365s
+2026-12-17T14:44:48Z cube_pmpm sha=53c2757f184985f8 rc=20 solve=561s proof=182153262B drat='s VERIFIED' check=359s
+2026-12-17T14:45:50Z cube_pmmp sha=85f8381c6a232277 rc=20 solve=693s proof=147896849B drat='s VERIFIED' check=354s
+2026-12-17T14:52:43Z cube_pmpp sha=52c1f1c5bce8ee41 rc=20 solve=757s proof=202336760B drat='s VERIFIED' check=405s
+2026-12-17T14:54:31Z cube_ppmm sha=751364733b422a60 rc=20 solve=478s proof=147478273B drat='s VERIFIED' check=279s
+2026-12-17T14:58:25Z cube_pppm sha=fe8f021ea50fc6d6 rc=20 solve=462s proof=159019265B drat='s VERIFIED' check=293s
+2026-12-17T14:59:13Z cube_ppmp sha=649e48481f515848 rc=20 solve=572s proof=158109124B drat='s VERIFIED' check=293s
+2026-12-17T15:05:57Z cube_pppp sha=74acc082e41024ba rc=20 solve=528s proof=162720643B drat='s VERIFIED' check=266s
+2026-12-17T15:05:57Z ALL DONE

@@ -1,0 +1,4 @@
+twopoly_5_5_K7 exit=20 solve=16s check=4s verified=1 proof=3.3M sha=b212c110b2f8ac0a
+twopoly_5_6_K8 exit=20 solve=224s check=95s verified=1 proof=27M sha=f5ed373864d3a628
+twopoly_6_6_K10 exit=20 solve=691s check=340s verified=1 proof=86M sha=8738b0762ae41f94
+twopoly_5_7_K9 exit=20 solve=2157s check=1619s verified=1 proof=245M sha=c0d7d66d05b60aab

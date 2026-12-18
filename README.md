@@ -1,5 +1,21 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-18, forty-first addendum): the constant as a quadratic form, and a two-polygon bound that would give 1/8.** The
+> asymptotic constant limsup max|deg|/V² on C(V,4) equals the supremum of an explicit quadratic form deg(z)/‖z‖₁² over circulations on point sets
+> in ℝ⁴ (Theorem 41.1). If any two geodesic polygons on S³ with L and L′ edges satisfy |lk(c, −c′)| ≤ LL′/4 (bound (B)), the constant
+> is 1/8; the 1/4 cannot be lowered. (B) is proved when one polygon has ≤ 4 edges and for (5,5), (5,6), (6,6), (5,7) (the last three
+> by SAT with drat-trim-checked proofs). A 2 × 2 "wedge lemma" gives the general bound 3LL′/8 (0.316·LL′ for L, L′ ≥ 8); for stick
+> links in ℝ³ this reads |lk| ≤ 3mn/8, against the elementary mn/2 (no novelty claimed; see the literature note there). Cold-reviewed
+> in five batches. See [n4-two-polygon-bound/](n4-two-polygon-bound/README.md).
+
+> **New (2026-12-18, fortieth addendum): the maximal degree is D(V) at V = 16 and V = 21.** On C(16,4) the largest topological
+> degree is exactly 21 and on C(21,4) exactly 45, as the conjecture predicts. Same SAT question as the thirty-ninth addendum, split
+> into 16 cubes; every cube solved with a DRAT proof checked by drat-trim on the project's machines (the proofs were not kept; the formulas and cubes rebuild
+> byte for byte). The exact maximum is now known for every V ≤ 17 and for V = 19, 21; V = 18, 20 and V ≥ 22 are open. Cold-reviewed (at V = 16 the referees
+> re-solved and re-checked three of the 16 cubes; at V = 21 every cube was rebuilt and every log line checked, but no cube was
+> re-solved, about 45 core-hours); write-up reviewed. No
+> novelty is claimed beyond the two values. See [n4-max-degree-V16-V21/](n4-max-degree-V16-V21/README.md).
+
 > **New (2026-12-17, thirty-ninth addendum): the maximal degree is D(V) at V = 17 and V = 19.** On C(17,4) the largest
 > topological degree is exactly 28 and on C(19,4) exactly 36, as the conjecture predicts. The proof is one SAT question per V: the
 > one-vertex count of the twentieth addendum with only the three-term Grassmann–Plücker relations through that vertex, solved with a

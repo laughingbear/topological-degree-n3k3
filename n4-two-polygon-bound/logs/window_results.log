@@ -1,0 +1,11 @@
+2026-12-18T01:06:16Z window_2_2_K4 exit=20 solve=0s check=0s verified=1 proof=4.0K sha=909a4aec039030f5
+2026-12-18T01:06:17Z window_2_3_K6 exit=20 solve=1s check=0s verified=1 proof=4.0K sha=3713f0d7f318904f
+2026-12-18T01:06:17Z window_2_4_K7 exit=20 solve=0s check=0s verified=1 proof=4.0K sha=d1f0fcbe8afece62
+2026-12-18T01:06:17Z window_3_3_K8 exit=20 solve=0s check=0s verified=1 proof=4.0K sha=51c1fb9c51e35957
+2026-12-18T01:06:17Z window_3_4_K10 exit=20 solve=0s check=0s verified=1 proof=4.0K sha=089a97157d5c85ba
+2026-12-18T01:06:18Z window_4_4_K12 exit=20 solve=0s check=1s verified=1 proof=16K sha=7aee38812427281e
+2026-12-18T01:06:16Z window_4_5_K15 exit=20 solve=-3s check=1s verified=1 proof=24K sha=f11d10b5be814237
+2026-12-18T01:06:18Z window_5_5_K18 exit=20 solve=1s check=1s verified=1 proof=120K sha=34018b96f0d0a0e6
+2026-12-18T01:06:30Z window_8_8_K39 exit=10 solve=9s check=0s verified=NA proof=4.0K sha=e0c706c5e19a2fcf
+2026-12-18T01:08:00Z window_6_6_K24 exit=20 solve=86s check=16s verified=1 proof=5.2M sha=eea63c6ec782ab4c
+2026-12-18T01:58:09Z window_7_7_K32 exit=20 solve=2155s check=854s verified=1 proof=134M sha=61bb5a9f79cdec38
