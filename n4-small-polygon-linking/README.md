@@ -21,7 +21,8 @@ n-gon in ℝ³ is n for 8 ≤ n ≤ 13. (3) **The conjecture of Addendum 25, §5
 ⌊m/2⌋⌊n/2⌋ − [m and n both even], **is false for real polygons**: a pentagon and a 9-gon link 9 > 8 times (also 11 > 10 at n = 11 and
 13 > 12 at n = 13). Addendum 26 had already shown that it fails for sign patterns. (4) **A heptagon and an m-gon link at most ⌊3m/2⌋ times** (Theorem 42.5, computer-assisted, from Addendum 38), sharp on S³ for
 m = 4, 6, 8. With the published bounds and lk's additivity under cutting a polygon into pieces, **(B) holds whenever one polygon has
-3, 4, 5, 6, 7, 8, 10 or 12 edges** (Corollary 42.6); the smallest open pair is (9,9). This also corrects Addendum 41, which listed far fewer cases (§5).
+3, 4, 5, 6, 7, 8, 10 or 12 edges** (Corollary 42.6); the smallest open pair is (9,9) *(on S³; in ℝ³ every pair is settled by Theorem
+43.1 of the forty-third addendum, [n4-stick-link-quarter/](../n4-stick-link-quarter/README.md))*. This also corrects Addendum 41, which listed far fewer cases (§5).
 
 ## 1. Setting
 
@@ -108,7 +109,7 @@ from A (checked exactly). The upper bound n is Theorem 26.4(b). ∎
 
 How the polygons were found: batch 61's referee found the (5,9) pair by hill climbing; for every n (including a new 9-gon) this pentagon was fixed
 and closed walks of each length were maximised over 160 rational sample points by max-plus matrix powers, the best walk of each length
-being reconstructed and checked exactly (P560). The values at n = 6, 7 are only the best found; the values for n ≥ 8 are exact by the
+being reconstructed and checked exactly (P560). The values at n = 6, 7 are only the best found *(note, 2026-12-19: at n = 6 the value 6 equals the upper bound n, so it is exact too)*; the values for n ≥ 8 are exact by the
 upper bound. A has its five vertices in convex position (a triangular bipyramid with equator v₁v₂v₃ and apexes v₄, v₅), and its only
 edge that is not on the hull is the interior diagonal v₄v₅ (by Lemma 42.2(b), linking more than n times would need such a chord;
 for a pentagon |lk| ≤ n anyway, by Theorem 26.4(b)).
@@ -119,7 +120,7 @@ it to be read for real polygons only. It fails for real polygons too: a pentagon
 at m = 13).
 
 *Not claimed.* Whether a pentagon and an n-gon can link n times for every n ≥ 8; whether odd polygons with m ≥ 7 sides can link more
-than ⌊m/2⌋/2 per edge of the other polygon; any exact maximum beyond the cases stated.
+than ⌊m/2⌋/2 per edge of the other polygon *(answered in ℝ³, negatively, by Theorem 43.1 of the forty-third addendum)*; any exact maximum beyond the cases stated.
 
 ## 4. Link types
 
@@ -161,7 +162,9 @@ for a triangle ⌊m/2⌋ (Theorem 25.4), a quadrilateral and a pentagon m (Theor
 ⌊3m/2⌋ (Theorem 42.5) and an octagon 2m (Theorem 26.4), **the two-polygon bound (B), |lk(c, −c′)| ≤ LL′/4, holds whenever L or L′ is
 in {3, 4, 5, 6, 7, 8, 10, 12}** (L = 10: a pentagon and a heptagon give m + ⌊3m/2⌋ ≤ 10m/4; L = 12: two
 heptagons give 2⌊3m/2⌋ ≤ 3m). The cases L ∈ {3, 4, 5, 6, 8} were already implied by Addenda 25–26; L = 7, 10, 12 are new. The smallest open pair is
-(9, 9). Splitting either polygon in every way and combining all published bounds (including Theorem 25.7 for small m and the SAT values)
+(9, 9). *(Note, 2026-12-19: this refers to (B) on S³. For polygons in ℝ³, i.e. c and −c′ in one open hemisphere, every pair, (9,9)
+included, is settled by Theorem 43.1 of the forty-third addendum ([n4-stick-link-quarter/](../n4-stick-link-quarter/README.md)),
+|lk| ≤ ½·min(⌊L/2⌋n, L⌊n/2⌋); in particular two 9-gons in ℝ³ link at most 18 times.)* Splitting either polygon in every way and combining all published bounds (including Theorem 25.7 for small m and the SAT values)
 gives no further pair (checked for L, m ≤ 40 by the batch-64 referee).
 
 ## 6. Literature (P565, as far as we could check)

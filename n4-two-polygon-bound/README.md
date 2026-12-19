@@ -229,6 +229,10 @@ lk(c, −c′) = lk(c, d). Corollary 41.8 and Proposition 41.9 give
 
     |lk(c, d)| ≤ 3mn/8,   and   |lk(c, d)| ≤ 31mn/98 if m, n ≥ 8.
 
+*(Note, 2026-12-19: in ℝ³ this is superseded by Theorem 43.1 of the forty-third addendum, |lk(c, d)| ≤ ½·min(⌊m/2⌋n, m⌊n/2⌋) ≤ mn/4
+([n4-stick-link-quarter/](../n4-stick-link-quarter/README.md)), which also settles the one-hemisphere case of (B) mentioned in §3. On
+S³, Corollary 41.8 and Proposition 41.9 remain the best general bounds we have.)*
+
 **Literature** (P524, P532; batch 55 Item 4 and finding E7). The elementary bound is |lk| ≤ mn/2 (in a generic projection two sticks
 of different components cross at most once, and lk is half the signed crossing count). Hsu ("On relating linking number and stick
 number", CSUSB REU report, 2014, https://reuatcsusb.github.io/papers/2014/Hsu14.pdf) proves lk < mn/2 and states mn/4 as an open goal;

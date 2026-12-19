@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-19, forty-third addendum): two polygons in ℝ³ link at most mn/4 times.** For disjoint polygons in ℝ³ with L and n
+> edges, twice the linking number is the signed count of crossings of one polygon with the "double wedges" at the vertices of the
+> other (the polygonal form of a tangent-line formula of Pohl and Montesinos–Nuño). Hence |lk| ≤ ½·min(⌊L/2⌋n, L⌊n/2⌋) ≤ Ln/4, and
+> every two-component stick link with m and n sticks has |lk| ≤ mn/4; the 1/4 cannot be lowered (the literature we found has only
+> mn/2, and Hsu 2014 names mn/4 as a goal). On S³ the same bound holds for lk(A,B) − lk(A,−B). That gives the two-polygon bound (B)
+> in some cases, but not in general: (B), and with it the constant 1/8, remain open, and (9,9) is still the smallest open pair on S³.
+> Cold-reviewed, literature-checked, write-up reviewed. See [n4-stick-link-quarter/](n4-stick-link-quarter/README.md).
+
 > **New (2026-12-19, forty-second addendum): short polygons.** A quadrilateral and an n-gon in ℝ³ link at most n − 1 times, attained
 > for every n ≥ 3 (Theorem 42.1, proved by hand; answers a question of Hsu 2014). A heptagon and an m-gon link at most ⌊3m/2⌋ times
 > (Theorem 42.5, computer-assisted, from the thirty-eighth addendum). The pentagon bound n is attained in ℝ³ for 8 ≤ n ≤ 13, and the

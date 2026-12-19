@@ -1,0 +1,12 @@
+T1 R^3: 2994 valid pairs, 1224 with lk != 0; identity 2lk = sum c_ij held in all (global sign {1}); bound/refinement violations 0
+T2 S^3: 1499 valid pairs, 667 with lk(A,B) - lk(A,aB) != 0, 93 with lk(A,B), lk(A,aB) of the same strict sign; identity held in all (global sign {1}); Theorem 43.5 violations 0
+T3 (5,9) example: lk 9, sum c_ij 18, crossings 36 (refinement: 4|lk| <= crossings: True), bound 9, max column 2
+T3 pentagon family n=6: |lk| 6, bound 6, attained True, max column 2, crossings 24 = 4|lk|: True
+T3 pentagon family n=7: |lk| 6, bound 7, attained False, max column 2, crossings 28 = 4|lk|: False
+T3 pentagon family n=8: |lk| 8, bound 8, attained True, max column 2, crossings 32 = 4|lk|: True
+T3 pentagon family n=9: |lk| 9, bound 9, attained True, max column 2, crossings 36 = 4|lk|: True
+T3 pentagon family n=10: |lk| 10, bound 10, attained True, max column 2, crossings 40 = 4|lk|: True
+T3 pentagon family n=11: |lk| 11, bound 11, attained True, max column 2, crossings 44 = 4|lk|: True
+T3 pentagon family n=12: |lk| 12, bound 12, attained True, max column 2, crossings 48 = 4|lk|: True
+T3 pentagon family n=13: |lk| 13, bound 13, attained True, max column 2, crossings 52 = 4|lk|: True
+ALL CHECKS PASSED

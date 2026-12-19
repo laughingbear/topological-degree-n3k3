@@ -1,0 +1,6 @@
+R3 L=6 n=7: best lk=8 (recheck 8) ThmA/R bound=9.0 (B)=10.5
+R3 L=7 n=7: best lk=9 (recheck 9) ThmA/R bound=10.5 (B)=12.25
+R3 L=8 n=8: best lk=9 (recheck 9) ThmA/R bound=16.0 (B)=16.0
+S3 L=9 n=9: best lk=9 (recheck 9) ThmA/R bound=18.0 (B)=20.25 lk(A,aB)=4
+S3 L=6 n=6: best lk=5 (recheck 5) ThmA/R bound=9.0 (B)=9.0 lk(A,aB)=0
+Terminated
