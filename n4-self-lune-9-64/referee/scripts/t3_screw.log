@@ -1,0 +1,516 @@
+screw(2,1)     V= 7 x=   2 y=   1 z=  -3 wt=  12 a=  10.0 b=   7.0 | (Ia)   -8.0 (Ib)   -3.0 (II)    4.0 (III)    1.0 | ThB x-V2/4-wt/4  -13.25 | Terr (0, 0, -1.0) maxB 2
+      prediction ab=2  z~-3.0  wt/2~7.5
+screw(3,1)     V= 7 x=   4 y=   0 z=   1 wt=  -3 a=  17.0 b=   0.0 | (Ia)   -9.0 (Ib)  -10.0 (II)    5.0 (III)   -6.5 | ThB x-V2/4-wt/4   -7.50 | Terr (0, 0, -0.5) maxB 0
+      prediction ab=3  z~-1.0  wt/2~2.5
+screw(3,2)     V= 7 x=   6 y=   3 z=  -2 wt=   1 a=  17.0 b=   0.0 | (Ia)  -11.0 (Ib)   -3.0 (II)    5.0 (III)   -0.5 | ThB x-V2/4-wt/4   -6.50 | Terr (0, 0, 0.5) maxB 0
+      prediction ab=6  z~-2.0  wt/2~1.5
+screw(2,1)     V= 8 x=   2 y=   1 z=  -4 wt=  20 a=  10.0 b=  12.0 | (Ia)   -8.0 (Ib)   -2.0 (II)    4.0 (III)    1.0 | ThB x-V2/4-wt/4  -19.00 | Terr (0, 0, -1.0) maxB 3
+      prediction ab=2  z~-4.0  wt/2~12.0
+screw(3,1)     V= 8 x=   2 y=   1 z=  -2 wt=   1 a=  16.0 b=   7.0 | (Ia)  -14.0 (Ib)  -10.0 (II)   -9.0 (III)  -12.5 | ThB x-V2/4-wt/4  -14.25 | Terr (-1, 0, 1.5) maxB 3
+      prediction ab=3  z~-2.0  wt/2~6.0
+screw(3,2)     V= 8 x=   6 y=   1 z=  -4 wt=   6 a=  23.0 b=   4.0 | (Ia)  -13.0 (Ib)   -7.0 (II)    6.0 (III)   -2.0 | ThB x-V2/4-wt/4  -11.50 | Terr (2, 0, 0.0) maxB 1
+      prediction ab=6  z~-4.0  wt/2~4.0
+screw(2,1)     V= 9 x=   2 y=   1 z=  -5 wt=  27 a=  13.0 b=  18.0 | (Ia)  -11.0 (Ib)   -4.0 (II)    1.0 (III)   -0.5 | ThB x-V2/4-wt/4  -25.00 | Terr (-1, 0, 1.5) maxB 4
+      prediction ab=2  z~-5.0  wt/2~17.5
+screw(3,1)     V= 9 x=   6 y=  -2 z=   3 wt= -14 a=  23.0 b=   9.0 | (Ia)   -7.0 (Ib)  -14.0 (II)    2.0 (III)   -6.0 | ThB x-V2/4-wt/4  -10.75 | Terr (0, 0, 0.0) maxB 2
+      prediction ab=3  z~-3.0  wt/2~10.5
+screw(3,2)     V= 9 x=   6 y=   3 z=  -6 wt=  12 a=  23.0 b=   9.0 | (Ia)  -17.0 (Ib)   -5.0 (II)    6.0 (III)    0.0 | ThB x-V2/4-wt/4  -17.25 | Terr (0, 0, 0.0) maxB 2
+      prediction ab=6  z~-6.0  wt/2~7.5
+screw(4,1)     V= 9 x=   4 y=   2 z=  -1 wt=   7 a=  32.0 b=   0.0 | (Ia)  -28.0 (Ib)  -23.0 (II)    9.0 (III)  -15.5 | ThB x-V2/4-wt/4  -18.00 | Terr (-2, 0, -0.5) maxB 0
+      prediction ab=4  z~-1.0  wt/2~3.5
+screw(4,2)     V= 9 x=   8 y=  -5 z=  -2 wt=   4 a=  28.0 b=   0.0 | (Ia)   -2.0 (Ib)  -10.0 (II)    8.0 (III)   -8.0 | ThB x-V2/4-wt/4  -13.25 | Terr (1, 0, -1.0) maxB 0
+      prediction ab=8  z~-2.0  wt/2~2.5
+screw(4,3)     V= 9 x=  12 y=   8 z=  -3 wt=   2 a=  30.0 b=   0.0 | (Ia)  -22.0 (Ib)   -3.0 (II)    8.0 (III)    0.0 | ThB x-V2/4-wt/4   -8.75 | Terr (0, 0, 0.0) maxB 0
+      prediction ab=12  z~-3.0  wt/2~1.5
+screw(2,1)     V=10 x=   2 y=   1 z=  -6 wt=  42 a=  14.0 b=  25.0 | (Ia)  -12.0 (Ib)   -4.0 (II)    4.0 (III)    1.0 | ThB x-V2/4-wt/4  -33.50 | Terr (-1, 0, 0.0) maxB 5
+      prediction ab=2  z~-6.0  wt/2~24.0
+screw(3,1)     V=10 x=   2 y=   1 z=  -4 wt=  17 a=  24.0 b=  19.0 | (Ia)  -22.0 (Ib)  -16.0 (II)  -13.0 (III)  -15.5 | ThB x-V2/4-wt/4  -27.25 | Terr (-1, 0, 2.5) maxB 5
+      prediction ab=3  z~-4.0  wt/2~16.0
+screw(3,2)     V=10 x=   6 y=   3 z=  -8 wt=  19 a=  24.0 b=  15.0 | (Ia)  -18.0 (Ib)   -4.0 (II)    5.0 (III)   -0.5 | ThB x-V2/4-wt/4  -23.75 | Terr (1, 0, -0.5) maxB 3
+      prediction ab=6  z~-8.0  wt/2~12.0
+screw(4,1)     V=10 x=   4 y=   1 z=  -2 wt=  12 a=  23.0 b=  15.0 | (Ia)  -17.0 (Ib)  -13.0 (II)  -14.0 (III)  -20.0 | ThB x-V2/4-wt/4  -24.00 | Terr (2, 0, -2.0) maxB 5
+      prediction ab=4  z~-2.0  wt/2~8.0
+screw(4,3)     V=10 x=  12 y=   8 z=  -6 wt=   5 a=  34.0 b=   5.0 | (Ia)  -26.0 (Ib)   -4.0 (II)    7.0 (III)   -0.5 | ThB x-V2/4-wt/4  -14.25 | Terr (1, 0, -0.5) maxB 1
+      prediction ab=12  z~-6.0  wt/2~4.0
+screw(2,1)     V=11 x=   2 y=   2 z=  -7 wt=  53 a=  15.0 b=  33.0 | (Ia)  -15.0 (Ib)   -4.0 (II)    1.0 (III)    0.5 | ThB x-V2/4-wt/4  -41.50 | Terr (-2, 0, 1.5) maxB 6
+      prediction ab=2  z~-7.0  wt/2~31.5
+screw(3,1)     V=11 x=   8 y=   0 z=   5 wt= -39 a=  26.0 b=  22.0 | (Ia)  -10.0 (Ib)  -15.0 (II)    5.0 (III)   -6.5 | ThB x-V2/4-wt/4  -12.50 | Terr (-2, 0, 1.5) maxB 4
+      prediction ab=3  z~-5.0  wt/2~22.5
+screw(3,2)     V=11 x=   6 y=   4 z= -10 wt=  28 a=  26.0 b=  22.0 | (Ia)  -22.0 (Ib)   -4.0 (II)    4.0 (III)    0.0 | ThB x-V2/4-wt/4  -31.25 | Terr (-1, 0, 1.0) maxB 4
+      prediction ab=6  z~-10.0  wt/2~17.5
+screw(4,1)     V=11 x=   4 y=   2 z=  -3 wt= -20 a=  14.0 b=  33.0 | (Ia)  -10.0 (Ib)   -3.0 (II)  -52.0 (III)  -22.0 | ThB x-V2/4-wt/4  -21.25 | Terr (1, 0, -3.0) maxB 6
+      prediction ab=4  z~-3.0  wt/2~13.5
+screw(4,2)     V=11 x=   8 y=  -6 z=  -6 wt=  15 a=  43.0 b=  11.0 | (Ia)  -15.0 (Ib)  -21.0 (II)    5.0 (III)  -10.5 | ThB x-V2/4-wt/4  -26.00 | Terr (-1, 0, 1.5) maxB 2
+      prediction ab=8  z~-6.0  wt/2~10.5
+screw(4,3)     V=11 x=  12 y=   9 z=  -9 wt=  12 a=  38.0 b=  11.0 | (Ia)  -32.0 (Ib)   -5.0 (II)    8.0 (III)    1.0 | ThB x-V2/4-wt/4  -21.25 | Terr (-1, 0, 0.0) maxB 2
+      prediction ab=12  z~-9.0  wt/2~7.5
+screw(5,1)     V=11 x=   6 y=  -2 z=   1 wt=  -8 a=  50.0 b=   0.0 | (Ia)  -34.0 (Ib)  -39.0 (II)   10.0 (III)  -30.0 | ThB x-V2/4-wt/4  -22.25 | Terr (2, 0, 0.0) maxB 0
+      prediction ab=5  z~-1.0  wt/2~4.5
+screw(5,2)     V=11 x=  10 y=   8 z=  -2 wt=   6 a=  51.0 b=   0.0 | (Ia)  -47.0 (Ib)  -29.0 (II)   10.0 (III)  -19.0 | ThB x-V2/4-wt/4  -21.75 | Terr (-2, 0, -1.0) maxB 0
+      prediction ab=10  z~-2.0  wt/2~3.5
+screw(5,3)     V=11 x=   4 y=  12 z=  -3 wt=   4 a=  50.0 b=   0.0 | (Ia)  -34.0 (Ib)  -39.0 (II)   10.0 (III)  -20.0 | ThB x-V2/4-wt/4  -27.25 | Terr (-2, 0, 0.0) maxB 0
+      prediction ab=15  z~-3.0  wt/2~2.5
+screw(5,4)     V=11 x=  20 y=  14 z=  -4 wt=   4 a=  49.0 b=   0.0 | (Ia)  -37.0 (Ib)   -5.0 (II)   12.0 (III)    0.0 | ThB x-V2/4-wt/4  -11.25 | Terr (1, 0, -1.0) maxB 0
+      prediction ab=20  z~-4.0  wt/2~1.5
+screw(2,1)     V=12 x=   2 y=  -1 z=  -8 wt=  72 a=  18.0 b=  42.0 | (Ia)  -12.0 (Ib)   -6.0 (II)    4.0 (III)    1.0 | ThB x-V2/4-wt/4  -52.00 | Terr (2, 0, -1.0) maxB 7
+      prediction ab=2  z~-8.0  wt/2~40.0
+screw(3,1)     V=12 x=   2 y=   2 z=  -6 wt=  40 a=  24.0 b=  33.0 | (Ia)  -24.0 (Ib)  -14.0 (II)  -14.0 (III)  -18.0 | ThB x-V2/4-wt/4  -44.00 | Terr (-2, 0, 2.0) maxB 7
+      prediction ab=3  z~-6.0  wt/2~30.0
+screw(3,2)     V=12 x=   6 y=   2 z= -12 wt=  42 a=  27.0 b=  30.0 | (Ia)  -19.0 (Ib)   -3.0 (II)    6.0 (III)   -1.0 | ThB x-V2/4-wt/4  -40.50 | Terr (2, 0, -1.0) maxB 5
+      prediction ab=6  z~-12.0  wt/2~24.0
+screw(4,1)     V=12 x=   4 y=   1 z=  -4 wt=  30 a=  18.0 b=  42.0 | (Ia)  -12.0 (Ib)   -6.0 (II)  -46.0 (III)  -26.0 | ThB x-V2/4-wt/4  -39.50 | Terr (2, 0, 0.0) maxB 7
+      prediction ab=4  z~-4.0  wt/2~20.0
+screw(4,3)     V=12 x=  12 y=   8 z= -12 wt=  20 a=  42.0 b=  18.0 | (Ia)  -34.0 (Ib)   -6.0 (II)    8.0 (III)    0.0 | ThB x-V2/4-wt/4  -29.00 | Terr (0, 0, 0.0) maxB 3
+      prediction ab=12  z~-12.0  wt/2~12.0
+screw(5,1)     V=12 x=   0 y=   0 z=  -2 wt=  11 a=  35.0 b=  24.0 | (Ia)  -35.0 (Ib)  -33.0 (II)  -33.0 (III)  -44.5 | ThB x-V2/4-wt/4  -38.75 | Terr (4, 0, -1.5) maxB 7
+      prediction ab=5  z~-2.0  wt/2~10.0
+screw(5,2)     V=12 x=  10 y=   6 z=  -4 wt=  12 a=  52.0 b=   6.0 | (Ia)  -44.0 (Ib)  -28.0 (II)    8.0 (III)  -24.0 | ThB x-V2/4-wt/4  -29.00 | Terr (0, 0, 0.0) maxB 1
+      prediction ab=10  z~-4.0  wt/2~8.0
+screw(5,3)     V=12 x=  10 y=  10 z=  -6 wt=  15 a=  40.0 b=  17.0 | (Ia)  -40.0 (Ib)  -14.0 (II)   -7.0 (III)  -14.5 | ThB x-V2/4-wt/4  -29.75 | Terr (0, 0, 0.5) maxB 3
+      prediction ab=15  z~-6.0  wt/2~6.0
+screw(5,4)     V=12 x=  20 y=  17 z=  -8 wt=   5 a=  54.0 b=   6.0 | (Ia)  -48.0 (Ib)   -6.0 (II)    9.0 (III)    1.5 | ThB x-V2/4-wt/4  -17.25 | Terr (-1, 0, -0.5) maxB 1
+      prediction ab=20  z~-8.0  wt/2~4.0
+screw(2,1)     V=13 x=   2 y=   0 z=  -9 wt=  89 a=  17.0 b=  52.0 | (Ia)  -13.0 (Ib)   -4.0 (II)    3.0 (III)   -0.5 | ThB x-V2/4-wt/4  -62.50 | Terr (0, 0, 0.5) maxB 8
+      prediction ab=2  z~-9.0  wt/2~49.5
+screw(3,1)     V=13 x=  10 y=  -3 z=   7 wt= -68 a=  33.0 b=  39.0 | (Ia)   -7.0 (Ib)  -20.0 (II)    4.0 (III)   -4.0 | ThB x-V2/4-wt/4  -15.25 | Terr (1, 0, 1.0) maxB 6
+      prediction ab=3  z~-7.0  wt/2~38.5
+screw(3,2)     V=13 x=   6 y=   4 z= -14 wt=  56 a=  33.0 b=  39.0 | (Ia)  -29.0 (Ib)   -7.0 (II)    6.0 (III)    1.0 | ThB x-V2/4-wt/4  -50.25 | Terr (-1, 0, 0.0) maxB 6
+      prediction ab=6  z~-14.0  wt/2~31.5
+screw(4,1)     V=13 x=   4 y=   0 z=  -5 wt=  45 a=  21.0 b=  52.0 | (Ia)  -13.0 (Ib)   -8.0 (II)  -49.0 (III)  -28.5 | ThB x-V2/4-wt/4  -49.50 | Terr (3, 0, -0.5) maxB 8
+      prediction ab=4  z~-5.0  wt/2~27.5
+screw(4,2)     V=13 x=   8 y=  -6 z= -10 wt=  39 a=  46.0 b=  26.0 | (Ia)  -18.0 (Ib)  -20.0 (II)    7.0 (III)  -11.5 | ThB x-V2/4-wt/4  -44.00 | Terr (-1, 0, -1.5) maxB 4
+      prediction ab=8  z~-10.0  wt/2~22.5
+screw(4,3)     V=13 x=  12 y=   9 z= -15 wt=  31 a=  44.0 b=  26.0 | (Ia)  -38.0 (Ib)   -5.0 (II)    9.0 (III)    1.5 | ThB x-V2/4-wt/4  -38.00 | Terr (0, 0, -1.5) maxB 4
+      prediction ab=12  z~-15.0  wt/2~17.5
+screw(5,1)     V=13 x=   8 y=  -4 z=   3 wt= -27 a=  32.0 b=  39.0 | (Ia)   -8.0 (Ib)  -19.0 (II)  -45.0 (III)  -33.5 | ThB x-V2/4-wt/4  -27.50 | Terr (4, 0, -1.5) maxB 6
+      prediction ab=5  z~-3.0  wt/2~16.5
+screw(5,2)     V=13 x=  10 y=   7 z=  -6 wt= -31 a=  35.0 b=  39.0 | (Ia)  -29.0 (Ib)   -9.0 (II)  -59.0 (III)  -20.5 | ThB x-V2/4-wt/4  -24.50 | Terr (1, 0, -1.5) maxB 6
+      prediction ab=10  z~-6.0  wt/2~13.5
+screw(5,3)     V=13 x=   2 y=  11 z=  -9 wt=  17 a=  60.0 b=  13.0 | (Ia)  -42.0 (Ib)  -47.0 (II)    9.0 (III)  -25.5 | ThB x-V2/4-wt/4  -44.50 | Terr (1, 0, -1.5) maxB 2
+      prediction ab=15  z~-9.0  wt/2~10.5
+screw(5,4)     V=13 x=  20 y=  16 z= -12 wt=  13 a=  56.0 b=  13.0 | (Ia)  -48.0 (Ib)   -4.0 (II)   11.0 (III)    1.5 | ThB x-V2/4-wt/4  -25.50 | Terr (-1, 0, -0.5) maxB 2
+      prediction ab=20  z~-12.0  wt/2~7.5
+screw(6,1)     V=13 x=   6 y=   3 z=  -1 wt=   8 a=  70.0 b=   0.0 | (Ia)  -64.0 (Ib)  -57.0 (II)   10.0 (III)  -50.0 | ThB x-V2/4-wt/4  -38.25 | Terr (-3, 0, 1.0) maxB 0
+      prediction ab=6  z~-1.0  wt/2~5.5
+screw(6,2)     V=13 x=  14 y=   8 z=   2 wt=  -4 a=  69.0 b=   0.0 | (Ia)  -57.0 (Ib)  -43.0 (II)    8.0 (III)  -37.0 | ThB x-V2/4-wt/4  -27.25 | Terr (-1, 0, -2.0) maxB 0
+      prediction ab=12  z~-2.0  wt/2~4.5
+screw(6,3)     V=13 x=  18 y= -13 z=  -3 wt=   4 a=  74.0 b=   0.0 | (Ia)  -12.0 (Ib)  -35.0 (II)   10.0 (III)  -26.0 | ThB x-V2/4-wt/4  -25.25 | Terr (-1, 0, 1.0) maxB 0
+      prediction ab=18  z~-3.0  wt/2~3.5
+screw(6,4)     V=13 x=  24 y=   6 z=  -4 wt=   2 a=  70.0 b=   0.0 | (Ia)  -34.0 (Ib)  -18.0 (II)   10.0 (III)  -26.0 | ThB x-V2/4-wt/4  -18.75 | Terr (-1, 0, 1.0) maxB 0
+      prediction ab=24  z~-4.0  wt/2~2.5
+screw(6,5)     V=13 x=  30 y=  25 z=  -5 wt=   3 a=  68.0 b=   0.0 | (Ia)  -58.0 (Ib)   -3.0 (II)   13.0 (III)    1.5 | ThB x-V2/4-wt/4  -13.00 | Terr (-1, 0, -0.5) maxB 0
+      prediction ab=30  z~-5.0  wt/2~1.5
+screw(2,1)     V=14 x=   2 y=   2 z= -10 wt= 106 a=  20.0 b=  63.0 | (Ia)  -20.0 (Ib)   -6.0 (II)    0.0 (III)    0.0 | ThB x-V2/4-wt/4  -73.50 | Terr (-1, 0, 1.0) maxB 9
+      prediction ab=2  z~-10.0  wt/2~60.0
+screw(3,1)     V=14 x=   2 y=   3 z=  -8 wt=  77 a=  25.0 b=  59.0 | (Ia)  -23.0 (Ib)  -13.0 (II)  -25.0 (III)  -17.5 | ThB x-V2/4-wt/4  -66.25 | Terr (-3, 0, 0.5) maxB 9
+      prediction ab=3  z~-8.0  wt/2~48.0
+screw(3,2)     V=14 x=   6 y=   3 z= -16 wt=  69 a=  32.0 b=  49.0 | (Ia)  -26.0 (Ib)   -4.0 (II)    3.0 (III)   -1.5 | ThB x-V2/4-wt/4  -60.25 | Terr (0, 0, 1.5) maxB 7
+      prediction ab=6  z~-16.0  wt/2~40.0
+screw(4,1)     V=14 x=   4 y=   1 z=  -6 wt=   2 a=  19.0 b=  63.0 | (Ia)  -13.0 (Ib)   -5.0 (II) -112.0 (III)  -59.0 | ThB x-V2/4-wt/4  -45.50 | Terr (1, 0, 2.0) maxB 9
+      prediction ab=4  z~-6.0  wt/2~36.0
+screw(4,3)     V=14 x=  12 y=   8 z= -18 wt=  41 a=  48.0 b=  35.0 | (Ia)  -40.0 (Ib)   -6.0 (II)    7.0 (III)   -0.5 | ThB x-V2/4-wt/4  -47.25 | Terr (1, 0, -0.5) maxB 5
+      prediction ab=12  z~-18.0  wt/2~24.0
+screw(5,1)     V=14 x=   4 y=   3 z=  -4 wt= -22 a=  27.0 b=  54.0 | (Ia)  -25.0 (Ib)  -15.0 (II)  -94.0 (III)  -51.0 | ThB x-V2/4-wt/4  -39.50 | Terr (1, 0, -2.0) maxB 9
+      prediction ab=5  z~-4.0  wt/2~24.0
+screw(5,2)     V=14 x=  10 y=   6 z=  -8 wt=  37 a=  50.0 b=  36.0 | (Ia)  -42.0 (Ib)  -22.0 (II)  -19.0 (III)  -26.5 | ThB x-V2/4-wt/4  -48.25 | Terr (2, 0, -3.5) maxB 7
+      prediction ab=10  z~-8.0  wt/2~20.0
+screw(5,3)     V=14 x=  10 y=   9 z= -11 wt=  23 a=  55.0 b=  30.0 | (Ia)  -53.0 (Ib)  -24.0 (II)  -15.0 (III)  -24.5 | ThB x-V2/4-wt/4  -44.75 | Terr (1, 0, 1.5) maxB 5
+      prediction ab=15  z~-12.0  wt/2~16.0
+screw(5,4)     V=14 x=  20 y=  16 z= -16 wt=  18 a=  66.0 b=  21.0 | (Ia)  -58.0 (Ib)  -10.0 (II)    8.0 (III)    0.0 | ThB x-V2/4-wt/4  -33.50 | Terr (0, 0, 0.0) maxB 3
+      prediction ab=20  z~-16.0  wt/2~12.0
+screw(6,1)     V=14 x=   6 y=   3 z=  -2 wt=  16 a=  51.0 b=  34.0 | (Ia)  -45.0 (Ib)  -37.0 (II)  -48.0 (III)  -56.0 | ThB x-V2/4-wt/4  -47.00 | Terr (-3, 0, 3.0) maxB 9
+      prediction ab=6  z~-2.0  wt/2~12.0
+screw(6,3)     V=14 x=  18 y= -16 z=  -6 wt=  14 a=  78.0 b=   7.0 | (Ia)  -10.0 (Ib)  -36.0 (II)   12.0 (III)  -24.0 | ThB x-V2/4-wt/4  -34.50 | Terr (3, 0, -3.0) maxB 1
+      prediction ab=18  z~-6.0  wt/2~8.0
+screw(6,5)     V=14 x=  30 y=  23 z= -10 wt=   6 a=  76.0 b=   7.0 | (Ia)  -62.0 (Ib)   -6.0 (II)   12.0 (III)   -1.0 | ThB x-V2/4-wt/4  -20.50 | Terr (1, 0, 0.0) maxB 1
+      prediction ab=30  z~-10.0  wt/2~4.0
+screw(2,1)     V=15 x=   2 y=  -1 z= -11 wt= 130 a=  22.0 b=  75.0 | (Ia)  -16.0 (Ib)   -7.0 (II)    2.0 (III)    0.0 | ThB x-V2/4-wt/4  -86.75 | Terr (2, 0, 0.0) maxB 10
+      prediction ab=2  z~-11.0  wt/2~71.5
+screw(3,1)     V=15 x=  12 y=  -1 z=   9 wt=-105 a=  38.0 b=  60.0 | (Ia)  -12.0 (Ib)  -23.0 (II)    3.0 (III)   -6.5 | ThB x-V2/4-wt/4  -18.00 | Terr (-1, 0, 0.5) maxB 8
+      prediction ab=3  z~-9.0  wt/2~58.5
+screw(3,2)     V=15 x=   6 y=   2 z= -18 wt=  88 a=  37.0 b=  60.0 | (Ia)  -29.0 (Ib)   -7.0 (II)    4.0 (III)   -2.0 | ThB x-V2/4-wt/4  -72.25 | Terr (2, 0, 0.0) maxB 8
+      prediction ab=6  z~-18.0  wt/2~49.5
+screw(4,1)     V=15 x=   4 y=   0 z=  -7 wt=  42 a=  21.0 b=  75.0 | (Ia)  -13.0 (Ib)   -6.0 (II)  -94.0 (III)  -51.0 | ThB x-V2/4-wt/4  -62.75 | Terr (3, 0, 0.0) maxB 10
+      prediction ab=4  z~-7.0  wt/2~45.5
+screw(4,2)     V=15 x=   8 y= -10 z= -14 wt=  67 a=  53.0 b=  45.0 | (Ia)  -17.0 (Ib)  -23.0 (II)    5.0 (III)  -10.5 | ThB x-V2/4-wt/4  -65.00 | Terr (1, 0, -0.5) maxB 6
+      prediction ab=8  z~-14.0  wt/2~38.5
+screw(4,3)     V=15 x=  12 y=   6 z= -21 wt=  56 a=  54.0 b=  45.0 | (Ia)  -42.0 (Ib)   -9.0 (II)    8.0 (III)   -2.0 | ThB x-V2/4-wt/4  -58.25 | Terr (2, 0, 0.0) maxB 6
+      prediction ab=12  z~-21.0  wt/2~31.5
+screw(5,1)     V=15 x=  10 y=  -2 z=   5 wt= -52 a=  37.0 b=  60.0 | (Ia)  -13.0 (Ib)  -22.0 (II)  -58.0 (III)  -42.0 | ThB x-V2/4-wt/4  -33.25 | Terr (0, 0, -2.0) maxB 8
+      prediction ab=5  z~-5.0  wt/2~32.5
+screw(5,2)     V=15 x=  10 y=   7 z= -10 wt=  46 a=  40.0 b=  60.0 | (Ia)  -34.0 (Ib)  -10.0 (II)  -54.0 (III)  -30.0 | ThB x-V2/4-wt/4  -57.75 | Terr (1, 0, -1.0) maxB 8
+      prediction ab=10  z~-10.0  wt/2~27.5
+screw(5,3)     V=15 x=   0 y=  11 z= -15 wt=  37 a=  67.0 b=  30.0 | (Ia)  -45.0 (Ib)  -52.0 (II)    7.0 (III)  -30.5 | ThB x-V2/4-wt/4  -65.50 | Terr (1, 0, -0.5) maxB 4
+      prediction ab=15  z~-15.0  wt/2~22.5
+screw(5,4)     V=15 x=  20 y=  13 z= -20 wt=  32 a=  68.0 b=  30.0 | (Ia)  -54.0 (Ib)   -8.0 (II)   12.0 (III)   -1.0 | ThB x-V2/4-wt/4  -44.25 | Terr (3, 0, -2.0) maxB 4
+      prediction ab=20  z~-20.0  wt/2~17.5
+screw(6,1)     V=15 x=   6 y=   0 z=  -3 wt=  32 a=  26.0 b=  75.0 | (Ia)  -14.0 (Ib)  -11.0 (II) -112.0 (III)  -62.0 | ThB x-V2/4-wt/4  -58.25 | Terr (4, 0, -2.0) maxB 10
+      prediction ab=6  z~-3.0  wt/2~19.5
+screw(6,2)     V=15 x=  18 y=   6 z=   6 wt= -27 a=  82.0 b=  15.0 | (Ia)  -58.0 (Ib)  -52.0 (II)    9.0 (III)  -40.5 | ThB x-V2/4-wt/4  -31.50 | Terr (2, 0, -0.5) maxB 2
+      prediction ab=12  z~-6.0  wt/2~16.5
+screw(6,4)     V=15 x=  24 y=   4 z= -12 wt=  18 a=  81.0 b=  15.0 | (Ia)  -41.0 (Ib)  -21.0 (II)   12.0 (III)  -29.0 | ThB x-V2/4-wt/4  -36.75 | Terr (-1, 0, 0.0) maxB 2
+      prediction ab=24  z~-12.0  wt/2~10.5
+screw(6,5)     V=15 x=  30 y=  25 z= -15 wt=  12 a=  81.0 b=  15.0 | (Ia)  -71.0 (Ib)   -6.0 (II)   12.0 (III)    1.0 | ThB x-V2/4-wt/4  -29.25 | Terr (-1, 0, 0.0) maxB 2
+      prediction ab=30  z~-15.0  wt/2~7.5
+screw(7,1)     V=15 x=   8 y=   0 z=   1 wt=  -9 a= 101.0 b=   0.0 | (Ia)  -85.0 (Ib)  -86.0 (II)   11.0 (III)  -75.5 | ThB x-V2/4-wt/4  -46.00 | Terr (-2, 0, 0.5) maxB 0
+      prediction ab=7  z~-1.0  wt/2~6.5
+screw(7,2)     V=15 x=   6 y=  -6 z=   2 wt=  -5 a=  96.0 b=   0.0 | (Ia)  -72.0 (Ib)  -86.0 (II)    9.0 (III)  -71.5 | ThB x-V2/4-wt/4  -49.00 | Terr (-1, 0, -2.5) maxB 0
+      prediction ab=14  z~-2.0  wt/2~5.5
+screw(7,3)     V=15 x=   6 y=  16 z=  -3 wt=   6 a=  97.0 b=   0.0 | (Ia)  -77.0 (Ib)  -82.0 (II)   12.0 (III)  -59.0 | ThB x-V2/4-wt/4  -51.75 | Terr (-2, 0, 1.0) maxB 0
+      prediction ab=21  z~-3.0  wt/2~4.5
+screw(7,4)     V=15 x=   2 y= -17 z=   4 wt=  -6 a= 100.0 b=   0.0 | (Ia)  -62.0 (Ib) -100.0 (II)   14.0 (III)  -60.0 | ThB x-V2/4-wt/4  -52.75 | Terr (-4, 0, 0.0) maxB 0
+      prediction ab=28  z~-4.0  wt/2~3.5
+screw(7,5)     V=15 x=  20 y=  29 z=  -5 wt=   6 a= 100.0 b=   0.0 | (Ia)  -82.0 (Ib)  -55.0 (II)   16.0 (III)  -28.0 | ThB x-V2/4-wt/4  -37.75 | Terr (-1, 0, -1.0) maxB 0
+      prediction ab=35  z~-5.0  wt/2~2.5
+screw(7,6)     V=15 x=  42 y=  35 z=  -6 wt=   3 a=  97.0 b=   0.0 | (Ia)  -83.0 (Ib)   -7.0 (II)   15.0 (III)    0.5 | ThB x-V2/4-wt/4  -15.00 | Terr (0, 0, -0.5) maxB 0
+      prediction ab=42  z~-6.0  wt/2~1.5
+screw(2,1)     V=16 x=   2 y=   1 z= -12 wt= 154 a=  21.0 b=  88.0 | (Ia)  -19.0 (Ib)   -5.0 (II)    2.0 (III)    0.0 | ThB x-V2/4-wt/4 -100.50 | Terr (0, 0, 0.0) maxB 11
+      prediction ab=2  z~-12.0  wt/2~84.0
+screw(3,1)     V=16 x=   0 y=   3 z= -10 wt= 114 a=  36.0 b=  78.0 | (Ia)  -30.0 (Ib)  -26.0 (II)  -22.0 (III)  -24.0 | ThB x-V2/4-wt/4  -92.50 | Terr (-1, 0, -1.0) maxB 11
+      prediction ab=3  z~-10.0  wt/2~70.0
+screw(3,2)     V=16 x=   6 y=   4 z= -20 wt= 109 a=  40.0 b=  72.0 | (Ia)  -36.0 (Ib)   -8.0 (II)    5.0 (III)    0.5 | ThB x-V2/4-wt/4  -85.25 | Terr (0, 0, -0.5) maxB 9
+      prediction ab=6  z~-20.0  wt/2~60.0
+screw(4,1)     V=16 x=   4 y=   3 z=  -8 wt= 100 a=  27.0 b=  88.0 | (Ia)  -25.0 (Ib)  -11.0 (II)  -60.0 (III)  -31.0 | ThB x-V2/4-wt/4  -85.00 | Terr (0, 0, -1.0) maxB 11
+      prediction ab=4  z~-8.0  wt/2~56.0
+screw(4,3)     V=16 x=  12 y=   7 z= -24 wt=  73 a=  53.0 b=  56.0 | (Ia)  -43.0 (Ib)   -5.0 (II)    9.0 (III)   -0.5 | ThB x-V2/4-wt/4  -70.25 | Terr (1, 0, -0.5) maxB 7
+      prediction ab=12  z~-24.0  wt/2~40.0
+screw(5,1)     V=16 x=   2 y=   3 z=  -6 wt=  57 a=  26.0 b=  85.0 | (Ia)  -24.0 (Ib)  -16.0 (II) -101.0 (III)  -58.5 | ThB x-V2/4-wt/4  -76.25 | Terr (1, 0, -2.5) maxB 11
+      prediction ab=5  z~-6.0  wt/2~42.0
+screw(5,2)     V=16 x=  10 y=   6 z= -12 wt=  -1 a=  38.0 b=  72.0 | (Ia)  -30.0 (Ib)   -6.0 (II) -121.0 (III)  -63.5 | ThB x-V2/4-wt/4  -53.75 | Terr (0, 0, 0.5) maxB 9
+      prediction ab=10  z~-12.0  wt/2~36.0
+screw(5,3)     V=16 x=  12 y=  12 z= -18 wt=  39 a=  63.0 b=  49.0 | (Ia)  -63.0 (Ib)  -21.0 (II)  -23.0 (III)  -24.5 | ThB x-V2/4-wt/4  -61.75 | Terr (0, 0, 0.5) maxB 7
+      prediction ab=15  z~-18.0  wt/2~30.0
+screw(5,4)     V=16 x=  20 y=  17 z= -24 wt=  41 a=  72.0 b=  40.0 | (Ia)  -66.0 (Ib)   -8.0 (II)    9.0 (III)    1.5 | ThB x-V2/4-wt/4  -54.25 | Terr (-2, 0, 0.5) maxB 5
+      prediction ab=20  z~-24.0  wt/2~24.0
+screw(6,1)     V=16 x=   6 y=   5 z=  -4 wt=  49 a=  23.0 b=  88.0 | (Ia)  -21.0 (Ib)   -7.0 (II) -119.0 (III)  -60.5 | ThB x-V2/4-wt/4  -70.25 | Terr (-4, 0, 0.5) maxB 11
+      prediction ab=6  z~-4.0  wt/2~28.0
+screw(6,3)     V=16 x=  18 y= -19 z= -12 wt=  34 a=  87.0 b=  24.0 | (Ia)  -13.0 (Ib)  -39.0 (II)   10.0 (III)  -26.0 | ThB x-V2/4-wt/4  -54.50 | Terr (-1, 0, 1.0) maxB 3
+      prediction ab=18  z~-12.0  wt/2~20.0
+screw(6,5)     V=16 x=  30 y=  23 z= -20 wt=  19 a=  86.0 b=  24.0 | (Ia)  -72.0 (Ib)   -6.0 (II)   11.0 (III)   -1.5 | ThB x-V2/4-wt/4  -38.75 | Terr (2, 0, -0.5) maxB 3
+      prediction ab=30  z~-20.0  wt/2~12.0
+screw(7,1)     V=16 x=   0 y=   5 z=  -2 wt=   7 a=  65.0 b=  45.0 | (Ia)  -55.0 (Ib)  -63.0 (II)  -79.0 (III)  -91.5 | ThB x-V2/4-wt/4  -65.75 | Terr (-1, 0, 0.5) maxB 11
+      prediction ab=7  z~-2.0  wt/2~14.0
+screw(7,2)     V=16 x=  14 y=   9 z=  -4 wt=  21 a= 105.0 b=   8.0 | (Ia)  -95.0 (Ib)  -73.0 (II)   13.0 (III)  -62.5 | ThB x-V2/4-wt/4  -55.25 | Terr (-1, 0, -0.5) maxB 1
+      prediction ab=14  z~-4.0  wt/2~12.0
+screw(7,3)     V=16 x=  20 y=  15 z=  -6 wt=  15 a= 101.0 b=  15.0 | (Ia)  -91.0 (Ib)  -55.0 (II)   -3.0 (III)  -49.5 | ThB x-V2/4-wt/4  -47.75 | Terr (-1, 0, 2.5) maxB 3
+      prediction ab=21  z~-6.0  wt/2~10.0
+screw(7,4)     V=16 x=  28 y=  23 z=  -8 wt=  14 a= 106.0 b=   8.0 | (Ia)  -96.0 (Ib)  -42.0 (II)   14.0 (III)  -30.0 | ThB x-V2/4-wt/4  -39.50 | Terr (-1, 0, -1.0) maxB 1
+      prediction ab=28  z~-8.0  wt/2~8.0
+screw(7,5)     V=16 x=  30 y=  29 z= -10 wt=   5 a=  93.0 b=  19.0 | (Ia)  -91.0 (Ib)  -23.0 (II)  -13.0 (III)  -22.5 | ThB x-V2/4-wt/4  -35.25 | Terr (-1, 0, 1.5) maxB 3
+      prediction ab=35  z~-10.0  wt/2~6.0
+screw(7,6)     V=16 x=  42 y=  36 z= -12 wt=   6 a= 105.0 b=   8.0 | (Ia)  -93.0 (Ib)   -9.0 (II)   14.0 (III)    1.0 | ThB x-V2/4-wt/4  -23.50 | Terr (0, 0, -1.0) maxB 1
+      prediction ab=42  z~-12.0  wt/2~4.0
+screw(2,1)     V=17 x=   2 y=  -1 z= -13 wt= 184 a=  22.0 b= 102.0 | (Ia)  -16.0 (Ib)   -5.0 (II)    6.0 (III)    2.0 | ThB x-V2/4-wt/4 -116.25 | Terr (2, 0, -2.0) maxB 12
+      prediction ab=2  z~-13.0  wt/2~97.5
+screw(3,1)     V=17 x=  14 y=  -3 z=  11 wt=-155 a=  43.0 b=  85.0 | (Ia)   -9.0 (Ib)  -26.0 (II)    7.0 (III)   -2.5 | ThB x-V2/4-wt/4  -19.50 | Terr (1, 0, 2.5) maxB 10
+      prediction ab=3  z~-11.0  wt/2~82.5
+screw(3,2)     V=17 x=   6 y=   2 z= -22 wt= 133 a=  47.0 b=  85.0 | (Ia)  -39.0 (Ib)  -13.0 (II)    7.0 (III)   -0.5 | ThB x-V2/4-wt/4  -99.50 | Terr (1, 0, -0.5) maxB 10
+      prediction ab=6  z~-22.0  wt/2~71.5
+screw(4,1)     V=17 x=   4 y=   3 z=  -9 wt=  53 a=  24.0 b= 102.0 | (Ia)  -22.0 (Ib)   -7.0 (II) -133.0 (III)  -67.5 | ThB x-V2/4-wt/4  -81.50 | Terr (0, 0, -0.5) maxB 12
+      prediction ab=4  z~-9.0  wt/2~67.5
+screw(4,2)     V=17 x=   8 y= -11 z= -18 wt= 107 a=  58.0 b=  68.0 | (Ia)  -20.0 (Ib)  -24.0 (II)    7.0 (III)  -10.5 | ThB x-V2/4-wt/4  -91.00 | Terr (0, 0, -1.5) maxB 8
+      prediction ab=8  z~-18.0  wt/2~58.5
+screw(4,3)     V=17 x=  12 y=   7 z= -27 wt=  89 a=  60.0 b=  68.0 | (Ia)  -50.0 (Ib)   -9.0 (II)    7.0 (III)   -1.5 | ThB x-V2/4-wt/4  -82.50 | Terr (2, 0, -0.5) maxB 8
+      prediction ab=12  z~-27.0  wt/2~49.5
+screw(5,1)     V=17 x=  12 y=  -6 z=   7 wt= -92 a=  43.0 b=  85.0 | (Ia)   -7.0 (Ib)  -26.0 (II)  -64.0 (III)  -41.0 | ThB x-V2/4-wt/4  -37.25 | Terr (6, 0, -3.0) maxB 10
+      prediction ab=5  z~-7.0  wt/2~52.5
+screw(5,2)     V=17 x=  10 y=   6 z= -14 wt=  80 a=  40.0 b=  85.0 | (Ia)  -32.0 (Ib)   -6.0 (II)  -62.0 (III)  -35.0 | ThB x-V2/4-wt/4  -82.25 | Terr (2, 0, -1.0) maxB 10
+      prediction ab=10  z~-14.0  wt/2~45.5
+screw(5,3)     V=17 x=   2 y= -11 z=  21 wt= -65 a=  73.0 b=  51.0 | (Ia)  -47.0 (Ib)  -56.0 (II)    5.0 (III)  -31.5 | ThB x-V2/4-wt/4  -54.00 | Terr (1, 0, -2.5) maxB 6
+      prediction ab=15  z~-21.0  wt/2~38.5
+screw(5,4)     V=17 x=  20 y=  16 z= -28 wt=  55 a=  79.0 b=  51.0 | (Ia)  -71.0 (Ib)  -11.0 (II)    9.0 (III)    0.5 | ThB x-V2/4-wt/4  -66.00 | Terr (-1, 0, 0.5) maxB 6
+      prediction ab=20  z~-28.0  wt/2~31.5
+screw(6,1)     V=17 x=   6 y=   6 z=  -5 wt= -73 a=  27.0 b= 102.0 | (Ia)  -27.0 (Ib)  -10.0 (II) -141.0 (III)  -60.5 | ThB x-V2/4-wt/4  -48.00 | Terr (-1, 0, -1.5) maxB 12
+      prediction ab=6  z~-5.0  wt/2~37.5
+screw(6,2)     V=17 x=  22 y=   9 z=  10 wt= -54 a=  98.0 b=  34.0 | (Ia)  -72.0 (Ib)  -64.0 (II)    6.0 (III)  -41.0 | ThB x-V2/4-wt/4  -36.75 | Terr (-2, 0, 1.0) maxB 4
+      prediction ab=12  z~-10.0  wt/2~32.5
+screw(6,3)     V=17 x=  18 y= -22 z= -15 wt=  52 a=  94.0 b=  34.0 | (Ia)  -14.0 (Ib)  -43.0 (II)   14.0 (III)  -23.0 | ThB x-V2/4-wt/4  -67.25 | Terr (3, 0, -4.0) maxB 4
+      prediction ab=18  z~-15.0  wt/2~27.5
+screw(6,4)     V=17 x=  24 y=   2 z= -20 wt=  40 a=  93.0 b=  34.0 | (Ia)  -49.0 (Ib)  -25.0 (II)   12.0 (III)  -33.0 | ThB x-V2/4-wt/4  -58.25 | Terr (1, 0, -2.0) maxB 4
+      prediction ab=24  z~-20.0  wt/2~22.5
+screw(6,5)     V=17 x=  30 y=  26 z= -25 wt=  30 a=  93.0 b=  34.0 | (Ia)  -85.0 (Ib)   -8.0 (II)   12.0 (III)    2.0 | ThB x-V2/4-wt/4  -49.75 | Terr (-1, 0, -1.0) maxB 4
+      prediction ab=30  z~-25.0  wt/2~17.5
+screw(7,1)     V=17 x=  10 y=  -2 z=   3 wt=  36 a=  42.0 b=  85.0 | (Ia)  -18.0 (Ib)  -25.0 (II) -140.0 (III)  -83.0 | ThB x-V2/4-wt/4  -71.25 | Terr (-3, 0, 0.0) maxB 10
+      prediction ab=7  z~-3.0  wt/2~22.5
+screw(7,2)     V=17 x=  14 y=   8 z=  -6 wt=  33 a=  77.0 b=  51.0 | (Ia)  -65.0 (Ib)  -43.0 (II)  -57.0 (III)  -68.5 | ThB x-V2/4-wt/4  -66.50 | Terr (1, 0, -0.5) maxB 6
+      prediction ab=14  z~-6.0  wt/2~19.5
+screw(7,3)     V=17 x=   4 y=  15 z=  -9 wt=  30 a= 110.0 b=  17.0 | (Ia)  -88.0 (Ib)  -93.0 (II)   14.0 (III)  -67.0 | ThB x-V2/4-wt/4  -75.75 | Terr (-1, 0, 0.0) maxB 2
+      prediction ab=21  z~-9.0  wt/2~16.5
+screw(7,4)     V=17 x=  28 y=  21 z= -12 wt= -44 a=  77.0 b=  51.0 | (Ia)  -63.0 (Ib)   -9.0 (II)  -82.0 (III)  -24.0 | ThB x-V2/4-wt/4  -33.25 | Terr (0, 0, 0.0) maxB 6
+      prediction ab=28  z~-12.0  wt/2~13.5
+screw(7,5)     V=17 x=  18 y=  26 z= -15 wt=  20 a= 112.0 b=  17.0 | (Ia)  -96.0 (Ib)  -61.0 (II)   16.0 (III)  -35.0 | ThB x-V2/4-wt/4  -59.25 | Terr (2, 0, -1.0) maxB 2
+      prediction ab=35  z~-15.0  wt/2~10.5
+screw(7,6)     V=17 x=  42 y=  35 z= -18 wt=  11 a= 110.0 b=  17.0 | (Ia)  -96.0 (Ib)   -8.0 (II)   13.0 (III)   -0.5 | ThB x-V2/4-wt/4  -33.00 | Terr (1, 0, -0.5) maxB 2
+      prediction ab=42  z~-18.0  wt/2~7.5
+screw(8,1)     V=17 x=   8 y=   1 z=  -1 wt=  13 a= 124.0 b=   0.0 | (Ia) -110.0 (Ib) -107.0 (II)   15.0 (III) -101.5 | ThB x-V2/4-wt/4  -67.50 | Terr (0, 0, -0.5) maxB 0
+      prediction ab=8  z~-1.0  wt/2~7.5
+screw(8,2)     V=17 x=  16 y=  -8 z=  -2 wt=   8 a= 126.0 b=   0.0 | (Ia)  -78.0 (Ib)  -92.0 (II)   12.0 (III)  -87.0 | ThB x-V2/4-wt/4  -58.25 | Terr (-1, 0, 2.0) maxB 0
+      prediction ab=16  z~-2.0  wt/2~6.5
+screw(8,3)     V=17 x=  24 y=  16 z=  -3 wt=   8 a= 129.0 b=   0.0 | (Ia) -113.0 (Ib)  -78.0 (II)   14.0 (III)  -69.0 | ThB x-V2/4-wt/4  -50.25 | Terr (0, 0, 1.0) maxB 0
+      prediction ab=24  z~-3.0  wt/2~5.5
+screw(8,4)     V=17 x=  32 y= -27 z=  -4 wt=  10 a= 123.0 b=   0.0 | (Ia)   -5.0 (Ib)  -55.0 (II)   18.0 (III)  -47.0 | ThB x-V2/4-wt/4  -42.75 | Terr (0, 0, -1.0) maxB 0
+      prediction ab=32  z~-4.0  wt/2~4.5
+screw(8,5)     V=17 x=   6 y=  -2 z=  -5 wt=   5 a= 126.0 b=   0.0 | (Ia) -110.0 (Ib) -109.0 (II)   15.0 (III)  -98.5 | ThB x-V2/4-wt/4  -67.50 | Terr (0, 0, 0.5) maxB 0
+      prediction ab=40  z~-5.0  wt/2~3.5
+screw(8,6)     V=17 x=  48 y=  23 z=  -6 wt=   2 a= 126.0 b=   0.0 | (Ia)  -76.0 (Ib)  -24.0 (II)   14.0 (III)  -35.0 | ThB x-V2/4-wt/4  -24.75 | Terr (0, 0, 1.0) maxB 0
+      prediction ab=48  z~-6.0  wt/2~2.5
+screw(8,7)     V=17 x=  56 y=  47 z=  -7 wt=   1 a= 129.0 b=   0.0 | (Ia) -111.0 (Ib)  -10.0 (II)   15.0 (III)   -1.5 | ThB x-V2/4-wt/4  -16.50 | Terr (1, 0, 0.5) maxB 0
+      prediction ab=56  z~-7.0  wt/2~1.5
+screw(2,1)     V=18 x=   2 y=   2 z= -14 wt= 209 a=  26.0 b= 117.0 | (Ia)  -26.0 (Ib)   -8.0 (II)    3.0 (III)    1.5 | ThB x-V2/4-wt/4 -131.25 | Terr (-1, 0, -0.5) maxB 13
+      prediction ab=2  z~-14.0  wt/2~112.0
+screw(3,1)     V=18 x=   2 y=  -2 z=  12 wt=-161 a=  34.0 b= 110.0 | (Ia)  -26.0 (Ib)  -26.0 (II)  -35.0 (III)  -26.5 | ThB x-V2/4-wt/4  -38.75 | Terr (2, 0, -0.5) maxB 13
+      prediction ab=3  z~-12.0  wt/2~96.0
+screw(3,2)     V=18 x=   6 y=   2 z= -24 wt= 154 a=  47.0 b=  99.0 | (Ia)  -39.0 (Ib)  -11.0 (II)    4.0 (III)   -2.0 | ThB x-V2/4-wt/4 -113.50 | Terr (2, 0, 0.0) maxB 11
+      prediction ab=6  z~-24.0  wt/2~84.0
+screw(4,1)     V=18 x=   4 y=   4 z= -10 wt=  74 a=  29.0 b= 117.0 | (Ia)  -29.0 (Ib)  -11.0 (II) -140.0 (III)  -70.0 | ThB x-V2/4-wt/4  -95.50 | Terr (-1, 0, -1.0) maxB 13
+      prediction ab=4  z~-10.0  wt/2~80.0
+screw(4,3)     V=18 x=  12 y=   9 z= -30 wt= 109 a=  62.0 b=  81.0 | (Ia)  -56.0 (Ib)   -8.0 (II)    7.0 (III)    0.5 | ThB x-V2/4-wt/4  -96.25 | Terr (-1, 0, 0.5) maxB 9
+      prediction ab=12  z~-30.0  wt/2~60.0
+screw(5,1)     V=18 x=   0 y=   2 z=  -8 wt=  25 a=  34.0 b= 110.0 | (Ia)  -30.0 (Ib)  -26.0 (II) -179.0 (III) -104.5 | ThB x-V2/4-wt/4  -87.25 | Terr (2, 0, 0.5) maxB 13
+      prediction ab=5  z~-8.0  wt/2~64.0
+screw(5,2)     V=18 x=  10 y=   8 z= -16 wt= 101 a=  45.0 b=  99.0 | (Ia)  -41.0 (Ib)   -9.0 (II)  -65.0 (III)  -34.5 | ThB x-V2/4-wt/4  -96.25 | Terr (-2, 0, 0.5) maxB 11
+      prediction ab=10  z~-16.0  wt/2~56.0
+screw(5,3)     V=18 x=  10 y=  11 z= -24 wt=  80 a=  66.0 b=  75.0 | (Ia)  -64.0 (Ib)  -22.0 (II)  -22.0 (III)  -26.0 | ThB x-V2/4-wt/4  -91.00 | Terr (-1, 0, 1.0) maxB 9
+      prediction ab=15  z~-24.0  wt/2~48.0
+screw(5,4)     V=18 x=  20 y=  14 z= -32 wt=  73 a=  83.0 b=  63.0 | (Ia)  -71.0 (Ib)  -11.0 (II)   11.0 (III)   -0.5 | ThB x-V2/4-wt/4  -79.25 | Terr (1, 0, -0.5) maxB 7
+      prediction ab=20  z~-32.0  wt/2~40.0
+screw(6,1)     V=18 x=   6 y=   1 z=  -6 wt=  80 a=  31.0 b= 117.0 | (Ia)  -21.0 (Ib)  -13.0 (II) -142.0 (III)  -76.0 | ThB x-V2/4-wt/4  -95.00 | Terr (3, 0, 1.0) maxB 13
+      prediction ab=6  z~-6.0  wt/2~48.0
+screw(6,5)     V=18 x=  30 y=  24 z= -30 wt=  38 a=  99.0 b=  45.0 | (Ia)  -87.0 (Ib)   -9.0 (II)    8.0 (III)   -2.0 | ThB x-V2/4-wt/4  -60.50 | Terr (1, 0, 1.0) maxB 5
+      prediction ab=30  z~-30.0  wt/2~24.0
+screw(7,1)     V=18 x=   4 y=   5 z=  -4 wt=  31 a=  35.0 b= 109.0 | (Ia)  -33.0 (Ib)  -23.0 (II) -179.0 (III) -102.5 | ThB x-V2/4-wt/4  -84.75 | Terr (1, 0, -0.5) maxB 13
+      prediction ab=7  z~-4.0  wt/2~32.0
+screw(7,2)     V=18 x=  14 y=   9 z=  -8 wt=  50 a=  82.0 b=  64.0 | (Ia)  -72.0 (Ib)  -46.0 (II)  -62.0 (III)  -71.0 | ThB x-V2/4-wt/4  -79.50 | Terr (3, 0, -4.0) maxB 11
+      prediction ab=14  z~-8.0  wt/2~28.0
+screw(7,3)     V=18 x=  14 y=  17 z= -12 wt= -35 a=  68.0 b=  75.0 | (Ia)  -62.0 (Ib)  -28.0 (II) -139.0 (III)  -62.5 | ThB x-V2/4-wt/4  -58.25 | Terr (-1, 0, -1.5) maxB 9
+      prediction ab=21  z~-12.0  wt/2~24.0
+screw(7,4)     V=18 x=  28 y=  22 z= -16 wt=  35 a= 117.0 b=  27.0 | (Ia) -105.0 (Ib)  -45.0 (II)   13.0 (III)  -35.5 | ThB x-V2/4-wt/4  -61.75 | Terr (2, 0, -2.5) maxB 3
+      prediction ab=28  z~-16.0  wt/2~20.0
+screw(7,5)     V=18 x=  30 y=  28 z= -20 wt=  21 a= 105.0 b=  38.0 | (Ia) -101.0 (Ib)  -25.0 (II)  -15.0 (III)  -26.5 | ThB x-V2/4-wt/4  -56.25 | Terr (2, 0, -1.5) maxB 5
+      prediction ab=35  z~-20.0  wt/2~16.0
+screw(7,6)     V=18 x=  42 y=  38 z= -24 wt=  20 a= 118.0 b=  27.0 | (Ia) -110.0 (Ib)  -10.0 (II)   14.0 (III)    3.0 | ThB x-V2/4-wt/4  -44.00 | Terr (-3, 0, 0.0) maxB 3
+      prediction ab=42  z~-24.0  wt/2~12.0
+screw(8,1)     V=18 x=   8 y=   5 z=  -2 wt=  26 a=  78.0 b=  66.0 | (Ia)  -72.0 (Ib)  -60.0 (II) -102.0 (III) -105.0 | ThB x-V2/4-wt/4  -79.50 | Terr (-3, 0, 0.0) maxB 13
+      prediction ab=8  z~-2.0  wt/2~16.0
+screw(8,3)     V=18 x=  24 y=  16 z=  -6 wt=  23 a= 131.0 b=   9.0 | (Ia) -115.0 (Ib)  -77.0 (II)   17.0 (III)  -71.5 | ThB x-V2/4-wt/4  -62.75 | Terr (0, 0, -0.5) maxB 1
+      prediction ab=24  z~-6.0  wt/2~12.0
+screw(8,5)     V=18 x=   4 y=  35 z= -10 wt=  16 a= 140.0 b=   9.0 | (Ia)  -78.0 (Ib) -122.0 (II)   18.0 (III)  -68.0 | ThB x-V2/4-wt/4  -81.00 | Terr (-3, 0, -1.0) maxB 1
+      prediction ab=40  z~-10.0  wt/2~8.0
+screw(8,7)     V=18 x=  56 y=  48 z= -14 wt=   5 a= 136.0 b=   9.0 | (Ia) -120.0 (Ib)  -10.0 (II)   15.0 (III)   -0.5 | ThB x-V2/4-wt/4  -26.25 | Terr (1, 0, -0.5) maxB 1
+      prediction ab=56  z~-14.0  wt/2~4.0
+screw(2,1)     V=19 x=   2 y=   0 z= -15 wt= 239 a=  31.0 b= 133.0 | (Ia)  -27.0 (Ib)  -12.0 (II)    3.0 (III)   -0.5 | ThB x-V2/4-wt/4 -148.00 | Terr (1, 0, -0.5) maxB 14
+      prediction ab=2  z~-15.0  wt/2~127.5
+screw(3,1)     V=19 x=  16 y=  -2 z=  13 wt=-206 a=  45.0 b= 114.0 | (Ia)   -9.0 (Ib)  -26.0 (II)    4.0 (III)   -5.0 | ThB x-V2/4-wt/4  -22.75 | Terr (0, 0, 1.0) maxB 12
+      prediction ab=3  z~-13.0  wt/2~110.5
+screw(3,2)     V=19 x=   6 y=   5 z= -26 wt= 181 a=  49.0 b= 114.0 | (Ia)  -47.0 (Ib)  -11.0 (II)    5.0 (III)    1.5 | ThB x-V2/4-wt/4 -129.50 | Terr (-1, 0, -0.5) maxB 12
+      prediction ab=6  z~-26.0  wt/2~97.5
+screw(4,1)     V=19 x=   4 y=   0 z= -11 wt= 172 a=  25.0 b= 133.0 | (Ia)  -17.0 (Ib)   -6.0 (II)  -72.0 (III)  -40.0 | ThB x-V2/4-wt/4 -129.25 | Terr (3, 0, -1.0) maxB 14
+      prediction ab=4  z~-11.0  wt/2~93.5
+screw(4,2)     V=19 x=   8 y= -11 z= -22 wt= 156 a=  66.0 b=  95.0 | (Ia)  -28.0 (Ib)  -28.0 (II)   10.0 (III)  -11.0 | ThB x-V2/4-wt/4 -121.25 | Terr (-2, 0, -3.0) maxB 10
+      prediction ab=8  z~-22.0  wt/2~82.5
+screw(4,3)     V=19 x=  12 y=  10 z= -33 wt= 134 a=  69.0 b=  95.0 | (Ia)  -65.0 (Ib)  -12.0 (II)   10.0 (III)    3.0 | ThB x-V2/4-wt/4 -111.75 | Terr (-1, 0, -2.0) maxB 10
+      prediction ab=12  z~-33.0  wt/2~71.5
+screw(5,1)     V=19 x=  14 y=  -2 z=   9 wt= -60 a=  45.0 b= 114.0 | (Ia)  -13.0 (Ib)  -26.0 (II) -150.0 (III)  -88.0 | ThB x-V2/4-wt/4  -61.25 | Terr (-2, 0, 0.0) maxB 12
+      prediction ab=5  z~-9.0  wt/2~76.5
+screw(5,2)     V=19 x=  10 y=   6 z= -18 wt=  46 a=  50.0 b= 114.0 | (Ia)  -42.0 (Ib)  -12.0 (II) -146.0 (III)  -77.0 | ThB x-V2/4-wt/4  -91.75 | Terr (2, 0, -1.0) maxB 12
+      prediction ab=10  z~-18.0  wt/2~67.5
+screw(5,3)     V=19 x=   4 y= -11 z=  27 wt=-105 a=  86.0 b=  76.0 | (Ia)  -56.0 (Ib)  -67.0 (II)    7.0 (III)  -30.5 | ThB x-V2/4-wt/4  -60.00 | Terr (1, 0, -1.5) maxB 8
+      prediction ab=15  z~-27.0  wt/2~58.5
+screw(5,4)     V=19 x=  20 y=  17 z= -36 wt=  89 a=  85.0 b=  76.0 | (Ia)  -79.0 (Ib)   -9.0 (II)    9.0 (III)    1.5 | ThB x-V2/4-wt/4  -92.50 | Terr (-2, 0, 0.5) maxB 8
+      prediction ab=20  z~-36.0  wt/2~49.5
+screw(6,1)     V=19 x=   6 y=   3 z=  -7 wt= 100 a=  23.0 b= 133.0 | (Ia)  -17.0 (Ib)   -4.0 (II) -152.0 (III)  -79.0 | ThB x-V2/4-wt/4 -109.25 | Terr (2, 0, 1.0) maxB 14
+      prediction ab=6  z~-7.0  wt/2~59.5
+screw(6,2)     V=19 x=  26 y=  12 z=  14 wt= -88 a= 108.0 b=  57.0 | (Ia)  -80.0 (Ib)  -70.0 (II)    2.0 (III)  -42.0 | ThB x-V2/4-wt/4  -42.25 | Terr (-3, 0, -1.0) maxB 6
+      prediction ab=12  z~-14.0  wt/2~52.5
+screw(6,3)     V=19 x=  18 y= -25 z= -21 wt=  79 a= 105.0 b=  57.0 | (Ia)  -19.0 (Ib)  -48.0 (II)    7.0 (III)  -27.5 | ThB x-V2/4-wt/4  -92.00 | Terr (2, 0, -0.5) maxB 6
+      prediction ab=18  z~-21.0  wt/2~45.5
+screw(6,4)     V=19 x=  24 y=   0 z= -28 wt=  68 a= 102.0 b=  57.0 | (Ia)  -54.0 (Ib)  -26.0 (II)   10.0 (III)  -38.0 | ThB x-V2/4-wt/4  -83.25 | Terr (1, 0, -1.0) maxB 6
+      prediction ab=24  z~-28.0  wt/2~38.5
+screw(6,5)     V=19 x=  30 y=  24 z= -35 wt=  55 a= 104.0 b=  57.0 | (Ia)  -92.0 (Ib)   -9.0 (II)   11.0 (III)   -0.5 | ThB x-V2/4-wt/4  -74.00 | Terr (0, 0, 0.5) maxB 6
+      prediction ab=30  z~-35.0  wt/2~31.5
+screw(7,1)     V=19 x=  12 y=  -6 z=   5 wt= -73 a=  44.0 b= 114.0 | (Ia)   -8.0 (Ib)  -25.0 (II) -145.0 (III)  -87.5 | ThB x-V2/4-wt/4  -60.00 | Terr (0, 0, 2.5) maxB 12
+      prediction ab=7  z~-5.0  wt/2~42.5
+screw(7,2)     V=19 x=  14 y=   9 z= -10 wt= -91 a=  47.0 b= 114.0 | (Ia)  -37.0 (Ib)   -9.0 (II) -157.0 (III)  -63.5 | ThB x-V2/4-wt/4  -53.50 | Terr (3, 0, -0.5) maxB 12
+      prediction ab=14  z~-10.0  wt/2~37.5
+screw(7,3)     V=19 x=   2 y=  13 z= -15 wt=  54 a=  87.0 b=  76.0 | (Ia)  -65.0 (Ib)  -68.0 (II)  -68.0 (III)  -80.0 | ThB x-V2/4-wt/4 -101.75 | Terr (2, 0, 2.0) maxB 8
+      prediction ab=21  z~-15.0  wt/2~32.5
+screw(7,4)     V=19 x=  28 y=  23 z= -20 wt=  45 a= 124.0 b=  38.0 | (Ia) -114.0 (Ib)  -48.0 (II)    9.0 (III)  -38.5 | ThB x-V2/4-wt/4  -73.50 | Terr (1, 0, -0.5) maxB 4
+      prediction ab=28  z~-20.0  wt/2~27.5
+screw(7,5)     V=19 x=  16 y=  28 z= -25 wt=  37 a= 122.0 b=  38.0 | (Ia)  -98.0 (Ib)  -65.0 (II)   11.0 (III)  -39.5 | ThB x-V2/4-wt/4  -83.50 | Terr (2, 0, -0.5) maxB 4
+      prediction ab=35  z~-25.0  wt/2~22.5
+screw(7,6)     V=19 x=  42 y=  35 z= -30 wt=  29 a= 123.0 b=  38.0 | (Ia) -109.0 (Ib)   -9.0 (II)   13.0 (III)   -0.5 | ThB x-V2/4-wt/4  -55.50 | Terr (1, 0, -0.5) maxB 4
+      prediction ab=42  z~-30.0  wt/2~17.5
+screw(8,1)     V=19 x=   8 y=   4 z=  -3 wt=  41 a=  67.0 b=  95.0 | (Ia)  -59.0 (Ib)  -48.0 (II) -143.0 (III) -113.5 | ThB x-V2/4-wt/4  -92.50 | Terr (-3, 0, 2.5) maxB 10
+      prediction ab=8  z~-3.0  wt/2~25.5
+screw(8,2)     V=19 x=  16 y=  -7 z=  -6 wt= -39 a= 105.0 b=  57.0 | (Ia)  -59.0 (Ib)  -67.0 (II)  -87.0 (III)  -97.5 | ThB x-V2/4-wt/4  -64.50 | Terr (-4, 0, 2.5) maxB 6
+      prediction ab=16  z~-6.0  wt/2~22.5
+screw(8,3)     V=19 x=  24 y=  18 z=  -9 wt=  34 a= 142.0 b=  19.0 | (Ia) -130.0 (Ib)  -85.0 (II)   14.0 (III)  -75.0 | ThB x-V2/4-wt/4  -74.75 | Terr (-1, 0, 0.0) maxB 2
+      prediction ab=24  z~-9.0  wt/2~19.5
+screw(8,4)     V=19 x=  32 y= -34 z= -12 wt=  29 a= 142.0 b=  19.0 | (Ia)  -10.0 (Ib)  -66.0 (II)   15.0 (III)  -47.5 | ThB x-V2/4-wt/4  -65.50 | Terr (1, 0, 0.5) maxB 2
+      prediction ab=32  z~-12.0  wt/2~16.5
+screw(8,5)     V=19 x=  40 y=  31 z= -15 wt= -53 a= 103.0 b=  57.0 | (Ia)  -85.0 (Ib)   -8.0 (II)  -91.0 (III)  -24.5 | ThB x-V2/4-wt/4  -37.00 | Terr (1, 0, 0.5) maxB 6
+      prediction ab=40  z~-15.0  wt/2~13.5
+screw(8,6)     V=19 x=  48 y=  23 z= -18 wt=  19 a= 147.0 b=  19.0 | (Ia)  -97.0 (Ib)  -33.0 (II)   17.0 (III)  -35.5 | ThB x-V2/4-wt/4  -47.00 | Terr (-2, 0, -0.5) maxB 2
+      prediction ab=48  z~-18.0  wt/2~10.5
+screw(8,7)     V=19 x=  56 y=  49 z= -21 wt=  12 a= 143.0 b=  19.0 | (Ia) -129.0 (Ib)  -10.0 (II)   16.0 (III)    1.0 | ThB x-V2/4-wt/4  -37.25 | Terr (0, 0, -1.0) maxB 2
+      prediction ab=56  z~-21.0  wt/2~7.5
+screw(9,1)     V=19 x=  10 y=  -2 z=   1 wt= -16 a= 162.0 b=   0.0 | (Ia) -138.0 (Ib) -143.0 (II)   18.0 (III) -130.0 | ThB x-V2/4-wt/4  -76.25 | Terr (0, 0, 2.0) maxB 0
+      prediction ab=9  z~-1.0  wt/2~8.5
+screw(9,2)     V=19 x=  18 y=  11 z=  -2 wt=  11 a= 162.0 b=   0.0 | (Ia) -148.0 (Ib) -124.0 (II)   15.0 (III) -113.5 | ThB x-V2/4-wt/4  -75.00 | Terr (-1, 0, 0.5) maxB 0
+      prediction ab=18  z~-2.0  wt/2~7.5
+screw(9,3)     V=19 x=  30 y=  17 z=   3 wt= -10 a= 165.0 b=   0.0 | (Ia) -139.0 (Ib) -108.0 (II)   16.0 (III)  -94.0 | ThB x-V2/4-wt/4  -57.75 | Terr (2, 0, 0.0) maxB 0
+      prediction ab=27  z~-3.0  wt/2~6.5
+screw(9,4)     V=19 x=   2 y=  10 z=   4 wt= -11 a= 162.0 b=   0.0 | (Ia) -146.0 (Ib) -162.0 (II)   19.0 (III) -126.5 | ThB x-V2/4-wt/4  -85.50 | Terr (0, 0, 1.5) maxB 0
+      prediction ab=36  z~-4.0  wt/2~5.5
+screw(9,5)     V=19 x=  12 y= -37 z=   5 wt=  -7 a= 161.0 b=   0.0 | (Ia)  -63.0 (Ib) -142.0 (II)   17.0 (III)  -89.5 | ThB x-V2/4-wt/4  -76.50 | Terr (0, 0, 0.5) maxB 0
+      prediction ab=45  z~-5.0  wt/2~4.5
+screw(9,6)     V=19 x=  54 y=   7 z=  -6 wt=   5 a= 160.0 b=   0.0 | (Ia)  -66.0 (Ib)  -46.0 (II)   17.0 (III)  -76.5 | ThB x-V2/4-wt/4  -37.50 | Terr (0, 0, 0.5) maxB 0
+      prediction ab=54  z~-6.0  wt/2~3.5
+screw(9,7)     V=19 x=  44 y=  18 z=  -7 wt=   2 a= 163.0 b=   0.0 | (Ia) -111.0 (Ib)  -68.0 (II)   16.0 (III)  -75.0 | ThB x-V2/4-wt/4  -46.75 | Terr (-2, 0, 1.0) maxB 0
+      prediction ab=63  z~-7.0  wt/2~2.5
+screw(9,8)     V=19 x=  72 y=  65 z=  -8 wt=   3 a= 158.0 b=   0.0 | (Ia) -144.0 (Ib)   -6.0 (II)   19.0 (III)    2.5 | ThB x-V2/4-wt/4  -19.00 | Terr (-2, 0, -0.5) maxB 0
+      prediction ab=72  z~-8.0  wt/2~1.5
+screw(2,1)     V=20 x=   2 y=   2 z= -16 wt= 270 a=  28.0 b= 150.0 | (Ia)  -28.0 (Ib)   -8.0 (II)    2.0 (III)    1.0 | ThB x-V2/4-wt/4 -165.50 | Terr (-1, 0, 0.0) maxB 15
+      prediction ab=2  z~-16.0  wt/2~144.0
+screw(3,1)     V=20 x=   0 y=   2 z= -14 wt= 220 a=  42.0 b= 137.0 | (Ia)  -38.0 (Ib)  -28.0 (II)  -26.0 (III)  -30.0 | ThB x-V2/4-wt/4 -155.00 | Terr (0, 0, -2.0) maxB 15
+      prediction ab=3  z~-14.0  wt/2~126.0
+screw(3,2)     V=20 x=   6 y=   3 z= -28 wt= 206 a=  49.0 b= 130.0 | (Ia)  -43.0 (Ib)   -9.0 (II)    2.0 (III)   -2.0 | ThB x-V2/4-wt/4 -145.50 | Terr (0, 0, 2.0) maxB 13
+      prediction ab=6  z~-28.0  wt/2~112.0
+screw(4,1)     V=20 x=   4 y=   3 z= -12 wt= 118 a=  31.0 b= 150.0 | (Ia)  -29.0 (Ib)  -11.0 (II) -158.0 (III)  -80.0 | ThB x-V2/4-wt/4 -125.50 | Terr (0, 0, 0.0) maxB 15
+      prediction ab=4  z~-12.0  wt/2~108.0
+screw(4,3)     V=20 x=  12 y=   9 z= -36 wt= 153 a=  72.0 b= 110.0 | (Ia)  -66.0 (Ib)  -12.0 (II)    5.0 (III)   -0.5 | ThB x-V2/4-wt/4 -126.25 | Terr (0, 0, 0.5) maxB 11
+      prediction ab=12  z~-36.0  wt/2~84.0
+screw(5,1)     V=20 x=   4 y=   2 z= -10 wt= 139 a=  36.0 b= 140.0 | (Ia)  -32.0 (Ib)  -18.0 (II) -121.0 (III)  -74.5 | ThB x-V2/4-wt/4 -130.75 | Terr (0, 0, 2.5) maxB 15
+      prediction ab=5  z~-10.0  wt/2~90.0
+screw(5,2)     V=20 x=  10 y=   7 z= -20 wt= 147 a=  53.0 b= 130.0 | (Ia)  -47.0 (Ib)  -13.0 (II)  -73.0 (III)  -39.5 | ThB x-V2/4-wt/4 -126.75 | Terr (0, 0, -0.5) maxB 13
+      prediction ab=10  z~-20.0  wt/2~80.0
+screw(5,3)     V=20 x=  10 y=  13 z= -30 wt= 116 a=  83.0 b=  99.0 | (Ia)  -77.0 (Ib)  -33.0 (II)  -22.0 (III)  -29.0 | ThB x-V2/4-wt/4 -119.00 | Terr (-3, 0, 2.0) maxB 11
+      prediction ab=15  z~-30.0  wt/2~70.0
+screw(5,4)     V=20 x=  20 y=  16 z= -40 wt= 108 a=  93.0 b=  90.0 | (Ia)  -85.0 (Ib)  -13.0 (II)    8.0 (III)    0.0 | ThB x-V2/4-wt/4 -107.00 | Terr (0, 0, 0.0) maxB 9
+      prediction ab=20  z~-40.0  wt/2~60.0
+screw(6,1)     V=20 x=   6 y=   2 z=  -8 wt=  48 a=  29.0 b= 150.0 | (Ia)  -21.0 (Ib)   -9.0 (II) -236.0 (III) -122.0 | ThB x-V2/4-wt/4 -106.00 | Terr (3, 0, -1.0) maxB 15
+      prediction ab=6  z~-8.0  wt/2~72.0
+screw(6,3)     V=20 x=  18 y= -27 z= -24 wt= 101 a= 110.0 b=  70.0 | (Ia)  -20.0 (Ib)  -50.0 (II)    9.0 (III)  -26.5 | ThB x-V2/4-wt/4 -107.25 | Terr (0, 0, 0.5) maxB 7
+      prediction ab=18  z~-24.0  wt/2~56.0
+screw(6,5)     V=20 x=  30 y=  24 z= -40 wt=  71 a= 109.0 b=  70.0 | (Ia)  -97.0 (Ib)   -9.0 (II)   11.0 (III)   -0.5 | ThB x-V2/4-wt/4  -87.75 | Terr (0, 0, 0.5) maxB 7
+      prediction ab=30  z~-40.0  wt/2~40.0
+screw(7,1)     V=20 x=   6 y=   3 z=  -6 wt= -73 a=  43.0 b= 140.0 | (Ia)  -37.0 (Ib)  -25.0 (II) -219.0 (III) -112.5 | ThB x-V2/4-wt/4  -75.75 | Terr (1, 0, 0.5) maxB 15
+      prediction ab=7  z~-6.0  wt/2~54.0
+screw(7,2)     V=20 x=  14 y=   7 z= -12 wt=  81 a=  51.0 b= 130.0 | (Ia)  -37.0 (Ib)  -11.0 (II) -155.0 (III)  -84.5 | ThB x-V2/4-wt/4 -106.25 | Terr (0, 0, 4.5) maxB 13
+      prediction ab=14  z~-12.0  wt/2~48.0
+screw(7,3)     V=20 x=  14 y=  14 z= -18 wt=  56 a=  99.0 b=  82.0 | (Ia)  -99.0 (Ib)  -53.0 (II)  -72.0 (III)  -78.0 | ThB x-V2/4-wt/4 -100.00 | Terr (0, 0, 2.0) maxB 11
+      prediction ab=21  z~-18.0  wt/2~42.0
+screw(7,4)     V=20 x=  28 y=  22 z= -24 wt= -13 a=  92.0 b=  90.0 | (Ia)  -80.0 (Ib)  -12.0 (II) -145.0 (III)  -65.5 | ThB x-V2/4-wt/4  -68.75 | Terr (-1, 0, -0.5) maxB 9
+      prediction ab=28  z~-24.0  wt/2~36.0
+screw(7,5)     V=20 x=  28 y=  28 z= -30 wt=  50 a= 115.0 b=  61.0 | (Ia) -115.0 (Ib)  -29.0 (II)  -12.0 (III)  -29.0 | ThB x-V2/4-wt/4  -84.50 | Terr (0, 0, -1.0) maxB 7
+      prediction ab=35  z~-30.0  wt/2~30.0
+screw(7,6)     V=20 x=  42 y=  35 z= -36 wt=  40 a= 134.0 b=  50.0 | (Ia) -120.0 (Ib)  -14.0 (II)   12.0 (III)   -1.0 | ThB x-V2/4-wt/4  -68.00 | Terr (1, 0, 0.0) maxB 5
+      prediction ab=42  z~-36.0  wt/2~24.0
+screw(8,1)     V=20 x=   8 y=   6 z=  -4 wt=  60 a=  29.0 b= 150.0 | (Ia)  -25.0 (Ib)   -9.0 (II) -232.0 (III) -118.0 | ThB x-V2/4-wt/4 -107.00 | Terr (-1, 0, -1.0) maxB 15
+      prediction ab=8  z~-4.0  wt/2~36.0
+screw(8,3)     V=20 x=  24 y=  19 z= -12 wt=  50 a= 150.0 b=  30.0 | (Ia) -140.0 (Ib)  -90.0 (II)   14.0 (III)  -78.0 | ThB x-V2/4-wt/4  -88.50 | Terr (-1, 0, -1.0) maxB 3
+      prediction ab=24  z~-12.0  wt/2~28.0
+screw(8,5)     V=20 x=  40 y=  35 z= -20 wt=  36 a= 148.0 b=  30.0 | (Ia) -138.0 (Ib)  -48.0 (II)   16.0 (III)  -37.0 | ThB x-V2/4-wt/4  -69.00 | Terr (-3, 0, 0.0) maxB 3
+      prediction ab=40  z~-20.0  wt/2~20.0
+screw(8,7)     V=20 x=  56 y=  46 z= -28 wt=  19 a= 152.0 b=  30.0 | (Ia) -132.0 (Ib)  -12.0 (II)   15.0 (III)   -2.5 | ThB x-V2/4-wt/4  -48.75 | Terr (2, 0, 0.5) maxB 3
+      prediction ab=56  z~-28.0  wt/2~12.0
+screw(9,1)     V=20 x=   4 y=   4 z=  -2 wt=  18 a=  87.0 b=  89.0 | (Ia)  -87.0 (Ib)  -77.0 (II) -156.0 (III) -149.0 | ThB x-V2/4-wt/4 -100.50 | Terr (0, 0, -1.0) maxB 15
+      prediction ab=9  z~-2.0  wt/2~18.0
+screw(9,2)     V=20 x=  18 y=  12 z=  -4 wt=  29 a= 172.0 b=  10.0 | (Ia) -160.0 (Ib) -132.0 (II)   17.0 (III) -117.5 | ThB x-V2/4-wt/4  -89.25 | Terr (-3, 0, 0.5) maxB 1
+      prediction ab=18  z~-4.0  wt/2~16.0
+screw(9,3)     V=20 x=  22 y=  20 z=   6 wt= -23 a= 156.0 b=  23.0 | (Ia) -152.0 (Ib) -118.0 (II)  -11.0 (III) -104.5 | ThB x-V2/4-wt/4  -72.25 | Terr (2, 0, 1.5) maxB 3
+      prediction ab=27  z~-6.0  wt/2~14.0
+screw(9,4)     V=20 x=   4 y= -28 z=   8 wt= -22 a= 171.0 b=  10.0 | (Ia) -107.0 (Ib) -171.0 (II)   18.0 (III) -111.0 | ThB x-V2/4-wt/4  -90.50 | Terr (1, 0, 0.0) maxB 1
+      prediction ab=36  z~-8.0  wt/2~12.0
+screw(9,5)     V=20 x=  36 y=  36 z= -10 wt=  10 a= 160.0 b=  22.0 | (Ia) -160.0 (Ib)  -78.0 (II)  -14.0 (III)  -73.0 | ThB x-V2/4-wt/4  -66.50 | Terr (0, 0, 1.0) maxB 3
+      prediction ab=45  z~-10.0  wt/2~10.0
+screw(9,6)     V=20 x=  54 y=   5 z= -12 wt=  13 a= 174.0 b=  10.0 | (Ia)  -76.0 (Ib)  -54.0 (II)   17.0 (III)  -80.5 | ThB x-V2/4-wt/4  -49.25 | Terr (0, 0, 0.5) maxB 1
+      prediction ab=54  z~-12.0  wt/2~8.0
+screw(9,7)     V=20 x=  52 y=  54 z= -14 wt=  12 a= 153.0 b=  21.0 | (Ia) -149.0 (Ib)  -35.0 (II)   -2.0 (III)  -30.0 | ThB x-V2/4-wt/4  -51.00 | Terr (0, 0, 0.0) maxB 3
+      prediction ab=63  z~-14.0  wt/2~6.0
+screw(9,8)     V=20 x=  72 y=  64 z= -16 wt=   4 a= 172.0 b=  10.0 | (Ia) -156.0 (Ib)  -12.0 (II)   16.0 (III)    0.0 | ThB x-V2/4-wt/4  -29.00 | Terr (0, 0, 0.0) maxB 1
+      prediction ab=72  z~-16.0  wt/2~4.0
+screw(2,1)     V=21 x=   2 y=   1 z= -17 wt= 302 a=  32.0 b= 168.0 | (Ia)  -30.0 (Ib)  -11.0 (II)    0.0 (III)   -1.0 | ThB x-V2/4-wt/4 -183.75 | Terr (0, 0, 1.0) maxB 16
+      prediction ab=2  z~-17.0  wt/2~161.5
+screw(3,1)     V=21 x=  18 y=  -2 z=  15 wt=-267 a=  52.0 b= 147.0 | (Ia)  -12.0 (Ib)  -31.0 (II)    3.0 (III)   -5.5 | ThB x-V2/4-wt/4  -25.50 | Terr (0, 0, 0.5) maxB 14
+      prediction ab=3  z~-15.0  wt/2~142.5
+screw(3,2)     V=21 x=   6 y=   4 z= -30 wt= 241 a=  54.0 b= 147.0 | (Ia)  -50.0 (Ib)  -12.0 (II)    7.0 (III)    1.5 | ThB x-V2/4-wt/4 -164.50 | Terr (0, 0, -1.5) maxB 14
+      prediction ab=6  z~-30.0  wt/2~127.5
+screw(4,1)     V=21 x=   4 y=   0 z= -13 wt= 143 a=  33.0 b= 168.0 | (Ia)  -25.0 (Ib)  -12.0 (II) -167.0 (III)  -87.5 | ThB x-V2/4-wt/4 -142.00 | Terr (2, 0, 1.5) maxB 16
+      prediction ab=4  z~-13.0  wt/2~123.5
+screw(4,2)     V=21 x=   8 y= -16 z= -26 wt= 206 a=  71.0 b= 126.0 | (Ia)  -23.0 (Ib)  -29.0 (II)    6.0 (III)  -10.0 | ThB x-V2/4-wt/4 -153.75 | Terr (1, 0, -1.0) maxB 12
+      prediction ab=8  z~-26.0  wt/2~110.5
+screw(4,3)     V=21 x=  12 y=  11 z= -39 wt= 183 a=  72.0 b= 126.0 | (Ia)  -70.0 (Ib)   -9.0 (II)    9.0 (III)    3.5 | ThB x-V2/4-wt/4 -144.00 | Terr (-3, 0, -0.5) maxB 12
+      prediction ab=12  z~-39.0  wt/2~97.5
+screw(5,1)     V=21 x=  16 y=  -3 z=  11 wt=-108 a=  54.0 b= 147.0 | (Ia)  -16.0 (Ib)  -33.0 (II) -164.0 (III)  -94.0 | ThB x-V2/4-wt/4  -67.25 | Terr (3, 0, -3.0) maxB 14
+      prediction ab=5  z~-11.0  wt/2~104.5
+screw(5,2)     V=21 x=  10 y=   6 z= -22 wt= 140 a=  51.0 b= 147.0 | (Ia)  -43.0 (Ib)   -9.0 (II) -110.0 (III)  -59.0 | ThB x-V2/4-wt/4 -135.25 | Terr (0, 0, 1.0) maxB 14
+      prediction ab=10  z~-22.0  wt/2~93.5
+screw(5,3)     V=21 x=   6 y= -11 z=  33 wt=-149 a=  94.0 b= 105.0 | (Ia)  -60.0 (Ib)  -73.0 (II)    5.0 (III)  -31.5 | ThB x-V2/4-wt/4  -67.00 | Terr (-1, 0, -0.5) maxB 10
+      prediction ab=15  z~-33.0  wt/2~82.5
+screw(5,4)     V=21 x=  20 y=  19 z= -44 wt= 131 a=  95.0 b= 105.0 | (Ia)  -93.0 (Ib)  -11.0 (II)    9.0 (III)    3.5 | ThB x-V2/4-wt/4 -123.00 | Terr (-3, 0, -0.5) maxB 10
+      prediction ab=20  z~-44.0  wt/2~71.5
+screw(6,1)     V=21 x=   6 y=   4 z=  -9 wt=  65 a=  30.0 b= 168.0 | (Ia)  -26.0 (Ib)   -9.0 (II) -253.0 (III) -128.5 | ThB x-V2/4-wt/4 -120.50 | Terr (1, 0, 1.5) maxB 16
+      prediction ab=6  z~-9.0  wt/2~85.5
+screw(6,2)     V=21 x=  30 y=  11 z=  18 wt=-135 a= 112.0 b=  84.0 | (Ia)  -74.0 (Ib)  -70.0 (II)    3.0 (III)  -44.5 | ThB x-V2/4-wt/4  -46.50 | Terr (4, 0, -4.5) maxB 8
+      prediction ab=12  z~-18.0  wt/2~76.5
+screw(6,4)     V=21 x=  24 y=  -2 z= -36 wt= 106 a= 118.0 b=  84.0 | (Ia)  -66.0 (Ib)  -34.0 (II)   10.0 (III)  -38.0 | ThB x-V2/4-wt/4 -112.75 | Terr (-1, 0, 1.0) maxB 8
+      prediction ab=24  z~-36.0  wt/2~58.5
+screw(6,5)     V=21 x=  30 y=  24 z= -45 wt=  92 a= 116.0 b=  84.0 | (Ia) -104.0 (Ib)  -11.0 (II)   14.0 (III)    1.0 | ThB x-V2/4-wt/4 -103.25 | Terr (1, 0, -2.0) maxB 8
+      prediction ab=30  z~-45.0  wt/2~49.5
+screw(7,1)     V=21 x=  14 y=  -5 z=   7 wt=-120 a=  49.0 b= 147.0 | (Ia)  -11.0 (Ib)  -28.0 (II) -160.0 (III)  -96.0 | ThB x-V2/4-wt/4  -66.25 | Terr (0, 0, 2.0) maxB 14
+      prediction ab=7  z~-7.0  wt/2~66.5
+screw(7,2)     V=21 x=  14 y=  10 z= -14 wt= 103 a=  54.0 b= 147.0 | (Ia)  -46.0 (Ib)  -12.0 (II) -163.0 (III)  -85.5 | ThB x-V2/4-wt/4 -122.00 | Terr (2, 0, -0.5) maxB 14
+      prediction ab=14  z~-14.0  wt/2~59.5
+screw(7,3)     V=21 x=   0 y=  16 z= -21 wt=  93 a=  96.0 b= 105.0 | (Ia)  -64.0 (Ib)  -75.0 (II)  -75.0 (III)  -84.5 | ThB x-V2/4-wt/4 -133.50 | Terr (-2, 0, 2.5) maxB 10
+      prediction ab=21  z~-21.0  wt/2~52.5
+screw(7,4)     V=21 x=  28 y=  22 z= -28 wt=  83 a= 134.0 b=  63.0 | (Ia) -122.0 (Ib)  -50.0 (II)   13.0 (III)  -41.5 | ThB x-V2/4-wt/4 -103.00 | Terr (-1, 0, 0.5) maxB 6
+      prediction ab=28  z~-28.0  wt/2~45.5
+screw(7,5)     V=21 x=  14 y=  28 z= -35 wt=  71 a= 134.0 b=  63.0 | (Ia) -106.0 (Ib)  -71.0 (II)   15.0 (III)  -41.5 | ThB x-V2/4-wt/4 -114.00 | Terr (2, 0, -2.5) maxB 6
+      prediction ab=35  z~-35.0  wt/2~38.5
+screw(7,6)     V=21 x=  42 y=  33 z= -42 wt=  57 a= 137.0 b=  63.0 | (Ia) -119.0 (Ib)  -11.0 (II)   15.0 (III)   -1.5 | ThB x-V2/4-wt/4  -82.50 | Terr (3, 0, -1.5) maxB 6
+      prediction ab=42  z~-42.0  wt/2~31.5
+screw(8,1)     V=21 x=   8 y=   8 z=  -5 wt=  45 a=  33.0 b= 168.0 | (Ia)  -33.0 (Ib)  -12.0 (II) -281.0 (III) -140.5 | ThB x-V2/4-wt/4 -113.50 | Terr (-1, 0, -2.5) maxB 16
+      prediction ab=8  z~-5.0  wt/2~47.5
+screw(8,2)     V=21 x=  16 y=  -8 z= -10 wt=  72 a=  71.0 b= 126.0 | (Ia)  -23.0 (Ib)  -29.0 (II) -160.0 (III) -109.0 | ThB x-V2/4-wt/4 -112.25 | Terr (-5, 0, 4.0) maxB 12
+      prediction ab=16  z~-10.0  wt/2~42.5
+screw(8,3)     V=21 x=  24 y=  21 z= -15 wt=-102 a=  73.0 b= 126.0 | (Ia)  -67.0 (Ib)  -10.0 (II) -180.0 (III)  -63.0 | ThB x-V2/4-wt/4  -60.75 | Terr (0, 0, -3.0) maxB 12
+      prediction ab=24  z~-15.0  wt/2~37.5
+screw(8,4)     V=21 x=  32 y= -35 z= -20 wt=  60 a= 158.0 b=  42.0 | (Ia)  -24.0 (Ib)  -74.0 (II)   16.0 (III)  -52.0 | ThB x-V2/4-wt/4  -93.25 | Terr (-4, 0, 0.0) maxB 4
+      prediction ab=32  z~-20.0  wt/2~32.5
+screw(8,5)     V=21 x=  40 y=  33 z= -25 wt=  50 a= 161.0 b=  42.0 | (Ia) -147.0 (Ib)  -56.0 (II)   16.0 (III)  -41.0 | ThB x-V2/4-wt/4  -82.75 | Terr (2, 0, -3.0) maxB 4
+      prediction ab=40  z~-25.0  wt/2~27.5
+screw(8,6)     V=21 x=  48 y=  20 z= -30 wt=  40 a= 159.0 b=  42.0 | (Ia) -103.0 (Ib)  -33.0 (II)   16.0 (III)  -41.0 | ThB x-V2/4-wt/4  -72.25 | Terr (1, 0, -2.0) maxB 4
+      prediction ab=48  z~-30.0  wt/2~22.5
+screw(8,7)     V=21 x=  56 y=  48 z= -35 wt=  28 a= 157.0 b=  42.0 | (Ia) -141.0 (Ib)  -10.0 (II)   14.0 (III)   -1.0 | ThB x-V2/4-wt/4  -61.25 | Terr (1, 0, 0.0) maxB 4
+      prediction ab=56  z~-35.0  wt/2~17.5
+screw(9,1)     V=21 x=  12 y=  -5 z=   3 wt= -42 a=  56.0 b= 147.0 | (Ia)  -22.0 (Ib)  -35.0 (II) -246.0 (III) -145.0 | ThB x-V2/4-wt/4  -87.75 | Terr (-1, 0, 0.0) maxB 14
+      prediction ab=9  z~-3.0  wt/2~28.5
+screw(9,2)     V=21 x=  18 y=  12 z=  -6 wt=  45 a= 176.0 b=  21.0 | (Ia) -164.0 (Ib) -134.0 (II)   15.0 (III) -124.5 | ThB x-V2/4-wt/4 -103.50 | Terr (-2, 0, 0.5) maxB 2
+      prediction ab=18  z~-6.0  wt/2~25.5
+screw(9,4)     V=21 x=  36 y=  28 z= -12 wt=  36 a= 180.0 b=  21.0 | (Ia) -164.0 (Ib)  -96.0 (II)   18.0 (III)  -83.0 | ThB x-V2/4-wt/4  -83.25 | Terr (0, 0, -1.0) maxB 2
+      prediction ab=36  z~-12.0  wt/2~19.5
+screw(9,5)     V=21 x=  24 y=  36 z= -15 wt=  30 a= 179.0 b=  21.0 | (Ia) -155.0 (Ib) -116.0 (II)   18.0 (III)  -84.0 | ThB x-V2/4-wt/4  -93.75 | Terr (1, 0, -1.0) maxB 2
+      prediction ab=45  z~-15.0  wt/2~16.5
+screw(9,7)     V=21 x=  42 y=  55 z= -21 wt=  20 a= 176.0 b=  21.0 | (Ia) -150.0 (Ib)  -71.0 (II)   20.0 (III)  -40.0 | ThB x-V2/4-wt/4  -73.25 | Terr (-1, 0, -1.0) maxB 2
+      prediction ab=63  z~-21.0  wt/2~10.5
+screw(9,8)     V=21 x=  72 y=  63 z= -24 wt=  10 a= 180.0 b=  21.0 | (Ia) -162.0 (Ib)  -12.0 (II)   16.0 (III)   -1.0 | ThB x-V2/4-wt/4  -40.75 | Terr (0, 0, 1.0) maxB 2
+      prediction ab=72  z~-24.0  wt/2~7.5
+screw(10,1)    V=21 x=  10 y=   2 z=  -1 wt=  14 a= 204.0 b=   0.0 | (Ia) -188.0 (Ib) -183.0 (II)   16.0 (III) -168.0 | ThB x-V2/4-wt/4 -103.75 | Terr (6, 0, -6.0) maxB 0
+      prediction ab=10  z~-1.0  wt/2~9.5
+screw(10,2)    V=21 x=  22 y=   8 z=   2 wt= -18 a= 203.0 b=   0.0 | (Ia) -175.0 (Ib) -161.0 (II)   22.0 (III) -146.0 | ThB x-V2/4-wt/4  -83.75 | Terr (2, 0, 2.0) maxB 0
+      prediction ab=20  z~-2.0  wt/2~8.5
+screw(10,3)    V=21 x=  12 y= -17 z=   3 wt= -11 a= 199.0 b=   0.0 | (Ia) -141.0 (Ib) -178.0 (II)   17.0 (III) -148.5 | ThB x-V2/4-wt/4  -95.50 | Terr (-4, 0, -0.5) maxB 0
+      prediction ab=30  z~-3.0  wt/2~7.5
+screw(10,4)    V=21 x=  18 y=   9 z=  -4 wt=   8 a= 198.0 b=   0.0 | (Ia) -180.0 (Ib) -158.0 (II)   16.0 (III) -150.0 | ThB x-V2/4-wt/4  -94.25 | Terr (0, 0, 2.0) maxB 0
+      prediction ab=40  z~-4.0  wt/2~6.5
+screw(10,5)    V=21 x=  50 y= -42 z=  -5 wt=  13 a= 200.0 b=   0.0 | (Ia)  -16.0 (Ib)  -95.0 (II)   23.0 (III)  -80.5 | ThB x-V2/4-wt/4  -63.50 | Terr (-2, 0, -1.5) maxB 0
+      prediction ab=50  z~-5.0  wt/2~5.5
+screw(10,6)    V=21 x=  18 y=  29 z=  -6 wt=   8 a= 200.0 b=   0.0 | (Ia) -178.0 (Ib) -158.0 (II)   20.0 (III) -126.0 | ThB x-V2/4-wt/4  -94.25 | Terr (0, 0, 0.0) maxB 0
+      prediction ab=60  z~-6.0  wt/2~4.5
+screw(10,7)    V=21 x=  28 y=  62 z=  -7 wt=   8 a= 199.0 b=   0.0 | (Ia) -131.0 (Ib) -136.0 (II)   22.0 (III)  -81.0 | ThB x-V2/4-wt/4  -84.25 | Terr (-2, 0, -1.0) maxB 0
+      prediction ab=70  z~-7.0  wt/2~3.5
+screw(10,8)    V=21 x=  38 y=  49 z=  -8 wt=   2 a= 196.0 b=   0.0 | (Ia) -174.0 (Ib) -112.0 (II)   18.0 (III)  -85.0 | ThB x-V2/4-wt/4  -72.75 | Terr (0, 0, 1.0) maxB 0
+      prediction ab=80  z~-8.0  wt/2~2.5
+screw(10,9)    V=21 x=  90 y=  80 z=  -9 wt=   2 a= 202.0 b=   0.0 | (Ia) -182.0 (Ib)  -13.0 (II)   20.0 (III)    0.0 | ThB x-V2/4-wt/4  -20.75 | Terr (0, 0, 0.0) maxB 0
+      prediction ab=90  z~-9.0  wt/2~1.5

@@ -98,7 +98,8 @@ V = 19):
    enumeration; uniqueness by a DRAT-checked UNSAT after excluding it; `logs/rigid_*.log`.) At even V there are many (216 at V = 6).
 4. **Not claimed.** Nothing at V = 16, 18 or V ≥ 20; nothing beyond cyclic polytopes. The general conjecture (|deg| ≤ D(V) for all V,
    i.e. the constant 1/8) is open; the best bound proved for every V is U38(V) ≤ (3/20)V² + V/20 + 17/5
-   ([n4-heptagon-rate/](../n4-heptagon-rate/README.md)).
+   ([n4-heptagon-rate/](../n4-heptagon-rate/README.md)). *(Update 2026-12-19: now min(U38(V), ⌊9V²/64⌋); the second is smaller at
+   V = 19 and from V = 22 on (checked to 3000); [n4-self-lune-9-64/](../n4-self-lune-9-64/README.md).)*
 
 ## 5. Files
 

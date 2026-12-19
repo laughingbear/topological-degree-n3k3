@@ -8,7 +8,7 @@
 Forty-first addendum. It records four things.
 
 1. **The asymptotic constant is the maximum of a quadratic form** (Theorem 41.1). limsup D_max(V)/V², with D_max(V) the largest |deg| on
-   C(V,4) (the constant 1/8 of the conjecture; 3/20 is the best proved, [n4-heptagon-rate/](../n4-heptagon-rate/README.md)) equals the supremum of
+   C(V,4) (the constant 1/8 of the conjecture; 3/20 is the best proved, [n4-heptagon-rate/](../n4-heptagon-rate/README.md); *update 2026-12-19: now κ ≤ 9/64, [n4-self-lune-9-64/](../n4-self-lune-9-64/README.md)*) equals the supremum of
    deg(z)/‖z‖₁² over nonnegative circulations z on finite point sets in ℝ⁴, where deg(z) is an explicit quadratic form.
 2. **A two-polygon bound would give 1/8** (Proposition 41.3). If any two closed geodesic polygons c, c′ on S³ with L and L′ edges
    satisfy |lk(c, −c′)| ≤ LL′/4 (the bound (B)), then |deg| ≤ V²/8 + o(V²) on C(V,4). The constant 1/4 in (B) cannot be lowered.
@@ -19,7 +19,7 @@ Forty-first addendum. It records four things.
    did not find a published bound for stick links better than the elementary mn/2 (§5).
 
 The 3/8 bound does not improve the constant of the conjecture: through Proposition 41.3 it gives only 3/16, and even if 31/98 held for every pair it would
-give only 31/196 ≈ 0.158; both are weaker than the proved 3/20. Its interest is as a step towards (B). Found with Claude (the main statements
+give only 31/196 ≈ 0.158; both are weaker than the proved 3/20 (and than the 9/64 of the forty-fourth addendum). Its interest is as a step towards (B). Found with Claude (the main statements
 were proposed by Claude Fable 5.2 in replies to our briefs and then checked by independent referees).
 
 ## 1. Setting
@@ -56,7 +56,7 @@ z the value deg_u(z) does not depend on u; write deg(z). With
 
 write D_max(V) for the largest |deg| of a vertex map on C(V,4) (all 4 × 4 minors nonzero; the conjecture is D_max(V) = D(V) =
 C(m, 2), m = ⌊(V−1)/2⌋).
-Then D_max(V) ≤ κV² for every V, and limsup_{V→∞} D_max(V)/V² = κ. Consequently sup_V D_max(V)/V² = limsup_V D_max(V)/V² = κ, the conjecture's constant 1/8 is the statement κ = 1/8, and the proved bound gives κ ≤ 3/20.
+Then D_max(V) ≤ κV² for every V, and limsup_{V→∞} D_max(V)/V² = κ. Consequently sup_V D_max(V)/V² = limsup_V D_max(V)/V² = κ, the conjecture's constant 1/8 is the statement κ = 1/8, and the proved bound gives κ ≤ 3/20. *(Update 2026-12-19: the forty-fourth addendum gives κ ≤ 9/64, and with this theorem |deg| ≤ (9/64)V² for every V; [n4-self-lune-9-64/](../n4-self-lune-9-64/README.md).)*
 
 *Proof.* (≤) A vertex map on C(V,4) with vertices C_0, …, C_{V−1} in general position is a directed V-gon; its circulation z has
 ‖z‖₁ = V and deg(z) = its degree (§1). So D_max(V) ≤ κV² (a vertex map of negative degree becomes one of positive degree after

@@ -129,6 +129,11 @@ set, with shared vertices and c = c′ allowed.
   - V = 11: 20, push-offs 13 to 18;
   - V = 13: 30, push-offs 22 to 27;
   - 150 random push-offs each (P573).
+
+  *(Update 2026-12-19: the self case c = c′ is partly handled in the forty-fourth addendum,
+  [n4-self-lune-9-64/](../n4-self-lune-9-64/README.md). Writing lk(Γ,−Γ) through the single lunes S_j^± avoids the push-off
+  ambiguity, up to one term z = lk(Γ₁, Γ̃) with the alternated polygon. Together with an apex count this gives
+  |lk(Γ,−Γ)| ≤ (9/32)V² + O(V), hence κ ≤ 9/64. (B), and the constant 1/8, remain open.)*
 - **Antipodally symmetric A** (batch 65, M2). If L is even and a_{i+L/2} = −a_i, then aA = A, so lk(A,aB) = lk(A,B) and Theorem 43.5
   says nothing. Such A are excluded by the general position of (B), but every small perturbation of one has the same property, so the
   obstruction is real.

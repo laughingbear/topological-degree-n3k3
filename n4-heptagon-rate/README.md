@@ -4,6 +4,11 @@
 > applied), the write-up in batch 44 (CONFIRMED WITH FIXES, applied). The referees' reports, scripts and logs are in
 > [referee/](referee/).
 
+*(Update 2026-12-19: the constant 3/20 is superseded. The forty-fourth addendum proves |deg| ≤ (9/64)V² ≈ 0.1406·V² for every V, by
+a different method (lune identities on S³); see [n4-self-lune-9-64/](../n4-self-lune-9-64/README.md). U38(V) remains the better
+bound for V ≤ 16 and V = 18, and equals ⌊9V²/64⌋ at V = 17, 20 and 21. The statement that 3/20 is the best constant for heptagon
+blocks (§5) is unaffected.)*
+
 Thirty-eighth addendum. It completes the heptagon blocks of Addendum 37 ([n4-heptagon-blocks/](../n4-heptagon-blocks/README.md)).
 Addendum 37 bounded a heptagon's windows by a finite table whose best ratio was 23/14 per column. Here the heptagon's window value is
 bounded for **every** length at once, at the rate **3/2**, by a finite certificate: a partition of all heptagon sign patterns into

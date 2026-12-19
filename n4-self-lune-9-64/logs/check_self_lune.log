@@ -1,0 +1,11 @@
+torus records (perturbed by +-3 on scale 10^4): V, x, y, z, w~, sum B_j, excess of (III)
+  V=7: x=6 (2C(m,2)=6), y=4, z=-2, w~=2, sum B_j=0, excess=1.0
+  V=9: x=12 (2C(m,2)=12), y=8, z=-3, w~=2, sum B_j=0, excess=0.0
+  V=11: x=20 (2C(m,2)=20), y=17, z=-4, w~=4, sum B_j=0, excess=3.0
+  V=13: x=30 (2C(m,2)=30), y=25, z=-5, w~=-1, sum B_j=0, excess=0.5
+  V=15: x=42 (2C(m,2)=42), y=37, z=-6, w~=2, sum B_j=0, excess=2.0
+  V=17: x=56 (2C(m,2)=56), y=49, z=-7, w~=1, sum B_j=0, excess=0.5
+  V=19: x=72 (2C(m,2)=72), y=64, z=-8, w~=3, sum B_j=0, excess=1.5
+  V=21: x=90 (2C(m,2)=90), y=80, z=-9, w~=5, sum B_j=0, excess=1.5
+random polygons V = 6..13: 300 checked; self identities, (I), (II), (III), Theorem 44.5 held in all; max excess of (III) 1.5
+ALL CHECKS PASSED

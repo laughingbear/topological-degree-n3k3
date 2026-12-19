@@ -1,5 +1,14 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-19, forty-fourth addendum): the constant 9/64.** On a cyclic 4-polytope with V vertices the topological degree is at
+> most (9/64)·V² for every V. This improves the constant 3/20 of the thirty-eighth addendum (9/64 ≈ 0.1406); the conjectured constant
+> is 1/8 = 8/64. The degree is half the linking number of a V-gon Γ on S³ with its antipode. Writing that linking number through the
+> lunes at the vertices of Γ leaves one correction term z, the linking of Γ with its "alternated" polygon (p₁, −p₂, p₃, …). Counting
+> edge pairs from one apex then gives |lk(Γ,−Γ)| ≤ (9/32)V² + (67/16)V. Theorem 41.1 removes the lower-order term. 9/32 is the limit of
+> this method. The constant 1/8 would follow from one inequality, z ≤ ½·Σ_j B_j + o(V²) uniformly in Γ. It holds on every polygon we
+> tested and is open. At a fixed V the new bound is smaller than U38(V) at V = 19 and from V = 22 on (checked to 3000). Cold-reviewed
+> with the referee's own code, write-up reviewed. See [n4-self-lune-9-64/](n4-self-lune-9-64/README.md).
+
 > **New (2026-12-19, forty-third addendum): two polygons in ℝ³ link at most mn/4 times.** For disjoint polygons in ℝ³ with L and n
 > edges, twice the linking number is the signed count of crossings of one polygon with the "double wedges" at the vertices of the
 > other (the polygonal form of a tangent-line formula of Pohl and Montesinos–Nuño). Hence |lk| ≤ ½·min(⌊L/2⌋n, L⌊n/2⌋) ≤ Ln/4, and
