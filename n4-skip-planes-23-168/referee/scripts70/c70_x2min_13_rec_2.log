@@ -1,0 +1,13 @@
+0s start#1 val=-5.0 info=(30, -5, 0.0, 0.0)
+0s best=-5.0 info=(30, -5, 0.0, 0.0)
+8s best=-4.0 info=(0, -2, 6.0, 6.0)
+8s best=-3.0 info=(0, -3, 6.0, 6.0)
+10s best=-2.0 info=(0, -3, 5.0, 5.0)
+25s best=-1.0 info=(0, -3, 4.0, 4.0)
+34s start#2 val=-5.0 info=(30, -5, 0.0, 0.0)
+66s start#3 val=-5.0 info=(30, -5, 0.0, 0.0)
+100s start#4 val=-5.0 info=(30, -5, 0.0, 0.0)
+134s start#5 val=-5.0 info=(30, -5, 0.0, 0.0)
+170s start#6 val=-5.0 info=(30, -5, 0.0, 0.0)
+205s start#7 val=-5.0 info=(30, -5, 0.0, 0.0)
+FINAL x2min V=13 start=rec seed=2 starts=7 best=-1.0

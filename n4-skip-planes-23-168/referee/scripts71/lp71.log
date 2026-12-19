@@ -1,0 +1,33 @@
+A44 Gamma-side only (I full,II,III) [9/32 check]
+   float max x = 0.28125000; exact dual bound U = 9/32 (dual ok=True); rational primal x = 9/32 feasible=True; kappa = 9/64
+   point {'x': Fraction(9, 32), 'y': Fraction(1, 32), 'z': Fraction(1, 16), 'w': Fraction(1, 16), 'a': Fraction(1, 2), 'b': Fraction(0, 1)}
+A44 + |x2-2x|<=a
+   float max x = 0.28125000; exact dual bound U = 9/32 (dual ok=True); rational primal x = 9/32 feasible=True; kappa = 9/64
+   point {'x': Fraction(9, 32), 'y': Fraction(1, 32), 'z': Fraction(1, 16), 'w': Fraction(1, 16), 'a': Fraction(1, 2), 'b': Fraction(0, 1), 'x2': Fraction(1, 16)}
+A44 + |x2-2x|<=a + |x2|<=3b  (all V)
+   float max x = 0.27380952; exact dual bound U = 23/84 (dual ok=True); rational primal x = 23/84 feasible=True; kappa = 23/168
+   point {'x': Fraction(23, 84), 'y': Fraction(1, 28), 'z': Fraction(1, 14), 'w': Fraction(1, 21), 'a': Fraction(10, 21), 'b': Fraction(1, 42), 'x2': Fraction(1, 14)}
+A44 + octs + |x2-2x|<=a + |x2|<=3b  (all V)
+   float max x = 0.27380952; exact dual bound U = 23/84 (dual ok=True); rational primal x = 23/84 feasible=True; kappa = 23/168
+   point {'x': Fraction(23, 84), 'y': Fraction(1, 28), 'z': Fraction(1, 14), 'w': Fraction(1, 21), 'a': Fraction(10, 21), 'b': Fraction(1, 42), 'x2': Fraction(1, 14)}
+A44 + octs + Qside + |x2|<=3b  (V even; = batch70 table)
+   float max x = 0.27380952; exact dual bound U = 23/84 (dual ok=True); rational primal x = 23/84 feasible=True; kappa = 23/168
+   point {'x': Fraction(23, 84), 'y': Fraction(1, 28), 'z': Fraction(1, 14), 'w': Fraction(1, 21), 'a': Fraction(10, 21), 'b': Fraction(1, 42), 'x2': Fraction(1, 14)}
+A44 + |x2-2x|<=a + Fable s-variable (all V)
+   float max x = 0.27380952; exact dual bound U = 23/84 (dual ok=True); rational primal x = 23/84 feasible=True; kappa = 23/168
+   point {'x': Fraction(23, 84), 'y': Fraction(1, 28), 'z': Fraction(1, 14), 'w': Fraction(1, 21), 'a': Fraction(10, 21), 'b': Fraction(1, 42), 'x2': Fraction(1, 14), 'sg': Fraction(1, 21), 's': Fraction(1, 42)}
+A44 + octs + |x2-2x|<=a + Fable s (all V)
+   float max x = 0.27380952; exact dual bound U = 23/84 (dual ok=True); rational primal x = 23/84 feasible=True; kappa = 23/168
+   point {'x': Fraction(23, 84), 'y': Fraction(1, 28), 'z': Fraction(1, 14), 'w': Fraction(1, 21), 'a': Fraction(10, 21), 'b': Fraction(1, 42), 'x2': Fraction(1, 14), 'sg': Fraction(1, 21), 's': Fraction(1, 42)}
+A44 + octs + Qside + Fable s (V even)
+   float max x = 0.27380952; exact dual bound U = 23/84 (dual ok=True); rational primal x = 23/84 feasible=True; kappa = 23/168
+   point {'x': Fraction(23, 84), 'y': Fraction(1, 28), 'z': Fraction(1, 14), 'w': Fraction(1, 21), 'a': Fraction(10, 21), 'b': Fraction(1, 42), 'x2': Fraction(1, 14), 'sg': Fraction(1, 21), 's': Fraction(1, 42)}
+A44 + |x2-2x|<=a + |x2|<=3b + |x2|<=3a
+   float max x = 0.27380952; exact dual bound U = 23/84 (dual ok=True); rational primal x = 23/84 feasible=True; kappa = 23/168
+   point {'x': Fraction(23, 84), 'y': Fraction(1, 28), 'z': Fraction(1, 14), 'w': Fraction(1, 21), 'a': Fraction(10, 21), 'b': Fraction(1, 42), 'x2': Fraction(1, 14)}
+A44 + |x2-2x|<=a + |x2|<=2b  (C=2 hypothetical)
+   float max x = 0.26923077; exact dual bound U = 7/26 (dual ok=True); rational primal x = 7/26 feasible=True; kappa = 7/52
+   point {'x': Fraction(7, 26), 'y': Fraction(1, 26), 'z': Fraction(1, 13), 'w': Fraction(1, 26), 'a': Fraction(6, 13), 'b': Fraction(1, 26), 'x2': Fraction(1, 13)}
+A44 + |x2-2x|<=a + |x2|<=b  (C=1 hypothetical)
+   float max x = 0.25000000; exact dual bound U = 1/4 (dual ok=True); rational primal x = 1/4 feasible=True; kappa = 1/8
+   point {'x': Fraction(1, 4), 'y': Fraction(1, 4), 'z': Fraction(0, 1), 'w': Fraction(0, 1), 'a': Fraction(1, 2), 'b': Fraction(0, 1), 'x2': Fraction(0, 1)}

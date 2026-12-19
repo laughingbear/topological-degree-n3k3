@@ -1,0 +1,17 @@
+octants only: max x = 9/32 0.28125
+qside=True: sigma-constraints, fixed point kappa_x = 9/32 (0.281250) -> kappa = 0.140625  (9/64 = 0.140625)
+qside=False: sigma-constraints, fixed point kappa_x = 9/32 (0.281250) -> kappa = 0.140625  (9/64 = 0.140625)
+one step with kappa_x=9/32: 9/32 0.28125 {'x': np.float64(0.28125), 'y': np.float64(0.03125), 'z': np.float64(0.0625), 'w': np.float64(0.0625), 'a': np.float64(0.5), 'b': np.float64(0.0), 'xq': np.float64(0.03125), 'yq': np.float64(0.03125)}
+sigma = 0 (Theorem E regime): 1/4 0.25
+with tau, |tau|<= None : 9/32 0.28125
+with tau, |tau|<= 0.25 : 9/32 0.28125
+with tau, |tau|<= 0.125 : 9/32 0.28125
+with tau, |tau|<= 0.0 : 1/4 0.25000000000000006
+scan: LP max x vs bound c on |sigma| (leading order, V^2=1)
+  c=0: max x = 1/4  (1/4 + c/2 = 1/4)
+  c=1/64: max x = 33/128  (1/4 + c/2 = 33/128)
+  c=1/32: max x = 17/64  (1/4 + c/2 = 17/64)
+  c=3/64: max x = 35/128  (1/4 + c/2 = 35/128)
+  c=1/16: max x = 9/32  (1/4 + c/2 = 9/32)
+  c=5/64: max x = 9/32  (1/4 + c/2 = 37/128)
+  c=9/64: max x = 9/32  (1/4 + c/2 = 41/128)

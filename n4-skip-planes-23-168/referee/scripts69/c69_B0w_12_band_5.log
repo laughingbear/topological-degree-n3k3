@@ -1,0 +1,9 @@
+0s start#1 val=0 info=(0, 0, 0)
+0s best=1 info=(0, 0, 1)
+1s best=3 info=(0, 0, -3)
+4s best=4 info=(0, 0, -4)
+5s best=5 info=(0, 0, -5)
+117s best=6 info=(0, 0, 6)
+128s start#2 val=2 info=(0, 0, 2)
+130s best=7 info=(0, 0, 7)
+FINAL B0w V=12 start=band seed=5 starts=2 best=7

@@ -1,0 +1,22 @@
+B==0 even band polygons: 202
+  (x2,mpar,mx,sigma,tau,xev,xod,hemi_ev,hemi_od) (0, 0, 0, 0, 0, 0, 0, True, True) 202
+  max|x| maxx 2
+GUESS 7: p_j = ((-1)^j e^{i j pi/V}, (-1)^j e^{3 i j pi/V})
+  V=7 sumB=0 sumA=21 x=6 x2=-2 x(G2)=-4 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=6  Q_rec hemisphere: True
+  V=9 sumB=0 sumA=45 x=12 x2=-3 x(G2)=-6 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=12  Q_rec hemisphere: True
+  V=11 sumB=0 sumA=77 x=20 x2=-4 x(G2)=-8 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=20  Q_rec hemisphere: True
+  V=13 sumB=0 sumA=117 x=30 x2=-5 x(G2)=-10 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=30  Q_rec hemisphere: True
+  V=15 sumB=0 sumA=165 x=42 x2=-6 x(G2)=-12 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=42  Q_rec hemisphere: True
+  V=17 sumB=0 sumA=221 x=56 x2=-7 x(G2)=-14 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=56  Q_rec hemisphere: True
+  V=19 sumB=0 sumA=285 x=72 x2=-8 x(G2)=-16 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=72  Q_rec hemisphere: True
+  V=21 sumB=0 sumA=357 x=90 x2=-9 x(G2)=-18 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=90  Q_rec hemisphere: True
+  V=23 sumB=0 sumA=437 x=110 x2=-10 x(G2)=-20 msum=0 Q=alt(P) in open hemisphere: True
+        torus rec: sumB=0 x=110  Q_rec hemisphere: True

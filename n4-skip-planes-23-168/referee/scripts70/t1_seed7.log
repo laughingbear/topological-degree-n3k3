@@ -1,0 +1,85 @@
+best_gap_15_rec_902.json 15 x 42 x2 -6 b 0.0 sigma -6.0 tau None mpar 0 mx None halfsummin 0.0
+best_Z_9_rand_1.json 9 x -4 x2 1 b 5.0 sigma 1.0 tau None mpar 0 mx None halfsummin 4.0
+bestD_D_11_rand_12.json 11 x 0 x2 0 b 32.0 sigma 0.0 tau None mpar 0 mx None halfsummin 6.0
+bestK_12_21.json 12 x 0 x2 0 b 21.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 13.0
+bestC_C_13_rand_3.json 13 x -4 x2 2 b 49.0 sigma 0.0 tau None mpar 4 mx None halfsummin 9.5
+bestC_C_9_rand_1.json 9 x -4 x2 0 b 16.0 sigma 1.0 tau None mpar -2 mx None halfsummin 5.5
+best_C_9_2.json 9 x 2 x2 4 b 18.0 sigma 4.0 tau None mpar 0 mx None halfsummin 4.5
+best_E_9_1.json 9 x 12 x2 -3 b 0.0 sigma -3.0 tau None mpar 0 mx None halfsummin 0.0
+best_E_13_51.json 13 x 30 x2 -5 b 0.0 sigma -5.0 tau None mpar 0 mx None halfsummin 0.0
+best_C_13_52.json 13 x 4 x2 7 b 52.0 sigma -5.0 tau None mpar 24 mx None halfsummin 6.5
+bestE_12_rand_31.json 12 x 12 x2 -2 b 18.0 sigma 2 tau -6 mpar -4 mx 4 halfsummin 18.0
+bestC_C_11_rand_2.json 11 x 4 x2 3 b 29.0 sigma 2.0 tau None mpar 2 mx None halfsummin 9.5
+bestD_DQ_10_rand_11.json 10 x 0 x2 0 b 5.0 sigma 0 tau 2 mpar 0 mx -2 halfsummin 5.0
+c69best_unsb4_13_rec_22.json 13 x 28 x2 -4 b 1.0 sigma -4.0 tau None mpar 0 mx None halfsummin 1.0
+c69best_smb_11_rand_14.json 11 x 0 x2 -1 b 12.0 sigma 0.0 tau None mpar -2 mx None halfsummin 12.0
+c69best_B0z_12_band_3.json 12 x 0 x2 0 b 0.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 0.0
+c69best_x2b_11_rand_26.json 11 x -2 x2 -2 b 7.0 sigma 1.0 tau None mpar -6 mx None halfsummin 7.0
+c69best_x2b_12_rand_24.json 12 x 0 x2 6 b 10.0 sigma 0 tau 0 mpar 6 mx 6 halfsummin 10.0
+c69best_B0z_16_band_4.json 16 x 0 x2 0 b 0.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 0.0
+c69best_B0zb_12_band_17.json 12 x 0 x2 0 b 0.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 0.0
+c69best_unsb4_11_rand_21.json 11 x -2 x2 -1 b 6.0 sigma 2.0 tau None mpar -6 mx None halfsummin 6.0
+c69best_x2b_11_rand_11.json 11 x 0 x2 2 b 4.0 sigma 1.0 tau None mpar 2 mx None halfsummin 4.0
+c69best_spb_11_rand_13.json 11 x 0 x2 0 b 6.0 sigma 0.0 tau None mpar 0 mx None halfsummin 6.0
+c69best_wt2b_12_rand_16.json 12 x -4 x2 0 b 19.0 sigma -2 tau 0 mpar 2 mx 0 halfsummin 19.0
+c69best_x2b_15_rand_23.json 15 x 0 x2 -4 b 16.0 sigma 0.0 tau None mpar -8 mx None halfsummin 16.0
+c69best_unsb_11_rand_15.json 11 x 0 x2 0 b 7.0 sigma 0.0 tau None mpar 0 mx None halfsummin 7.0
+c69best_B0x_16_band_2.json 16 x 8 x2 0 b 0.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 0.0
+c69best_B0x_12_band_1.json 12 x 2 x2 0 b 0.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 0.0
+c69best_B0w_12_band_5.json 12 x 0 x2 0 b 0.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 0.0
+c69best_x2b_13_rec_12.json 13 x 0 x2 -3 b 6.0 sigma 1.0 tau None mpar -8 mx None halfsummin 6.0
+c69best_x2b_15_rec_25.json 15 x 0 x2 -6 b 7.0 sigma 1.0 tau None mpar -14 mx None halfsummin 7.0
+p580 8 x 0 x2 0 b 0.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 0.0
+p580 7 x 0 x2 -1 b 0.0 sigma -1.0 tau None mpar 0 mx None halfsummin 0.0
+p580 8 x 0 x2 0 b 0.0 sigma 0 tau 0 mpar 0 mx 0 halfsummin 0.0
+rec7 7 x 6 x2 -2 b 0.0 sigma -2.0 tau None mpar 0 mx None halfsummin 0.0
+rec9 9 x 12 x2 -3 b 0.0 sigma -3.0 tau None mpar 0 mx None halfsummin 0.0
+rec11 11 x 20 x2 -4 b 0.0 sigma -4.0 tau None mpar 0 mx None halfsummin 0.0
+rec13 13 x 30 x2 -5 b 0.0 sigma -5.0 tau None mpar 0 mx None halfsummin 0.0
+rec15 15 x 42 x2 -6 b 0.0 sigma -6.0 tau None mpar 0 mx None halfsummin 0.0
+rec17 17 x 56 x2 -7 b 0.0 sigma -7.0 tau None mpar 0 mx None halfsummin 0.0
+screw6_1_3 6 x -2 x2 0 b 2.0 sigma 0 tau 2 mpar 0 mx -2 halfsummin 2.0
+screw6_2_1 6 x 2 x2 0 b 3.0 sigma 0 tau -2 mpar 0 mx 2 halfsummin 3.0
+screw6_2_5 6 x -2 x2 0 b 3.0 sigma 0 tau 2 mpar 0 mx -2 halfsummin 3.0
+screw7_1_3 7 x -4 x2 -1 b 0.0 sigma -1.0 tau None mpar 0 mx None halfsummin 0.0
+screw7_2_1 7 x 2 x2 4 b 7.0 sigma -3.0 tau None mpar 14 mx None halfsummin 3.5
+screw7_2_5 7 x 0 x2 -1 b 4.0 sigma 1.0 tau None mpar -4 mx None halfsummin 3.0
+screw8_1_3 8 x 4 x2 0 b 8.0 sigma 0 tau -2 mpar 0 mx 2 halfsummin 4.0
+screw8_3_2 8 x 6 x2 -4 b 4.0 sigma 0 tau -4 mpar -4 mx 0 halfsummin 4.0
+screw8_2_5 8 x -6 x2 4 b 4.0 sigma 0 tau 4 mpar 4 mx 0 halfsummin 4.0
+screw9_1_3 9 x -6 x2 -3 b 9.0 sigma -3.0 tau None mpar 0 mx None halfsummin 9.0
+screw9_3_2 9 x 6 x2 -6 b 9.0 sigma -6.0 tau None mpar 0 mx None halfsummin 9.0
+screw9_2_5 9 x -8 x2 2 b 0.0 sigma 2.0 tau None mpar 0 mx None halfsummin 0.0
+screw10_1_3 10 x 4 x2 1 b 19.0 sigma -4 tau 0 mpar 5 mx 1 halfsummin 11.0
+screw10_4_3 10 x 12 x2 -6 b 5.0 sigma 4 tau -6 mpar -10 mx 0 halfsummin 5.0
+screw10_2_5 10 x 0 x2 0 b 5.0 sigma 0 tau 2 mpar 0 mx -2 halfsummin 5.0
+screw11_1_3 11 x -8 x2 -5 b 22.0 sigma -5.0 tau None mpar 0 mx None halfsummin 16.5
+screw11_4_3 11 x 12 x2 -9 b 11.0 sigma 2.0 tau None mpar -22 mx None halfsummin 11.0
+screw11_2_5 11 x 10 x2 -2 b 0.0 sigma -2.0 tau None mpar 0 mx None halfsummin 0.0
+screw12_1_3 12 x 0 x2 4 b 34.0 sigma 0 tau -6 mpar 4 mx 10 halfsummin 14.0
+screw12_5_4 12 x 20 x2 -8 b 6.0 sigma 4 tau -8 mpar -12 mx 0 halfsummin 6.0
+screw12_2_5 12 x 10 x2 -4 b 6.0 sigma -4 tau -4 mpar 0 mx 0 halfsummin 6.0
+screw13_1_3 13 x -10 x2 -7 b 39.0 sigma -7.0 tau None mpar 0 mx None halfsummin 19.5
+screw13_5_4 13 x 20 x2 -12 b 13.0 sigma 1.0 tau None mpar -26 mx None halfsummin 13.0
+screw13_2_5 13 x 10 x2 -6 b 39.0 sigma -6.0 tau None mpar 0 mx None halfsummin 19.5
+screw14_1_3 14 x 4 x2 5 b 56.0 sigma -8 tau 0 mpar 13 mx 5 halfsummin 14.0
+screw14_6_5 14 x 30 x2 -10 b 7.0 sigma 4 tau -10 mpar -14 mx 0 halfsummin 7.0
+screw14_2_5 14 x 10 x2 -1 b 34.0 sigma 2 tau -8 mpar -3 mx 7 halfsummin 26.0
+screw15_1_3 15 x -12 x2 -9 b 60.0 sigma -9.0 tau None mpar 0 mx None halfsummin 22.5
+screw15_6_5 15 x 30 x2 -15 b 15.0 sigma 0.0 tau None mpar -30 mx None halfsummin 15.0
+screw15_2_5 15 x 10 x2 -10 b 60.0 sigma -10.0 tau None mpar 0 mx None halfsummin 22.5
+screw16_1_3 16 x 2 x2 3 b 79.0 sigma 0 tau -10 mpar 3 mx 13 halfsummin 17.0
+screw16_7_6 16 x 42 x2 -12 b 8.0 sigma 4 tau -12 mpar -16 mx 0 halfsummin 8.0
+screw16_2_5 16 x 10 x2 -12 b 72.0 sigma -12 tau -12 mpar 0 mx 0 halfsummin 24.0
+polygons 403 fails {} time 10s
+max S3_bound_excess_odd (0.0, 'screw7_2_1')
+max alt_excess_ev (0, 'bestK_12_21.json')
+max alt_excess_odd (0, 'best_gap_15_rec_902.json')
+max budget_excess_ev (0, 'bestK_12_21.json')
+max budget_excess_odd (0, 'best_gap_15_rec_902.json')
+max mpar_excess_ev (0.0, 'screw10_4_3')
+max mx_excess_ev (-3.0, 'screw6_1_3')
+
+real	0m10.559s
+user	0m10.423s
+sys	0m0.052s

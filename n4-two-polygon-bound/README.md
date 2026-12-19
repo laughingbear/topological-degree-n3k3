@@ -8,7 +8,7 @@
 Forty-first addendum. It records four things.
 
 1. **The asymptotic constant is the maximum of a quadratic form** (Theorem 41.1). limsup D_max(V)/V², with D_max(V) the largest |deg| on
-   C(V,4) (the constant 1/8 of the conjecture; 3/20 is the best proved, [n4-heptagon-rate/](../n4-heptagon-rate/README.md); *update 2026-12-19: now κ ≤ 9/64, [n4-self-lune-9-64/](../n4-self-lune-9-64/README.md)*) equals the supremum of
+   C(V,4) (the constant 1/8 of the conjecture; 3/20 is the best proved, [n4-heptagon-rate/](../n4-heptagon-rate/README.md); *update 2026-12-19: now κ ≤ 9/64, [n4-self-lune-9-64/](../n4-self-lune-9-64/README.md), and κ ≤ 23/168, [n4-skip-planes-23-168/](../n4-skip-planes-23-168/README.md)*) equals the supremum of
    deg(z)/‖z‖₁² over nonnegative circulations z on finite point sets in ℝ⁴, where deg(z) is an explicit quadratic form.
 2. **A two-polygon bound would give 1/8** (Proposition 41.3). If any two closed geodesic polygons c, c′ on S³ with L and L′ edges
    satisfy |lk(c, −c′)| ≤ LL′/4 (the bound (B)), then |deg| ≤ V²/8 + o(V²) on C(V,4). The constant 1/4 in (B) cannot be lowered.

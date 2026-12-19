@@ -1,0 +1,21 @@
+Leading-order LP: feasible point x = 23/84 attains the certified bound 23/84; kappa <= 23/168
+torus records (jittered +-3 on scale 10^4): V, x, x2, sigma (or x(G2)), m, sum mu, b
+  V=7: x=6, x2=-2, x(G2)=-4, m=0, sum mu=0, b=0
+  V=9: x=12, x2=-3, x(G2)=-6, m=0, sum mu=0, b=0
+  V=11: x=20, x2=-4, x(G2)=-8, m=0, sum mu=0, b=0
+  V=13: x=30, x2=-5, x(G2)=-10, m=0, sum mu=0, b=0
+  V=15: x=42, x2=-6, x(G2)=-12, m=0, sum mu=0, b=0
+  V=17: x=56, x2=-7, x(G2)=-14, m=0, sum mu=0, b=0
+  V=19: x=72, x2=-8, x(G2)=-16, m=0, sum mu=0, b=0
+  V=21: x=90, x2=-9, x(G2)=-18, m=0, sum mu=0, b=0
+even screws (V/2-1, V/2-2): V, x, x2, sigma, m, sum mu, b
+  V=8: x=6, x2=-4, sigma=0, m=-4, sum mu=8, b=4
+  V=10: x=12, x2=-6, sigma=4, m=-10, sum mu=10, b=5
+  V=12: x=20, x2=-8, sigma=4, m=-12, sum mu=12, b=6
+  V=14: x=30, x2=-10, sigma=4, m=-14, sum mu=14, b=7
+  V=16: x=42, x2=-12, sigma=4, m=-16, sum mu=16, b=8
+  V=18: x=56, x2=-14, sigma=4, m=-18, sum mu=18, b=9
+  V=20: x=72, x2=-16, sigma=4, m=-20, sum mu=20, b=10
+random polygons V = 6..16: 400 checked; Lemmas 45.2-45.3, Cor. 45.5, Thm 45.6, Prop 45.1, Thm 45.7 and Addendum 44's checks held in all; max excess over Thm 45.6 -21.0, over Thm 45.7 -29.50
+sign convention of the triangle term: {0: 1, 1: 1}
+ALL CHECKS PASSED

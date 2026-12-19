@@ -1,0 +1,12 @@
+LP (octants + Gamma/Q side): add x2 <= C*b
+  C=1: max x = 1/4 (0.25000)  kappa = 0.12500
+  C=1.5: max x = 19/72 (0.26389)  kappa = 0.13194
+  C=2: max x = 7/26 (0.26923)  kappa = 0.13462
+  C=3: max x = 23/84 (0.27381)  kappa = 0.13690
+  C=5: max x = 41/148 (0.27703)  kappa = 0.13851
+  C=10: max x = 43/154 (0.27922)  kappa = 0.13961
+  C=100: max x = 138/491 (0.28105)  kappa = 0.14053
+add x2 <= b + c (additive slack, V^2=1)
+  c=1/64: max x = 33/128
+  c=1/32: max x = 17/64
+  c=1/16: max x = 9/32

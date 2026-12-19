@@ -1,0 +1,5 @@
+0s start#1 val=0 info=(0, 0, -1)
+0s best=0 info=(0, 0, 0)
+113s start#2 val=0 info=(0, 0, -2)
+220s start#3 val=0 info=(0, 0, 1)
+FINAL B0z V=12 start=band seed=3 starts=3 best=0

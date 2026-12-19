@@ -1,0 +1,15 @@
+instances: 17334 {'evodrand/min': 972, 'torus/min': 2915, 'torus/rand': 2894, 'qprimescrew/given': 921, 'evodscrew/rand': 997, 'evodrand/rand': 976, 'qprimerec/given': 993, 'evodscrew/min': 986, 'qprimerand/given': 991, 'evodrec/min': 951, 'rand/min': 1422, 'rand/rand': 1381, 'evodrec/rand': 935}
+fails: 0 []
+  max |lk|/bound [evodrand/min] = 1.000  lk=1 bound=1 n=5 c0=0 sum cj=2
+  max |lk|/bound [evodrand/rand] = 0.333  lk=-2 bound=6 n=4 c0=0 sum cj=12
+  max |lk|/bound [evodrec/min] = 1.000  lk=1 bound=1 n=4 c0=0 sum cj=2
+  max |lk|/bound [evodrec/rand] = 0.500  lk=-1 bound=2 n=5 c0=0 sum cj=4
+  max |lk|/bound [evodscrew/min] = 0.500  lk=-2 bound=4 n=4 c0=0 sum cj=8
+  max |lk|/bound [evodscrew/rand] = 0.321  lk=-9 bound=28 n=11 c0=2 sum cj=34
+  max |lk|/bound [qprimerand/given] = 0.200  lk=-2 bound=10 n=5 c0=2 sum cj=10
+  max |lk|/bound [qprimerec/given] = 0.333  lk=8 bound=24 n=11 c0=2 sum cj=26
+  max |lk|/bound [qprimescrew/given] = 0.200  lk=2 bound=10 n=5 c0=2 sum cj=10
+  max |lk|/bound [rand/min] = 1.000  lk=-1 bound=1 n=4 c0=0 sum cj=2
+  max |lk|/bound [rand/rand] = 0.250  lk=1 bound=4 n=7 c0=0 sum cj=8
+  max |lk|/bound [torus/min] = 1.000  lk=1 bound=1 n=16 c0=0 sum cj=2
+  max |lk|/bound [torus/rand] = 0.333  lk=12 bound=36 n=9 c0=2 sum cj=54

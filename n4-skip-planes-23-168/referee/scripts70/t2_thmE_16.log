@@ -1,0 +1,17 @@
+samples 50 fails 0 {'2|x|-a-x2': -7.0, '|x|-V^2/4': -7.0, '|x2|-halfsummin': -1.0}
+climb V=16 |x|=2 V^2/4=64.0 x2=0 mpar=0 a=52.0 b=62.0 halfsummin=33.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-48.0
+climb V=16 |x|=18 V^2/4=64.0 x2=0 mpar=0 a=82.0 b=27.0 halfsummin=26.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-46.0
+climb V=16 |x|=8 V^2/4=64.0 x2=1 mpar=1 a=83.0 b=32.0 halfsummin=28.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-68.0
+climb V=16 |x|=12 V^2/4=64.0 x2=1 mpar=1 a=76.0 b=34.0 halfsummin=31.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-53.0
+climb V=16 |x|=0 V^2/4=64.0 x2=0 mpar=0 a=59.0 b=56.0 halfsummin=33.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-59.0
+climb V=16 |x|=10 V^2/4=64.0 x2=0 mpar=0 a=72.0 b=38.0 halfsummin=36.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-52.0
+climb V=16 |x|=10 V^2/4=64.0 x2=-1 mpar=-1 a=69.0 b=44.0 halfsummin=38.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-48.0
+climb V=16 |x|=8 V^2/4=64.0 x2=1 mpar=1 a=76.0 b=35.0 halfsummin=33.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-59.0
+climb V=16 |x|=6 V^2/4=64.0 x2=0 mpar=0 a=77.0 b=36.0 halfsummin=32.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-65.0
+climb V=16 |x|=2 V^2/4=64.0 x2=0 mpar=0 a=61.0 b=53.0 halfsummin=40.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-57.0
+climb V=16 |x|=24 V^2/4=64.0 x2=-2 mpar=-2 a=105.0 b=10.0 halfsummin=10.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-55.0
+climb V=16 |x|=10 V^2/4=64.0 x2=0 mpar=0 a=80.0 b=32.0 halfsummin=31.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-60.0
+climb V=16 |x|=10 V^2/4=64.0 x2=0 mpar=0 a=71.0 b=38.0 halfsummin=33.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-51.0
+climb V=16 |x|=14 V^2/4=64.0 x2=-4 mpar=-4 a=81.0 b=32.0 halfsummin=30.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-49.0
+climb V=16 |x|=0 V^2/4=64.0 x2=0 mpar=0 a=58.0 b=56.0 halfsummin=36.0 hemi(ev,od)=True,True ok=True 2|x|-a-x2=-58.0
+best |x| 24

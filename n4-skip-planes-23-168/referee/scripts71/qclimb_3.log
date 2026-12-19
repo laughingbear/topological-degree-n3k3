@@ -1,0 +1,9 @@
+0s best=-20.0 lk,bound=(4, Fraction(24, 1)) n=6 m=7
+1s best=-14.0 lk,bound=(4, Fraction(18, 1)) n=6 m=7
+3s best=-12.0 lk,bound=(-3, Fraction(15, 1)) n=5 m=10
+4s best=-11.0 lk,bound=(-3, Fraction(14, 1)) n=5 m=10
+4s best=-10.0 lk,bound=(-3, Fraction(13, 1)) n=5 m=10
+4s best=-9.0 lk,bound=(-2, Fraction(11, 1)) n=5 m=10
+12s best=-4.0 lk,bound=(-1, Fraction(5, 1)) n=5 m=5
+57s best=-3.0 lk,bound=(0, Fraction(3, 1)) n=6 m=5
+FINAL best=-3.0 full checks=8 fails=0

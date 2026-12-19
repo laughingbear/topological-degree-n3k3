@@ -1,0 +1,7 @@
+dbl n=9 m=9 V=18: sigma=24 Smu/2=51.0 b=75.0 | x(ev)=12 Sb_odd/2=22.5 minb=5 | x(od)=12 Sb_ev/2=24.5 minb=5
+dbl n=13 m=13 V=26: sigma=60 Smu/2=123.0 b=163.0 | x(ev)=30 Sb_odd/2=59.0 minb=9 | x(od)=30 Sb_ev/2=58.5 minb=9
+dbl n=17 m=17 V=34: sigma=112 Smu/2=231.0 b=279.0 | x(ev)=56 Sb_odd/2=111.0 minb=13 | x(od)=56 Sb_ev/2=112.0 minb=13
+dbl n=21 m=21 V=42: sigma=180 Smu/2=369.0 b=429.0 | x(ev)=90 Sb_odd/2=179.0 minb=17 | x(od)=90 Sb_ev/2=180.5 minb=17
+screwE V=20: sigma=4 Smu/2=10.0 b=10.0 x(ev)=2 Sb/2=5.0
+screwE V=30: sigma=4 Smu/2=15.0 b=15.0 x(ev)=2 Sb/2=7.5
+screwE V=40: sigma=4 Smu/2=20.0 b=20.0 x(ev)=2 Sb/2=10.0

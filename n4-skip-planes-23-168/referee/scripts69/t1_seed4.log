@@ -1,0 +1,2 @@
+seed 4 polygons 175 failures {}
+max {'|xx-x|': 0, 'T-(x-y)': 0, 'fullI-2a': -2.0, 'fullI(exactlunes)-2a': -2.0, 'circ |x+y-z|-a': -3.0, '|eps-(x+y-2z+wt/2)|/V': 0.5}

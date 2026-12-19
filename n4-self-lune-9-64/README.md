@@ -3,6 +3,11 @@
 > **Status:** Lemma 44.1, Proposition 44.3, Lemma 44.4, Theorem 44.5, Corollary 44.6, Theorem 44.7 and Proposition 44.8 were
 > cold-reviewed in batch 67 (CONFIRMED; the referee supplied the explicit error constants), with the referee's own exact code
 > ([referee/](referee/)). Write-up review: batch 68 (CONFIRMED WITH FIXES, applied). Not peer-reviewed.
+>
+> *Update 2026-12-19: the constant 9/64 is superseded by 23/168 in the forty-fifth addendum,
+> [n4-skip-planes-23-168/](../n4-skip-planes-23-168/README.md). It cuts the extremal profile of §4 (which has b = 0) with the skip
+> polygon: 2x ≤ a + lk(Γ,−Γ⁽²⁾) and lk(Γ,−Γ⁽²⁾) ≤ 3b + O(V). (Z) is still open; the forty-fifth addendum, §7, gives the
+> sufficient condition (Z″) lk(Γ,−Γ⁽²⁾) ≤ b + o(V²).*
 
 Forty-fourth addendum. It continues the forty-third ([n4-stick-link-quarter/](../n4-stick-link-quarter/README.md)), whose lune
 identity covers lk(A,B) − lk(A,−B) only when A misses B and −B. Here the polygon is linked with its own antipode, which is the degree

@@ -1,0 +1,10 @@
+0s start#1 val=-166.0 info=(72, 72, 620)
+0s best=-166.0 info=(72, 72, 620)
+81s start#2 val=-172.0 info=(72, 72, 632)
+178s start#3 val=-167.0 info=(72, 72, 622)
+257s start#4 val=-168.0 info=(72, 72, 624)
+336s start#5 val=-169.0 info=(72, 72, 626)
+416s start#6 val=-168.0 info=(72, 72, 624)
+502s start#7 val=-166.0 info=(72, 72, 620)
+502s best=-165.0 info=(72, 72, 618)
+FINAL sig V=40 start=dbl seed=1 starts=7 evals=9687 best=-165.0

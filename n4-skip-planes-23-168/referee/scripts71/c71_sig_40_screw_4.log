@@ -1,0 +1,6 @@
+0s start#1 val=-16.0 info=(2, 2, 40)
+0s best=-16.0 info=(2, 2, 40)
+79s start#2 val=-16.0 info=(2, 2, 40)
+158s start#3 val=-16.0 info=(2, 2, 40)
+238s start#4 val=-16.0 info=(2, 2, 40)
+FINAL sig V=40 start=screw seed=4 starts=4 evals=5664 best=-16.0

@@ -1,0 +1,8 @@
+V=10 x_rec=12 kept 54/60: sigma range [4, 4], m range [-10, -10], b range [5.0, 5.0], min(b - m - sigma) = 11.0
+V=11 x_rec=20 kept 26/60: sigma range [-4.0, -4.0], m range [0.0, 0.0], b range [0.0, 0.0], min(b - m - sigma) = 4.0
+V=12 x_rec=20 kept 40/60: sigma range [4, 4], m range [-12, -12], b range [6.0, 6.0], min(b - m - sigma) = 14.0
+V=13 x_rec=30 kept 10/60: sigma range [-5.0, -5.0], m range [0.0, 0.0], b range [0.0, 0.0], min(b - m - sigma) = 5.0
+V=14 x_rec=30 kept 36/60: sigma range [4, 4], m range [-14, -14], b range [7.0, 7.0], min(b - m - sigma) = 17.0
+V=15 x_rec=42 kept 13/60: sigma range [-6.0, -5.0], m range [-1.0, 0.0], b range [0.0, 1.0], min(b - m - sigma) = 6.0
+V=16 x_rec=42 kept 33/60: sigma range [4, 4], m range [-16, -16], b range [8.0, 9.0], min(b - m - sigma) = 20.0
+V=17 x_rec=56 kept 12/60: sigma range [-7.0, -6.0], m range [-1.0, 0.0], b range [0.0, 1.0], min(b - m - sigma) = 7.0

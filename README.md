@@ -1,5 +1,15 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-19, forty-fifth addendum): the constant 23/168.** On a cyclic 4-polytope with V vertices the topological degree is
+> at most (23/168)·V² for every V (23/168 ≈ 0.1369; it was 9/64 ≈ 0.1406; the conjectured constant is 1/8 = 0.125). The new
+> ingredient is the skip polygon Γ⁽²⁾ through every second vertex: an alternation argument gives 2·lk(Γ,−Γ) ≤ a + lk(Γ,−Γ⁽²⁾).
+> A general bound, linking number ≤ half the crossings with great spheres through a polygon's edges plus one extra term, applied to
+> the two halves of Γ⁽²⁾, gives lk(Γ,−Γ⁽²⁾) ≤ 3·½Σ_j B_j + O(V). With the forty-fourth addendum this yields
+> |lk(Γ,−Γ)| ≤ (23/84)V² + (101/28)V, and Theorem 41.1 removes the lower-order term. The constant 1/8 would follow from
+> lk(Γ,−Γ⁽²⁾) ≤ ½Σ_j B_j + o(V²), which is open. At a fixed V, ⌊23V²/168⌋ is below ⌊9V²/64⌋ for every V from 14 to 3000.
+> Cold-reviewed in three batches with the referees' own code, literature-checked and write-up reviewed.
+> See [n4-skip-planes-23-168/](n4-skip-planes-23-168/README.md).
+
 > **New (2026-12-19, forty-fourth addendum): the constant 9/64.** On a cyclic 4-polytope with V vertices the topological degree is at
 > most (9/64)·V² for every V. This improves the constant 3/20 of the thirty-eighth addendum (9/64 ≈ 0.1406); the conjectured constant
 > is 1/8 = 8/64. The degree is half the linking number of a V-gon Γ on S³ with its antipode. Writing that linking number through the

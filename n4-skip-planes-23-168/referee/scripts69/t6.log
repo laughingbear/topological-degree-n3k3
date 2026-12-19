@@ -1,0 +1,29 @@
+rec V 7 x 6 y 5 z -2 wt 1 | Q: x 0 y 0 z 0 wt 13 aQ 10.0 bQ 9.0  Q-hemi True
+rec V 8 x 6 y 2 z -4 wt 8 | Q: x 2 y 1 z -4 wt 18 aQ 11.0 bQ 12.0  Q-hemi False
+rec V 9 x 12 y 7 z -3 wt 2 | Q: x 0 y -2 z 0 wt 29 aQ 13.0 bQ 20.0  Q-hemi True
+rec V 10 x 12 y 8 z -6 wt 4 | Q: x 2 y 1 z -6 wt 39 aQ 15.0 bQ 25.0  Q-hemi False
+rec V 11 x 20 y 15 z -4 wt 3 | Q: x 0 y 1 z 0 wt 56 aQ 14.0 bQ 35.0  Q-hemi True
+rec V 12 x 20 y 15 z -8 wt 6 | Q: x 2 y 1 z -8 wt 68 aQ 18.0 bQ 42.0  Q-hemi False
+rec V 13 x 30 y 22 z -5 wt 2 | Q: x 0 y -1 z 0 wt 90 aQ 18.0 bQ 54.0  Q-hemi True
+rec V 14 x 30 y 25 z -10 wt 3 | Q: x 2 y 0 z -10 wt 107 aQ 17.0 bQ 63.0  Q-hemi False
+rec V 15 x 42 y 35 z -6 wt -1 | Q: x 0 y -1 z 0 wt 132 aQ 19.0 bQ 77.0  Q-hemi True
+rec V 16 x 42 y 35 z -12 wt 7 | Q: x 2 y 0 z -12 wt 155 aQ 21.0 bQ 88.0  Q-hemi False
+rec V 17 x 56 y 48 z -7 wt 3 | Q: x 0 y 2 z 0 wt 182 aQ 24.0 bQ 104.0  Q-hemi True
+polygons 67 even z==zQ [30, 30]
+odd |z-zQ|-(V-3)/2 (0.0, 'best_gap_15_rec_902.json')
+odd |sumA(Q)-sumB(G)|/V (0.7647058823529411, 'rec')
+odd |wt-2(xq+yq)|/V (1.0, 'rand')
+odd |wtQ-2(x+y)|/V (1.5333333333333334, 'best_gap_15_rec_902.json')
+|aQ-b|/V (1.5454545454545454, 'rand')
+|a-bQ|/V (1.4666666666666666, 'best_gap_15_rec_902.json')
+|2xQ-z|-b (8.0, 'rec')
+(|2xQ-z|-aQ) (-3.0, 'rec')
+|x-xQ|-V^2/4 (per V) (-0.8928571428571429, 'rec')
+|x+xQ|-V^2/4 (-6.25, 'rec')
+|x+y|-a (D) (-7.0, 'rec')
+|wt|-2b (5.0, 'p580')
+(C) |x|-sumA/4 (0.75, 'best_gap_15_rec_902.json')
+even |sumA(Q)-sumB(G)| (0.0, 'bestK_12_21.json')
+even refined(III) excess /V (0.0, 'rec')
+even |wt-2(xq+yq)| (5, 'rand')
+even |wtQ-2(x+y)| (6, 'rand')

@@ -4,6 +4,9 @@
 > applied), the write-up in batch 44 (CONFIRMED WITH FIXES, applied). The referees' reports, scripts and logs are in
 > [referee/](referee/).
 
+*(Update 2026-12-19, later: the forty-fifth addendum improves this to 23/168 ≈ 0.1369;
+[n4-skip-planes-23-168/](../n4-skip-planes-23-168/README.md).)*
+
 *(Update 2026-12-19: the constant 3/20 is superseded. The forty-fourth addendum proves |deg| ≤ (9/64)V² ≈ 0.1406·V² for every V, by
 a different method (lune identities on S³); see [n4-self-lune-9-64/](../n4-self-lune-9-64/README.md). U38(V) remains the better
 bound for V ≤ 16 and V = 18, and equals ⌊9V²/64⌋ at V = 17, 20 and 21. The statement that 3/20 is the best constant for heptagon
