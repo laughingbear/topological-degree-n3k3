@@ -1,5 +1,12 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-19, forty-second addendum): short polygons.** A quadrilateral and an n-gon in ℝ³ link at most n − 1 times, attained
+> for every n ≥ 3 (Theorem 42.1, proved by hand; answers a question of Hsu 2014). A heptagon and an m-gon link at most ⌊3m/2⌋ times
+> (Theorem 42.5, computer-assisted, from the thirty-eighth addendum). The pentagon bound n is attained in ℝ³ for 8 ≤ n ≤ 13, and the
+> conjecture of the twenty-fifth addendum fails for real polygons (a pentagon and a 9-gon link 9 times). With these, the two-polygon
+> bound (B) of the forty-first addendum holds whenever one polygon has 3, 4, 5, 6, 7, 8, 10 or 12 edges; the smallest open pair is
+> (9,9). Cold-reviewed in four batches. See [n4-small-polygon-linking/](n4-small-polygon-linking/README.md).
+
 > **New (2026-12-18, forty-first addendum): the constant as a quadratic form, and a two-polygon bound that would give 1/8.** The
 > asymptotic constant limsup max|deg|/V² on C(V,4) equals the supremum of an explicit quadratic form deg(z)/‖z‖₁² over circulations on point sets
 > in ℝ⁴ (Theorem 41.1). If any two geodesic polygons on S³ with L and L′ edges satisfy |lk(c, −c′)| ≤ LL′/4 (bound (B)), the constant

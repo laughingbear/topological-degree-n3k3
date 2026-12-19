@@ -1,0 +1,16 @@
+cnf_sha256 1051171a66f8644f35e4dcea669a99171af689937d1e3642fd49247448edda53
+c turning on binary mode checking
+c parsing input formula with 1406 variables and 223656 clauses
+c finished parsing, read 506313955 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 73656 of 223656 clauses in core                            
+c 4641424 of 7374980 lemmas in core using 230348605 resolution steps
+c 0 RAT lemmas in core; 2394370 redundant literals in core lemmas
+s VERIFIED
+c verification time: 1683.533 seconds
+twopoly_5_6_K7 check wall 1683.56 s
+SOLVE
+twopoly_5_6_K7 exit 20
+twopoly_5_6_K7 wall 1898.61 s maxrss 134000 KB
+twopoly_5_6_K7 check done 1 Fri Dec 18 10:02:19 PM UTC 2026
+

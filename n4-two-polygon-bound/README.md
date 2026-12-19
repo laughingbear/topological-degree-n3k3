@@ -12,7 +12,7 @@ Forty-first addendum. It records four things.
    deg(z)/‖z‖₁² over nonnegative circulations z on finite point sets in ℝ⁴, where deg(z) is an explicit quadratic form.
 2. **A two-polygon bound would give 1/8** (Proposition 41.3). If any two closed geodesic polygons c, c′ on S³ with L and L′ edges
    satisfy |lk(c, −c′)| ≤ LL′/4 (the bound (B)), then |deg| ≤ V²/8 + o(V²) on C(V,4). The constant 1/4 in (B) cannot be lowered.
-3. **(B) holds in small cases**: whenever one polygon has at most 4 edges, for (5,5) by hand, and for (5,6), (6,6), (5,7) by SAT with
+3. *(Superseded 2026-12-19: (B) holds whenever one polygon has 3–8, 10 or 12 edges; see [n4-small-polygon-linking/](../n4-small-polygon-linking/README.md), §5.)* **(B) holds in small cases**: whenever one polygon has at most 4 edges, for (5,5) by hand, and for (5,6), (6,6), (5,7) by SAT with
    DRAT proofs checked by drat-trim.
 4. **A general bound with constant 3/8 instead of 1/4**, from a 2 × 2 "wedge lemma": |lk(c, −c′)| ≤ 3LL′/8, and ≤ 31LL′/98 ≈ 0.316·LL′
    when L, L′ ≥ 8. For two polygonal (stick) knots in ℝ³ with m and n sticks this reads |lk| ≤ 3mn/8 (≤ 31mn/98 for m, n ≥ 8). We
@@ -123,6 +123,9 @@ of e the sign is s(e, e′) = sign φ(p). Hence lk(T, −c′) counts, with sign
 
 **Corollary 41.5** (fan bound). Fanning c into L − 2 triangles from one vertex: |lk(c, −c′)| ≤ min((L−2)⌊L′/2⌋, (L′−2)⌊L/2⌋).
 Hence (B) holds whenever min(L, L′) ≤ 4, and for L = L′ = 5 (6 ≤ 25/4). The first cases it leaves open are (5,6), (5,7), (6,6).
+*(Note, 2026-12-19: this understates what was known. The published bounds of Addenda 25 and 26 already give (B) whenever one polygon
+has 5, 6 or 8 edges, and the forty-second addendum adds 7, 10 and 12 edges; the smallest open pair is (9,9). See
+[n4-small-polygon-linking/](../n4-small-polygon-linking/README.md), §5.)*
 
 **Theorem 41.6** (SAT; batch 53). (B) holds for (L, L′) = (5,6), (6,6) and (5,7): |lk| ≤ 7, 9, 8 respectively.
 

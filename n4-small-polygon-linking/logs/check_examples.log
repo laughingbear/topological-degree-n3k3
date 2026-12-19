@@ -1,0 +1,32 @@
+validation T(2,2): Alexander (parallel) [-1, 1] equals 1 - t + ... - t^1: True
+validation T(2,4): Alexander (parallel) [-1, 1, -1, 1] equals 1 - t + ... - t^3: True
+validation T(2,6): Alexander (parallel) [-1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^5: True
+validation T(2,8): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^7: True
+validation T(2,10): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^9: True
+validation T(2,12): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^11: True
+validation T(2,14): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^13: True
+validation T(2,16): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^15: True
+validation T(2,18): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^17: True
+validation T(2,20): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^19: True
+validation T(2,22): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^21: True
+validation T(2,24): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^23: True
+validation T(2,26): Alexander (parallel) [-1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1, -1, 1] equals 1 - t + ... - t^25: True
+quadrilateral vs 3-gon: lk=-2 (claimed -2, six counts agree: True); simple and disjoint: True; Alexander [-2, 2] (projection-independent: True); equals T(2,4) in some orientation: True
+quadrilateral vs 4-gon: lk=3 (claimed 3, six counts agree: True); simple and disjoint: True; Alexander [-2, 3, -3, 2] (projection-independent: True); equals T(2,6) in some orientation: False
+quadrilateral vs 5-gon: lk=-4 (claimed -4, six counts agree: True); simple and disjoint: True; Alexander [-1, 0, 1, -1, 0, 1] (projection-independent: True); equals T(2,8) in some orientation: False
+quadrilateral vs 6-gon: lk=5 (claimed 5, six counts agree: True); simple and disjoint: True; Alexander [-2, 3, -1, -3, 3, 1, -3, 2] (projection-independent: True); equals T(2,10) in some orientation: False
+quadrilateral vs 7-gon: lk=-6 (claimed -6, six counts agree: True); simple and disjoint: True; Alexander [-1, 0, 1, -2, 2, -1, 0, 1] (projection-independent: True); equals T(2,12) in some orientation: False
+quadrilateral vs 8-gon: lk=7 (claimed 7, six counts agree: True); simple and disjoint: True; Alexander [-2, 3, -1, -2, 2, -1, 1, -2, 2, 1, -3, 2] (projection-independent: True); equals T(2,14) in some orientation: False
+quadrilateral vs 9-gon: lk=-8 (claimed -8, six counts agree: True); simple and disjoint: True; Alexander [-1, 0, 2, -3, 0, 4, -4, 0, 3, -2, 0, 1] (projection-independent: True); equals T(2,16) in some orientation: False
+quadrilateral vs 10-gon: lk=9 (claimed 9, six counts agree: True); simple and disjoint: True; Alexander [-1, -1, 4, -3, -1, 4, -7, 7, -4, 1, 3, -4, 1, 1] (projection-independent: True); equals T(2,18) in some orientation: False
+pentagon vs 6-gon: lk=6 (claimed 6, six counts agree: True); simple and disjoint: True; Alexander [-2, 1, 1, -1, -1, 2] (projection-independent: True); equals T(2,12) in some orientation: False
+pentagon vs 7-gon: lk=6 (claimed 6, six counts agree: True); simple and disjoint: True; Alexander [-1, 0, 3, -7, 9, -9, 7, -3, 0, 1] (projection-independent: True); equals T(2,12) in some orientation: False
+pentagon vs 8-gon: lk=8 (claimed 8, six counts agree: True); simple and disjoint: True; Alexander [-2, 3, -2, 1, -3, 5, -5, 3, -1, 2, -3, 2] (projection-independent: True); equals T(2,16) in some orientation: False
+pentagon vs 9-gon: lk=9 (claimed 9, six counts agree: True); simple and disjoint: True; Alexander [-2, 3, -2, 1, -2, 1, 2, -2, -1, 2, -1, 2, -3, 2] (projection-independent: True); equals T(2,18) in some orientation: False
+pentagon vs 10-gon: lk=10 (claimed 10, six counts agree: True); simple and disjoint: True; Alexander [-1, -1, 3, -1, -3, 3, -3, 3, 1, -3, 1, 1] (projection-independent: True); equals T(2,20) in some orientation: False
+pentagon vs 11-gon: lk=11 (claimed 11, six counts agree: True); simple and disjoint: True; Alexander [-1, 5, -7, 3, 9, -26, 43, -54, 59, -59, 54, -43, 26, -9, -3, 7, -5, 1] (projection-independent: True); equals T(2,22) in some orientation: False
+pentagon vs 12-gon: lk=12 (claimed 12, six counts agree: True); simple and disjoint: True; Alexander [-1, -1, 4, -2, -5, 12, -17, 17, -12, 8, -7, 7, -8, 12, -17, 17, -12, 5, 2, -4, 1, 1] (projection-independent: True); equals T(2,24) in some orientation: False
+pentagon vs 13-gon: lk=13 (claimed 13, six counts agree: True); simple and disjoint: True; Alexander [-3, 9, 0, -28, 53, -54, 33, -6, -9, 9, 6, -33, 54, -53, 28, 0, -9, 3] (projection-independent: True); equals T(2,26) in some orientation: False
+pentagon vs 9-gon (batch 61 pair): lk=9 (claimed 9, six counts agree: True); simple and disjoint: True; Alexander [-2, 3, -2, 1, -2, 1, 2, -2, -1, 2, -1, 2, -3, 2] (projection-independent: True); equals T(2,18) in some orientation: False
+pentagon: 6 hull faces (vertices in convex position: True); edges not on the hull (1-indexed): [(4, 5)]
+ALL CHECKS PASSED

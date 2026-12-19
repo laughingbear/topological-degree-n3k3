@@ -122,6 +122,8 @@ m − 1 for m = 3, …, 10 (reviewer's encoder only; the third encoder agrees fo
 m = 3, 4); these values are attained by the planar octagons (m = 3..6) and planar quadrilaterals (m = 3..8) of section 3, so they are the exact maxima there. Every value found, here and in section 3 (where the values are search
 maxima, i.e. lower bounds for the true maxima), equals
 **⌊n/2⌋·⌊m/2⌋ − [m and n both even]**. We state this as a conjecture for the maximal linking number of an n-gon and an m-gon.
+*(Note, 2026-12-19: false for real polygons; a pentagon and a 9-gon in ℝ³ link 9 > 8 times. See
+[n4-small-polygon-linking/](../n4-small-polygon-linking/README.md), §3.)*
 
 ## 6. Remarks (added after the cold review; checked by the write-up review only)
 
