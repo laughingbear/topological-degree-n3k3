@@ -1,0 +1,8 @@
+H14: x = 18  sum min P = 0  word +- +- +- +- +- +- +- +- +- +- +- +- +- +-
+m = 2: n = 28, x = 72 (18 m^2 = 72), sum min P = 1; evalsys x = 72, sum P = 1, tau- = 28, tau+ = 0, incoherent = 28; (x - sum P)/n = 2.54  OK
+m = 3: n = 42, x = 162 (18 m^2 = 162), sum min P = 2; evalsys x = 162, sum P = 2, tau- = 42, tau+ = 0, incoherent = 42; (x - sum P)/n = 3.81  OK
+m = 4: n = 56, x = 288 (18 m^2 = 288), sum min P = 3; evalsys x = 288, sum P = 3, tau- = 56, tau+ = 0, incoherent = 56; (x - sum P)/n = 5.09  OK
+m = 6: n = 84, x = 648 (18 m^2 = 648), sum min P = 5; evalsys x = 648, sum P = 5, tau- = 84, tau+ = 0, incoherent = 84; (x - sum P)/n = 7.65  OK
+cable14_m2_n28.json: n = 28, x = 72, sum P on the stored pages = 1  OK
+cable14_m3_n42.json: n = 42, x = 162, sum P on the stored pages = 2  OK
+ALL OK

@@ -1,4 +1,4 @@
-# The page inequality: the constant 1/8 reduced to one apex-free statement about a single polygon, and what is false (2026-12-20)
+# The page inequality: an apex-free sufficient condition for the constant 1/8, and why it is false (2026-12-20)
 
 > **Status:** cold-reviewed in five batches, each with the referee's own exact code ([referee/](referee/)):
 > - batch 76: Proposition 47.1 (Fable round 14);
@@ -9,11 +9,17 @@
 >
 > Every statement marked PROVED below was confirmed there; one remark that batch 80 found to be informal is not claimed (§9).
 > Write-up review: batch 82 (CONFIRMED WITH FIXES, applied; see §11). Not peer-reviewed.
+>
+> **Update (2026-12-20, later the same day): the page inequality (P) is FALSE for every constant** (Theorem 47.15, §8a; cold-reviewed
+> in batch 83, which proved it for all cable multiplicities). Theorem 47.5 and Corollary 47.6 remain true as implications, but their
+> hypotheses (R) and (P) are false, so they give no route to 1/8. (L\*\*) is not refuted; §8a shows that it is equivalent to Λ(H) ≤ 0
+> for every H, the form that survives cabling (Proposition 47.16). The text below is the original, with the status of (P) corrected
+> where it is mentioned and with the new §8a. Write-up review of the update: batch 84 (CONFIRMED WITH FIXES, applied).
 
 Forty-seventh addendum. It continues the forty-fifth ([n4-skip-planes-23-168/](../n4-skip-planes-23-168/README.md)) and the
 forty-sixth ([n4-balanced-tilt/](../n4-balanced-tilt/README.md)), whose notation is used. **It does not change the constant**
 (still (497 − 5√265)/3072, Addendum 46). It records a reduction of the conjectured constant 1/8 to a single inequality about one
-polygon with free pages, the tools proved on the way, and a list of natural sharp forms that are false. Found with Claude: most
+polygon with free pages, which turned out to be false (§8a), the tools proved on the way, and a list of natural sharp forms that are false. Found with Claude: most
 statements were proposed by Claude Fable 5.2 in round 14 and in an interactive session on 2026-12-19/20, and tested and corrected
 by Claude Opus and the batch referees (attribution in §11). Fable's own write-up of the session, with full proofs, is
 [notes/fable-session-writeup.md](notes/fable-session-writeup.md); the brief it worked from is
@@ -25,10 +31,11 @@ by Claude Opus and the batch referees (attribution in §11). Fable's own write-u
 2. **Theorem 47.5** shows that (L\*\*) follows from an inequality with no apexes at all, the **page inequality (P)**: for every
    closed n-gon H and every choice of a half great sphere (a "page") through each edge, x(H) ≤ Σ_k P_k + O(n), where P_k counts
    positive crossings of H with the k-th page.
-3. No polygon tested refutes (P) (it needs c′ > 1). Three natural exact forms of it, with the error term counted by sign changes of the
-   edge-sign word ((P₂), an "all sign changes" form and the coherent-page form), are false: (P₂) by 1 at n = 18 and by 2 at n = 24
-   (also on a fully coherent page system), the other two by 1 (§8). Whether (P) holds with *some* constant is open; it would
-   give κ = 1/8 (for V even; see Corollary 47.6).
+3. **(P) is false for every constant** (update, Theorem 47.15 in §8a): running a suitable 14-gon m times around itself multiplies
+   x by m² while, on suitable pages, Σ_k P_k stays at most 2(m − 1), so x − Σ_k P_k grows like n². Before that was found, three exact forms of
+   (P), with the error term counted by sign changes of the edge-sign word ((P₂), an "all sign changes" form and the coherent-page
+   form), had been refuted one at a time: (P₂) by 1 at n = 18 and by 2 at n = 24 (also on a fully coherent page system), the other
+   two by 1 (§8); the 2-fold cable violates (P₂) and the all-sign-changes form by 15 (n = 28). Corollary 47.6 is therefore vacuous. (L\*\*) itself remains open.
 4. Along the way: an inequality for "membrane" chains (Theorem 47.4), a criterion for coherence of consecutive pages
    (Proposition 47.9), exact identities for a dual polygon of triple points (Proposition 47.10), a refined Lemma Q (Theorem 47.14;
    no gain in κ), and the conditional constant 7/52 (Theorem 47.13).
@@ -130,8 +137,9 @@ P_k ≤ φ_k(q_k), since φ_k = P_k + (a non-negative count). ∎
 
 **Corollary 47.6.** The page inequality (P), with any constant, implies κ = 1/8 for V even (Corollary 47.2).
 
-(P) is apex-free and LP-free: both sides are counts read off H and the pages. It needs c′ > 1: the climb polygon
-[data/climb_n18_x24_W.json](data/climb_n18_x24_W.json) has x = 24 and min over pages of Σ_k P_k = 1 at n = 18.
+(P) is apex-free and LP-free: both sides are counts read off H and the pages. The climb polygon
+[data/climb_n18_x24_W.json](data/climb_n18_x24_W.json) has x = 24 and min over pages of Σ_k P_k = 1 at n = 18, so c′ > 1 is needed.
+**Update: no constant suffices; (P) and (R) are false (Theorem 47.15, §8a).**
 
 ## 4. Tools
 
@@ -227,12 +235,14 @@ right-hand side of the form Σ_k (P_k + local sign terms) + (vertex terms) is an
 | P2_violation_by2_n24 (exact climb) | 24 | 4 | **−2** | −1 | −4 |
 
 On 63 further polygons (stored climb and violator polygons, torus records n = 7–25, 40 random n = 8–16) the exact (P₂) gap was at
-least 1 (batch 80). Adversarial searches over H that minimise these gaps are summarised in [logs/climbs.md](logs/climbs.md) (an interim snapshot; the runs end ≈ 14:40 PT).
+least 1 (batch 80). Adversarial searches over H that minimise these gaps are summarised in [logs/climbs.md](logs/climbs.md) (the runs were stopped at about 13:31 PT after Theorem 47.15; the tables there are the 13:07 PT snapshot).
 
 ## 8. False statements
 
 | Statement | Killed by |
 |---|---|
+| **(P)** with any constant c′, and **(R)** of Theorem 47.5 with any c | the m-fold cables of [data/climb_n14_x18_W.json](data/climb_n14_x18_W.json): n = 14m, x = 18m², min Σ_k P_k = m − 1 at m = 2, 3, 4, 6 and ≤ 2(m − 1) for all m (Theorem 47.15, §8a; batch 83). |
+| (P₂) and the all-sign-changes form with any O(n) correction | the same cables (exact gaps −15 at n = 28, −76 at n = 42; batch 84). |
 | **(P₂)** x ≤ Σ_k P_k + τ⁻ + m for every page system | [data/P2_violation_m1_n18.json](data/P2_violation_m1_n18.json): x = 8, ΣP = 5, τ⁻ = 1, m = 1. [data/P2_violation_m0_n18.json](data/P2_violation_m0_n18.json): a fully coherent page system (m = 0), x = 8, ΣP = 6, τ⁻ = 1. Both violate by 1 (batch 80, independent code). An exact climb found [data/P2_violation_by2_n24.json](data/P2_violation_by2_n24.json), n = 24, x = 4, violated by **2** (exact DP; [logs/climbs.md](logs/climbs.md)); the minimum is also attained by a fully coherent page system (m = 0), [data/P2_coherent_violation_n24.json](data/P2_coherent_violation_n24.json). |
 | **All sign changes:** x ≤ Σ_k P_k + τ⁻ + τ⁺ + m | [data/allsign_violation_n18.json](data/allsign_violation_n18.json): x = 8, ΣP = 5, τ⁻ = 1, τ⁺ = 0, m = 1. Violated by 1 (found 2026-12-20 after batch 80; checked with the batch-80 library and with our own code). |
 | **Coherent-page form:** x ≤ Σ_k P_k + τ⁻ + 1 for page systems with m ≤ 1 | m = 1: [data/P2_violation_m1_n18.json](data/P2_violation_m1_n18.json) (8 > 5 + 1 + 1; for m = 1 this is (P₂)). m = 0: [data/P2_coherent_violation_n24.json](data/P2_coherent_violation_n24.json), the n = 24 polygon (mirrored, x = 4) with a fully coherent page system, ΣP = 1, τ⁻ = τ⁺ = 1, m = 0: violated by 1, and (P₂) by 2 (batch 82: exact DP restricted to m = 0, independent evaluation). Batch 80 had found it tight (gap 0) on [data/P2_violation_m0_n18.json](data/P2_violation_m0_n18.json). |
@@ -250,14 +260,98 @@ least 1 (batch 80). Adversarial searches over H that minimise these gaps are sum
 **Not claimed false:** Fable's "pure ¾" bound |lk(γ, H)| ≤ ¾Σ_k #(γ ∩ S_k). Its argument was withdrawn (it used an oscillation
 bound n/2 where the proved bound is n); the statement is unproved (batch 80). Theorem 47.14 replaces it.
 
+## 8a. Cabling: the page inequality is false (added 2026-12-20; batch 83)
+
+For a closed generic n-gon H, vectors u_k and an integer m ≥ 2 (in this section m is the cable multiplicity, not
+the number of incoherent vertices of §1), the **m-fold cable** H_m is the closed mn-gon that runs through the
+strands v_k + jδu_k (k = 0, …, n − 1) for j = 0, 1, …, m − 1 in turn, with δ > 0 small (and a small generic perturbation). Its edges are
+copies of the edges of H, except the m − 1 *transition edges* joining strand j − 1 to strand j and the *closing edge* joining strand
+m − 1 to strand 0, which are copies of h_{n−1} with different offsets at the two ends.
+
+**Lemma 47.15a (Fable, second session; batch 83).** x(H_m) = m²·x(H) for δ < δ₀/m.
+
+*Proof.* H_m lies in a tube N around H and is homologous to m·H there; −H_m lies in −N, which is disjoint from N because H ∩ −H = ∅.
+Linking is bilinear on cycles in disjoint tubes. ∎
+
+**Lemma 47.15b (near crossings, first order in δ; Fable, second session; batch 83).** Let T_k(u) = det(v_{k−1}, v_k, v_{k+1}, u). Give each
+copy of the page of H at tip k the same apex q_k, and each copy of an edge its endpoint offsets. For two strands with offsets i < j, a
+page of strand i at tip k and the copies in strand j of the three edges next to h_k (for transition and closing edges read i, j as
+the offsets at the original vertex the two edges share), and for δ small enough:
+- the copy of h_{k−1} crosses S_k iff sgn D_k(u_k) ≠ a_k, with ε = sgn T_k(u_k) (and in the reverse pair, strand i's edge against
+  strand j's page, iff sgn D_k(u_k) = a_k, with ε = −sgn T_k(u_k));
+- the copy of h_{k+1} crosses S_k iff sgn D_k(u_{k+1}) ≠ b_k, with ε = −sgn T_{k+1}(u_{k+1}) (reverse pair: iff equal, with the opposite ε);
+- the parallel copy of h_k crosses S_k iff sgn D_k(u_k) ≠ sgn D_k(u_{k+1}), with ε = sgn det(v_k, v_{k+1}, u_k, u_{k+1}); for pairs
+  consisting of the closing edge and a transition edge (offset differences of opposite signs at the two ends) both the crossing
+  criterion and ε are reversed: they cross iff sgn D_k(u_k) = sgn D_k(u_{k+1}), with ε = −sgn det(v_k, v_{k+1}, u_k, u_{k+1}).
+All other pairs (far pairs) cross exactly as the corresponding edges of H do, with the same ε and on the same page.
+(Checked by the referee on 40 random cables: 1474 + 1474 + 1324 near pairs, 150 closing-edge pairs and 7432 far pairs, all in agreement.)
+
+**Theorem 47.15 ((P) is false; Fable, second session; batch 83).** Let H be the 14-gon [data/climb_n14_x18_W.json](data/climb_n14_x18_W.json) (x = 18;
+every tip has a page with P_k = 0 and (a_k, b_k) = (+, −)) and u the offsets in [data/cable14.json](data/cable14.json). Then for
+every m ≥ 2 the cable H_m (δ small enough, depending on m) has n = 14m vertices,
+
+    x(H_m) = 18m²  and  min over pages of Σ_k P_k ≤ 2(m − 1),
+
+so x − Σ_k P_k ≥ 0.0918·n² − O(n). Hence **(P) fails for every constant c′, (R) fails for every constant c**, and every form
+x ≤ Σ_k P_k + (a fixed linear combination of τ⁻, τ⁺ and the number of incoherent vertices) + O(n), required for all page systems,
+is false.
+
+*Proof.* The stored u satisfies T_k(u_k) > 0 and det(v_k, v_{k+1}, u_k, u_{k+1}) < 0 at all 14 tips, and at every tip there is a page
+with P_k = 0 on which sgn D_k(u_k) = a_k and sgn D_k(u_{k+1}) ≠ b_k (exact finite check; not every P_k = 0 page works, e.g. only one of
+the five at tip 0). Use these pages on every strand. By Lemma 47.15b, copies of h_{k−1} then cross only in the reverse order and
+copies of h_{k+1} only in the forward order, both with ε = −1; regular parallel copies do not cross, since
+sgn D_k(u_k) = sgn D_k(u_{k+1}) = + (because (a_k, b_k) = (+, −)); only the 2(m − 1) pairs of the closing edge with a transition edge
+can contribute, at most one each; far crossings contribute m²·P_k(H) = 0. Lemma 47.15a gives x. ∎
+
+Exact values ([code/check_cable.py](code/check_cable.py), [logs/check_cable.log](logs/check_cable.log); the referee's own code agrees):
+
+| m | n | x | min over pages of Σ_k P_k | (x − ΣP)/n |
+|---|---|---|---|---|
+| 2 | 28 | 72 | 1 | 2.54 |
+| 3 | 42 | 162 | 2 | 3.81 |
+| 4 | 56 | 288 | 3 | 5.09 |
+| 6 | 84 | 648 | 5 | 7.65 |
+
+The positive page counts sit exactly on the transition edges. The cables for m = 2, 3 with their pages are stored as
+[data/cable14_m2_n28.json](data/cable14_m2_n28.json) and [data/cable14_m3_n42.json](data/cable14_m3_n42.json).
+
+**Remark (not every polygon cables this cleanly).** The sign conditions on u used in the proof cannot all be met at a tip with
+a_k = b_k and det(v_{k−1}, v_k, v_{k+1}, v_{k+2}) < 0 (batch 83). The theorem needs them only for the 14-gon above.
+
+**What cabling leaves of (L\*\*).** For φ_k every near crossing lies outside W_k and counts iff ι = −1. For a pair of strands the
+least number of counted near crossings at tip k is c(a_k, b_k), with c(−, −) = c(+, +) = 1, c(−, +) = 0, c(+, −) = 2, and the minimum
+is attained at all tips at once (take D_{k−1}(u_k) > 0 and D_k(u_k) > 0); the total per pair is n + τ⁻ − τ⁺. Define
+
+    Λ(H) = x(H) − min over spheres, sides and apexes of Σ_k [φ_k + ½·c(a_k, b_k)].
+
+**Proposition 47.16 (Fable, second session; batch 83).** Λ(H_m) ≥ m²·Λ(H) − (m − 1). Consequently (L\*\*) holds if and only if Λ(H) ≤ 0 for every H, if and
+only if Λ is bounded above; and if (L\*\*) holds, it holds in the form x ≤ Σ_k φ_k + ½(n + τ⁻ − τ⁺).
+
+*Proof.* With that u and the apexes of H transplanted to every strand, Σφ(H_m) = m²Σφ(H) + C(m, 2)·Σ_k c_k + (m − 1), and the
+tips of H_m inherit (a_k, b_k). The last term is the strand swap: the 2(m − 1) pairs of the closing edge with a transition edge all
+cross, and ι = −1 exactly for the m − 1 in which the page is the transition edge's (Lemma 47.15b with the offsets at v_0); 30/30
+test cables in batch 83 and 12 on the 14-gon in batch 84 agree. Even the crude bound 2(m − 1) suffices below. If Λ(H) > 0 then Λ(H) ≥ ½ and
+x(H_m) − Σφ(H_m) ≥ m²/2 − m, which exceeds c\*·mn for large m. Conversely c ≤ 2 gives x ≤ Σφ + n + sup Λ. ∎
+
+The minimum in Λ splits over the tips, since φ_k + ½c(a_k, b_k) depends only on q_k. On the stored polygons: −24 (n = 14, x = 18), −10 and −13 (the two n = 18, x = 24 polygons), −16
+(Appendix B), −14.5 and −11.5 (the (P₂) violators), all confirmed by the referee's refined-cell exact computation. Short hill climbs
+(not reviewed) raise these values, so they are not the maximum; **whether Λ ≤ 0 always holds is open, and it is now the exact form
+of (L\*\*).**
+
 ## 9. Open, and not claimed
 
-- **(P)** with any constant (it would give κ = 1/8 for V even); (L\*\*); V0 and its pure form (7/52).
+- (L\*\*), equivalently Λ(H) ≤ 0 for every H (Proposition 47.16); V0 and its pure form (7/52). **(P) and (R) are no longer
+  open: they are false (Theorem 47.15).**
 
-- (R) with Ω_min = O(n), and the growth of Ω_page with n: observed Ω_page/n ≈ 0.6–0.9 at n = 14, 18.
+- The growth of Ω_page with n was observed as Ω_page/n ≈ 0.6–0.9 at n = 14, 18; by Theorems 47.4 and 47.15 it is not O(n):
+  on the page systems of Theorem 47.15, any V0 chain has Ω ≥ x − ΣP − τ⁻ ≥ 18m² − 16m + 2 in the page limit (if no V0 chain exists
+  there, V0 itself fails).
 - The write-up's §3.3 ("obstruction to a homotopy proof") is an informal remark, not a theorem (batch 80), and is not claimed.
-- The exact sign-word forms of (P) tested are false: (P₂) by 2 (n = 24, also at m = 0), the all-sign-changes and the
-  coherent-page forms by 1 (best found so far). Whether some O(1) correction suffices is unknown.
+- The exact sign-word forms of (P) tested are false: (P₂) by 2 (n = 24, also with no incoherent vertex), the all-sign-changes and
+  the coherent-page forms by 1 (best found before cabling; later, unverified climb records are in [logs/climbs.md](logs/climbs.md)).
+  For (P₂) and the all-sign-changes form no O(n) correction suffices (Theorem 47.15; on the 2- and 3-fold cables of §8a the exact
+  gaps are −15 and −76). The coherent-page form restricts the page systems, so it is not an instance of (P), and the cables do not
+  refute it (exact gaps +27 and +49 there, batch 84); whether it holds with an O(n) correction is open.
 
 ## 10. Literature
 
@@ -280,12 +374,18 @@ bound n/2 where the proved bound is n); the statement is unproved (batch 80). Th
 | Batch 79 | stage 5–9: Lemma 47.3, Theorems 47.4, 47.5, Proposition 47.10 (m ≤ 1), the Ω computations | PROVED / CONFIRMED with fixes |
 | Batch 80 | write-up §3 and §7, general m, the page-system computations, the (P₂) counterexamples | PROVED except §3.3; computations CONFIRMED with fixes |
 | Batch 82 (write-up review) | this README, code and data (check_page.py re-run byte for byte; n = 24 record checked independently), logs/climbs.md, banner | CONFIRMED WITH FIXES (12 fixes, applied; found the coherent-page counterexample) |
+| Batch 83 | cabling: Lemmas 47.15a/b, Theorem 47.15, Proposition 47.16, the Λ values | PROVED / CONFIRMED with fixes (applied: the theorem is stated for the 14-gon only; "≥" in Proposition 47.16; refined-cell Λ values; "a suitable u exists for generic H" refuted as stated, see the Remark in §8a) |
+| Batch 84 (write-up review) | the cabling update: §8a, banner, §3, §9, §11, §12, logs/climbs.md (check_cable.py re-run byte for byte; independent lk, pages and u-conditions; exact (P₂) gaps on the cables) | CONFIRMED WITH FIXES (16 fixes, applied; found that the cables do not refute the coherent-page form) |
 
 Attribution:
 - **Claude Fable 5.2:** Proposition 47.1 and Corollary 47.2′ (round 14); Lemma 47.3, Theorems 47.4, 47.5, 47.13, 47.14 and
   Propositions 47.7–47.11, the lune construction and the (P₂) and all-sign-changes formulations (interactive session).
 - **Claude Opus:** the Ω and page computations, the coherent-page test, the (P₂) counterexample (found by an adversarial search), the
   all-sign-changes counterexample, the n = 24 exact-climb record, Proposition 47.12 (dry run 15d), and this write-up.
+- **Claude Fable 5.2 (2026-12-20, second session; project record P602, summarised in §8a):** the cabling argument, Theorem 47.15,
+  the near-crossing rules and Λ.
+- **The batch-83 referee:** the swap bound 2(m − 1) that makes Theorem 47.15 a proof for all m, the remark on tips that do not
+  cable cleanly, the direction and O(m) swap cost in Proposition 47.16, and the refined-cell exact Λ.
 - **The batch referees (76–80, 82):** the checks, the corrections and fixes recorded in their reports, the second (m = 0) (P₂)
   counterexample, the exact dynamic programme `exact_G`, and the general-m form of Proposition 47.10; the fully coherent n = 24 violation (batch 82).
 
@@ -294,12 +394,15 @@ Attribution:
 | Path | Content |
 |---|---|
 | `code/check_page.py` | exact checks (§7, §8, Proposition 47.9). Run `python3 -I -B check_page.py` from `code/` |
+| `code/check_cable.py`, `logs/check_cable.log` | exact check of Theorem 47.15's table (§8a). Run `python3 -I -B check_cable.py 6` from `code/` |
 | `code/lib/` | the batch-80 referee's exact library (`rq.py`, `pencil.py` with `exact_G`, `evalsys.py`) |
-| `data/` | the counterexamples (H with the violating page points `pages_q`) and the stored climb polygons |
+| `data/` | the counterexamples (H with the violating page points `pages_q`) and the stored climb polygons; the cabling data `cable14*.json` (§8a) |
 | `logs/check_page.log`, `logs/climbs.md` | outputs and the climb summary |
 | `notes/fable-session-writeup.md` | Fable's write-up of the session, with proofs (its status labels predate batch 80) |
 | `notes/interactive-brief.md`, `notes/fable-round14-reply.md` | the brief and Fable's round-14 reply |
 | `referee/REPORT-batch76.md` … `REPORT-batch80.md` | the cold reviews |
 | `referee/REPORT-batch82-writeup.md` | the write-up review |
-| `referee/scripts76/` … `scripts80/` | the referees' code and logs; they keep the referees' working paths. `referee/scripts80/hclimbX.py` and `referee/scripts79/omclimb.py` are our climb drivers, not referee files; they keep their working paths |
+| `referee/REPORT-batch83.md`, `referee/scripts83/` | the cold review of §8a and the referee's code (own lk, pages, φ; refined-cell Λ in `c6r.py`) |
+| `referee/REPORT-batch84-writeup.md` | the write-up review of the cabling update |
+| `referee/scripts76/` … `scripts80/`, `referee/scripts83/` | the referees' code and logs; they keep the referees' working paths (`/home/claude/review83/…` for scripts83). `referee/scripts80/hclimbX.py` and `referee/scripts79/omclimb.py` are our climb drivers, not referee files; they keep their working paths |
 | `SHA256SUMS` | checksums of every file |
