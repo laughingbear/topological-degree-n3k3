@@ -1,0 +1,3 @@
+climbSa seed 2 runs 234 best min (sum c - 2|lk|) with lk != 0: 2 (6, 7, 1, 4) none negative
+climbTa seed 3 runs 240 best min (sum c - 2|lk|) with lk != 0: 2 (4, 6, -1, 4) none negative
+climbG2 seed 4 runs 440 best min (sum c - 2|lk|) with lk != 0: 0 (6, 6, -1, 2) none negative

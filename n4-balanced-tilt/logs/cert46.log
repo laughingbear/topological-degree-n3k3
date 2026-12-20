@@ -1,0 +1,5 @@
+intervals 2385
+rigorous max over [0,1/2] of LP bound (x/V^2): 0.270576875  exact 432923/1600000
+two-line value x*/V^2 = (497-5 sqrt265)/1536 = 0.27057675587207125  kappa* = 0.13528837793603563
+gap rigorous - x*: 1.1912792874380074e-07  at 0.034154 0.034155
+certificate there U = {'1': Fraction(9, 32), 'bbar': Fraction(-5, 16)}

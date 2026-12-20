@@ -1,0 +1,30 @@
+rec25 25 done 1
+rec29 29 done 2
+rec33 33 done 4
+rec37 37 done 6
+rec41 41 done 8
+screwE24 24 done 9
+screwE28 28 done 10
+screwE32 32 done 11
+screwE36 36 done 13
+screwE40 40 done 15
+dblfull11 22 done 16
+dblfull13 26 done 17
+dblfull15 30 done 18
+dblhalf13 19 done 18
+dblhalf17 25 done 19
+c71best_ev_32_dbl_2.json 32 done 20
+c71best_sig_40_dbl_1.json 40 done 22
+c71best_sig_40_screw_4.json 40 done 24
+c71best_x2h_24_dbl0.3_5.json 24 done 25
+seed 9 part 0 tests {'T': 57, 'S': 93} ratios res/E {Fraction(1, 1)} fails 0 []
+  max[S(H,-H) |E| - m r] = -1.0 (rec25)
+  max[S(H,-H) |lk+E| - bound] = -12.0 (rec41)
+  max[S(H,-H) |lk| - (bound + m r)] = -13.0 (rec41)
+  max[S(H,-H) |x(H)| - (1/2 sum betaK + 3 m^2)] = -13.0 (rec41)
+  max[S(H,-H) |x(H)| - 1/2 sum betaK  [GUESS no-Y]] = -10.0 (rec41)
+  max[T(G,-G) |E| - m r] = -7.0 (dblfull11)
+  max[T(G,-G) |lk+E| - bound] = -50.0 (rec29)
+  max[T(G,-G) |lk| - (bound + m r)] = -102.0 (dblhalf13)
+  max[T(G,-G) |x| - (sumA/2 + m^2)  [Fable T-b, no const]] = -83.5 (dblhalf13)
+time 25

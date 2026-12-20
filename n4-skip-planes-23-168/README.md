@@ -6,6 +6,10 @@
 > - batch 71: Lemma 45.4, Corollary 45.5, Theorems 45.6 and 45.7, and the exact LP certificate.
 >
 > All were CONFIRMED. Literature check P586. Write-up review: batch 72 (CONFIRMED WITH FIXES, applied). Not peer-reviewed.
+>
+> *Update 2026-12-20: the constant 23/168 is superseded by (497 − 5√265)/3072 ≈ 0.13529 in the forty-sixth addendum,
+> [n4-balanced-tilt/](../n4-balanced-tilt/README.md). It replaces the extra-sphere term of Lemma 45.4 by a shadow term (Fable's
+> Theorem S) and uses one tilted vertex plane for both halves: |x₂| ≤ 2b + 6b²/V² + O(V). (Z″) is still open.*
 
 Forty-fifth addendum. It continues the forty-fourth ([n4-self-lune-9-64/](../n4-self-lune-9-64/README.md)), whose notation is used
 throughout. Found with Claude:

@@ -7,7 +7,8 @@
 > *Update 2026-12-19: the constant 9/64 is superseded by 23/168 in the forty-fifth addendum,
 > [n4-skip-planes-23-168/](../n4-skip-planes-23-168/README.md). It cuts the extremal profile of §4 (which has b = 0) with the skip
 > polygon: 2x ≤ a + lk(Γ,−Γ⁽²⁾) and lk(Γ,−Γ⁽²⁾) ≤ 3b + O(V). (Z) is still open; the forty-fifth addendum, §7, gives the
-> sufficient condition (Z″) lk(Γ,−Γ⁽²⁾) ≤ b + o(V²).*
+> sufficient condition (Z″) lk(Γ,−Γ⁽²⁾) ≤ b + o(V²).* *Update 2026-12-20: the forty-sixth addendum,
+> [n4-balanced-tilt/](../n4-balanced-tilt/README.md), lowers the constant further to (497 − 5√265)/3072 ≈ 0.13529.*
 
 Forty-fourth addendum. It continues the forty-third ([n4-stick-link-quarter/](../n4-stick-link-quarter/README.md)), whose lune
 identity covers lk(A,B) − lk(A,−B) only when A misses B and −B. Here the polygon is linked with its own antipode, which is the degree

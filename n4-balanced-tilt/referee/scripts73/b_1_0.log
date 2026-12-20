@@ -1,0 +1,11 @@
+seed 1 part 0 tests {'T': 354, 'S': 522} ratios res/E {Fraction(1, 1)} fails 0 []
+  max[S(H,-H) |E| - m r] = -1.0 (rand6)
+  max[S(H,-H) |lk+E| - bound] = -2.0 (screw8_3_1)
+  max[S(H,-H) |lk| - (bound + m r)] = -3.0 (screw8_3_1)
+  max[S(H,-H) |x(H)| - (1/2 sum betaK + 3 m^2)] = -5.0 (rand6)
+  max[S(H,-H) |x(H)| - 1/2 sum betaK  [GUESS no-Y]] = -2.0 (rand6)
+  max[T(G,-G) |E| - m r] = -1.0 (rand6)
+  max[T(G,-G) |lk+E| - bound] = -4.0 (rand6)
+  max[T(G,-G) |lk| - (bound + m r)] = -9.0 (rand7)
+  max[T(G,-G) |x| - (sumA/2 + m^2)  [Fable T-b, no const]] = -3.0 (rand6)
+time 31

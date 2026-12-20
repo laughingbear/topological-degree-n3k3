@@ -1,5 +1,15 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-20, forty-sixth addendum): the constant (497 − 5√265)/3072 ≈ 0.13529.** On a cyclic 4-polytope with V vertices
+> the topological degree is at most ((497 − 5√265)/3072)·V² for every V (it was 23/168 ≈ 0.1369; the conjectured constant is
+> 1/8 = 0.125). The forty-fifth addendum bounded each half of the skip polygon with a linking bound that carries an extra term, n/2
+> times the crossings with one further sphere. A splitting argument (Fable's Theorem S) replaces that term by a "shadow term" 3mr, where
+> 2m and 2r count the crossings of the two polygons with one freely chosen great sphere. Taking that sphere to be a small tilt of the
+> vertex plane P_j with the smallest μ_j = min(A_j, B_j), the same for both halves, gives lk(Γ,−Γ⁽²⁾) ≤ 2b + 6b²/V² + 6.5V. Two lines of the
+> earlier linear program then meet at b/V² = (√265 − 13)/96, and Theorem 41.1 removes the lower-order term. The rest of the
+> forty-fourth addendum's LP adds nothing (exact certificate). Cold-reviewed in two batches, write-up
+> reviewed. See [n4-balanced-tilt/](n4-balanced-tilt/README.md).
+
 > **New (2026-12-19, forty-fifth addendum): the constant 23/168.** On a cyclic 4-polytope with V vertices the topological degree is
 > at most (23/168)·V² for every V (23/168 ≈ 0.1369; it was 9/64 ≈ 0.1406; the conjectured constant is 1/8 = 0.125). The new
 > ingredient is the skip polygon Γ⁽²⁾ through every second vertex: an alternation argument gives 2·lk(Γ,−Γ) ≤ a + lk(Γ,−Γ⁽²⁾).

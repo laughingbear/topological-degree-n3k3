@@ -1,0 +1,9 @@
+A45: x2<=3b                          C=3 c=0: LP kappa=0.136905 at b=0.0238; two-line 0.136905 at b=0.0238
+batch 73: 2b+12b^2                   C=2 c=12: LP kappa=0.135742 at b=0.0312; two-line 0.135742 at b=0.0312
+balanced (this window): 2b+6b^2      C=2 c=6: LP kappa=0.135288 at b=0.0342; two-line 0.135288 at b=0.0342
+pure Y removal: 2b                   C=2 c=0: LP kappa=0.134615 at b=0.0385; two-line 0.134615 at b=0.0385
+1.5b                                 C=1.5 c=0: LP kappa=0.131944 at b=0.0556; two-line 0.131944 at b=0.0556
+merged, Y=12b^2                      C=1 c=12: LP kappa=0.132706 at b=0.0507; two-line 0.132706 at b=0.0507
+merged + balanced Y: b+6b^2          C=1 c=6: LP kappa=0.130859 at b=0.0625; two-line 0.130859 at b=0.0625
+merged, Y=3b^2                       C=1 c=3: LP kappa=0.129088 at b=0.0738; two-line 0.129088 at b=0.0738
+(Z"): b                              C=1 c=0: LP kappa=0.125000 at b=0.0000; two-line 0.125000 at b=0.0000
