@@ -1,0 +1,22 @@
+== 1. counterexamples to (P2): x <= sum P_k + tau- + m
+P2_violation_m1_n18.json: n = 18, x = 8, sum P = 5, tau- = 1, tau+ = 2, m = 1, x - (sum P + tau- + m) = 1, sign-word criterion agrees at every vertex: True
+   word: -- -- -+ -+ ++ ++ ++ ++ ++ ++ ++ ++ +- -- -- -- -- --
+P2_violation_m0_n18.json: n = 18, x = 8, sum P = 6, tau- = 1, tau+ = 1, m = 0, x - (sum P + tau- + m) = 1, sign-word criterion agrees at every vertex: True
+   word: -- -- -- -- -- -- -+ ++ ++ ++ ++ ++ +- -- -- -- -- --
+P2_coherent_violation_n24.json: n = 24, x = 4, sum P = 1, tau- = 1, tau+ = 1, m = 0, (P2) gap = 2, coherent-page gap x - (sum P + tau- + 1) = 1, criterion ok: True
+== 1b. counterexample to the all-sign-changes variant: x <= sum P_k + tau- + tau+ + m
+allsign_violation_n18.json: n = 18, x = 8, sum P = 5, tau- = 1, tau+ = 0, m = 1, x - (sum P + tau- + tau+ + m) = 1, criterion ok: True
+   word: -- -- -- -- ++ ++ ++ ++ ++ ++ ++ ++ +- -- -- -- -- --
+== 2. exact minima over all page systems (G < 0 means a violation)
+P2_violation_m1_n18.json: n = 18, x = 8, G(P2) = -1, G(all sign changes) = 1, G(no transit term) = -3
+P2_violation_m0_n18.json: n = 18, x = 8, G(P2) = -1, G(all sign changes) = -1, G(no transit term) = -2
+allsign_violation_n18.json: n = 18, x = 8, G(P2) = -1, G(all sign changes) = -1, G(no transit term) = -2
+climb_n18_x24_W.json: n = 18, x = 24, G(P2) = 3, G(all sign changes) = 12, G(no transit term) = -6
+climb_n18_x24_T5.json: n = 18, x = 24, G(P2) = 4, G(all sign changes) = 12, G(no transit term) = -6
+climb_n14_x18_W.json: n = 14, x = 18, G(P2) = 10, G(all sign changes) = 10, G(no transit term) = -4
+violator_n30_appendixB.json: n = 30, x = 14, G(P2) = 16, G(all sign changes) = 25, G(no transit term) = 1
+P2_violation_by2_n24.json: n = 24, x = 4, G(P2) = -2, G(all sign changes) = -1, G(no transit term) = -4
+   restricted to fully coherent page systems (m-penalty 10^4): G(P2) = -2
+== 3. coherence criterion b_{k-1} = a_k on random polygons and pages
+criterion agrees with the ray definition at 3767 vertices, disagrees at 0
+ALL CHECKS PASSED

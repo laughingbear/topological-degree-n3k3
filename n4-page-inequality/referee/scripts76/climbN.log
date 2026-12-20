@@ -1,0 +1,26 @@
+{"n": 12, "obj": "N", "start": "rec", "score": -2, "x": 0}
+{"n": 12, "obj": "N", "start": "screw", "score": -1, "x": 4}
+{"n": 12, "obj": "N", "start": "rec", "score": -1, "x": 2}
+{"n": 12, "obj": "N", "start": "rand", "score": 0, "x": 0}
+{"n": 12, "obj": "N", "start": "rand", "score": 2, "x": 2}
+{"n": 12, "obj": "N", "start": "screw", "score": 6, "x": 8}
+{"n": 12, "obj": "N", "start": "rec", "score": -4, "x": 2}
+{"n": 12, "obj": "N", "start": "rec", "score": 4, "x": 4}
+{"n": 12, "obj": "N", "start": "screw", "score": 2, "x": 2}
+{"n": 12, "obj": "N", "start": "rand", "score": 0, "x": 2}
+{"n": 12, "obj": "N", "start": "rec", "score": 2, "x": 2}
+{"n": 12, "obj": "N", "start": "rec", "score": 4, "x": 4}
+{"n": 12, "obj": "N", "start": "screw", "score": -6, "x": 6}
+{"n": 12, "obj": "N", "start": "rand", "score": -1, "x": 2}
+BEST 12 N (6, 8, 'screw')
+{"n": 18, "obj": "N", "start": "screw", "score": 0, "x": 0}
+{"n": 18, "obj": "N", "start": "rec", "score": -17, "x": 16}
+{"n": 18, "obj": "N", "start": "rec", "score": -25, "x": 8}
+{"n": 18, "obj": "N", "start": "rec", "score": 6, "x": 6}
+{"n": 18, "obj": "N", "start": "rand", "score": -4, "x": 6}
+{"n": 18, "obj": "N", "start": "screw", "score": 3, "x": 4}
+BEST 18 N (6, 6, 'rec')
+{"n": 24, "obj": "N", "start": "rec", "score": -49, "x": 38}
+{"n": 24, "obj": "N", "start": "rec", "score": -29, "x": 22}
+{"n": 24, "obj": "N", "start": "rand", "score": -20, "x": 2}
+BEST 24 N (-20, 2, 'rand')

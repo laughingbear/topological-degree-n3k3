@@ -1,0 +1,43 @@
+{"n": 10, "obj": "T5", "start": "rand", "score": 0, "x": 0}
+{"n": 10, "obj": "T5", "start": "screw", "score": -2, "x": 2}
+{"n": 10, "obj": "T5", "start": "rand", "score": 0, "x": 0}
+{"n": 10, "obj": "T5", "start": "screw", "score": 0, "x": 0}
+{"n": 10, "obj": "T5", "start": "rand", "score": -1, "x": 2}
+{"n": 10, "obj": "T5", "start": "rec", "score": 4, "x": 4}
+{"n": 10, "obj": "T5", "start": "rec", "score": 2, "x": 2}
+{"n": 10, "obj": "T5", "start": "screw", "score": 0, "x": 2}
+{"n": 10, "obj": "T5", "start": "rec", "score": 4, "x": 4}
+{"n": 10, "obj": "T5", "start": "rec", "score": -1, "x": 2}
+{"n": 10, "obj": "T5", "start": "rand", "score": 0, "x": 0}
+{"n": 10, "obj": "T5", "start": "screw", "score": 2, "x": 2}
+{"n": 10, "obj": "T5", "start": "rec", "score": 2, "x": 2}
+{"n": 10, "obj": "T5", "start": "screw", "score": 2, "x": 2}
+{"n": 10, "obj": "T5", "start": "screw", "score": 4, "x": 4}
+{"n": 10, "obj": "T5", "start": "screw", "score": 0, "x": 0}
+{"n": 10, "obj": "T5", "start": "rand", "score": 0, "x": 0}
+{"n": 10, "obj": "T5", "start": "rand", "score": 0, "x": 0}
+{"n": 10, "obj": "T5", "start": "rand", "score": -1, "x": 2}
+{"n": 10, "obj": "T5", "start": "rand", "score": 0, "x": 2}
+{"n": 10, "obj": "T5", "start": "rec", "score": 4, "x": 4}
+{"n": 10, "obj": "T5", "start": "rand", "score": -1, "x": 0}
+{"n": 10, "obj": "T5", "start": "screw", "score": 4, "x": 4}
+BEST 10 T5 (4, 4, 'rec')
+{"n": 14, "obj": "T5", "start": "rec", "score": 6, "x": 6}
+{"n": 14, "obj": "T5", "start": "screw", "score": -19, "x": 12}
+{"n": 14, "obj": "T5", "start": "screw", "score": 2, "x": 2}
+{"n": 14, "obj": "T5", "start": "rec", "score": -8, "x": 18}
+{"n": 14, "obj": "T5", "start": "screw", "score": 3, "x": 6}
+{"n": 14, "obj": "T5", "start": "rec", "score": 4, "x": 6}
+{"n": 14, "obj": "T5", "start": "screw", "score": -15, "x": 12}
+{"n": 14, "obj": "T5", "start": "rand", "score": -3, "x": 0}
+{"n": 14, "obj": "T5", "start": "screw", "score": -13, "x": 4}
+{"n": 14, "obj": "T5", "start": "rand", "score": -3, "x": 4}
+{"n": 14, "obj": "T5", "start": "rand", "score": -6, "x": 0}
+BEST 14 T5 (6, 6, 'rec')
+{"n": 18, "obj": "T5", "start": "rec", "score": -4, "x": 14}
+{"n": 18, "obj": "T5", "start": "screw", "score": 6, "x": 6}
+{"n": 18, "obj": "T5", "start": "rand", "score": -13, "x": 2}
+{"n": 18, "obj": "T5", "start": "rand", "score": -10, "x": 0}
+{"n": 18, "obj": "T5", "start": "rec", "score": -4, "x": 14}
+{"n": 18, "obj": "T5", "start": "rec", "score": -33, "x": 16}
+BEST 18 T5 (6, 6, 'screw')

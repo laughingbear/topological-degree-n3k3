@@ -1,0 +1,18 @@
+{"lab": "rec7", "n": 7, "x": 6, "sum_min_phi": 7, "sup_est": -1, "N_val": -1, "D_direct": -10.0, "x_minus_phi_at_q": -1, "mins": [1, 1, 1, 1, 1, 1, 1], "secs": 0.1}
+{"lab": "rec9", "n": 9, "x": 12, "sum_min_phi": 18, "sup_est": -6, "N_val": -6, "D_direct": -21.0, "x_minus_phi_at_q": -6, "mins": [2, 2, 2, 2, 2, 2, 2, 2, 2], "secs": 0.2}
+{"lab": "rec11", "n": 11, "x": 20, "sum_min_phi": 33, "sup_est": -13, "N_val": -13, "D_direct": -27.0, "x_minus_phi_at_q": -13, "mins": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "secs": 0.3}
+{"lab": "rec13", "n": 13, "x": 30, "sum_min_phi": 52, "sup_est": -22, "N_val": -22, "D_direct": -40.0, "x_minus_phi_at_q": -22, "mins": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "secs": 0.5}
+{"lab": "rec15", "n": 15, "x": 42, "sum_min_phi": 75, "sup_est": -33, "N_val": -33, "D_direct": -50.0, "x_minus_phi_at_q": -33, "mins": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], "secs": 0.7}
+{"lab": "rec17", "n": 17, "x": 56, "sum_min_phi": 102, "sup_est": -46, "N_val": -46, "D_direct": -66.0, "x_minus_phi_at_q": -46, "mins": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], "secs": 0.9}
+{"lab": "rec19", "n": 19, "x": 72, "sum_min_phi": 133, "sup_est": -61, "N_val": -61, "D_direct": -83.0, "x_minus_phi_at_q": -61, "mins": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7], "secs": 1.1}
+{"lab": "rec21", "n": 21, "x": 90, "sum_min_phi": 168, "sup_est": -78, "N_val": -78, "D_direct": -100.0, "x_minus_phi_at_q": -78, "mins": [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8], "secs": 1.4}
+{"lab": "screwE8", "n": 8, "x": 6, "sum_min_phi": 9, "sup_est": -3, "N_val": -3, "D_direct": -12.0, "x_minus_phi_at_q": -3, "mins": [1, 1, 1, 1, 1, 1, 1, 2], "secs": 0.1}
+{"lab": "rand8", "n": 8, "x": 0, "sum_min_phi": 1, "sup_est": -1, "N_val": -1, "D_direct": -7.0, "x_minus_phi_at_q": -1, "mins": [0, 0, 0, 1, 0, 0, 0, 0], "secs": 0.1}
+{"lab": "screwE10", "n": 10, "x": 12, "sum_min_phi": 20, "sup_est": -8, "N_val": -8, "D_direct": -21.0, "x_minus_phi_at_q": -8, "mins": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2], "secs": 0.2}
+{"lab": "rand10", "n": 10, "x": 2, "sum_min_phi": 7, "sup_est": -5, "N_val": -4, "D_direct": -12.0, "x_minus_phi_at_q": -5, "mins": [1, 1, 1, 0, 0, 1, 1, 1, 0, 1], "secs": 0.2}
+{"lab": "screwE12", "n": 12, "x": 20, "sum_min_phi": 36, "sup_est": -16, "N_val": -16, "D_direct": -31.0, "x_minus_phi_at_q": -16, "mins": [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3], "secs": 0.4}
+{"lab": "rand12", "n": 12, "x": 0, "sum_min_phi": 5, "sup_est": -5, "N_val": -4, "D_direct": -13.0, "x_minus_phi_at_q": -5, "mins": [0, 1, 0, 0, 1, 0, 0, 1, 0, 1, 1, 0], "secs": 0.3}
+{"lab": "screwE16", "n": 16, "x": 42, "sum_min_phi": 80, "sup_est": -38, "N_val": -38, "D_direct": -55.0, "x_minus_phi_at_q": -38, "mins": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], "secs": 0.7}
+{"lab": "rand16", "n": 16, "x": 0, "sum_min_phi": 12, "sup_est": -12, "N_val": -3, "D_direct": -25.0, "x_minus_phi_at_q": -12, "mins": [1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 1, 2, 0, 0, 2], "secs": 0.5}
+{"lab": "screwE20", "n": 20, "x": 72, "sum_min_phi": 140, "sup_est": -68, "N_val": -68, "D_direct": -93.0, "x_minus_phi_at_q": -68, "mins": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7], "secs": 1.2}
+{"lab": "rand20", "n": 20, "x": 0, "sum_min_phi": 22, "sup_est": -22, "N_val": -11, "D_direct": -40.0, "x_minus_phi_at_q": -22, "mins": [1, 1, 0, 1, 1, 1, 1, 0, 0, 1, 2, 2, 2, 1, 0, 1, 1, 1, 3, 2], "secs": 0.9}

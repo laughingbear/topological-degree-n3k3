@@ -1,0 +1,12 @@
+{"n": 8, "seed": 0, "short_total": 268, "tri_with_short": 94}
+{"n": 8, "seed": 1, "short_total": 237, "tri_with_short": 97}
+{"n": 8, "seed": 2, "short_total": 253, "tri_with_short": 91}
+{"n": 8, "seed": 3, "short_total": 226, "tri_with_short": 92}
+{"n": 8, "seed": 4, "short_total": 192, "tri_with_short": 94}
+{"n": 8, "seed": 5, "short_total": 264, "tri_with_short": 97}
+{"n": 8, "seed": 6, "short_total": 331, "tri_with_short": 114}
+{"n": 8, "seed": 7, "short_total": 385, "tri_with_short": 104}
+{"n": 8, "seed": 8, "short_total": 394, "tri_with_short": 119}
+{"n": 8, "seed": 9, "short_total": 263, "tri_with_short": 88}
+{"n": 8, "seed": 10, "short_total": 219, "tri_with_short": 97}
+{"n": 8, "seed": 11, "short_total": 183, "tri_with_short": 73}

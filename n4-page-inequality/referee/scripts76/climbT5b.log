@@ -1,0 +1,11 @@
+{"n": 22, "obj": "T5", "start": "screw", "score": -58, "x": 28}
+{"n": 22, "obj": "T5", "start": "screw", "score": -8, "x": 14}
+{"n": 22, "obj": "T5", "start": "rand", "score": -22, "x": 2}
+{"n": 22, "obj": "T5", "start": "rec", "score": -20, "x": 24}
+{"n": 22, "obj": "T5", "start": "rec", "score": -36, "x": 28}
+{"n": 22, "obj": "T5", "start": "rand", "score": -22, "x": 0}
+{"n": 22, "obj": "T5", "start": "rand", "score": -29, "x": 2}
+{"n": 22, "obj": "T5", "start": "screw", "score": 9, "x": 14}
+{"n": 22, "obj": "T5", "start": "screw", "score": 6, "x": 8}
+{"n": 22, "obj": "T5", "start": "screw", "score": -77, "x": 48}
+BEST 22 T5 (9, 14, 'screw')

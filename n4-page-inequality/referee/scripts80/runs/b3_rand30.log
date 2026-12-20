@@ -1,0 +1,10 @@
+{"label": "rand8#30", "x": 0, "x_log": 0, "P2": 2, "P2_log": 2, "ceil": 1.5, "ceil_log": 1.5, "noTau": 1, "noTau_log": 1, "ALL": 2, "ALL_log": null}
+{"label": "rand10#31", "x": 2, "x_log": 2, "P2": 7, "P2_log": 7, "ceil": 6.5, "ceil_log": 6.5, "noTau": 4, "noTau_log": 4, "ALL": 8, "ALL_log": null}
+{"label": "rand12#32", "x": 0, "x_log": 0, "P2": 5, "P2_log": 5, "ceil": 4.5, "ceil_log": 4.5, "noTau": 4, "noTau_log": 4, "ALL": 6, "ALL_log": null}
+{"label": "rand14#33", "x": 0, "x_log": 0, "P2": 6, "P2_log": 6, "ceil": 5.5, "ceil_log": 5.5, "noTau": 4, "noTau_log": 4, "ALL": 7, "ALL_log": null}
+{"label": "rand16#34", "x": 0, "x_log": 0, "P2": 6, "P2_log": 6, "ceil": 5.5, "ceil_log": 5.5, "noTau": 4, "noTau_log": 4, "ALL": 7, "ALL_log": null}
+{"label": "rand8#35", "x": 0, "x_log": 0, "P2": 1, "P2_log": 1, "ceil": 1.0, "ceil_log": 1.0, "noTau": 1, "noTau_log": 1, "ALL": 1, "ALL_log": null}
+{"label": "rand10#36", "x": 0, "x_log": 0, "P2": 5, "P2_log": 5, "ceil": 4.5, "ceil_log": 4.5, "noTau": 3, "noTau_log": 3, "ALL": 6, "ALL_log": null}
+{"label": "rand12#37", "x": 0, "x_log": 0, "P2": 4, "P2_log": 4, "ceil": 3.5, "ceil_log": 3.5, "noTau": 3, "noTau_log": 3, "ALL": 4, "ALL_log": null}
+{"label": "rand14#38", "x": 2, "x_log": 2, "P2": 10, "P2_log": 10, "ceil": 9.0, "ceil_log": 9.0, "noTau": 7, "noTau_log": 7, "ALL": 12, "ALL_log": null}
+{"label": "rand16#39", "x": 2, "x_log": 2, "P2": 9, "P2_log": 9, "ceil": 7.5, "ceil_log": 7.5, "noTau": 7, "noTau_log": 7, "ALL": 9, "ALL_log": null}

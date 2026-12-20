@@ -1,0 +1,11 @@
+{"lab": "screwE16/ev", "n": 8, "x": 2, "sum_min_phi": 0, "sup_est": 2, "N_val": 2, "D_direct": -9.0, "x_minus_phi_at_q": 2, "mins": [0, 0, 0, 0, 0, 0, 0, 0], "secs": 0.1}
+{"lab": "recpad16/ev", "n": 8, "x": 0, "sum_min_phi": 0, "sup_est": 0, "N_val": 0, "D_direct": -6.0, "x_minus_phi_at_q": 0, "mins": [0, 0, 0, 0, 0, 0, 0, 0], "secs": 0.1}
+{"lab": "screwE24/ev", "n": 12, "x": 2, "sum_min_phi": 2, "sup_est": 0, "N_val": 0, "D_direct": -14.0, "x_minus_phi_at_q": 0, "mins": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1], "secs": 0.2}
+{"lab": "recpad24/ev", "n": 12, "x": 0, "sum_min_phi": 0, "sup_est": 0, "N_val": 0, "D_direct": -9.0, "x_minus_phi_at_q": 0, "mins": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "secs": 0.2}
+{"lab": "screwE32/ev", "n": 16, "x": 2, "sum_min_phi": 0, "sup_est": 2, "N_val": 2, "D_direct": -18.0, "x_minus_phi_at_q": 2, "mins": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "secs": 0.3}
+{"lab": "recpad32/ev", "n": 16, "x": 0, "sum_min_phi": 0, "sup_est": 0, "N_val": 0, "D_direct": -14.0, "x_minus_phi_at_q": 0, "mins": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "secs": 0.3}
+{"lab": "screwE40/ev", "n": 20, "x": 2, "sum_min_phi": 3, "sup_est": -1, "N_val": -1, "D_direct": -26.0, "x_minus_phi_at_q": -1, "mins": [1, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "secs": 0.5}
+{"lab": "recpad40/ev", "n": 20, "x": 0, "sum_min_phi": 0, "sup_est": 0, "N_val": 0, "D_direct": -14.0, "x_minus_phi_at_q": 0, "mins": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "secs": 0.5}
+{"lab": "dblrec14/ev", "n": 7, "x": 6, "sum_min_phi": 7, "sup_est": -1, "N_val": -1, "D_direct": -8.0, "x_minus_phi_at_q": -1, "mins": [1, 1, 1, 1, 1, 1, 1], "secs": 0.1}
+{"lab": "dblrec18/ev", "n": 9, "x": 12, "sum_min_phi": 18, "sup_est": -6, "N_val": -6, "D_direct": -18.0, "x_minus_phi_at_q": -6, "mins": [2, 2, 2, 2, 2, 2, 2, 2, 2], "secs": 0.2}
+{"lab": "dblrec26/ev", "n": 13, "x": 30, "sum_min_phi": 52, "sup_est": -22, "N_val": -22, "D_direct": -36.0, "x_minus_phi_at_q": -22, "mins": [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], "secs": 0.5}

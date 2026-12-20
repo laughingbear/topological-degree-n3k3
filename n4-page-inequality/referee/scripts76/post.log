@@ -1,0 +1,10 @@
+T3 iff: pairs 786 fails 0 ; x/2 = tri+omega fails 0
+Cor1b rec9 n 9 x 12 half_sum_min 22.5 x - that -10.5
+Cor1b rec13 n 13 x 30 half_sum_min 58.5 x - that -28.5
+Cor1b rec17 n 17 x 56 half_sum_min 110.5 x - that -54.5
+Cor1b rec21 n 21 x 90 half_sum_min 178.5 x - that -88.5
+Cor1b rec25 n 25 x 132 half_sum_min 262.5 x - that -130.5
+Cor1b screwE12 n 12 x 20 half_sum_min 42.0 x - that -22.0
+Cor1b screwE20 n 20 x 72 half_sum_min 150.0 x - that -78.0
+Cor1b rand12 n 12 x 2 half_sum_min 15.0 x - that -13.0
+Cor1b rand20 n 20 x 2 half_sum_min 45.5 x - that -43.5

@@ -1,5 +1,14 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-20, forty-seventh addendum): the page inequality.** No new constant (still (497 − 5√265)/3072, Addendum 46).
+> The conjectured constant 1/8 is reduced, for V even, to one statement about a single closed polygon H with a free half great
+> sphere (a "page") through each edge: x(H) ≤ Σ_k P_k + O(n), where P_k counts positive crossings of H with the k-th page (the page
+> inequality (P)). No polygon tested refutes it, and it is open. Three natural exact forms of it are false, with
+> exact counterexamples: (P₂), by 1 at n = 18 and by 2 at n = 24 (even on a fully coherent page system), and the all-sign-changes
+> and coherent-page forms, by 1. Also: an exact dynamic programme for the minimum over all
+> page systems, a refined Lemma Q (no gain in κ), and a conditional 7/52. Cold-reviewed in five batches, write-up reviewed.
+> See [n4-page-inequality/](n4-page-inequality/README.md).
+
 > **New (2026-12-20, forty-sixth addendum): the constant (497 − 5√265)/3072 ≈ 0.13529.** On a cyclic 4-polytope with V vertices
 > the topological degree is at most ((497 − 5√265)/3072)·V² for every V (it was 23/168 ≈ 0.1369; the conjectured constant is
 > 1/8 = 0.125). The forty-fifth addendum bounded each half of the skip polygon with a linking bound that carries an extra term, n/2

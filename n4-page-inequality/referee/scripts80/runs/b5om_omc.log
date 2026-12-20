@@ -1,0 +1,13 @@
+{"seed": 4, "logged": 12, "x": 16, "Omega_min": 12, "SP": 0, "tau": 18, "ND": 20}
+{"seed": 5, "logged": 12, "x": 16, "Omega_min": 11, "SP": 0, "tau": 18, "ND": 19}
+Traceback (most recent call last):
+  File "/home/claude/review80/rev/b5om.py", line 21, in <module>
+    R=omega_rev.analyse(H, ws, mode='page', M=10**12, do_max=False, check_loops=0)
+  File "/home/claude/review79/rev/omega_rev.py", line 41, in analyse
+    arr = Arr(H, qs, seed, pts=pts)
+  File "/home/claude/review79/rev/chain.py", line 28, in __init__
+    self._chambers(); self._faces()
+                      ~~~~~~~~~~~^^
+  File "/home/claude/review79/rev/chain.py", line 128, in _faces
+    raise Degen('split point')
+geo.Degen: split point

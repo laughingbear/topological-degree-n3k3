@@ -1,0 +1,8 @@
+{"f": "best_T5_10_7612.json", "n": 10, "x": 4, "W_range": [-6, 2], "N": 4, "T5_sup_est": 4, "x_minus_phi_at_built_q": 4, "D_direct": -9.0}
+{"f": "best_T5_14_7612.json", "n": 14, "x": 6, "W_range": [-8, 5], "N": 6, "T5_sup_est": 6, "x_minus_phi_at_built_q": 6, "D_direct": -14.0}
+{"f": "best_T5_18_7612.json", "n": 18, "x": 6, "W_range": [-12, -6], "N": 5, "T5_sup_est": 5, "x_minus_phi_at_built_q": 5, "D_direct": -18.0}
+{"f": "best_T5_22_7613.json", "n": 22, "x": 14, "W_range": [-30, -16], "N": -8, "T5_sup_est": -8, "x_minus_phi_at_built_q": -8, "D_direct": -36.0}
+{"f": "best_W_10_7611.json", "n": 10, "x": 4, "W_range": [1, 4], "N": 4, "T5_sup_est": -4, "x_minus_phi_at_built_q": -4, "D_direct": -11.0}
+{"f": "best_W_14_7611.json", "n": 14, "x": 18, "W_range": [4, 18], "N": 17, "T5_sup_est": -11, "x_minus_phi_at_built_q": -11, "D_direct": -28.0}
+{"f": "best_W_18_7611.json", "n": 18, "x": 24, "W_range": [10, 23], "N": 23, "T5_sup_est": 5, "x_minus_phi_at_built_q": 5, "D_direct": -15.0}
+{"f": "best_W_24_7611.json", "n": 24, "x": 8, "W_range": [5, 8], "N": 3, "T5_sup_est": -6, "x_minus_phi_at_built_q": -6, "D_direct": -28.0}
