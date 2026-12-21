@@ -1,5 +1,13 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-21, forty-ninth addendum): x ≤ rs for screws, and the twists of the adjacent screws with r ≥ V/4.** No new constant (still (497 − 5√265)/3072, Addendum 46).
+> Three statements that Addendum 48 left open or only computed are proved. (1) For every screw P(V; r, s) that is disjoint from
+> its antipode, the linking number is rs minus a count of torus double points; in particular x ≤ rs. (2) For the twist of every
+> adjacent screw P(V; r, r+1), V = 2n, n/2 ≤ r ≤ n − 2, the skip linking number is x₂(Γ\*) = 2(n − r)(n − r − 1), in that whole
+> range (not for r < n/2). (3) Hence the candidate inequality (J_α) of Addendum 48 is false for every α > 3/2 (before: α > 29/18) and is open
+> exactly for 0 < α ≤ 3/2. The 1/8 question itself stays open.
+> Cold-reviewed (batch 93), write-up reviewed. See [n4-screws-x-le-rs-and-twists/](n4-screws-x-le-rs-and-twists/README.md).
+
 > **New (2026-12-21, forty-eighth addendum): the twist duality and the linking numbers of the adjacent screws.** No new constant
 > (still (497 − 5√265)/3072, Addendum 46). For V even, replacing every second vertex of a polygon by its antipode (the twist)
 > exchanges crossing and non-crossing counts on every sphere through three consecutive vertices, and gives

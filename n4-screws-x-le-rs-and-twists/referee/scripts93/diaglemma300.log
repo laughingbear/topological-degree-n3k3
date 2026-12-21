@@ -1,0 +1,9 @@
+iv: N=2..300, 8955050 (N,e,q) cases, strict-case failures 0, equality cases not certified as equality 0
+iv: smallest certified lower bound of the margin sin(eX)/sinX - |sin(eqX)|/sin(qX) off the equality cases: (0.0003289717813332947, 300, 2, 2)
+time 783.409900188446
+ float N=50 min margin off equality cases 0.0118241
+ float N=100 min margin off equality cases 0.00295966
+ float N=200 min margin off equality cases 0.000740144
+ float N=300 min margin off equality cases 0.000328972
+ float N=500 min margin off equality cases 0.000118433
+float N=4..500: N with margin<=1e-9 off equality: 0  overall min (np.float64(0.0001184333045733954), 500, 498, 498)

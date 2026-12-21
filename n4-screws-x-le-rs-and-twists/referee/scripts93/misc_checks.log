@@ -1,0 +1,2 @@
+disjoint: 1948  xneg==-x on all: True  xneg None count: 0
+(V;r,r+2), r,V odd, disjoint, V<=40: 81 screws; all double points at a vertex on 78; exceptions (V,r,s,#roots on edge 0): [(31, 13, 15, 6), (35, 15, 17, 6), (39, 17, 19, 6)]

@@ -12,6 +12,8 @@
 >
 > One slip in a referee report, which does not affect its verdict: REPORT-batch92, section 3.2, writes Ȳ′ = K/(1 + (K − 1)sin²y). The correct formula, used in 4.11 below, is K/(cos²y + K²sin²y).
 
+> **Later the same day:** [Addendum 49](../n4-screws-x-le-rs-and-twists/README.md) proves several statements listed below as open, not claimed or numerical (x ≤ rs for screws; x₂ of the twists of the adjacent screws with r ≥ V/4; the threshold 3/2 for (J_α)). Its section 6 lists what changes here. The text below is left as published.
+
 Nothing here improves the published constant (497 − 5√265)/3072 ≈ 0.1352884 of Addendum 46 ([n4-balanced-tilt](../n4-balanced-tilt/README.md) and the folders named in the top-level README). "Addendum 45" below is [n4-skip-planes-23-168](../n4-skip-planes-23-168/README.md).
 
 ## Plain-language summary
