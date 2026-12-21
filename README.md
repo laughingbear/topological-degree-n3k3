@@ -1,5 +1,14 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-21, forty-eighth addendum): the twist duality and the linking numbers of the adjacent screws.** No new constant
+> (still (497 − 5√265)/3072, Addendum 46). For V even, replacing every second vertex of a polygon by its antipode (the twist)
+> exchanges crossing and non-crossing counts on every sphere through three consecutive vertices, and gives
+> |deg| ≤ V²/8 + V/8 + ¼·x₂(Γ\*), where x₂(Γ\*) is a skip linking number of the twisted polygon. So a counterexample to 1/8 needs
+> x₂(Γ\*) of order V². Also proved, by projecting to a torus: the screws P(V; r, r+1) are disjoint from their antipodes and have
+> linking number exactly r(r+1), for every V ≥ 5. In particular the record screws have x = (V/2 − 1)(V/2 − 2) for every even V,
+> so they tend to the conjectured maximum V²/4, and there x₂(Γ\*) = 4. The 1/8 question itself stays open.
+> Cold-reviewed in five batches, write-up reviewed. See [n4-twist-and-adjacent-screws/](n4-twist-and-adjacent-screws/README.md).
+
 > **New (2026-12-20, forty-seventh addendum): the page inequality.** No new constant (still (497 − 5√265)/3072, Addendum 46).
 > The conjectured constant 1/8 is reduced, for V even, to one statement about a single closed polygon H with a free half great
 > sphere (a "page") through each edge: x(H) ≤ Σ_k P_k + O(n), where P_k counts positive crossings of H with the k-th page (the page

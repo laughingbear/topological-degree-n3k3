@@ -1,0 +1,60 @@
+same-v2 screws with exact x defined:
+   14 2 6 x= -16 pert [-16] rs= 12 vertex coincidence False
+   18 2 6 x= -24 pert [-24] rs= 12 vertex coincidence False
+   22 2 6 x= -32 pert [-32] rs= 12 vertex coincidence False
+   22 2 10 x= -24 pert [-24] rs= 20 vertex coincidence False
+   22 6 10 x= 16 pert [16] rs= 60 vertex coincidence False
+same-v2 & exact undefined: vertex coincidence? Counter({True: 58})
+diff-v2 screws with x2 exact undefined:
+   12 2 4 pert [-1, 0, 1] half reps [2, -2] v2 half reps [1, 1]
+   14 1 6 pert [-2, -1, 0, 1] half reps [1, -1] v2 half reps [0, 0]
+   14 2 5 pert [-2, -1, 0, 1] half reps [2, -2] v2 half reps [1, 1]
+   14 3 4 pert [-1, 0, 1] half reps [3, -3] v2 half reps [0, 0]
+   18 1 8 pert [-1, 0, 1] half reps [1, -1] v2 half reps [0, 0]
+   18 2 7 pert [0, 1, 3] half reps [2, -2] v2 half reps [1, 1]
+   18 3 6 pert [0, 1, 2] half reps [3, -3] v2 half reps [0, 0]
+   18 4 5 pert [-7, -3, -2, 2] half reps [4, -4] v2 half reps [2, 2]
+   20 2 8 pert [-4, -3, 0, 1] half reps [2, -2] v2 half reps [1, 1]
+   20 4 6 pert [-3, -2, 3, 6] half reps [4, -4] v2 half reps [2, 2]
+   22 1 10 pert [-1, 0, 1] half reps [1, -1] v2 half reps [0, 0]
+   22 2 9 pert [-3, 0, 2] half reps [2, -2] v2 half reps [1, 1]
+   22 3 8 pert [-3, -2, 4] half reps [3, -3] v2 half reps [0, 0]
+   22 4 7 pert [-4, -2, -1, 2] half reps [4, -4] v2 half reps [2, 2]
+   22 5 6 pert [-3, 0, 8] half reps [5, -5] v2 half reps [0, 0]
+   24 4 8 pert [-3, -1, 1, 4] half reps [4, -4] v2 half reps [2, 2]
+twisted x* vs (V/2-r)(V/2-s):
+   ('diffv2*', 'defined', 'NEQ', 'fail') 6
+   ('diffv2*', 'defined', 'eq', 'fail') 91
+   ('diffv2*', 'defined', 'eq', 'pass') 50
+   ('samev2*', 'UNDEF', 'NEQ', 'fail') 58
+   ('samev2*', 'defined', 'NEQ', 'fail') 5
+twisted x2* vs 2(V/2-r)(V/2-s):
+   ('s*<V/4', 'diffv2*', 'defined', 'eq', 'fail') 14
+   ('s*<V/4', 'diffv2*', 'defined', 'eq', 'pass') 15
+   ('s*<V/4', 'samev2*', 'UNDEF', 'NEQ', 'fail') 10
+   ('wide', 'diffv2*', 'UNDEF', 'NEQ', 'fail') 16
+   ('wide', 'diffv2*', 'defined', 'NEQ', 'fail') 74
+   ('wide', 'diffv2*', 'defined', 'eq', 'fail') 28
+   ('wide', 'samev2*', 'UNDEF', 'NEQ', 'fail') 48
+   ('wide', 'samev2*', 'defined', 'NEQ', 'fail') 5
+sigma vs 2rs:
+   ('s<V/4', 'diff', 'def', 'eq', 'fail') 18
+   ('s<V/4', 'diff', 'def', 'eq', 'pass') 11
+   ('s<V/4', 'samev2', 'UNDEF', 'NEQ', 'fail') 5
+   ('s<V/4', 'samev2', 'def', 'NEQ', 'fail') 5
+   ('wide', 'diff', 'UNDEF', 'NEQ', 'fail') 36
+   ('wide', 'diff', 'def', 'NEQ', 'fail') 78
+   ('wide', 'diff', 'def', 'eq', 'fail') 4
+   ('wide', 'samev2', 'UNDEF', 'NEQ', 'fail') 33
+   ('wide', 'samev2', 'def', 'NEQ', 'fail') 20
+x criterion: diff-v2 pass/fail by (V/2-s):
+  V/2-s = 1 {('fail', 'eq'): 24, ('pass', 'eq'): 3, ('fail', 'NEQ'): 5}
+  V/2-s = 2 {('pass', 'eq'): 6, ('fail', 'eq'): 23, ('fail', 'NEQ'): 1}
+  V/2-s = 3 {('pass', 'eq'): 6, ('fail', 'eq'): 18}
+  V/2-s = 4 {('pass', 'eq'): 8, ('fail', 'eq'): 13}
+  V/2-s = 5 {('pass', 'eq'): 7, ('fail', 'eq'): 7}
+  V/2-s = 6 {('pass', 'eq'): 7, ('fail', 'eq'): 4}
+  V/2-s = 7 {('pass', 'eq'): 5, ('fail', 'eq'): 2}
+  V/2-s = 8 {('pass', 'eq'): 5}
+  V/2-s = 9 {('pass', 'eq'): 2}
+  V/2-s = 10 {('pass', 'eq'): 1}

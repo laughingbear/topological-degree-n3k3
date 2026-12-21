@@ -1,0 +1,47 @@
+criterion passes: {'pass_x': 50, 'pass_x2': 15, 'pass_sig': 11, 'pass_x*': 50, 'pass_x2*': 15}
+violations of Theorem S: []
+
+== all screws, x target 1 rs  n= 210
+   ('exact-UNDEF', 'pert-UNSTABLE', 'NEQ', 'samev2', 'crit-fail') 58
+   ('exact-defined', 'pert-stable', 'NEQ', 'diffv2', 'crit-fail') 6
+   ('exact-defined', 'pert-stable', 'NEQ', 'samev2', 'crit-fail') 5
+   ('exact-defined', 'pert-stable', 'eq', 'diffv2', 'crit-fail') 91
+   ('exact-defined', 'pert-stable', 'eq', 'diffv2', 'crit-pass') 50
+
+== adjacent screws, x target 1 rs  n= 49
+   ('exact-defined', 'pert-stable', 'eq', 'diffv2', 'crit-fail') 35
+   ('exact-defined', 'pert-stable', 'eq', 'diffv2', 'crit-pass') 14
+
+== s<V/4, x2 target 2 rs  n= 39
+   ('exact-UNDEF', 'pert-UNSTABLE', 'NEQ', 'samev2', 'crit-fail') 10
+   ('exact-defined', 'pert-stable', 'eq', 'diffv2', 'crit-fail') 14
+   ('exact-defined', 'pert-stable', 'eq', 'diffv2', 'crit-pass') 15
+
+== all screws, x2 target 2 rs  n= 210
+   ('exact-UNDEF', 'pert-UNSTABLE', 'NEQ', 'diffv2', 'crit-fail') 16
+   ('exact-UNDEF', 'pert-UNSTABLE', 'NEQ', 'samev2', 'crit-fail') 57
+   ('exact-UNDEF', 'pert-stable', 'NEQ', 'samev2', 'crit-fail') 1
+   ('exact-defined', 'pert-stable', 'NEQ', 'diffv2', 'crit-fail') 74
+   ('exact-defined', 'pert-stable', 'NEQ', 'samev2', 'crit-fail') 5
+   ('exact-defined', 'pert-stable', 'eq', 'diffv2', 'crit-fail') 42
+   ('exact-defined', 'pert-stable', 'eq', 'diffv2', 'crit-pass') 15
+
+ x=rs failures with diff v2 (V,r,s,exact,pert,rs):
+   (18, 5, 8, 4, [4], 40)
+   (20, 4, 9, -4, [-4], 36)
+   (22, 3, 10, -14, [-14], 30)
+   (22, 7, 10, 26, [26], 70)
+   (24, 7, 10, 22, [22], 70)
+   (24, 8, 11, 40, [40], 88)
+
+ x2 (s<V/4) failures:
+   (14, 1, 3, None, [3, 5], 6, True)
+   (16, 1, 3, None, [2, 4, 5], 6, True)
+   (18, 1, 3, None, [2, 3, 5], 6, True)
+   (20, 1, 3, None, [1, 4, 5, 6], 6, True)
+   (22, 1, 3, None, [2, 3, 4, 5], 6, True)
+   (22, 1, 5, None, [7, 8, 9], 10, True)
+   (22, 3, 5, None, [18, 20, 21], 30, True)
+   (24, 1, 3, None, [2, 3, 4, 5], 6, True)
+   (24, 1, 5, None, [4, 5, 7], 10, True)
+   (24, 3, 5, None, [18, 19, 20, 24], 30, True)

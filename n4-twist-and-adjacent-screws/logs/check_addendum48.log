@@ -1,0 +1,33 @@
+TEST 1  adjacent screws V=5..80: cases 1482 | not certified disjoint: [] | x != r(r+1): []
+        Gamma_k exact, k=11..20: [(11, 132), (12, 156), (13, 182), (14, 210), (15, 240), (16, 272), (17, 306), (18, 342), (19, 380), (20, 420)]
+        record screws, even V=6..80, x == (n-1)(n-2): True
+        x(M_5) = 2
+TEST 2  scan: disjoint screws 1948 | x > rs: [] | rs-x = 0 mod 2V: 1665 | rs-x = V mod 2V: 283 | V odd and r,s odd: 283
+TEST 3  twists V=10..120, 2<=rho<n/2: cases 812 | not certified disjoint: [] | x2 != 2rho(rho-1): []
+TEST 4  Gamma_k*: (k, x(G*), lk(G*,AH), lk(G*,AQ), x(H), x(Q))   None = curves touch
+         (2, 2, 2, 2, None, None) k(k-1) = 2
+         (3, 6, 6, 6, None, None) k(k-1) = 6
+         (4, 12, 12, 12, None, None) k(k-1) = 12
+         (5, 20, 20, 20, None, None) k(k-1) = 20
+         (6, 30, 30, 30, None, None) k(k-1) = 30
+         (7, 42, 42, 42, None, None) k(k-1) = 42
+         (8, 56, 56, 56, None, None) k(k-1) = 56
+         (9, 72, 72, 72, None, None) k(k-1) = 72
+         (10, 90, 90, 90, None, None) k(k-1) = 90
+         (11, 110, 110, 110, None, None) k(k-1) = 110
+         (12, 132, 132, 132, None, None) k(k-1) = 132
+         (13, 156, 156, 156, None, None) k(k-1) = 156
+         (14, 182, 182, 182, None, None) k(k-1) = 182
+         (15, 210, 210, 210, None, None) k(k-1) = 210
+         (16, 240, 240, 240, None, None) k(k-1) = 240
+         (17, 272, 272, 272, None, None) k(k-1) = 272
+         (18, 306, 306, 306, None, None) k(k-1) = 306
+         (19, 342, 342, 342, None, None) k(k-1) = 342
+         (20, 380, 380, 380, None, None) k(k-1) = 380
+TEST 5  calibration of D on (18;5,8), (14;2,6), (30;4,12), (40;18,19): [36.0, 28.0, 120.0, 0.0]
+        s=r+2: screws 756 | certified disjoint 560 | x = rs - D on 560 | x > rs on 0 | t=(rs-x)/V counts [(0.0, 341), (1.0, 186), (2.0, 19), (3.0, 9), (4.0, 4), (5.0, 1)]
+                 touching/uncertified: [(8, 1, 3), (10, 1, 3), (12, 1, 3), (12, 3, 5)] ... | x != rs with different 2-adic valuations: 23, first (21, 8, 10, 38), V odd in all: True
+                 certified twists 84 | max of |x + x2(Gamma*)| - V^2/4 = -24.0
+        s=r+3: screws 702 | certified disjoint 700 | x = rs - D on 700 | x > rs on 0 | t=(rs-x)/V counts [(0.0, 599), (2.0, 77), (4.0, 19), (6.0, 5)]
+                 touching/uncertified: [(30, 11, 14), (42, 16, 19)]  | x != rs with different 2-adic valuations: 101, first (15, 4, 7, -2), V odd in all: False
+                 certified twists 336 | max of |x + x2(Gamma*)| - V^2/4 = -18.0

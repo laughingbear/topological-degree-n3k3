@@ -1,0 +1,106 @@
+{'V': 18, 'rho': 4, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 24, 'x2P': 24, 'x2Psw': 24, 'target': 24} 
+{'V': 22, 'rho': 5, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 40, 'x2P': 40, 'x2Psw': 40, 'target': 40} 
+{'V': 24, 'rho': 5, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 40, 'x2P': 40, 'x2Psw': 40, 'target': 40} 
+{'V': 26, 'rho': 6, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 60, 'x2P': 60, 'x2Psw': 60, 'target': 60} 
+{'V': 28, 'rho': 6, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 60, 'x2P': 60, 'x2Psw': 60, 'target': 60} 
+{'V': 30, 'rho': 6, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 60, 'x2P': 60, 'x2Psw': 60, 'target': 60} 
+{'V': 30, 'rho': 7, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 84, 'x2P': 84, 'x2Psw': 84, 'target': 84} 
+{'V': 32, 'rho': 6, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 60, 'x2P': 60, 'x2Psw': 60, 'target': 60} 
+{'V': 32, 'rho': 7, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 84, 'x2P': 84, 'x2Psw': 84, 'target': 84} 
+{'V': 34, 'rho': 7, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 84, 'x2P': 84, 'x2Psw': 84, 'target': 84} 
+{'V': 34, 'rho': 8, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 112, 'x2P': 112, 'x2Psw': 112, 'target': 112} 
+{'V': 36, 'rho': 7, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 84, 'x2P': 84, 'x2Psw': 84, 'target': 84} 
+{'V': 36, 'rho': 8, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 112, 'x2P': 112, 'x2Psw': 112, 'target': 112} 
+{'V': 38, 'rho': 7, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 84, 'x2P': 84, 'x2Psw': 84, 'target': 84} 
+{'V': 38, 'rho': 8, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 112, 'x2P': 112, 'x2Psw': 112, 'target': 112} 
+{'V': 38, 'rho': 9, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (35, 2)], 'x2twist': 144, 'x2P': 144, 'x2Psw': 144, 'target': 144} 
+{'V': 40, 'rho': 8, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 112, 'x2P': 112, 'x2Psw': 112, 'target': 112} 
+{'V': 40, 'rho': 9, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 144, 'x2P': 144, 'x2Psw': 144, 'target': 144} 
+{'V': 42, 'rho': 8, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 112, 'x2P': 112, 'x2Psw': 112, 'target': 112} 
+{'V': 42, 'rho': 9, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 144, 'x2P': 144, 'x2Psw': 144, 'target': 144} 
+{'V': 42, 'rho': 10, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (39, 2)], 'x2twist': 180, 'x2P': 180, 'x2Psw': 180, 'target': 180} 
+{'V': 44, 'rho': 8, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 112, 'x2P': 112, 'x2Psw': 112, 'target': 112} 
+{'V': 44, 'rho': 9, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 144, 'x2P': 144, 'x2Psw': 144, 'target': 144} 
+{'V': 44, 'rho': 10, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 180, 'x2P': 180, 'x2Psw': 180, 'target': 180} 
+{'V': 46, 'rho': 9, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 144, 'x2P': 144, 'x2Psw': 144, 'target': 144} 
+{'V': 46, 'rho': 10, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 180, 'x2P': 180, 'x2Psw': 180, 'target': 180} 
+{'V': 46, 'rho': 11, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (43, 2)], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 48, 'rho': 9, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 144, 'x2P': 144, 'x2Psw': 144, 'target': 144} 
+{'V': 48, 'rho': 10, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 180, 'x2P': 180, 'x2Psw': 180, 'target': 180} 
+{'V': 48, 'rho': 11, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 50, 'rho': 9, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 144, 'x2P': 144, 'x2Psw': 144, 'target': 144} 
+{'V': 50, 'rho': 10, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 180, 'x2P': 180, 'x2Psw': 180, 'target': 180} 
+{'V': 50, 'rho': 11, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 50, 'rho': 12, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (47, 2)], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 52, 'rho': 10, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 180, 'x2P': 180, 'x2Psw': 180, 'target': 180} 
+{'V': 52, 'rho': 11, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 52, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 54, 'rho': 10, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 180, 'x2P': 180, 'x2Psw': 180, 'target': 180} 
+{'V': 54, 'rho': 11, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 54, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 54, 'rho': 13, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (51, 2)], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 56, 'rho': 10, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 180, 'x2P': 180, 'x2Psw': 180, 'target': 180} 
+{'V': 56, 'rho': 11, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 56, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 56, 'rho': 13, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (53, 2)], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 58, 'rho': 11, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 58, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 58, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 58, 'rho': 14, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (55, 2)], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 60, 'rho': 11, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 60, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 60, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 60, 'rho': 14, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (57, 2)], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 62, 'rho': 11, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 220, 'x2P': 220, 'x2Psw': 220, 'target': 220} 
+{'V': 62, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 62, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 62, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 62, 'rho': 15, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (59, 2)], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 64, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 64, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 64, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 64, 'rho': 15, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (61, 2)], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 66, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 66, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 66, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 66, 'rho': 15, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 66, 'rho': 16, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (63, 2)], 'x2twist': 480, 'x2P': 480, 'x2Psw': 480, 'target': 480} 
+{'V': 68, 'rho': 12, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 264, 'x2P': 264, 'x2Psw': 264, 'target': 264} 
+{'V': 68, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 68, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 68, 'rho': 15, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 68, 'rho': 16, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (65, 2)], 'x2twist': 480, 'x2P': 480, 'x2Psw': 480, 'target': 480} 
+{'V': 70, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 70, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 70, 'rho': 15, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 70, 'rho': 16, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 480, 'x2P': 480, 'x2Psw': 480, 'target': 480} 
+{'V': 70, 'rho': 17, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (67, 2)], 'x2twist': 544, 'x2P': 544, 'x2Psw': 544, 'target': 544} 
+{'V': 72, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 72, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 72, 'rho': 15, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 72, 'rho': 16, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 480, 'x2P': 480, 'x2Psw': 480, 'target': 480} 
+{'V': 72, 'rho': 17, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (69, 2)], 'x2twist': 544, 'x2P': 544, 'x2Psw': 544, 'target': 544} 
+{'V': 74, 'rho': 13, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 312, 'x2P': 312, 'x2Psw': 312, 'target': 312} 
+{'V': 74, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 74, 'rho': 15, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 74, 'rho': 16, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 480, 'x2P': 480, 'x2Psw': 480, 'target': 480} 
+{'V': 74, 'rho': 17, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (71, 2)], 'x2twist': 544, 'x2P': 544, 'x2Psw': 544, 'target': 544} 
+{'V': 74, 'rho': 18, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (71, 2)], 'x2twist': 612, 'x2P': 612, 'x2Psw': 612, 'target': 612} 
+{'V': 76, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 76, 'rho': 15, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 76, 'rho': 16, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 480, 'x2P': 480, 'x2Psw': 480, 'target': 480} 
+{'V': 76, 'rho': 17, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 544, 'x2P': 544, 'x2Psw': 544, 'target': 544} 
+{'V': 76, 'rho': 18, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (73, 2)], 'x2twist': 612, 'x2P': 612, 'x2Psw': 612, 'target': 612} 
+{'V': 78, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 78, 'rho': 15, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 78, 'rho': 16, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 480, 'x2P': 480, 'x2Psw': 480, 'target': 480} 
+{'V': 78, 'rho': 17, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 544, 'x2P': 544, 'x2Psw': 544, 'target': 544} 
+{'V': 78, 'rho': 18, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (75, 2)], 'x2twist': 612, 'x2P': 612, 'x2Psw': 612, 'target': 612} 
+{'V': 78, 'rho': 19, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (75, 2)], 'x2twist': 684, 'x2P': 684, 'x2Psw': 684, 'target': 684} 
+{'V': 80, 'rho': 14, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 364, 'x2P': 364, 'x2Psw': 364, 'target': 364} 
+{'V': 80, 'rho': 15, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 420, 'x2P': 420, 'x2Psw': 420, 'target': 420} 
+{'V': 80, 'rho': 16, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 480, 'x2P': 480, 'x2Psw': 480, 'target': 480} 
+{'V': 80, 'rho': 17, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 544, 'x2P': 544, 'x2Psw': 544, 'target': 544} 
+{'V': 80, 'rho': 18, 'crit': False, 'proj_free': True, 'undecided': [], 'x2twist': 612, 'x2P': 612, 'x2Psw': 612, 'target': 612} 
+{'V': 80, 'rho': 19, 'crit': False, 'proj_free': False, 'undecided': [(2, 2), (77, 2)], 'x2twist': 684, 'x2P': 684, 'x2Psw': 684, 'target': 684} 
+cases 342 crit True 237 crit None 0 proj free 322 x2twist ok 342 x2P ok 342
