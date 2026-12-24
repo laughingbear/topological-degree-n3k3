@@ -1,5 +1,18 @@
 # The maximal topological degree for n = k = 3
 
+> **New (2026-12-23, Paper 2): the constant on cyclic 4-polytopes is exactly 1/8.** For every vertex map on the boundary of the cyclic
+> polytope C(V,4) with nonzero facet minors, |deg| ≤ ⌊V²/8⌋, for every V ≥ 5; with the known lower bound C(⌊(V−1)/2⌋, 2) the constant 1/8
+> cannot be lowered. It follows from a two-polygon bound: closed geodesic polygons P and Q on S³ with L and L′ edges, P disjoint from −Q,
+> satisfy |lk(P,−Q)| ≤ LL′/4 (bound (B) of the forty-first addendum, now proved for all sizes).
+> **Only the cyclic family is settled.** Bihan's question for n = 4 stays open: over all Newton polytopes the constant is known only to lie
+> between 1/8 and 3/16, and a non-cyclic polytope with 12 vertices already has degree 11, above the cyclic maximum 10.
+> The proof was found and checked by AI agents (Claude); no human has checked it yet. Its two counting inequalities are formalised in Lean 4,
+> see [lean-two-polygons/](lean-two-polygons/README.md); what the sums mean (linking number, degree) is not formalised.
+> Paper: [hexagon:2612.06868v1](https://hexagonmath.org/2612.06868v1).
+>
+> *The entries below are kept as written on their dates. Where they call the constant 1/8 on cyclic polytopes, or bound (B), open or
+> conjectured, this entry replaces them.*
+
 > **New (2026-12-21, forty-ninth addendum): x ≤ rs for screws, and the twists of the adjacent screws with r ≥ V/4.** No new constant (still (497 − 5√265)/3072, Addendum 46).
 > Three statements that Addendum 48 left open or only computed are proved. (1) For every screw P(V; r, s) that is disjoint from
 > its antipode, the linking number is rs minus a count of torus double points; in particular x ≤ rs. (2) For the twist of every
