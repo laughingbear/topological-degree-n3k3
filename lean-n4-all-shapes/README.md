@@ -20,6 +20,8 @@ The readers named in the last column read earlier versions of `LeanShapes/` and 
 ## Build
 `lake exe cache get`, then for example `lake build LeanShapes`. The folders `BelowSixth/`, `Priced/` and `Priced2/` hold hundreds of generated files (tables and one proof for each pattern) and take hours on a small machine; the others take minutes. If memory runs out, compile one file at a time, dependencies first.
 
+**Still to come.** `BelowSixth/`, `Priced/` and `Priced2/` were checked in Lean before some unrelated parts were removed from `LeanShapes/`, and a full re-run of the published files is still to come.
+
 **What was compiled again.** On December 26, 2026, after the last change, all files of `TwoPolygons/`, `LeanShapes/` and `StraightSph/` were compiled one by one in a cloud workspace: no error and no `sorry`, and Lean names only propext, Classical.choice and Quot.sound as the axioms behind the theorems of Addenda 50, 52 and 55. On top of them 16 files of `BelowSixth/` were compiled (`Statement`, `Rule`, `Levels`, `Relations` and what they need), and 80 of its 247 files on a state of `LeanShapes/` a little earlier that day (it had three more declarations, used by no file here, and other comments). **The other files of `BelowSixth/`, and `Priced/` and `Priced2/`, have not been compiled again with the cleaned `LeanShapes/`.** They are unchanged, and were compiled in full where they were written, with the larger `LeanShapes/` (readers B360, B364, B366); all files of these three folders were also replayed there with `leanchecker`.
 
 The compiler prints a warning on each file that imports Mathlib (about the "module system"); it is harmless.
