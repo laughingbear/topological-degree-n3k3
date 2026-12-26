@@ -19,7 +19,7 @@ Fifty-third addendum. It concerns one statement on which the constant 1/8 in Bih
 2. **So grids cannot give order n² faces.** Of the m² triangles of an m × m grid only a vanishing share can be faces of one convex shape. The same holds for the multiplication table of every finite group.
 3. **For grids it is all or nothing:** for each property of this kind, either complete grids of every size have it, or only a vanishing share of a large grid can have it.
 4. **Small patterns that every dense family must contain do not help:** the ones treated here all sit in convex shapes, also in many copies.
-5. **What grids can do:** 3 × m and 4 × m grids are faces of convex shapes for every m, and so are a 6 × 6 and a 6 × 7 grid. If all members are to be faces of one convex shape, repeating one fixed linear map gives at most four rows (for strips that are infinite in both directions), and no placing of the infinite grid is symmetric under two shifts that act linearly.
+5. **What grids can do:** 3 × m and 4 × m grids are faces of convex shapes for every m, and so are a 6 × 6 and a 6 × 7 grid. A complete 6 × 8 and a complete 5 × 9 grid without a circle of three exist too, made of vectors in 4-space (cones), not of points in ordinary space. If all members are to be faces of one convex shape, repeating one fixed linear map gives at most four rows (for strips that are infinite in both directions), and no placing of the infinite grid is symmetric under two shifts that act linearly.
 
 **What it does not say.** The size at which grids become impossible is not computed. It is far too large to write down; nothing follows for a 7 × 7 grid. Families of triangles that are not grids and do not come from a group are not covered. No rate is proved.
 
@@ -35,7 +35,7 @@ Let $v$ be the common value of the differences. If no two of the triangles cross
 
 **Corollary 3** [on paper only; THREE READERS; computer-assisted through Theorem 2; it is a case of the zero-one law of Section 8]. *Let $g(m)$ be the largest number of triangles $a_{j-k}b_jc_k$, $1\le j,k\le m$, that can form a circle-free family. Then $g(m)=o(m^2)$. In particular, if some of these triangles are $2$-faces of one convex $4$-polytope and no two of them share an edge, their number is $o(m^2)$.*
 
-The proof gives no useful $M$ and no rate. It says nothing about small sizes: complete $6\times 6$ and $6\times7$ grids are faces of convex shapes (Section 11). Beyond grids we can treat multiplication tables of finite groups (Theorem 10); about other families of triangles nothing is said. Section 16 compares all this with published work.
+The proof gives no useful $M$ and no rate. It says nothing about small sizes: complete circle-free grids of size $6\times8$ and $5\times 9$ exist (whole-number coordinates for vectors in $\mathbb R^4$, Section 11.3); for $7\times7$ we know neither an example nor a proof that there is none. Beyond grids we can treat multiplication tables of finite groups (Theorem 10); about other families of triangles nothing is said. Section 16 compares all this with published work.
 
 (A point set in 3-space is the case in which all vectors have last coordinate 1. For a convex shape in R⁴ one looks from an inner point; every corner then gives a direction, that is, a ray. We use $a_i$, $b_j$, $c_k$ throughout; $j$ is called the row and $k$ the column of the triangle $a_{j-k}b_jc_k$. We write $g(m)=o(m^2)$ if $g(m)/m^2$ tends to $0$.)
 
@@ -304,6 +304,27 @@ Both families are *linear*: they give 3m faces on 2m + 5 points and 4m faces on 
 
 So 23 points can carry 36 and 25 points can carry 42 triangular faces without a common edge. A certificate lists the points as whole-number vectors of R⁵, one linear function for each triangle and one for the half-space; checking it needs only products of whole numbers.
 
+### 11.3 Finite grids without a circle of three
+
+Here the triangles only have to be circle-free (Definition 1); faces of one convex shape are more than that. All entries are examples found by computer searches, so they are lower bounds.
+
+| grid | corners | circle-free triangles | missing (j, k), counted from 0 | how checked |
+|---|---|---|---|---|
+| 5 × 7, 5 × 8 | 23, 25 | complete: 35, 40 | none | EXACT; ONE READER |
+| **5 × 9** | 27 | **complete: 45** | none | EXACT; ONE READER |
+| 5 × 10 | 29 | 49 of 50 | (4, 6) | EXACT; ONE READER |
+| 5 × 11 | 31 | 54 of 55 | (2, 10) | EXACT; ONE READER |
+| 5 × 12 | 33 | 58 of 60 | (3, 0), (4, 11) | EXACT; ONE READER |
+| 6 × 6, 6 × 7 | 23, 25 | complete: 36, 42 | none | EXACT; ONE READER |
+| **6 × 8** | 27 | **complete: 48, seven different grids** | none | EXACT; ONE READER |
+| 7 × 7 | 27 | 47 of 49 | (0, 0), (3, 0) | EXACT; ONE READER |
+
+*How checked.* Reader B564, a session of Claude that did not write this text and did not see our programs, wrote an exact program of its own and decided every pair and every triple in each of the 16 files (17,093 pairs, 260,606 triples): no shared edge, no crossing, no circle of three. Any four corners of a grid are linearly independent. The program also finds the faults in bad examples made for that purpose. No human has checked it.
+
+**These are sets of rays in ℝ⁴, not point sets in ordinary 3-space.** In none of the 16 files do all corners lie in one open half-space (B564, exact), so they cannot be drawn as they are with flat triangles between points of 3-space, and no linear map or change of scale helps. The 5 × 7, 6 × 6 and 6 × 7 grids of Section 11.2 are other realisations, which come from convex shapes. We know no complete circle-free 7 × 7 grid and no proof that there is none; our searches are too weak to decide it. Circles of four or more triangles were not looked at.
+
+Point data: `data/circle-free/`, one file for each grid (whole-number vectors, and the triangles as triples of corner numbers).
+
 ## 12. Why simple symmetric rules stop
 
 ### 12.1 One map gives at most four rows
@@ -442,7 +463,7 @@ In Lean 14 circle rules are proved, a longer list than Table 1; the finite proof
 - No value for M, no statement about 7 × 7, 8 × 8 or any other named size, and no rate in o(m²).
 - Nothing about families in which only crossings and shared edges are forbidden, except for tables of Z₂ⁿ: Pak's grids are such families.
 - Section 9 does not show that every forced pattern sits in a convex shape. The list of all forced patterns is not known.
-- The grids in the table of Section 11.2 are what searches found. Nothing is said there about larger sizes.
+- The grids in the tables of Section 11 are what searches found. "49 of 50" and the like are no upper bounds, and nothing is said there about larger sizes.
 - "At most four rows" (Theorem 19) is for a map that does not depend on m and for strips that are infinite in both directions. Finite strips with a map that depends on m are not covered.
 
 ## 18. Checks
@@ -466,6 +487,7 @@ All readers are Claude and did not write what they read. No human reader.
 | Lemma 20 | B320, B421; the bounds of Step 3 tested exactly (all commuting nilpotent pairs over F₂ for dimension up to 5 and over F₃ up to 4, 1,000 random rational pairs) |
 | Lemma 21, Corollary 22 | B322, B428. The count (⌊rR⌋ + 1)^r is B428's; the short argument for it was written for this addendum and read by B543 (derived again; tested with fractions on 1,571 random families in dimensions 2 and 3) |
 | table of Section 11.2 | S22, S31, as stated there |
+| table of Section 11.3 | B564, own exact program, all pairs and triples of all 16 grids; added after the reading of this text by B543 and B560 |
 
 **Controls for Theorem 2.** The finite system has solutions without the circle rules (as it must, since Pak's grids have no crossings), without equal windows, and with the windows of one step only. On all tested 4 × 4 sub-grids of known complete circle-free grids no rule is broken (46 sub-grids by B444, 34 by B445, whole-number determinants). On Pak's grid, moved a little, no crossing rule is broken and 25 triples break a circle rule.
 
@@ -476,7 +498,7 @@ One further control, a separate encoding tested on real grids and an outside pro
 - `code/theorem-2/`: programs and encodings (`core_w8.cnf`, `core_po.cnf`, `library.json`) for Theorem 2. `code/theorem-2-second-program/`: a second program, written separately. Proof files: those of the readers B444 and B445 in the readers' folder.
 - `code/group-tables/`: Lemma 11 and the patterns of Section 9, with the proof files `z2.drup` and `clean17.drup`. The encoding `z2.cnf` (6 MB) is not included; `z2.py` writes it.
 - `code/special-positions/`: the programs for grids whose points lie on lines or planes. `code/one-line/`: Theorem 12 and the circle tests. `code/four-by-m/`: the 4 × m family.
-- `data/`: grids that are faces of one convex shape: `g6x6_1000.txt`, `g6x6_b.txt`, `g6x7.txt`, `g4x8.txt`, `g5x6.txt`, and the 4 × m family `grid4m-015.json`, `grid4m-031.json`, `grid4m-055.json`.
+- `data/`: grids that are faces of one convex shape: `g6x6_1000.txt`, `g6x6_b.txt`, `g6x7.txt`, `g4x8.txt`, `g5x6.txt`, and the 4 × m family `grid4m-015.json`, `grid4m-031.json`, `grid4m-055.json`. `data/circle-free/`: the 16 grids of Section 11.3.
 - Lean: [../lean-n4-all-shapes/](../lean-n4-all-shapes/README.md), folder `Grid/` (statement in `Statement.lean`). Checksums of these files: `LEAN-FILES.sha256` (check with `sha256sum -c LEAN-FILES.sha256` in this folder).
 - Readers: [../reviews-addenda-50-55/](../reviews-addenda-50-55/README.md).
 - `SHA256SUMS`.

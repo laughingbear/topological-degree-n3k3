@@ -168,6 +168,7 @@ Named in the addenda but without a report here (the older ones are parts of work
 | [B561](B561/REPORT.md) | 51, 54 |
 | [B562](B562/REPORT.md) | 50, 51, 52, 55 |
 | [B563](B563/REPORT.md) | 54 |
+| [B564](B564/REPORT.md) | 53 |
 | [S1](S1/REPORT.md) | 53, 54 |
 | [S8](S8/REPORT.md) | 50, 55 |
 | [S11](S11/REPORT.md) | 55 |

@@ -1,0 +1,5 @@
+5x7 triangles all contained in 5x8 : True
+6x7 triangles all contained in 6x8-1 : True
+6x8-1 corner 0 replaced by 10*itself+10*corner 26 : crossings 18 circles in all 793 , circles in triples without a crossing pair 18 ((21, 0, 6), (23, 2, 6), (24, 4, 7))
+7x7 corner 1 replaced by 10*itself+10*corner 26 : crossings 8 circles in all 355 , circles in triples without a crossing pair 5 ((21, 1, 7), (17, 1, 11), (20, 6, 13))
+5x9 corner 25 replaced by 10*itself+10*corner 22 : crossings 4 circles in all 170 , circles in triples without a crossing pair 0 None

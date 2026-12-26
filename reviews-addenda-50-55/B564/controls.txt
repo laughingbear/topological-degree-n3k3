@@ -1,0 +1,32 @@
+circle, no crossing | shared edges 0 crossings 0 circles 1 | expected (0, 0, 1) OK
+  witness (((0, 1, 2), (3, 4, 5), (6, 7, 8)), ['319079006/3984645985', '149637390/796929197', '0', '129579310/796929197', '56438060/796929197', '0', '397664791/7969291970', '93199330/796929197', '0', '1055299879/7969291970', '0', '0', '0', '93199330/796929197', '0', '328817544/3984645985', '0', '0'])
+same, third lifted off | shared edges 0 crossings 0 circles 0 | expected (0, 0, 0) OK
+one crossing | shared edges 0 crossings 1 circles 1 | expected (0, 1, 1) OK
+touching: corner inside other triangle | shared edges 0 crossings 1 circles 0 | expected (0, 1, 0) OK
+touching corner to edge | shared edges 0 crossings 1 circles 0 | expected (0, 1, 0) OK
+one shared corner, no crossing | shared edges 0 crossings 0 circles 0 | expected (0, 0, 0) OK
+one shared corner, crossing | shared edges 0 crossings 1 circles 0 | expected (0, 1, 0) OK
+shared edge | shared edges 1 crossings 0 circles 0 | expected (1, 0, 0) OK
+shared edge, folded on top | shared edges 1 crossings 1 circles 0 | expected (1, 1, 0) OK
+6x8-1 corner 19 moved towards 8 : crossings 3
+6x8-1 corner 25 moved towards 22 : crossings 6
+6x8-1 corner 0 moved towards 26 : crossings 11
+6x8-1 corner 24 moved 1 /10 towards 7 : crossings 0, circles 0 
+6x8-1 corner 15 moved 2 /10 towards 0 : crossings 0, circles 0 
+6x8-1 corner 14 moved 2 /10 towards 8 : crossings 0, circles 0 
+6x8-1 corner 15 moved 3 /10 towards 6 : crossings 0, circles 0 
+7x7 corner 19 moved 3 /10 towards 8 : crossings 0, circles 0 
+7x7 corner 12 moved towards 4 : crossings 2
+7x7 corner 9 moved towards 1 : crossings 6
+7x7 corner 1 moved towards 26 : crossings 7
+7x7 corner 16 moved 1 /10 towards 23 : crossings 0, circles 0 
+7x7 corner 11 moved 1 /10 towards 21 : crossings 0, circles 0 
+7x7 corner 26 moved 1 /10 towards 25 : crossings 0, circles 0 
+5x9 corner 19 moved towards 8 : crossings 2
+5x9 corner 25 moved towards 22 : crossings 3
+5x9 corner 0 moved towards 26 : crossings 2
+5x9 corner 24 moved towards 7 : crossings 1
+5x9 corner 24 moved 1 /10 towards 25 : crossings 0, circles 0 
+5x9 corner 20 moved 1 /10 towards 6 : crossings 0, circles 0 
+5x9 corner 1 moved 2 /10 towards 19 : crossings 0, circles 0 
+5x9 corner 19 moved 1 /10 towards 22 : crossings 0, circles 0 
