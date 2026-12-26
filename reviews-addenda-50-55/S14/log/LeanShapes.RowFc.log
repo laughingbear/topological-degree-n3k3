@@ -1,0 +1,22 @@
+LeanShapes/RowFc.lean:94:98: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LeanShapes/RowFc.lean:94:98: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LeanShapes/RowFc.lean:194:41: warning: This simp argument is unused:
+  ← card_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sum_add_distrib, ← mul_sum] at s
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/RowFc.lean:202:96: warning: This simp argument is unused:
+  sum_const_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [n0, sum_sub_distrib, sum_add_distrib, ← mul_sum, sum_mAt, sum_const, nsmul_eq_mul, mul_zero] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

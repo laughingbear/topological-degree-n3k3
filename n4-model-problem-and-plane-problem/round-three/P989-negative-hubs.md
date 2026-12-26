@@ -1,0 +1,46 @@
+# P989. Hubs with both first coordinates negative: linear bounds, no uphill direction needed
+
+> **What this is.** A working page with full proofs, copied except for this box and the cuts named below. It belongs to section 10.8 of [Addendum 54](../README.md). Work by Claude (Anthropic); all readers (names B…) were Claude too; no human has checked it; nothing here is checked in Lean. **Everything that no reader had read was cut from this copy.** The proofs were written before the readers read them; where an author had written "UNREVIEWED" over a part that was read later, the word is replaced here by the names of the readers.
+>
+> Names of other working pages: P926 = grid theorem (Addendum 53). P982 Theorem A, B = Theorems 54.23, 54.24. P983 = Theorem 54.21, its Theorem C = 54.22. P984, Theorem J = 54.25. P985: S1 = 54.26, S0 = 54.27, S2 = 54.28. P822 = the straight spheres of Addendum 52. P961 = examples in 5-space, now in the folder [all-dimensions](../../all-dimensions/PROOFS.md) (addition III). P980 = the problem sheet; "s07" and similar = notes of single solvers; paths and names like r3/… are folders of the working archive, not of this repository.
+
+| statement | bound | status |
+|---|---|---|
+| N2: two of the three groups straight (one direction in the first two coordinates), third arbitrary | 2k + 2m - 4 (k, m >= 2 the sizes of the straight groups), so at most 4n - 4 | PROVED (2: B509, B510); first found by B501 for equal ratios |
+| N3: all three straight | k + l + m - 3 | PROVED (2: B510, B517) |
+| NK: two groups with K and K' directions, third arbitrary | 2(K + K')n | PROVED (2: B510, B517) |
+| one straight group, or none | OPEN; any proof must use common heights (the straight spheres can be put in this position) | |
+Words to add (B510): "around zero" also means that the pairs of a and b are independent. Contained: b1 = 0, equal ratios, any a2; and a2 = b1 = 0 with any ratios. No human has read it. T6: no function that is >= 0 on all vectors. T7: the convex set has no cyclic order of its faces; exact example with n^2 members one dimension up.
+
+---
+# Proofs, reader B509
+# B509, full proofs (hand; all parts were read by B510, N3 and NK also by B517)
+**Setting.** A, B, X in R^5, each vector = (pair in R^2, vector in R^3). *Around zero*: for every a, b, x there are alpha, beta > 0 with alpha·pair(a) + beta·pair(b) + pair(x) = 0. For a = (1,a2,p), b = (b1,1,q), x = (-1,-t,w): alpha = (1 - t b1)/(1 - a2 b1), beta = (t - a2)/(1 - a2 b1), so the sheet's conditions (|a2| <= eps t, |b1| <= eps/t) give it. No smallness is used below, only "around zero". A group is *straight* if, after positive scaling, all its vectors have the same pair. L = (y,v), y in R^2, v in R^3; K = {L : L >= 0 on all vectors}; C = {v : some (y,v) in K}, a convex cone in R^3 with finitely many facets.
+
+**Lemma 1 (one member, one facet; all of a2, b1, t free).** Let {a,b,x} be a member with function L = (y,v), and l(u) = <alpha p + beta q + w, u>. For any (y',u): alpha a(y',u) + beta b(y',u) + x(y',u) = l(u). So l >= 0 on C and l(v) = 0.
+ - If l = 0 identically (dependent vectors): every L' in K is 0 on a, b, x. A second member's function L' is then 0 on a, b, x, so the second member is {a,b,x}. The family has one member.
+ - Else v is on the facet C ∩ {l = 0}. It is a facet, with v in its relative interior: on the 2-dimensional space of functions vanishing on a, b, x those near L stay in K, and their v fill a neighbourhood of v in the plane {l = 0} (v determines y there, as a and b determine y).
+ - Two members on one facet: if v' (member {a',b',x'}, function L') has l(v') = 0, then the three non-negative numbers a(L'), b(L'), x(L') have weighted sum 0, so all are 0, and {a,b,x} = {a',b',x'}.
+ So different members lie in the interiors of different facets.
+
+**Shape of C (no second chart).** C has inner points if there is a non-degenerate member: any a, b, x of a member with l not 0 can be opened: near L, add to L a small function that is > 0 on a, b, x (exists, the vectors are independent). If C = R^3: no facets, no such member. If C contains a line: C is a half-space or a wedge, at most 2 facets, at most 2 members. Else some plane <s,v> = 1 meets C in a bounded convex polygon that meets every ray of C, so ALL members (both charts v3 > 0, v3 < 0, and v3 = 0) are inner points of different edges of one polygon. They are in strictly convex position and have a cyclic order.
+
+**Lemma 2 (straight group, no u,v,u,v).** Let B be straight, b, b' in B. No four members in cyclic order have b-labels b, b', b, b'. *Proof.* d(v) = b(L) - b'(L) = <q - q', v> depends on v only and is linear. It is < 0 at members with label b (b(L) = 0 < b'(L)) and > 0 at members with label b'. The chords z1z3 and z2z4 cross at a point where d would be < 0 and > 0. QED
+
+**Lemma 3 (standard).** A cyclic word on n >= 2 letters without u,v,u,v (cyclic) has at most 2n - 2 places where neighbours differ. *Proof.* Merge equal neighbours. n = 2: at most 2. n > 2: some letter occurs once (otherwise take two equal letters u..u at smallest distance; a letter between them occurs again, by minimality not between them, so outside: u,v,u,v). Remove it, merge its two neighbours if equal: at most 2 changes and one letter are lost. QED
+
+**Theorem N2 (tasks 1 and 2 together; X, B straight = b1 = 0 and equal t; A, B straight = a2 = b1 = 0, any t; or A, X).** If two groups are straight, of sizes k, m >= 2, the third group arbitrary, a family has at most 2k + 2m - 4 members in all. *Proof.* N >= 3 members in cyclic order; neighbours share at most one vector, so each of the N neighbour pairs differs in at least one of the two straight labels: N <= (2k-2) + (2m-2). For N <= 2 trivial. If k = 1: at most m members. QED
+
+**Theorem N3.** All three groups straight (M3 with negative hubs), sizes k, l, m >= 2: at most k + l + m - 3. *Proof.* Neighbours agree in at most one of three labels, so 2N <= (2k-2)+(2l-2)+(2m-2). QED
+
+**Theorem NK (part of task 3).** Let two of the groups have K and K' different directions of pairs, the third group be arbitrary. Then a family has at most 2(K' n + K n) members. *Proof.* Split both groups by direction. For one pair of classes (sizes k, m) throw away all other vectors of these two groups; members stay members, "around zero" stays. By N2 at most 2k + 2m - 2 members. Sum over the KK' pairs: 2K' sum k + 2K sum m. QED
+ So the negative case is o(n^2) unless at least two groups each have order n directions.
+
+**What is left.** By a linear change of R^2 and scaling the three groups have equal rights. "a2, t free, b1 = 0" and "a2, b1 free, t equal" are the same case (one straight group, "case S1"); "all free" is case S0.
+
+**Case S1 is exactly at the border.** B straight. By Lemmas 2, 3 the family falls into R <= 2n - 2 cyclic stretches with one b each (n >= 2); in a stretch all a differ and all x differ. Let c(a,a') = number of stretches in which both a and a' occur, c* its average over ordered pairs a, a'. With r_j the stretch lengths, sum r_j(r_j - 1) <= c* n^2, so N <= (R(c* n^2 + N))^(1/2) <= C(c*^(1/2) n^(3/2) + n). If both occur in a stretch, a(L) - a'(L) = <p - p', v> - (a2 - a2')g(v), g = min q, changes sign inside that stretch. If a2 = a2' this is one straight line, and c <= 2. If not, it is a line bent at every wall of g, and only c <= R is known; that gives n^2. Any c* = o(n) would give o(n^2). (This is Cauchy-Schwarz, not progress by itself; the content is where c can be large.)
+**Exact example: c(a,a') of order n for one pair.** a = (1,0,0,0,0), a' = (1,1/10,0,0,0); b_j = (0,1; 1,-u_j), x_j = (-1,-1; 1,-u_j'), u_j the corners of an m-gon on the unit circle, u_j' the points between them (rational). All values are exact fractions. Around the polygon the a-label alternates a, a', a, a', ... 2m times (m = 4, 6, 8, 12: 8, 12, 16, 24). Reason: a' beats a where g > 0, a beats a' where g < 0, and the boundary of C crosses the m-gon {g = 0} 2m times. So the label of a bent group is NOT free of u,v,u,v, already with two directions. By symmetry the same holds for p, q and x in their turn. (This example itself has only 2m independent members: B, X are straight.)
+
+**T7 example with negative hubs (exact).** R^6: a_i = (1,0; i^2,-2i,0,0), b_j = (0,1; j^2,0,-2j,0), x_k = (-1,-1; k^2,2k,2k,1). The function (i^2, j^2, 1, i, j, i^2+j^2+(i+j)^2) has the values (i'-i)^2, (j'-j)^2, (k+i+j)^2: every {a_i, b_j, x_(-i-j)} is a member, no two share two vectors, order n^2 with all three groups straight.
+
+**T6 with negative hubs (uses the sheet's statement about P822).** Take the straight spheres, replace A_i = (0,0,1,Q^(2i)) by (-delta,0,1,Q^(2i)), delta > 0 tiny. (Refine the division to cones over independent vectors without new rays; the triangles A B C stay; a finite division of this kind survives small changes of the vectors.) The pairs are (-delta,0), (1,-(M+j)), (1,M+k): around zero; for M much larger than m/eps the first two groups have ratios within eps after a linear change. A is straight, B and C are not: this is case S1, with order m^2 triangles, no two sharing an edge, but no common fifth coordinate. So **case S1 cannot be settled by any argument that does not use the heights.** N2 is not contradicted (two groups bend).

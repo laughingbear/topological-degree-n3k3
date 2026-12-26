@@ -1,0 +1,4 @@
+two A=64 corners 134 members 128 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2)] PASS 0.9s
+bottom A=64 corners 133 members 128 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [] PASS 0.7s
+three A=64 corners 138 members 193 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 69)] PASS 0.9s
+four A=64 corners 139 members 256 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 69)] PASS 1.6s

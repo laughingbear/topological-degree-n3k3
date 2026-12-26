@@ -1,7 +1,7 @@
 import StraightSph.Fan3
 
 /-!
-# The corners and the turning signs (Lemmas 1 and 3)
+# P822, sections 2 to 4: the corners and the turning signs (Lemmas 1 and 3)
 Labels start at 0 here: `B j`, `C k` are `B_(j+1)`, `C_(k+1)` of the page; `n = m - 1` is the number of cells in a row.
 -/
 open Finset TwoPolygons

@@ -1,7 +1,7 @@
 import LeanShapes.HoleCount
 
 /-!
-# Winding numbers at an edge (Lemma 1.7 of Addendum 55)
+# Winding numbers at an edge (Lemma 4 of the text)
 `v u` is an edge.  Modulo the plane of the images of `v` and `u` every tetrahedron at the edge gives a cone in a plane.
 The signed number of these cones that contain a general vector `w` does not depend on `w`: it is counted by the hole
 tetrahedra at `u`.

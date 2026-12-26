@@ -1,0 +1,12 @@
+ababa below 0 LPs 2 best margin 2.26e-01 FOUND
+ababa below 1 LPs 2 best margin 5.74e-02 FOUND
+ababa below 2 LPs 2 best margin 1.60e-02 FOUND
+ababa below 3 LPs 2 best margin 1.37e-02 FOUND
+ababa below 4 LPs 1620 best margin 1.04e-12 
+ababa below 5 LPs 1639 best margin 1.48e-13 
+babab below 0 LPs 1645 best margin 2.88e-13 
+babab below 1 LPs 1676 best margin 3.26e-13 
+babab below 2 LPs 2 best margin 4.80e-02 FOUND
+babab below 3 LPs 2 best margin 7.10e-03 FOUND
+babab below 4 LPs 2 best margin 8.26e-03 FOUND
+babab below 5 LPs 2 best margin 7.79e-03 FOUND

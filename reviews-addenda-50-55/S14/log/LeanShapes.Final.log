@@ -1,0 +1,4 @@
+LeanShapes/Final.lean:50:37: warning: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  Matrix.linearIndependent_rows̵_iff_isUnit

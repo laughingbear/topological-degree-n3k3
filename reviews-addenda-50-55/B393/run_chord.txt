@@ -1,0 +1,3 @@
+chord bound bottom: 1116 cases, all hold, largest true/bound = 1.0000
+chord bound three : 2830 cases, all hold, largest true/bound = 1.0000
+chord bound four  : 4416 cases, all hold, largest true/bound = 1.0000

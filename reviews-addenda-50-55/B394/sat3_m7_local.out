@@ -1,0 +1,1 @@
+m=7 mode=local solver=cadical153 vars=5692 clauses=102650 relations=1260 -> UNSAT  52.7s

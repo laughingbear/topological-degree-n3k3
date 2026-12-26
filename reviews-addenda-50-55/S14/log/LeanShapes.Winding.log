@@ -1,0 +1,30 @@
+LeanShapes/Winding.lean:78:67: warning: Unused tactic linter: `skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LeanShapes/Winding.lean:113:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LeanShapes/Winding.lean:113:80: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LeanShapes/Winding.lean:198:23: warning: This simp argument is unused:
+  a.le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, b, c, b.le, c.le, not_lt.mpr a.le, not_lt.mpr b.le, not_lt.mpr c.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Winding.lean:198:29: warning: This simp argument is unused:
+  b.le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, b, c, a.le, c.le, not_lt.mpr a.le, not_lt.mpr b.le, not_lt.mpr c.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Winding.lean:198:35: warning: This simp argument is unused:
+  c.le
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, b, c, a.le, b.le, not_lt.mpr a.le, not_lt.mpr b.le, not_lt.mpr c.le]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

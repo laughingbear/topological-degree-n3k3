@@ -1,0 +1,50 @@
+LeanShapes/Pencil.lean:19:0: warning: automatically included section variable(s) unused in theorem `Shapes.PC_neg`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+LeanShapes/Pencil.lean:22:0: warning: automatically included section variable(s) unused in theorem `Shapes.PC_iff`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+LeanShapes/Pencil.lean:288:6: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [y0, y1, y2, y3, x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le,
+    not_lt.mpr x3.le, and_true, false_and, and_false, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Pencil.lean:288:26: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [y0, y1, y2, y3, x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le,
+    not_lt.mpr x3.le, true_and, and_true, and_false, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Pencil.lean:240:67: warning: Unused tactic linter: `skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LeanShapes/Pencil.lean:346:67: warning: Unused tactic linter: `skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LeanShapes/Pencil.lean:400:6: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le, not_lt.mpr x3.le, and_true,
+    false_and, and_false, or_false, false_or, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Pencil.lean:400:26: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le, not_lt.mpr x3.le, true_and,
+    and_true, and_false, or_false, false_or, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

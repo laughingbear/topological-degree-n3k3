@@ -1,4 +1,4 @@
-# Exact checks of proofs written for this text (Proposition 3.4, section 5, Proposition 9.1). Whole numbers and fractions only.
+# Exact checks of proofs written for this draft (sections 3.6, 5, 10.3, 14). Whole numbers and fractions only.
 import random
 from itertools import combinations
 from fractions import Fraction as Fr
@@ -59,6 +59,9 @@ def test(P,C):
         de={T:[2,0,1,2,0][a[T]] for T in N}
         wv=sum(c.values());qv=sum(1 for t in K if v in t and K[t]<0)
         ok=3*wv==2*n-7-qv-sum(de.values())
+        cv=d-s.deg(Q,u)
+        xv=sum(a[T]==4 and lam[T][v]<0 for T in N);yv=sum(a[T]==0 and lam[T][v]>0 for T in N)
+        ok&= cv==wv-xv+yv and 3*cv<=2*n-7+yv
         # tree
         tri={}
         for T in N:
@@ -80,7 +83,10 @@ def test(P,C):
     ok= n*(n-5)==2*E3+sum(v==1 for v in inner.values()) and max(inner.values())<=2 and {f for f in inner if inner[f]==2}==link3
     A1=sum(w)-4*d;D=Fr(2*A1+q,2)
     ok&= 12*d==2*n*n-7*n-Fr(5*q,2)-3*D-sumd and 12*abs(d)<=2*n*n-7*n-Fr(5*B,8)
-    bad+=not ok;types.append((n,E3,abs(d),q));return True
+    # 3.6
+    pe={e:sum(set(e)<=set(t) and K[t]>0 for t in K) for e in E}
+    if d>=0: ok&= 4*d<=len(K)-n+Fr(sum(x%2 for x in pe.values()),2)-Fr(q,2)
+    bad+=not ok;types.append((n,E3,sum(x!=4 for x in k.values()),abs(d),q));return True
 random.seed(5)
 shapes=0;types=[]
 def nbr(n):
@@ -102,7 +108,7 @@ for n in (7,8,9,10):
         C=[gen() for _ in P] if r%2 else [[(-1)**i*x+random.randint(-3,3) for x in (1000,1000*i,1000*i*i,1000*i**3)] for i in range(n)]
         try: shapes+=test(P,C)
         except AssertionError: pass
-print("(corners, E3, |d|, q):",sorted(set(types)))
+print("(corners, E3, beta, |d|, q):",sorted(set(types)))
 print("maps",shapes,"corners",cnt,"failures",bad)
 # joins: product of winding numbers, images e^{2 pi i w j/n}, w=(n-1)/2 (rational points near the circle, exact count)
 import math

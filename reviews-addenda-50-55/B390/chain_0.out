@@ -1,0 +1,27 @@
+forward pass: 60 facts, closed by five-sets ('R5_0_1_2_4_6', 'R5_1_2_4_6_9') [59s]
+CHAIN: 11 facts + final contradiction.  T(i,j,k,l) = change time of that quadruple; dir + : diagonal ik lower before T, jl lower after T.
+(1) dir T(0,1,4,9) = -
+      five-sets: {0,1,4,9,10} | members: m4(1,4,9) vs corner 0: state + of T(0,1,4,9) at t4; m6(0,4,10) vs corner 1: state - of T(0,1,4,10) at t6; m6(0,4,10) vs corner 9: state + of T(0,4,9,10) at t6 | times: t4<t5, t5<t6 | earlier: -
+(2) dir T(0,1,6,7) = -
+      five-sets: {0,1,6,7,8} | members: m1(1,6,7) vs corner 0: state + of T(0,1,6,7) at t1; m3(0,6,8) vs corner 1: state - of T(0,1,6,8) at t3; m3(0,6,8) vs corner 7: state + of T(0,6,7,8) at t3 | times: t1<t2, t2<t3 | earlier: -
+(3) T(0,1,6,7) < t3
+      five-sets: {0,1,6,7,8} | members: m1(1,6,7) vs corner 0: state + of T(0,1,6,7) at t1; m3(0,6,8) vs corner 1: state - of T(0,1,6,8) at t3; m3(0,6,8) vs corner 7: state + of T(0,6,7,8) at t3 | times: t1<t2, t2<t3 | earlier: -
+(4) dir T(1,2,4,9) = +
+      five-sets: {1,2,3,4,9} | members: m4(1,4,9) vs corner 2: state - of T(1,2,4,9) at t4; m5(2,3,9) vs corner 1: state + of T(1,2,3,9) at t5; m5(2,3,9) vs corner 4: state + of T(2,3,4,9) at t5 | times: t4<t5 | earlier: -
+(5) dir T(1,2,6,7) = +
+      five-sets: {1,2,5,6,7} | members: m1(1,6,7) vs corner 2: state - of T(1,2,6,7) at t1; m2(2,5,7) vs corner 1: state + of T(1,2,5,7) at t2; m2(2,5,7) vs corner 6: state + of T(2,5,6,7) at t2 | times: t1<t2 | earlier: -
+(6) T(1,2,6,7) < t2
+      five-sets: {1,2,5,6,7} | members: m1(1,6,7) vs corner 2: state - of T(1,2,6,7) at t1; m2(2,5,7) vs corner 1: state + of T(1,2,5,7) at t2; m2(2,5,7) vs corner 6: state + of T(2,5,6,7) at t2 | times: t1<t2 | earlier: -
+(7) dir T(0,1,2,6) = -
+      five-sets: {0,1,2,6,7} | members: - | times: - | earlier: (2), (5)
+(8) T(0,1,2,6) < t3
+      five-sets: {0,1,2,6,7} | members: - | times: t2<t3 | earlier: (2), (3), (5), (6)
+(9) dir T(0,1,4,6) = -
+      five-sets: {0,1,4,6,9}; {0,1,6,8,9} | members: m3(0,6,8) vs corner 1: state - of T(0,1,6,8) at t3; m3(0,6,8) vs corner 9: state - of T(0,6,8,9) at t3; m4(1,4,9) vs corner 0: state + of T(0,1,4,9) at t4; m4(1,4,9) vs corner 6: state + of T(1,4,6,9) at t4 | times: t3<t4 | earlier: (1)
+(10) t3 < T(0,1,4,6)
+      five-sets: {0,1,4,6,9}; {0,1,6,8,9} | members: m3(0,6,8) vs corner 1: state - of T(0,1,6,8) at t3; m3(0,6,8) vs corner 9: state - of T(0,6,8,9) at t3; m4(1,4,9) vs corner 0: state + of T(0,1,4,9) at t4; m4(1,4,9) vs corner 6: state + of T(1,4,6,9) at t4 | times: t3<t4 | earlier: (1)
+(11) T(1,4,6,9) < T(0,1,4,6)
+      five-sets: {0,1,4,6,9}; {0,1,6,8,9} | members: m3(0,6,8) vs corner 1: state - of T(0,1,6,8) at t3; m3(0,6,8) vs corner 9: state - of T(0,6,8,9) at t3; m4(1,4,9) vs corner 0: state + of T(0,1,4,9) at t4; m4(1,4,9) vs corner 6: state + of T(1,4,6,9) at t4 | times: t3<t4 | earlier: (1)
+CONTRADICTION
+      five-sets: {0,1,2,4,6}; {1,2,4,6,9} | members: m4(1,4,9) vs corner 2: state - of T(1,2,4,9) at t4; m4(1,4,9) vs corner 6: state + of T(1,4,6,9) at t4 | times: t3<t4 | earlier: (4), (7), (8), (9), (10), (11)
+chain uses 9 five-sets, 14 member conditions [62s]

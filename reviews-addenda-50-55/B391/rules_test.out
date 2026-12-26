@@ -1,0 +1,8 @@
+seed ['1', '40'] quad-sequences 2334 viol 0 | rule2 cases 6048 viol 0 | pentagon-times 11700 viol 0 | pentagon-times skipped (4 coplanar) 0
+seed ['2', '40'] quad-sequences 2375 viol 0 | rule2 cases 6108 viol 0 | pentagon-times 12000 viol 0 | pentagon-times skipped (4 coplanar) 0
+seed ['3', '40'] quad-sequences 2415 viol 0 | rule2 cases 6108 viol 0 | pentagon-times 12390 viol 0 | pentagon-times skipped (4 coplanar) 0
+seed ['4', '60'] quad-sequences 3771 viol 0 | rule2 cases 9474 viol 0 | pentagon-times 19164 viol 0 | pentagon-times skipped (4 coplanar) 0
+seed ['5', '60'] quad-sequences 4026 viol 0 | rule2 cases 9966 viol 0 | pentagon-times 20574 viol 0 | pentagon-times skipped (4 coplanar) 0
+seed ['6', '60'] quad-sequences 3407 viol 0 | rule2 cases 8880 viol 0 | pentagon-times 16974 viol 0 | pentagon-times skipped (4 coplanar) 0
+seed ['7', '60'] quad-sequences 3951 viol 0 | rule2 cases 9822 viol 0 | pentagon-times 20254 viol 0 | pentagon-times skipped (4 coplanar) 0
+seed ['8', '60'] quad-sequences 4150 viol 0 | rule2 cases 10014 viol 0 | pentagon-times 21804 viol 0 | pentagon-times skipped (4 coplanar) 0

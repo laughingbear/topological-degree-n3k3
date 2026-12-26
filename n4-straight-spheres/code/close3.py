@@ -1,5 +1,5 @@
 # One point set in 3-space with 2^(c n^2) triangulations: exact check.
-# Step 1: the stripes of section 3 (three free places) as a set of tetrahedra T in ordinary 3-space, border G.
+# Step 1: the stripes of P822 (rule 3) as a set of tetrahedra T in ordinary 3-space, border G.
 # Step 2: fill the space between G and an octahedron with O(m) extra points. All numbers are fractions.
 import sys, random, itertools
 from fractions import Fraction as Fr

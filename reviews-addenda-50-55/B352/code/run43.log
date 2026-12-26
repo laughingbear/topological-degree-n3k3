@@ -1,0 +1,6 @@
+info {'zero': 286, 'known': 37, 'unknown': 2057} S-clauses 2114936 t=8
+ (S)+constants alone: True
+  round 1 broken 711 total 0 t=8
+  round 11 broken 222 total 3424 t=12
+  round 21 broken 175 total 5741 t=16
+ANSWER 4 x 3 members 12 : NO SOLUTION rounds 26 member clauses 6430 t=18

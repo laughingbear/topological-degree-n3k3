@@ -1,0 +1,19 @@
+claimC tests                                  423312
+cyclic all-edges                              6000
+degree growth tests                           14432280
+grown1 all-edges                              49
+grown1 missing                                5951
+grownDense all-edges                          5400
+grownDense missing                            6600
+maps                                          120000
+miss k=3 |I|>=2                               386
+miss pairs                                    3814072
+miss stepA tight, I>0                         104445
+miss |I|>k-3, k>=4                            1824
+nb pairs                                      1807260
+nb stepA tight, I>0                           120011
+nb |I|=k-3 at k=4                             91483
+nb |I|=k-3 at k=5                             1398
+nb |I|=k-3 at k=6                             3
+sphere all-edges                              115
+sphere missing                                5885

@@ -1,0 +1,4 @@
+rules: j-counts + 7-corner + 8-corner + 9-corner (6 types)
+V 19 types 84 status 0 min hull-4 edges 0.0 of 171
+ 8-type weights [0.2924 0.2575 0.4501]  9-type weights [0.     0.0387 0.     0.     0.     0.9613]
+   3 (0, 0, 14) 16.1033

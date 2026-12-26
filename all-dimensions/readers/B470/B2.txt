@@ -1,0 +1,3 @@
+{'lemma2 cases': 581637, 'random': 492, 'cyclic': 499, 'rejected missing': 260, 'join': 596, 'rejected random': 9, 'missing': 242}
+I/M max {'random': 5.0, 'join': 4.0, 'missing': 5.0}
+best d / bound {('cyclic', 7): (1, 2), ('cyclic', 8): (2, 4), ('cyclic', 9): (2, 7), ('cyclic', 10): (3, 11), ('cyclic', 11): (4, 15), ('join', 8): (2, 4), ('join', 9): (2, 7), ('join', 10): (2, 11), ('join', 11): (3, 15), ('join', 12): (3, 19), ('join', 13): (3, 25), ('missing', 7): (1, 2), ('missing', 8): (2, 4), ('missing', 9): (2, 7), ('missing', 10): (3, 11), ('missing', 11): (3, 15), ('random', 7): (1, 2), ('random', 8): (2, 4), ('random', 9): (3, 7), ('random', 10): (3, 11), ('random', 11): (4, 15)}

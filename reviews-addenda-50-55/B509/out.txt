@@ -1,0 +1,45 @@
+A. rotated polygons, two a's with different a2, b and x constant directions
+4 members 16 maxlin 8 alternations a,b,x [8, 2, 2]
+6 members 24 maxlin 12 alternations a,b,x [12, 2, 2]
+8 members 32 maxlin 16 alternations a,b,x [16, 2, 2]
+12 members 48 maxlin 24 alternations a,b,x [24, 2, 2]
+B. same example, one dimension up (T7) with negative hubs: all n^2 triples
+7 per group a,b; members 49 of 49
+11 per group a,b; members 121 of 121
+17 per group a,b; members 289 of 289
+25 per group a,b; members 625 of 625
+free:
+   none
+   (4, 25, 'members', 14, 'maxlin', 6, 'alternation a,b,x', [2, 2, 2])
+   (6, 14, 'members', 18, 'maxlin', 9, 'alternation a,b,x', [2, 2, 2])
+   (8, 7, 'members', 22, 'maxlin', 10, 'alternation a,b,x', [2, 2, 2])
+free:
+   a
+   (4, 25, 'members', 14, 'maxlin', 6, 'alternation a,b,x', [4, 2, 2])
+   (6, 14, 'members', 19, 'maxlin', 9, 'alternation a,b,x', [2, 2, 2])
+   (8, 7, 'members', 21, 'maxlin', 9, 'alternation a,b,x', [2, 2, 2])
+free:
+   b
+   (4, 25, 'members', 14, 'maxlin', 7, 'alternation a,b,x', [2, 4, 2])
+   (6, 14, 'members', 17, 'maxlin', 8, 'alternation a,b,x', [2, 2, 2])
+   (8, 7, 'members', 20, 'maxlin', 10, 'alternation a,b,x', [2, 2, 2])
+free:
+   x
+   (4, 25, 'members', 15, 'maxlin', 7, 'alternation a,b,x', [2, 2, 2])
+   (6, 14, 'members', 19, 'maxlin', 8, 'alternation a,b,x', [2, 2, 2])
+   (8, 7, 'members', 22, 'maxlin', 10, 'alternation a,b,x', [2, 2, 2])
+free:
+   ax
+   (4, 25, 'members', 14, 'maxlin', 6, 'alternation a,b,x', [2, 2, 2])
+   (6, 14, 'members', 18, 'maxlin', 8, 'alternation a,b,x', [2, 2, 2])
+   (8, 7, 'members', 19, 'maxlin', 9, 'alternation a,b,x', [2, 2, 2])
+free:
+   ab
+   (4, 25, 'members', 14, 'maxlin', 6, 'alternation a,b,x', [2, 2, 2])
+   (6, 14, 'members', 18, 'maxlin', 9, 'alternation a,b,x', [2, 2, 2])
+   (8, 7, 'members', 21, 'maxlin', 10, 'alternation a,b,x', [2, 2, 2])
+free:
+   abx
+   (4, 25, 'members', 15, 'maxlin', 7, 'alternation a,b,x', [2, 2, 2])
+   (6, 14, 'members', 18, 'maxlin', 8, 'alternation a,b,x', [2, 2, 2])
+   (8, 7, 'members', 18, 'maxlin', 8, 'alternation a,b,x', [2, 2, 2])

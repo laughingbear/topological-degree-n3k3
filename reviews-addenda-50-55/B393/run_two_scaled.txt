@@ -1,0 +1,9 @@
+two A=1: scaled form equal on 6 arc margins; smallest m/|P| among the real corners = 1.59141
+two A=2: scaled form equal on 20 arc margins; smallest m/|P| among the real corners = 0.05152
+two A=3: scaled form equal on 42 arc margins; smallest m/|P| among the real corners = 0.05152
+two A=5: scaled form equal on 110 arc margins; smallest m/|P| among the real corners = 0.05152
+two A=8: scaled form equal on 272 arc margins; smallest m/|P| among the real corners = 0.05152
+two A=13: scaled form equal on 702 arc margins; smallest m/|P| among the real corners = 0.05152
+two A=21: scaled form equal on 1806 arc margins; smallest m/|P| among the real corners = 0.05152
+two A=40: scaled form equal on 6480 arc margins; smallest m/|P| among the real corners = 0.05152
+two A=64: scaled form equal on 16512 arc margins; smallest m/|P| among the real corners = 0.05152

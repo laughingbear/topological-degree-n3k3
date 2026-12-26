@@ -1,0 +1,16 @@
+E 8 corners SAT 0.0 s
+D 7 corners SAT 0.0 s
+DZ 8 corners SAT 0.0 s
+EZ 9 corners SAT 0.0 s
+TT 8 corners SAT 0.0 s
+LL 10 corners SAT 0.2 s
+LB 10 corners SAT 0.3 s
+BB 10 corners SAT 0.2 s
+LT 9 corners SAT 0.1 s
+BBT 14 corners SAT 3.0 s
+LLT 14 corners SAT 82.1 s
+TTT 12 corners SAT 0.2 s
+CC 12 corners SAT 2.2 s
+DD 14 corners SAT 13.4 s
+LD 12 corners SAT 0.9 s
+Terminated

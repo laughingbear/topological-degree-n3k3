@@ -1,0 +1,32 @@
+LeanShapes/Point.lean:52:6: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le, not_lt.mpr x3.le, and_true,
+    false_and, and_false, or_false, false_or, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Point.lean:52:26: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le, not_lt.mpr x3.le, true_and,
+    and_true, and_false, or_false, false_or, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Point.lean:71:6: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le, not_lt.mpr x3.le, and_true,
+    false_and, and_false, or_false, false_or, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Point.lean:71:26: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le, not_lt.mpr x3.le, true_and,
+    and_true, and_false, or_false, false_or, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

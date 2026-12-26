@@ -1,0 +1,1 @@
+affinity tests (no mixed term; midpoint = mean of the four corners): 1200 cases, violations: 0

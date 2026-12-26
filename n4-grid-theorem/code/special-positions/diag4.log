@@ -1,0 +1,5 @@
+   try 0 loss 110 nbad 39
+   try 1 loss 3.57 nbad 1
+   try 2 loss 80.8 nbad 27
+   try 3 loss 1.6e-11 nbad 0
+diag 4 FEASIBLE loss 1.6e-11 43s

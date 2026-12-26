@@ -1,0 +1,15 @@
+Curve/Statement exit=0 3s
+Curve/Walls exit=0 10s
+Curve/Arc exit=0 7s
+Curve/Runs exit=0 22s
+Curve/Count exit=0 6s
+Curve/Final exit=0 10s
+JThm/Statement exit=0 3s
+JThm/Curves exit=0 8s
+JThm/Count3 exit=0 20s
+JThm/Count4 exit=0 9s
+JThm/Geo exit=0 5s
+JThm/Reduce exit=0 11s
+JThm/Rate exit=0 8s
+JThm/Final exit=0 5s
+ALLDONE

@@ -1,0 +1,10 @@
+import sympy as s
+P,R,b,B,c,C,a,x,c1,b1=s.symbols('P R b B c C a x c1 b1')
+D=lambda *r:s.Matrix(r).det()
+Bj=(1,-P,0,b);Bn=(1,-P-1,0,B);Ck=(1,R,c,0);Cn=(1,R+1,C,0);A=(0,0,1,a);p=(1,0,c1,b1)
+z=lambda e:print(s.expand(e)==0)
+z(D(Bj,Bn,Ck,Cn)-(-b*(C-c)+(B-b)*((P+R)*(C-c)-c)))
+F=lambda v:D(v,Bj,Bn,Ck);G=lambda v:D(v,Ck,Cn,Bj)
+z(F(A)-(b-(B-b)*(P+R)+a*c)); z(F((0,1,0,0))-c*(B-b)); z(G((0,1,0,0))+b*(C-c)); z(G(A)-(b+a*(c-(C-c)*(P+R))))
+z(F(p)-((B-b)*(P*c-(P+R)*c1)-(c-c1)*b+b1*c)); z(G(p)-((C-c)*(R*b-(P+R)*b1)-(b-b1)*c+c1*b))
+z(F(Bj));z(G(Ck))

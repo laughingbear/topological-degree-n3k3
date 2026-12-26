@@ -1,0 +1,25 @@
+A. structured orders, larger n (N = exact largest family; N/n; N/n^1.5)
+  moment curve (t,t^2,t^3), order t=1..n                  n=12  N=11  N/n=0.92  N/n^1.5=0.265
+  moment curve (t,t^2,t^3), order t=1..n                  n=20  N=19  N/n=0.95  N/n^1.5=0.212
+  moment curve (t,t^2,t^3), order t=1..n                  n=30  N=29  N/n=0.97  N/n^1.5=0.176
+  moment curve (t,t^2,t^3), order t=1..n                  n=40  N=39  N/n=0.97  N/n^1.5=0.154
+  paraboloid (x,y,x^2+y^2), random points, random order   n=12  N=12  N/n=1.00  N/n^1.5=0.289
+  paraboloid (x,y,x^2+y^2), random points, random order   n=20  N=26  N/n=1.30  N/n^1.5=0.291
+  paraboloid (x,y,x^2+y^2), random points, random order   n=30  N=43  N/n=1.43  N/n^1.5=0.262
+  paraboloid (x,y,x^2+y^2), random points, random order   n=40  N=59  N/n=1.48  N/n^1.5=0.233
+  random points near a sphere, random order               n=12  N=12  N/n=1.00  N/n^1.5=0.289
+  random points near a sphere, random order               n=20  N=26  N/n=1.30  N/n^1.5=0.291
+  random points near a sphere, random order               n=30  N=42  N/n=1.40  N/n^1.5=0.256
+  random points near a sphere, random order               n=40  N=60  N/n=1.50  N/n^1.5=0.237
+B. hill climbing over positions and orders (points kept outside the hull of earlier ones), exact N each step
+  n= 8 best N found= 8   n(n-1)/6= 9   N/n=1.00
+  n= 9 best N found=10   n(n-1)/6=12   N/n=1.11
+  n=10 best N found=12   n(n-1)/6=15   N/n=1.20
+  n=11 best N found=14   n(n-1)/6=18   N/n=1.27
+  n=12 best N found=17   n(n-1)/6=22   N/n=1.42
+  n=13 best N found=18   n(n-1)/6=26   N/n=1.38
+  n=14 best N found=21   n(n-1)/6=30   N/n=1.50
+
+real	4m27.463s
+user	3m36.824s
+sys	0m1.187s

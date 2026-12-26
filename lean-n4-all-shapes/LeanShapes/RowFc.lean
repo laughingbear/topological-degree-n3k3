@@ -111,7 +111,7 @@ lemma middle (hall : (surf X hX h5).verts = X) (hM : missing X = 0) (T : Tot X C
   obtain ⟨x, y, z, H⟩ := hexAt hX h5 h6 hv hall hu huv hd hE (no_new hM v) ⟨m1', m2'⟩ r3 r1 r2
   exact ⟨_, _, _, _, _, _, H⟩
 
-/-- **Lemma 2.6 of Addendum 55 for shapes with all edges**: the two fans of an edge of degree 6 contain together a tetrahedron with
+/-- **Lemma 8 of the text for shapes with all edges**: the two fans of an edge of degree 6 contain together a tetrahedron with
 exactly one negative inner side. -/
 lemma oneFan_six (hall : (surf X hX h5).verts = X) (hM : missing X = 0) (T : Tot X C x z) {v u : V5} (hv : v ∈ X) (hu : u ∈ X)
     (huv : u ≠ v) (hd : edgeDeg X {v, u} = 6) : 6 ≤ oneFan X hX h5 h6 C v u + oneFan X hX h5 h6 C u v := by
@@ -202,7 +202,7 @@ theorem rowFc (h6 : 6 ≤ X.card) (hall : (surf X hX h5).verts = X) (hM : missin
   simp only [n0, sum_sub_distrib, sum_add_distrib, ← mul_sum, sum_mAt, sum_const, nsmul_eq_mul, sum_const_zero, mul_zero] at h
   linarith
 
-/-- **The bound (12) of Addendum 55**: if all pairs of corners are edges, `192 |deg| ≤ 32V² - 112V - 10 E4 - 5 E6`, for every
+/-- **The bound (12) of the addendum**: if all pairs of corners are edges, `192 |deg| ≤ 32V² - 112V - 10 E4 - 5 E6`, for every
 shape with at least 5 corners. -/
 theorem bound_E6 (hall : (surf X hX h5).verts = X) (hM : missing X = 0) {C : V5 → V4} {z : V4} (hC : General X C z) :
     192 * |shapeDegree X hX h5 C z| ≤ 32 * (X.card : ℤ) ^ 2 - 112 * X.card - 10 * E4 X - 5 * E6 X := by
@@ -236,7 +236,7 @@ theorem bound_E6 (hall : (surf X hX h5).verts = X) (hM : missing X = 0) {C : V5 
     have hI : (Inew X : ℤ) = 0 := by unfold Inew; simp [no_new hM]
     push_cast; linarith
 
-/-- The bound (12) in two weaker forms: with `E6` alone, and with `E4` and `E6`. -/
+/-- **(R6)** and **(R46)** of the addendum -/
 theorem bound_R6 (hall : (surf X hX h5).verts = X) (hM : missing X = 0) {C : V5 → V4} {z : V4} (hC : General X C z) :
     48 * |shapeDegree X hX h5 C z| ≤ 8 * (X.card : ℤ) ^ 2 - 28 * X.card - E6 X ∧
     288 * |shapeDegree X hX h5 C z| ≤ 48 * (X.card : ℤ) ^ 2 - 168 * X.card - 10 * E4 X - 5 * E6 X := by

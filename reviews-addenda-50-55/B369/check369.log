@@ -1,0 +1,33 @@
+Shapes.MThree.theoremM3 : Shapes.MThree.FreimanZ → Shapes.MThree.FurstenbergKatznelson → Shapes.MThree.TheoremM3
+def Shapes.MThree.TheoremM3 : Prop :=
+∀ (c : ℝ),
+  0 < c →
+    ∃ n0,
+      ∀ n ≥ n0,
+        ∀ (P Q X : Type) [inst : Fintype P] [inst_1 : Fintype Q] [inst_2 : Fintype X] (K : Shapes.MThree.Model P Q X)
+          (M : Finset (P × Q × X)),
+          Fintype.card P ≤ n →
+            Fintype.card Q ≤ n → Fintype.card X ≤ n → (∀ m ∈ M, K.Face m) → Shapes.MThree.Disj M → ↑(#M) ≤ c * ↑n ^ 2
+def Shapes.MThree.FreimanZ : Prop :=
+∀ (K : ℝ),
+  ∃ D C,
+    ∀ (A : Finset ℤ),
+      A.Nonempty →
+        ↑(#(A + A)) ≤ K * ↑(#A) →
+          ∃ d ≤ D,
+            ∃ x0 v N, (∀ a ∈ A, ∃ n, (∀ (i : Fin d), n i < N i) ∧ a = x0 + ∑ i, ↑(n i) * v i) ∧ ↑(∏ i, N i) ≤ C * ↑(#A)
+def Shapes.MThree.FurstenbergKatznelson : Prop :=
+∀ (d k : ℕ) (v : Fin k → Fin d → ℤ) (δ : ℝ),
+  0 < δ →
+    ∃ N0,
+      ∀ N ≥ N0,
+        ∀ (A : Finset (Fin d → ℤ)),
+          (∀ x ∈ A, ∀ (i : Fin d), 1 ≤ x i ∧ x i ≤ ↑N) →
+            δ * ↑N ^ d ≤ ↑(#A) → ∃ a t, 0 < t ∧ ∀ (j : Fin k), a + t • v j ∈ A
+Shapes.Grid.grid_theorem : Shapes.Grid.GridTheorem
+def Shapes.Grid.GridTheorem : Prop :=
+∃ M, ∀ (a : ℤ → TwoPolygons.V4) (b c : ℕ → TwoPolygons.V4), ¬Shapes.Grid.FreeGrid M a b c
+'Shapes.MThree.theoremM3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Grid.grid_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.MThree.corollary7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'B369.m3_of_pub' depends on axioms: [propext, Classical.choice, Quot.sound]

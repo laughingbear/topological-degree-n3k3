@@ -1,0 +1,5 @@
+A=  1 m=  8 members=  2 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2), ('Z', 3)]
+A= 48 m=102 members= 96 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A= 64 m=134 members=128 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+
+--- stderr ---

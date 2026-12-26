@@ -1,0 +1,2 @@
+straight 9 hubs, 3 slots, relations on <=2 hubs (368888), full order rule -> IMPOSSIBLE [4476302 clauses, solve 1s, all 9s]
+bent 9 hubs, 3 slots, relations on <=2 hubs (371332), full order rule -> IMPOSSIBLE [4598782 clauses, solve 6s, all 14s]

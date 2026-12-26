@@ -1,0 +1,15 @@
+5 rule 3 M 1 free 1 choices 2 cornersT 13 tets T 26 log2 1/eps 36 points 325 ratio new/g 24.0 {'flat': 16, 'onplane': 55, 'deg3': 0, 'deg4plane': 26, 'raised': 48, 'maxk': 5, 'noraise': 20}
+6 rule 3 M 1 free 3 choices 8 cornersT 15 tets T 38 log2 1/eps 47 points 371 ratio new/g 23.7 {'flat': 12, 'onplane': 63, 'deg3': 0, 'deg4plane': 27, 'raised': 54, 'maxk': 5, 'noraise': 24}
+8 rule 3 M 1 free 8 choices 256 cornersT 21 tets T 73 log2 1/eps 72 points 548 ratio new/g 25.1 {'flat': 12, 'onplane': 92, 'deg3': 1, 'deg4plane': 49, 'raised': 82, 'maxk': 5, 'noraise': 31}
+5 rule 3 M 3 free 1 choices 2 cornersT 13 tets T 26 log2 1/eps 39 points 325 ratio new/g 24.0 {'flat': 16, 'onplane': 55, 'deg3': 0, 'deg4plane': 26, 'raised': 48, 'maxk': 5, 'noraise': 20}
+7 rule 3 M 1 free 5 choices 6 cornersT 18 tets T 54 log2 1/eps 65 points 539 ratio new/g 28.9 {'flat': 13, 'onplane': 93, 'deg3': 0, 'deg4plane': 43, 'raised': 82, 'maxk': 5, 'noraise': 29}
+9 rule 3 M 1 free 12 choices 6 cornersT 23 tets T 93 log2 1/eps 85 points 582 ratio new/g 24.3 {'flat': 19, 'onplane': 102, 'deg3': 2, 'deg4plane': 44, 'raised': 85, 'maxk': 5, 'noraise': 40}
+10 rule 3 M 1 free 16 choices 6 cornersT 26 tets T 117 log2 1/eps 104 points 589 ratio new/g 21.7 {'flat': 16, 'onplane': 90, 'deg3': 1, 'deg4plane': 39, 'raised': 86, 'maxk': 5, 'noraise': 30}
+Traceback (most recent call last):
+  File "/home/claude/blitz-F-2026-12-26/B425/thm3.py", line 97, in <module>
+    for m in(3,4,5,6,8,9): run(m,0,rule=2)
+                           ~~~^^^^^^^^^^^^
+  File "/home/claude/blitz-F-2026-12-26/B425/thm3.py", line 91, in run
+    assert len({frozenset(map(frozenset,T)) for T in TT})==len(ch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

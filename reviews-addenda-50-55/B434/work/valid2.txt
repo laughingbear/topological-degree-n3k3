@@ -1,0 +1,297 @@
+{'type changes': 0}
+{'type changes': 2, 'rules': 60, 'brk': 25, ('ok', 5, 'marks'): 1}
+{'type changes': 7, 'rules': 60, 'brk': 25, ('ok', 5, 'marks'): 1}
+{'type changes': 8, 'rules': 60, 'brk': 25, ('ok', 5, 'marks'): 1}
+{'type changes': 11, 'rules': 594, 'brk': 248, ('ok', 5, 'marks'): 2, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 13, 'rules': 594, 'brk': 248, ('ok', 5, 'marks'): 2, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 16, 'rules': 654, 'brk': 275, ('ok', 5, 'marks'): 3, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 16, 'rules': 654, 'brk': 275, ('ok', 5, 'marks'): 3, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 17, 'rules': 714, 'brk': 304, ('ok', 5, 'marks'): 4, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 18, 'rules': 774, 'brk': 330, ('ok', 5, 'marks'): 5, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 18, 'rules': 774, 'brk': 330, ('ok', 5, 'marks'): 5, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 20, 'rules': 834, 'brk': 355, ('ok', 5, 'marks'): 6, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 22, 'rules': 834, 'brk': 355, ('ok', 5, 'marks'): 6, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 25, 'rules': 834, 'brk': 355, ('ok', 5, 'marks'): 6, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 27, 'rules': 834, 'brk': 355, ('ok', 5, 'marks'): 6, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 30, 'rules': 894, 'brk': 383, ('ok', 5, 'marks'): 7, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 32, 'rules': 894, 'brk': 383, ('ok', 5, 'marks'): 7, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 37, 'rules': 954, 'brk': 410, ('ok', 5, 'marks'): 8, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 41, 'rules': 954, 'brk': 410, ('ok', 5, 'marks'): 8, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 41, 'rules': 954, 'brk': 410, ('ok', 5, 'marks'): 8, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 42, 'rules': 1014, 'brk': 437, ('ok', 5, 'marks'): 9, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 47, 'rules': 1074, 'brk': 464, ('ok', 5, 'marks'): 10, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 47, 'rules': 1074, 'brk': 464, ('ok', 5, 'marks'): 10, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 49, 'rules': 1134, 'brk': 488, ('ok', 5, 'marks'): 11, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 51, 'rules': 1134, 'brk': 488, ('ok', 5, 'marks'): 11, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 53, 'rules': 1134, 'brk': 488, ('ok', 5, 'marks'): 11, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 53, 'rules': 1134, 'brk': 488, ('ok', 5, 'marks'): 11, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 54, 'rules': 1194, 'brk': 515, ('ok', 5, 'marks'): 12, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 61, 'rules': 1254, 'brk': 541, ('ok', 5, 'marks'): 13, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 62, 'rules': 1254, 'brk': 541, ('ok', 5, 'marks'): 13, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 64, 'rules': 1254, 'brk': 541, ('ok', 5, 'marks'): 13, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 2}
+{'type changes': 67, 'rules': 1496, 'brk': 652, ('ok', 5, 'marks'): 14, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 72, 'rules': 1556, 'brk': 679, ('ok', 5, 'marks'): 15, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 75, 'rules': 1556, 'brk': 679, ('ok', 5, 'marks'): 15, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 75, 'rules': 1556, 'brk': 679, ('ok', 5, 'marks'): 15, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 78, 'rules': 1616, 'brk': 704, ('ok', 5, 'marks'): 16, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 80, 'rules': 1676, 'brk': 733, ('ok', 5, 'marks'): 17, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 82, 'rules': 1676, 'brk': 733, ('ok', 5, 'marks'): 17, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 84, 'rules': 1676, 'brk': 733, ('ok', 5, 'marks'): 17, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 86, 'rules': 1676, 'brk': 733, ('ok', 5, 'marks'): 17, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 88, 'rules': 1676, 'brk': 733, ('ok', 5, 'marks'): 17, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 91, 'rules': 1736, 'brk': 761, ('ok', 5, 'marks'): 18, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 92, 'rules': 1796, 'brk': 784, ('ok', 5, 'marks'): 19, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 92, 'rules': 1796, 'brk': 784, ('ok', 5, 'marks'): 19, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 92, 'rules': 1796, 'brk': 784, ('ok', 5, 'marks'): 19, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 93, 'rules': 1856, 'brk': 812, ('ok', 5, 'marks'): 20, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 93, 'rules': 1856, 'brk': 812, ('ok', 5, 'marks'): 20, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 94, 'rules': 1916, 'brk': 839, ('ok', 5, 'marks'): 21, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 94, 'rules': 1916, 'brk': 839, ('ok', 5, 'marks'): 21, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 100, 'rules': 1916, 'brk': 839, ('ok', 5, 'marks'): 21, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 102, 'rules': 1916, 'brk': 839, ('ok', 5, 'marks'): 21, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 105, 'rules': 1976, 'brk': 863, ('ok', 5, 'marks'): 22, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 111, 'rules': 2036, 'brk': 886, ('ok', 5, 'marks'): 23, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 111, 'rules': 2036, 'brk': 886, ('ok', 5, 'marks'): 23, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 111, 'rules': 2036, 'brk': 886, ('ok', 5, 'marks'): 23, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 111, 'rules': 2036, 'brk': 886, ('ok', 5, 'marks'): 23, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 112, 'rules': 2096, 'brk': 911, ('ok', 5, 'marks'): 24, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 114, 'rules': 2096, 'brk': 911, ('ok', 5, 'marks'): 24, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 115, 'rules': 2156, 'brk': 935, ('ok', 5, 'marks'): 25, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 3}
+{'type changes': 117, 'rules': 2398, 'brk': 1041, ('ok', 5, 'marks'): 26, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 119, 'rules': 2398, 'brk': 1041, ('ok', 5, 'marks'): 26, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 119, 'rules': 2398, 'brk': 1041, ('ok', 5, 'marks'): 26, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 121, 'rules': 2398, 'brk': 1041, ('ok', 5, 'marks'): 26, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 121, 'rules': 2398, 'brk': 1041, ('ok', 5, 'marks'): 26, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 122, 'rules': 2458, 'brk': 1056, ('ok', 5, 'marks'): 27, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 122, 'rules': 2458, 'brk': 1056, ('ok', 5, 'marks'): 27, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 122, 'rules': 2458, 'brk': 1056, ('ok', 5, 'marks'): 27, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 127, 'rules': 2518, 'brk': 1081, ('ok', 5, 'marks'): 28, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 127, 'rules': 2518, 'brk': 1081, ('ok', 5, 'marks'): 28, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 128, 'rules': 2518, 'brk': 1081, ('ok', 5, 'marks'): 28, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 129, 'rules': 2578, 'brk': 1109, ('ok', 5, 'marks'): 29, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 131, 'rules': 2578, 'brk': 1109, ('ok', 5, 'marks'): 29, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 4}
+{'type changes': 133, 'rules': 2820, 'brk': 1219, ('ok', 5, 'marks'): 30, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 5}
+{'type changes': 135, 'rules': 2820, 'brk': 1219, ('ok', 5, 'marks'): 30, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 5}
+{'type changes': 135, 'rules': 2820, 'brk': 1219, ('ok', 5, 'marks'): 30, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 5}
+{'type changes': 139, 'rules': 2880, 'brk': 1249, ('ok', 5, 'marks'): 31, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 5}
+{'type changes': 140, 'rules': 2940, 'brk': 1274, ('ok', 5, 'marks'): 32, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 5}
+{'type changes': 141, 'rules': 3000, 'brk': 1300, ('ok', 5, 'marks'): 33, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 5}
+{'type changes': 142, 'rules': 3060, 'brk': 1327, ('ok', 5, 'marks'): 34, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 5}
+{'type changes': 142, 'rules': 3060, 'brk': 1327, ('ok', 5, 'marks'): 34, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 5}
+{'type changes': 145, 'rules': 3302, 'brk': 1439, ('ok', 5, 'marks'): 35, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6}
+{'type changes': 146, 'rules': 3362, 'brk': 1462, ('ok', 5, 'marks'): 36, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6}
+{'type changes': 146, 'rules': 3362, 'brk': 1462, ('ok', 5, 'marks'): 36, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6}
+{'type changes': 152, 'rules': 3604, 'brk': 1564, ('ok', 5, 'marks'): 37, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 154, 'rules': 3604, 'brk': 1564, ('ok', 5, 'marks'): 37, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 154, 'rules': 3604, 'brk': 1564, ('ok', 5, 'marks'): 37, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 154, 'rules': 3604, 'brk': 1564, ('ok', 5, 'marks'): 37, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 159, 'rules': 3664, 'brk': 1580, ('ok', 5, 'marks'): 38, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 161, 'rules': 3664, 'brk': 1580, ('ok', 5, 'marks'): 38, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 161, 'rules': 3664, 'brk': 1580, ('ok', 5, 'marks'): 38, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 161, 'rules': 3664, 'brk': 1580, ('ok', 5, 'marks'): 38, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 162, 'rules': 3724, 'brk': 1606, ('ok', 5, 'marks'): 39, ('ok', 6, 'marks'): 1, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 163, 'rules': 3894, 'brk': 1680, ('ok', 5, 'marks'): 40, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 166, 'rules': 3954, 'brk': 1704, ('ok', 5, 'marks'): 41, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 166, 'rules': 3954, 'brk': 1704, ('ok', 5, 'marks'): 41, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 167, 'rules': 4014, 'brk': 1730, ('ok', 5, 'marks'): 42, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 167, 'rules': 4014, 'brk': 1730, ('ok', 5, 'marks'): 42, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 169, 'rules': 4014, 'brk': 1730, ('ok', 5, 'marks'): 42, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 169, 'rules': 4014, 'brk': 1730, ('ok', 5, 'marks'): 42, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 170, 'rules': 4074, 'brk': 1758, ('ok', 5, 'marks'): 43, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 170, 'rules': 4074, 'brk': 1758, ('ok', 5, 'marks'): 43, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 170, 'rules': 4074, 'brk': 1758, ('ok', 5, 'marks'): 43, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 174, 'rules': 4074, 'brk': 1758, ('ok', 5, 'marks'): 43, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 175, 'rules': 4074, 'brk': 1758, ('ok', 5, 'marks'): 43, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 179, 'rules': 4134, 'brk': 1773, ('ok', 5, 'marks'): 44, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 182, 'rules': 4194, 'brk': 1798, ('ok', 5, 'marks'): 45, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 185, 'rules': 4254, 'brk': 1825, ('ok', 5, 'marks'): 46, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 187, 'rules': 4314, 'brk': 1849, ('ok', 5, 'marks'): 47, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 187, 'rules': 4314, 'brk': 1849, ('ok', 5, 'marks'): 47, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 190, 'rules': 4374, 'brk': 1874, ('ok', 5, 'marks'): 48, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 191, 'rules': 4434, 'brk': 1900, ('ok', 5, 'marks'): 49, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 193, 'rules': 4434, 'brk': 1900, ('ok', 5, 'marks'): 49, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 196, 'rules': 4494, 'brk': 1924, ('ok', 5, 'marks'): 50, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 196, 'rules': 4494, 'brk': 1924, ('ok', 5, 'marks'): 50, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 199, 'rules': 4494, 'brk': 1924, ('ok', 5, 'marks'): 50, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 199, 'rules': 4494, 'brk': 1924, ('ok', 5, 'marks'): 50, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 200, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 202, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 202, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 206, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 207, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 207, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 207, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 211, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 213, 'rules': 4554, 'brk': 1951, ('ok', 5, 'marks'): 51, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 6, ('ok', 7, 'none'): 1}
+{'type changes': 215, 'rules': 4796, 'brk': 2062, ('ok', 5, 'marks'): 52, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 216, 'rules': 4796, 'brk': 2062, ('ok', 5, 'marks'): 52, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 221, 'rules': 4856, 'brk': 2084, ('ok', 5, 'marks'): 53, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 227, 'rules': 4916, 'brk': 2113, ('ok', 5, 'marks'): 54, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 228, 'rules': 4976, 'brk': 2141, ('ok', 5, 'marks'): 55, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 228, 'rules': 4976, 'brk': 2141, ('ok', 5, 'marks'): 55, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 231, 'rules': 5036, 'brk': 2168, ('ok', 5, 'marks'): 56, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 233, 'rules': 5096, 'brk': 2183, ('ok', 5, 'marks'): 57, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 234, 'rules': 5156, 'brk': 2209, ('ok', 5, 'marks'): 58, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 237, 'rules': 5156, 'brk': 2209, ('ok', 5, 'marks'): 58, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 237, 'rules': 5156, 'brk': 2209, ('ok', 5, 'marks'): 58, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 237, 'rules': 5156, 'brk': 2209, ('ok', 5, 'marks'): 58, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 237, 'rules': 5156, 'brk': 2209, ('ok', 5, 'marks'): 58, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 241, 'rules': 5216, 'brk': 2235, ('ok', 5, 'marks'): 59, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 244, 'rules': 5216, 'brk': 2235, ('ok', 5, 'marks'): 59, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 246, 'rules': 5216, 'brk': 2235, ('ok', 5, 'marks'): 59, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 252, 'rules': 5276, 'brk': 2262, ('ok', 5, 'marks'): 60, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 256, 'rules': 5276, 'brk': 2262, ('ok', 5, 'marks'): 60, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 258, 'rules': 5276, 'brk': 2262, ('ok', 5, 'marks'): 60, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 258, 'rules': 5276, 'brk': 2262, ('ok', 5, 'marks'): 60, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 260, 'rules': 5276, 'brk': 2262, ('ok', 5, 'marks'): 60, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 262, 'rules': 5276, 'brk': 2262, ('ok', 5, 'marks'): 60, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 262, 'rules': 5276, 'brk': 2262, ('ok', 5, 'marks'): 60, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 265, 'rules': 5336, 'brk': 2289, ('ok', 5, 'marks'): 61, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 267, 'rules': 5336, 'brk': 2289, ('ok', 5, 'marks'): 61, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 267, 'rules': 5336, 'brk': 2289, ('ok', 5, 'marks'): 61, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 268, 'rules': 5396, 'brk': 2315, ('ok', 5, 'marks'): 62, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 268, 'rules': 5396, 'brk': 2315, ('ok', 5, 'marks'): 62, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 268, 'rules': 5396, 'brk': 2315, ('ok', 5, 'marks'): 62, ('ok', 6, 'marks'): 2, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1}
+{'type changes': 271, 'rules': 6126, 'brk': 2646, ('ok', 5, 'marks'): 63, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 273, 'rules': 6186, 'brk': 2660, ('ok', 5, 'marks'): 64, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 273, 'rules': 6186, 'brk': 2660, ('ok', 5, 'marks'): 64, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 273, 'rules': 6186, 'brk': 2660, ('ok', 5, 'marks'): 64, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 7, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 275, 'rules': 6428, 'brk': 2757, ('ok', 5, 'marks'): 65, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 275, 'rules': 6428, 'brk': 2757, ('ok', 5, 'marks'): 65, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 275, 'rules': 6428, 'brk': 2757, ('ok', 5, 'marks'): 65, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 276, 'rules': 6428, 'brk': 2757, ('ok', 5, 'marks'): 65, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 276, 'rules': 6428, 'brk': 2757, ('ok', 5, 'marks'): 65, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 280, 'rules': 6488, 'brk': 2771, ('ok', 5, 'marks'): 66, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 280, 'rules': 6488, 'brk': 2771, ('ok', 5, 'marks'): 66, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 280, 'rules': 6488, 'brk': 2771, ('ok', 5, 'marks'): 66, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 280, 'rules': 6488, 'brk': 2771, ('ok', 5, 'marks'): 66, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 280, 'rules': 6488, 'brk': 2771, ('ok', 5, 'marks'): 66, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 284, 'rules': 6488, 'brk': 2771, ('ok', 5, 'marks'): 66, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 286, 'rules': 6488, 'brk': 2771, ('ok', 5, 'marks'): 66, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 287, 'rules': 6548, 'brk': 2795, ('ok', 5, 'marks'): 67, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 290, 'rules': 6608, 'brk': 2811, ('ok', 5, 'marks'): 68, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 290, 'rules': 6608, 'brk': 2811, ('ok', 5, 'marks'): 68, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 291, 'rules': 6668, 'brk': 2834, ('ok', 5, 'marks'): 69, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 291, 'rules': 6668, 'brk': 2834, ('ok', 5, 'marks'): 69, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 291, 'rules': 6668, 'brk': 2834, ('ok', 5, 'marks'): 69, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 293, 'rules': 6728, 'brk': 2860, ('ok', 5, 'marks'): 70, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 294, 'rules': 6728, 'brk': 2860, ('ok', 5, 'marks'): 70, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 294, 'rules': 6728, 'brk': 2860, ('ok', 5, 'marks'): 70, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 299, 'rules': 6788, 'brk': 2885, ('ok', 5, 'marks'): 71, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 8, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 303, 'rules': 7030, 'brk': 3001, ('ok', 5, 'marks'): 72, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 303, 'rules': 7030, 'brk': 3001, ('ok', 5, 'marks'): 72, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 304, 'rules': 7030, 'brk': 3001, ('ok', 5, 'marks'): 72, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 305, 'rules': 7090, 'brk': 3026, ('ok', 5, 'marks'): 73, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 308, 'rules': 7150, 'brk': 3052, ('ok', 5, 'marks'): 74, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 310, 'rules': 7150, 'brk': 3052, ('ok', 5, 'marks'): 74, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 311, 'rules': 7210, 'brk': 3078, ('ok', 5, 'marks'): 75, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 313, 'rules': 7270, 'brk': 3093, ('ok', 5, 'marks'): 76, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 315, 'rules': 7330, 'brk': 3119, ('ok', 5, 'marks'): 77, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 315, 'rules': 7330, 'brk': 3119, ('ok', 5, 'marks'): 77, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 320, 'rules': 7390, 'brk': 3148, ('ok', 5, 'marks'): 78, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 321, 'rules': 7390, 'brk': 3148, ('ok', 5, 'marks'): 78, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 321, 'rules': 7390, 'brk': 3148, ('ok', 5, 'marks'): 78, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 326, 'rules': 7450, 'brk': 3175, ('ok', 5, 'marks'): 79, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 326, 'rules': 7450, 'brk': 3175, ('ok', 5, 'marks'): 79, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 327, 'rules': 7450, 'brk': 3175, ('ok', 5, 'marks'): 79, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 327, 'rules': 7450, 'brk': 3175, ('ok', 5, 'marks'): 79, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 330, 'rules': 7510, 'brk': 3202, ('ok', 5, 'marks'): 80, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 331, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 333, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 335, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 335, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 335, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 335, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 337, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 339, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 342, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 342, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 346, 'rules': 7570, 'brk': 3231, ('ok', 5, 'marks'): 81, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 355, 'rules': 7630, 'brk': 3258, ('ok', 5, 'marks'): 82, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 358, 'rules': 7630, 'brk': 3258, ('ok', 5, 'marks'): 82, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 358, 'rules': 7630, 'brk': 3258, ('ok', 5, 'marks'): 82, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 358, 'rules': 7630, 'brk': 3258, ('ok', 5, 'marks'): 82, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 362, 'rules': 7630, 'brk': 3258, ('ok', 5, 'marks'): 82, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 363, 'rules': 7630, 'brk': 3258, ('ok', 5, 'marks'): 82, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 363, 'rules': 7630, 'brk': 3258, ('ok', 5, 'marks'): 82, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 368, 'rules': 7630, 'brk': 3258, ('ok', 5, 'marks'): 82, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 369, 'rules': 7690, 'brk': 3285, ('ok', 5, 'marks'): 83, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 371, 'rules': 7690, 'brk': 3285, ('ok', 5, 'marks'): 83, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 373, 'rules': 7690, 'brk': 3285, ('ok', 5, 'marks'): 83, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 373, 'rules': 7690, 'brk': 3285, ('ok', 5, 'marks'): 83, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 374, 'rules': 7690, 'brk': 3285, ('ok', 5, 'marks'): 83, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 377, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 377, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 379, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 381, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 381, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 381, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 383, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 385, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 385, 'rules': 7750, 'brk': 3311, ('ok', 5, 'marks'): 84, ('ok', 6, 'marks'): 3, ('ok', 7, 'marks'): 9, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 387, 'rules': 8102, 'brk': 3456, ('ok', 5, 'marks'): 85, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 390, 'rules': 8162, 'brk': 3483, ('ok', 5, 'marks'): 86, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 392, 'rules': 8222, 'brk': 3509, ('ok', 5, 'marks'): 87, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 394, 'rules': 8282, 'brk': 3534, ('ok', 5, 'marks'): 88, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 397, 'rules': 8282, 'brk': 3534, ('ok', 5, 'marks'): 88, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 397, 'rules': 8282, 'brk': 3534, ('ok', 5, 'marks'): 88, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 397, 'rules': 8282, 'brk': 3534, ('ok', 5, 'marks'): 88, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 397, 'rules': 8282, 'brk': 3534, ('ok', 5, 'marks'): 88, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 397, 'rules': 8282, 'brk': 3534, ('ok', 5, 'marks'): 88, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 400, 'rules': 8342, 'brk': 3560, ('ok', 5, 'marks'): 89, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 401, 'rules': 8402, 'brk': 3582, ('ok', 5, 'marks'): 90, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 401, 'rules': 8402, 'brk': 3582, ('ok', 5, 'marks'): 90, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 401, 'rules': 8402, 'brk': 3582, ('ok', 5, 'marks'): 90, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 404, 'rules': 8402, 'brk': 3582, ('ok', 5, 'marks'): 90, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 409, 'rules': 8402, 'brk': 3582, ('ok', 5, 'marks'): 90, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 412, 'rules': 8462, 'brk': 3606, ('ok', 5, 'marks'): 91, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 417, 'rules': 8522, 'brk': 3618, ('ok', 5, 'marks'): 92, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 417, 'rules': 8522, 'brk': 3618, ('ok', 5, 'marks'): 92, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 421, 'rules': 8522, 'brk': 3618, ('ok', 5, 'marks'): 92, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 421, 'rules': 8522, 'brk': 3618, ('ok', 5, 'marks'): 92, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 421, 'rules': 8522, 'brk': 3618, ('ok', 5, 'marks'): 92, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 421, 'rules': 8522, 'brk': 3618, ('ok', 5, 'marks'): 92, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 421, 'rules': 8522, 'brk': 3618, ('ok', 5, 'marks'): 92, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 424, 'rules': 8582, 'brk': 3646, ('ok', 5, 'marks'): 93, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 424, 'rules': 8582, 'brk': 3646, ('ok', 5, 'marks'): 93, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 426, 'rules': 8642, 'brk': 3669, ('ok', 5, 'marks'): 94, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 428, 'rules': 8642, 'brk': 3669, ('ok', 5, 'marks'): 94, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 428, 'rules': 8642, 'brk': 3669, ('ok', 5, 'marks'): 94, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 428, 'rules': 8642, 'brk': 3669, ('ok', 5, 'marks'): 94, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 428, 'rules': 8642, 'brk': 3669, ('ok', 5, 'marks'): 94, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 428, 'rules': 8642, 'brk': 3669, ('ok', 5, 'marks'): 94, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 430, 'rules': 8642, 'brk': 3669, ('ok', 5, 'marks'): 94, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 430, 'rules': 8642, 'brk': 3669, ('ok', 5, 'marks'): 94, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 432, 'rules': 8702, 'brk': 3695, ('ok', 5, 'marks'): 95, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 433, 'rules': 8762, 'brk': 3721, ('ok', 5, 'marks'): 96, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 437, 'rules': 8822, 'brk': 3749, ('ok', 5, 'marks'): 97, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 437, 'rules': 8822, 'brk': 3749, ('ok', 5, 'marks'): 97, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 438, 'rules': 8882, 'brk': 3774, ('ok', 5, 'marks'): 98, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 440, 'rules': 8882, 'brk': 3774, ('ok', 5, 'marks'): 98, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 442, 'rules': 8882, 'brk': 3774, ('ok', 5, 'marks'): 98, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 444, 'rules': 8942, 'brk': 3797, ('ok', 5, 'marks'): 99, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 449, 'rules': 9002, 'brk': 3822, ('ok', 5, 'marks'): 100, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 449, 'rules': 9002, 'brk': 3822, ('ok', 5, 'marks'): 100, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 451, 'rules': 9002, 'brk': 3822, ('ok', 5, 'marks'): 100, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 2}
+{'type changes': 454, 'rules': 9342, 'brk': 3979, ('ok', 5, 'marks'): 101, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 454, 'rules': 9342, 'brk': 3979, ('ok', 5, 'marks'): 101, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 455, 'rules': 9402, 'brk': 4004, ('ok', 5, 'marks'): 102, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 455, 'rules': 9402, 'brk': 4004, ('ok', 5, 'marks'): 102, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 458, 'rules': 9462, 'brk': 4030, ('ok', 5, 'marks'): 103, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 459, 'rules': 9522, 'brk': 4056, ('ok', 5, 'marks'): 104, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 10, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 464, 'rules': 9764, 'brk': 4166, ('ok', 5, 'marks'): 105, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 466, 'rules': 9764, 'brk': 4166, ('ok', 5, 'marks'): 105, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 466, 'rules': 9764, 'brk': 4166, ('ok', 5, 'marks'): 105, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 467, 'rules': 9824, 'brk': 4183, ('ok', 5, 'marks'): 106, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 468, 'rules': 9884, 'brk': 4207, ('ok', 5, 'marks'): 107, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 468, 'rules': 9884, 'brk': 4207, ('ok', 5, 'marks'): 107, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 468, 'rules': 9884, 'brk': 4207, ('ok', 5, 'marks'): 107, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 470, 'rules': 9884, 'brk': 4207, ('ok', 5, 'marks'): 107, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 473, 'rules': 9944, 'brk': 4220, ('ok', 5, 'marks'): 108, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 474, 'rules': 9944, 'brk': 4220, ('ok', 5, 'marks'): 108, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 1, ('ok', 8, 'marks'): 3}
+{'type changes': 478, 'rules': 10186, 'brk': 4331, ('ok', 5, 'marks'): 109, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 2, ('ok', 8, 'marks'): 3}
+{'type changes': 480, 'rules': 10186, 'brk': 4331, ('ok', 5, 'marks'): 109, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 2, ('ok', 8, 'marks'): 3}
+{'type changes': 480, 'rules': 10186, 'brk': 4331, ('ok', 5, 'marks'): 109, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 2, ('ok', 8, 'marks'): 3}
+{'type changes': 481, 'rules': 10246, 'brk': 4355, ('ok', 5, 'marks'): 110, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 2, ('ok', 8, 'marks'): 3}
+{'type changes': 482, 'rules': 10246, 'brk': 4355, ('ok', 5, 'marks'): 110, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 11, ('ok', 7, 'none'): 2, ('ok', 8, 'marks'): 3}
+{'type changes': 485, 'rules': 10488, 'brk': 4459, ('ok', 5, 'marks'): 111, ('ok', 6, 'marks'): 4, ('ok', 7, 'marks'): 12, ('ok', 7, 'none'): 2, ('ok', 8, 'marks'): 3}

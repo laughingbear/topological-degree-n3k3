@@ -1,0 +1,247 @@
+# number | six rays E | parts: sign, left-out ray s, member m : D = sign * D^s is >= 0 on the rays of E outside m | premises: signs of determinants.
+# If all premises hold, the named members are not all members. Rays p=(a,b,1,0) q=(c,-d,0,1) x=(0,0,1,t) e1..e4 unit vectors.
+1 | p0 p1 p2 q3 q4 x2 | + p0 (p1 q3 x2) ; - p0 (p2 q4 x2) | [x2 q3 q4 p1] > 0 , [x2 q3 q4 p2] > 0 , [x2 q3 p1 p2] > 0 , [x2 q4 p1 p2] > 0
+2 | p0 p1 p2 q2 q4 x2 | + p1 (p0 q2 x2) ; - p1 (p2 q4 x2) | [x2 q2 q4 p0] > 0 , [x2 q2 q4 p2] > 0 , [x2 q2 p0 p2] > 0 , [x2 q4 p0 p2] > 0
+3 | p0 p1 p2 q2 q3 x2 | + p2 (p0 q2 x2) ; - p2 (p1 q3 x2) | [x2 q2 q3 p0] > 0 , [x2 q2 q3 p1] > 0 , [x2 q2 p0 p1] > 0 , [x2 q3 p0 p1] > 0
+4 | p0 p1 p2 q2 q3 x1 | + p0 (p1 q2 x1) ; - p0 (p2 q3 x1) | [x1 q2 q3 p1] > 0 , [x1 q2 q3 p2] > 0 , [x1 q2 p1 p2] > 0 , [x1 q3 p1 p2] > 0
+5 | p0 p1 p2 q1 q3 x1 | + p1 (p0 q1 x1) ; - p1 (p2 q3 x1) | [x1 q1 q3 p0] > 0 , [x1 q1 q3 p2] > 0 , [x1 q1 p0 p2] > 0 , [x1 q3 p0 p2] > 0
+6 | p0 p1 p2 q1 q2 x1 | + p2 (p0 q1 x1) ; - p2 (p1 q2 x1) | [x1 q1 q2 p0] > 0 , [x1 q1 q2 p1] > 0 , [x1 q1 p0 p1] > 0 , [x1 q2 p0 p1] > 0
+7 | p0 p2 p3 q4 x1 x2 | + p0 (p2 q4 x2) ; - p0 (p3 q4 x1) | [x1 x2 q4 p2] > 0 , [x1 x2 q4 p3] > 0 , [x1 q4 p2 p3] > 0 , [x2 q4 p2 p3] > 0
+8 | p0 p2 q3 q4 x1 x2 | + p0 (p2 q4 x2) ; - p0 (p2 q3 x1) | [x1 x2 q3 p2] > 0 , [x1 x2 q4 p2] > 0 , [x1 q3 q4 p2] > 0 , [x2 q3 q4 p2] > 0
+9 | p0 p1 p2 q3 x1 x2 | + p0 (p1 q3 x2) ; - p0 (p2 q3 x1) | [x1 x2 q3 p1] > 0 , [x1 x2 q3 p2] > 0 , [x1 q3 p1 p2] > 0 , [x2 q3 p1 p2] > 0
+10 | p0 p1 q2 q3 x1 x2 | + p0 (p1 q3 x2) ; - p0 (p1 q2 x1) | [x1 x2 q2 p1] > 0 , [x1 x2 q3 p1] > 0 , [x1 q2 q3 p1] > 0 , [x2 q2 q3 p1] > 0
+11 | p0 p1 p2 q2 x1 x2 | + p2 (p0 q2 x2) ; - p2 (p1 q2 x1) | [x1 x2 q2 p0] > 0 , [x1 x2 q2 p1] > 0 , [x1 q2 p0 p1] > 0 , [x2 q2 p0 p1] > 0
+12 | p0 p1 q1 q2 x1 x2 | + p1 (p0 q2 x2) ; - p1 (p0 q1 x1) | [x1 x2 q1 p0] > 0 , [x1 x2 q2 p0] > 0 , [x1 q1 q2 p0] > 0 , [x2 q1 q2 p0] > 0
+13 | p0 p2 p3 q2 q3 x0 | + p0 (p2 q2 x0) ; - p0 (p3 q3 x0) | [x0 q2 q3 p2] > 0 , [x0 q2 q3 p3] > 0 , [x0 q2 p2 p3] > 0 , [x0 q3 p2 p3] > 0
+14 | p0 p1 p2 q1 q2 x0 | + p0 (p1 q1 x0) ; - p0 (p2 q2 x0) | [x0 q1 q2 p1] > 0 , [x0 q1 q2 p2] > 0 , [x0 q1 p1 p2] > 0 , [x0 q2 p1 p2] > 0
+15 | p0 p3 q3 q4 x0 x1 | + p0 (p3 q4 x1) ; - p0 (p3 q3 x0) | [x0 x1 q3 p3] > 0 , [x0 x1 q4 p3] > 0 , [x0 q3 q4 p3] > 0 , [x1 q3 q4 p3] > 0
+16 | p0 p2 p3 q3 x0 x1 | + p0 (p2 q3 x1) ; - p0 (p3 q3 x0) | [x0 x1 q3 p2] > 0 , [x0 x1 q3 p3] > 0 , [x0 q3 p2 p3] > 0 , [x1 q3 p2 p3] > 0
+17 | p0 p2 q2 q3 x0 x1 | + p0 (p2 q3 x1) ; - p0 (p2 q2 x0) | [x0 x1 q2 p2] > 0 , [x0 x1 q3 p2] > 0 , [x0 q2 q3 p2] > 0 , [x1 q2 q3 p2] > 0
+18 | p0 p1 p2 q2 x0 x1 | + p0 (p1 q2 x1) ; - p0 (p2 q2 x0) | [x0 x1 q2 p1] > 0 , [x0 x1 q2 p2] > 0 , [x0 q2 p1 p2] > 0 , [x1 q2 p1 p2] > 0
+19 | p0 p1 q1 q2 x0 x1 | + p0 (p1 q2 x1) ; - p0 (p1 q1 x0) | [x0 x1 q1 p1] > 0 , [x0 x1 q2 p1] > 0 , [x0 q1 q2 p1] > 0 , [x1 q1 q2 p1] > 0
+20 | p0 p1 p2 q1 x0 x1 | + p2 (p1 q1 x0) ; - p2 (p0 q1 x1) | [x0 x1 q1 p0] < 0 , [x0 x1 q1 p1] < 0 , [x0 q1 p0 p1] < 0 , [x1 q1 p0 p1] < 0
+21 | p0 p1 q1 q2 x0 x1 | + p0 (p1 q1 x0) ; - p0 (p1 q2 x1) | [x0 x1 q1 p1] < 0 , [x0 x1 q2 p1] < 0 , [x0 q1 q2 p1] < 0 , [x1 q1 q2 p1] < 0
+22 | p0 p1 p2 q2 x0 x1 | + p0 (p2 q2 x0) ; - p0 (p1 q2 x1) | [x0 x1 q2 p1] < 0 , [x0 x1 q2 p2] < 0 , [x0 q2 p1 p2] < 0 , [x1 q2 p1 p2] < 0
+23 | p0 p2 q2 q3 x0 x1 | + p0 (p2 q2 x0) ; - p0 (p2 q3 x1) | [x0 x1 q2 p2] < 0 , [x0 x1 q3 p2] < 0 , [x0 q2 q3 p2] < 0 , [x1 q2 q3 p2] < 0
+24 | p0 p2 p3 q3 x0 x1 | + p0 (p3 q3 x0) ; - p0 (p2 q3 x1) | [x0 x1 q3 p2] < 0 , [x0 x1 q3 p3] < 0 , [x0 q3 p2 p3] < 0 , [x1 q3 p2 p3] < 0
+25 | p0 p3 q3 q4 x0 x1 | + p0 (p3 q3 x0) ; - p0 (p3 q4 x1) | [x0 x1 q3 p3] < 0 , [x0 x1 q4 p3] < 0 , [x0 q3 q4 p3] < 0 , [x1 q3 q4 p3] < 0
+26 | p0 p1 p2 q1 q2 x0 | + p0 (p2 q2 x0) ; - p0 (p1 q1 x0) | [x0 q1 q2 p1] < 0 , [x0 q1 q2 p2] < 0 , [x0 q1 p1 p2] < 0 , [x0 q2 p1 p2] < 0
+27 | p0 p1 p3 q1 q3 x0 | + p0 (p3 q3 x0) ; - p0 (p1 q1 x0) | [x0 q1 q3 p1] < 0 , [x0 q1 q3 p3] < 0 , [x0 q1 p1 p3] < 0 , [x0 q3 p1 p3] < 0
+28 | p0 p2 p3 q2 q3 x0 | + p0 (p3 q3 x0) ; - p0 (p2 q2 x0) | [x0 q2 q3 p2] < 0 , [x0 q2 q3 p3] < 0 , [x0 q2 p2 p3] < 0 , [x0 q3 p2 p3] < 0
+29 | p0 p1 q1 q2 x1 x2 | + p1 (p0 q1 x1) ; - p1 (p0 q2 x2) | [x1 x2 q1 p0] < 0 , [x1 x2 q2 p0] < 0 , [x1 q1 q2 p0] < 0 , [x2 q1 q2 p0] < 0
+30 | p0 p1 p2 q2 x1 x2 | + p2 (p1 q2 x1) ; - p2 (p0 q2 x2) | [x1 x2 q2 p0] < 0 , [x1 x2 q2 p1] < 0 , [x1 q2 p0 p1] < 0 , [x2 q2 p0 p1] < 0
+31 | p0 p1 q2 q3 x1 x2 | + p0 (p1 q2 x1) ; - p0 (p1 q3 x2) | [x1 x2 q2 p1] < 0 , [x1 x2 q3 p1] < 0 , [x1 q2 q3 p1] < 0 , [x2 q2 q3 p1] < 0
+32 | p0 p1 p2 q3 x1 x2 | + p0 (p2 q3 x1) ; - p0 (p1 q3 x2) | [x1 x2 q3 p1] < 0 , [x1 x2 q3 p2] < 0 , [x1 q3 p1 p2] < 0 , [x2 q3 p1 p2] < 0
+33 | p0 p2 q3 q4 x1 x2 | + p0 (p2 q3 x1) ; - p0 (p2 q4 x2) | [x1 x2 q3 p2] < 0 , [x1 x2 q4 p2] < 0 , [x1 q3 q4 p2] < 0 , [x2 q3 q4 p2] < 0
+34 | p0 p2 p3 q4 x1 x2 | + p0 (p3 q4 x1) ; - p0 (p2 q4 x2) | [x1 x2 q4 p2] < 0 , [x1 x2 q4 p3] < 0 , [x1 q4 p2 p3] < 0 , [x2 q4 p2 p3] < 0
+35 | p0 p1 p2 q1 q2 x1 | + p2 (p1 q2 x1) ; - p2 (p0 q1 x1) | [x1 q1 q2 p0] < 0 , [x1 q1 q2 p1] < 0 , [x1 q1 p0 p1] < 0 , [x1 q2 p0 p1] < 0
+36 | p0 p1 p2 q2 q3 x1 | + p0 (p2 q3 x1) ; - p0 (p1 q2 x1) | [x1 q2 q3 p1] < 0 , [x1 q2 q3 p2] < 0 , [x1 q2 p1 p2] < 0 , [x1 q3 p1 p2] < 0
+37 | p0 p1 p3 q2 q4 x1 | + p0 (p3 q4 x1) ; - p0 (p1 q2 x1) | [x1 q2 q4 p1] < 0 , [x1 q2 q4 p3] < 0 , [x1 q2 p1 p3] < 0 , [x1 q4 p1 p3] < 0
+38 | p0 p1 p2 q2 q3 x2 | + p2 (p1 q3 x2) ; - p2 (p0 q2 x2) | [x2 q2 q3 p0] < 0 , [x2 q2 q3 p1] < 0 , [x2 q2 p0 p1] < 0 , [x2 q3 p0 p1] < 0
+39 | p0 p1 p2 q3 q4 x2 | + p0 (p2 q4 x2) ; - p0 (p1 q3 x2) | [x2 q3 q4 p1] < 0 , [x2 q3 q4 p2] < 0 , [x2 q3 p1 p2] < 0 , [x2 q4 p1 p2] < 0
+40 | p0 p1 p2 q2 q3 x2 | + p0 (p1 q3 x2) ; - p0 (p2 q2 x0) | [x2 q2 q3 p1] > 0 , [x2 q2 q3 p2] > 0 , [x2 q2 p1 p2] < 0 , [x2 q3 p1 p2] < 0 , [q2 q3 p1 p2] < 0
+41 | p0 p1 p2 q4 x1 x2 | + p0 (p1 q2 x1) ; - p0 (p2 q4 x2) | [x1 x2 q4 p1] > 0 , [x1 x2 q4 p2] > 0 , [x1 x2 p1 p2] > 0 , [x1 q4 p1 p2] < 0 , [x2 q4 p1 p2] < 0
+42 | p0 p1 p2 q4 x1 x2 | + p1 (p0 q1 x1) ; - p1 (p2 q4 x2) | [x1 x2 q4 p0] > 0 , [x1 x2 q4 p2] > 0 , [x1 x2 p0 p2] > 0 , [x1 q4 p0 p2] < 0 , [x2 q4 p0 p2] < 0
+43 | p0 p1 p2 q3 x1 x2 | + p2 (p0 q1 x1) ; - p2 (p1 q3 x2) | [x1 x2 q3 p0] > 0 , [x1 x2 q3 p1] > 0 , [x1 x2 p0 p1] > 0 , [x1 q3 p0 p1] < 0 , [x2 q3 p0 p1] < 0
+44 | p0 p1 q3 q4 x1 x2 | + p0 (p3 q4 x1) ; - p0 (p1 q3 x2) | [x1 x2 q3 q4] > 0 , [x1 x2 q3 p1] > 0 , [x1 x2 q4 p1] > 0 , [x1 q3 q4 p1] < 0 , [x2 q3 q4 p1] < 0
+45 | p0 p3 q3 q4 x1 x2 | + p0 (p1 q3 x2) ; - p0 (p3 q4 x1) | [x1 x2 q3 q4] > 0 , [x1 x2 q3 p3] < 0 , [x1 x2 q4 p3] < 0 , [x1 q3 q4 p3] > 0 , [x2 q3 q4 p3] > 0
+46 | p0 p1 p2 q2 x1 x2 | + p0 (p1 q2 x1) ; - p0 (p2 q4 x2) | [x1 x2 q2 p1] > 0 , [x1 x2 q2 p2] > 0 , [x1 x2 p1 p2] < 0 , [x1 q2 p1 p2] < 0 , [x2 q2 p1 p2] < 0
+47 | p0 p1 q2 q4 x1 x2 | + p1 (p3 q4 x1) ; - p1 (p0 q2 x2) | [x1 x2 q2 q4] > 0 , [x1 x2 q2 p0] > 0 , [x1 x2 q4 p0] > 0 , [x1 q2 q4 p0] < 0 , [x2 q2 q4 p0] < 0
+48 | p0 p1 q2 q3 x1 x2 | + p1 (p2 q3 x1) ; - p1 (p0 q2 x2) | [x1 x2 q2 q3] > 0 , [x1 x2 q2 p0] > 0 , [x1 x2 q3 p0] > 0 , [x1 q2 q3 p0] < 0 , [x2 q2 q3 p0] < 0
+49 | p0 p2 q2 q3 x1 x2 | + p0 (p0 q2 x2) ; - p0 (p2 q3 x1) | [x1 x2 q2 q3] > 0 , [x1 x2 q2 p2] < 0 , [x1 x2 q3 p2] < 0 , [x1 q2 q3 p2] > 0 , [x2 q2 q3 p2] > 0
+50 | p0 p1 p2 q1 x1 x2 | + p1 (p0 q1 x1) ; - p1 (p2 q4 x2) | [x1 x2 q1 p0] > 0 , [x1 x2 q1 p2] > 0 , [x1 x2 p0 p2] < 0 , [x1 q1 p0 p2] < 0 , [x2 q1 p0 p2] < 0
+51 | p0 p1 p2 q1 x1 x2 | + p2 (p0 q1 x1) ; - p2 (p1 q3 x2) | [x1 x2 q1 p0] > 0 , [x1 x2 q1 p1] > 0 , [x1 x2 p0 p1] < 0 , [x1 q1 p0 p1] < 0 , [x2 q1 p0 p1] < 0
+52 | p0 p1 q1 q3 x1 x2 | + p0 (p0 q1 x1) ; - p0 (p1 q3 x2) | [x1 x2 q1 q3] > 0 , [x1 x2 q1 p1] < 0 , [x1 x2 q3 p1] < 0 , [x1 q1 q3 p1] < 0 , [x2 q1 q3 p1] < 0
+53 | p0 p1 p2 q2 q3 x0 | + p0 (p1 q3 x2) ; - p0 (p2 q2 x0) | [x0 q2 q3 p1] > 0 , [x0 q2 q3 p2] > 0 , [x0 q2 p1 p2] < 0 , [x0 q3 p1 p2] < 0 , [q2 q3 p1 p2] > 0
+54 | p0 p1 p2 q4 x0 x2 | + p0 (p1 q1 x0) ; - p0 (p2 q4 x2) | [x0 x2 q4 p1] > 0 , [x0 x2 q4 p2] > 0 , [x0 x2 p1 p2] > 0 , [x0 q4 p1 p2] < 0 , [x2 q4 p1 p2] < 0
+55 | p0 p2 p3 q3 x0 x2 | + p0 (p2 q4 x2) ; - p0 (p3 q3 x0) | [x0 x2 q3 p2] > 0 , [x0 x2 q3 p3] > 0 , [x0 x2 p2 p3] > 0 , [x0 q3 p2 p3] > 0 , [x2 q3 p2 p3] > 0
+56 | p0 p1 p2 q3 x0 x2 | + p0 (p1 q3 x2) ; - p0 (p2 q2 x0) | [x0 x2 q3 p1] > 0 , [x0 x2 q3 p2] > 0 , [x0 x2 p1 p2] < 0 , [x0 q3 p1 p2] > 0 , [x2 q3 p1 p2] > 0
+57 | p0 p2 q3 q4 x0 x2 | + p0 (p3 q3 x0) ; - p0 (p2 q4 x2) | [x0 x2 q3 q4] > 0 , [x0 x2 q3 p2] < 0 , [x0 x2 q4 p2] < 0 , [x0 q3 q4 p2] < 0 , [x2 q3 q4 p2] < 0
+58 | p0 p1 p2 q2 x0 x2 | + p0 (p1 q3 x2) ; - p0 (p2 q2 x0) | [x0 x2 q2 p1] > 0 , [x0 x2 q2 p2] > 0 , [x0 x2 p1 p2] > 0 , [x0 q2 p1 p2] > 0 , [x2 q2 p1 p2] > 0
+59 | p0 p1 p2 q2 x0 x2 | + p2 (p0 q2 x2) ; - p2 (p1 q1 x0) | [x0 x2 q2 p0] > 0 , [x0 x2 q2 p1] > 0 , [x0 x2 p0 p1] < 0 , [x0 q2 p0 p1] > 0 , [x2 q2 p0 p1] > 0
+60 | p0 p2 q2 q3 x0 x2 | + p0 (p1 q3 x2) ; - p0 (p2 q2 x0) | [x0 x2 q2 q3] > 0 , [x0 x2 q2 p2] > 0 , [x0 x2 q3 p2] > 0 , [x0 q2 q3 p2] > 0 , [x2 q2 q3 p2] > 0
+61 | p0 p1 q2 q3 x0 x2 | + p1 (p3 q3 x0) ; - p1 (p0 q2 x2) | [x0 x2 q2 q3] > 0 , [x0 x2 q2 p0] > 0 , [x0 x2 q3 p0] > 0 , [x0 q2 q3 p0] < 0 , [x2 q2 q3 p0] < 0
+62 | p0 p1 q2 q3 x0 x2 | + p0 (p2 q2 x0) ; - p0 (p1 q3 x2) | [x0 x2 q2 q3] > 0 , [x0 x2 q2 p1] < 0 , [x0 x2 q3 p1] < 0 , [x0 q2 q3 p1] < 0 , [x2 q2 q3 p1] < 0
+63 | p0 p3 q2 q3 x0 x2 | + p0 (p0 q2 x2) ; - p0 (p3 q3 x0) | [x0 x2 q2 q3] > 0 , [x0 x2 q2 p3] < 0 , [x0 x2 q3 p3] < 0 , [x0 q2 q3 p3] > 0 , [x2 q2 q3 p3] > 0
+64 | p0 p1 p2 q1 x0 x2 | + p0 (p1 q1 x0) ; - p0 (p2 q4 x2) | [x0 x2 q1 p1] > 0 , [x0 x2 q1 p2] > 0 , [x0 x2 p1 p2] < 0 , [x0 q1 p1 p2] < 0 , [x2 q1 p1 p2] < 0
+65 | p0 p2 p3 q4 x0 x1 | + p0 (p2 q2 x0) ; - p0 (p3 q4 x1) | [x0 x1 q4 p2] > 0 , [x0 x1 q4 p3] > 0 , [x0 x1 p2 p3] > 0 , [x0 q4 p2 p3] < 0 , [x1 q4 p2 p3] < 0
+66 | p0 p1 p2 q3 x0 x1 | + p0 (p1 q1 x0) ; - p0 (p2 q3 x1) | [x0 x1 q3 p1] > 0 , [x0 x1 q3 p2] > 0 , [x0 x1 p1 p2] > 0 , [x0 q3 p1 p2] < 0 , [x1 q3 p1 p2] < 0
+67 | p0 p1 q2 q3 x0 x1 | + p0 (p3 q3 x0) ; - p0 (p1 q2 x1) | [x0 x1 q2 q3] > 0 , [x0 x1 q2 p1] > 0 , [x0 x1 q3 p1] > 0 , [x0 q2 q3 p1] < 0 , [x1 q2 q3 p1] < 0
+68 | p0 p3 q2 q3 x0 x1 | + p0 (p1 q2 x1) ; - p0 (p3 q3 x0) | [x0 x1 q2 q3] > 0 , [x0 x1 q2 p3] < 0 , [x0 x1 q3 p3] < 0 , [x0 q2 q3 p3] > 0 , [x1 q2 q3 p3] > 0
+69 | p0 p1 p3 q1 x0 x1 | + p0 (p1 q1 x0) ; - p0 (p3 q4 x1) | [x0 x1 q1 p1] > 0 , [x0 x1 q1 p3] > 0 , [x0 x1 p1 p3] < 0 , [x0 q1 p1 p3] < 0 , [x1 q1 p1 p3] < 0
+70 | p0 p1 p2 q1 x0 x1 | + p0 (p1 q1 x0) ; - p0 (p2 q3 x1) | [x0 x1 q1 p1] > 0 , [x0 x1 q1 p2] > 0 , [x0 x1 p1 p2] < 0 , [x0 q1 p1 p2] < 0 , [x1 q1 p1 p2] < 0
+71 | p0 p3 q1 q3 x0 x1 | + p0 (p0 q1 x1) ; - p0 (p3 q3 x0) | [x0 x1 q1 q3] > 0 , [x0 x1 q1 p3] < 0 , [x0 x1 q3 p3] < 0 , [x0 q1 q3 p3] > 0 , [x1 q1 q3 p3] > 0
+72 | p0 p1 q1 q2 x0 x1 | + p1 (p2 q2 x0) ; - p1 (p0 q1 x1) | [x0 x1 q1 q2] > 0 , [x0 x1 q1 p0] > 0 , [x0 x1 q2 p0] > 0 , [x0 q1 q2 p0] < 0 , [x1 q1 q2 p0] < 0
+73 | p0 p2 q1 q2 x0 x1 | + p0 (p0 q1 x1) ; - p0 (p2 q2 x0) | [x0 x1 q1 q2] > 0 , [x0 x1 q1 p2] < 0 , [x0 x1 q2 p2] < 0 , [x0 q1 q2 p2] > 0 , [x1 q1 q2 p2] > 0
+74 | p0 p2 q1 q2 x0 x1 | + p0 (p2 q2 x0) ; - p0 (p0 q1 x1) | [x0 x1 q1 q2] < 0 , [x0 x1 q1 p2] > 0 , [x0 x1 q2 p2] > 0 , [x0 q1 q2 p2] < 0 , [x1 q1 q2 p2] < 0
+75 | p0 p1 q1 q2 x0 x1 | + p1 (p0 q1 x1) ; - p1 (p2 q2 x0) | [x0 x1 q1 q2] < 0 , [x0 x1 q1 p0] < 0 , [x0 x1 q2 p0] < 0 , [x0 q1 q2 p0] > 0 , [x1 q1 q2 p0] > 0
+76 | p0 p3 q1 q3 x0 x1 | + p0 (p3 q3 x0) ; - p0 (p0 q1 x1) | [x0 x1 q1 q3] < 0 , [x0 x1 q1 p3] > 0 , [x0 x1 q3 p3] > 0 , [x0 q1 q3 p3] < 0 , [x1 q1 q3 p3] < 0
+77 | p0 p1 p2 q1 x0 x1 | + p0 (p2 q3 x1) ; - p0 (p1 q1 x0) | [x0 x1 q1 p1] < 0 , [x0 x1 q1 p2] < 0 , [x0 x1 p1 p2] > 0 , [x0 q1 p1 p2] > 0 , [x1 q1 p1 p2] > 0
+78 | p0 p1 p3 q1 x0 x1 | + p0 (p3 q4 x1) ; - p0 (p1 q1 x0) | [x0 x1 q1 p1] < 0 , [x0 x1 q1 p3] < 0 , [x0 x1 p1 p3] > 0 , [x0 q1 p1 p3] > 0 , [x1 q1 p1 p3] > 0
+79 | p0 p3 q2 q3 x0 x1 | + p0 (p3 q3 x0) ; - p0 (p1 q2 x1) | [x0 x1 q2 q3] < 0 , [x0 x1 q2 p3] > 0 , [x0 x1 q3 p3] > 0 , [x0 q2 q3 p3] < 0 , [x1 q2 q3 p3] < 0
+80 | p0 p1 q2 q3 x0 x1 | + p0 (p1 q2 x1) ; - p0 (p3 q3 x0) | [x0 x1 q2 q3] < 0 , [x0 x1 q2 p1] < 0 , [x0 x1 q3 p1] < 0 , [x0 q2 q3 p1] > 0 , [x1 q2 q3 p1] > 0
+81 | p0 p1 p2 q3 x0 x1 | + p0 (p2 q3 x1) ; - p0 (p1 q1 x0) | [x0 x1 q3 p1] < 0 , [x0 x1 q3 p2] < 0 , [x0 x1 p1 p2] < 0 , [x0 q3 p1 p2] > 0 , [x1 q3 p1 p2] > 0
+82 | p0 p2 p3 q4 x0 x1 | + p0 (p3 q4 x1) ; - p0 (p2 q2 x0) | [x0 x1 q4 p2] < 0 , [x0 x1 q4 p3] < 0 , [x0 x1 p2 p3] < 0 , [x0 q4 p2 p3] > 0 , [x1 q4 p2 p3] > 0
+83 | p0 p1 q1 q2 x0 x2 | + p0 (p1 q1 x0) ; - p0 (p0 q2 x2) | [x0 x2 q1 q2] < 0 , [x0 x2 q1 p1] < 0 , [x0 x2 q2 p1] < 0 , [x0 q1 q2 p1] < 0 , [x2 q1 q2 p1] < 0
+84 | p0 p1 p2 q1 x0 x2 | + p2 (p1 q1 x0) ; - p2 (p0 q2 x2) | [x0 x2 q1 p0] < 0 , [x0 x2 q1 p1] < 0 , [x0 x2 p0 p1] < 0 , [x0 q1 p0 p1] < 0 , [x2 q1 p0 p1] < 0
+85 | p0 p1 p2 q1 x0 x2 | + p0 (p2 q4 x2) ; - p0 (p1 q1 x0) | [x0 x2 q1 p1] < 0 , [x0 x2 q1 p2] < 0 , [x0 x2 p1 p2] > 0 , [x0 q1 p1 p2] > 0 , [x2 q1 p1 p2] > 0
+86 | p0 p3 q2 q3 x0 x2 | + p0 (p3 q3 x0) ; - p0 (p0 q2 x2) | [x0 x2 q2 q3] < 0 , [x0 x2 q2 p3] > 0 , [x0 x2 q3 p3] > 0 , [x0 q2 q3 p3] < 0 , [x2 q2 q3 p3] < 0
+87 | p0 p1 q2 q3 x0 x2 | + p0 (p1 q3 x2) ; - p0 (p2 q2 x0) | [x0 x2 q2 q3] < 0 , [x0 x2 q2 p1] > 0 , [x0 x2 q3 p1] > 0 , [x0 q2 q3 p1] > 0 , [x2 q2 q3 p1] > 0
+88 | p0 p1 q2 q3 x0 x2 | + p1 (p0 q2 x2) ; - p1 (p3 q3 x0) | [x0 x2 q2 q3] < 0 , [x0 x2 q2 p0] < 0 , [x0 x2 q3 p0] < 0 , [x0 q2 q3 p0] > 0 , [x2 q2 q3 p0] > 0
+89 | p0 p2 q2 q3 x0 x2 | + p0 (p2 q2 x0) ; - p0 (p1 q3 x2) | [x0 x2 q2 q3] < 0 , [x0 x2 q2 p2] < 0 , [x0 x2 q3 p2] < 0 , [x0 q2 q3 p2] < 0 , [x2 q2 q3 p2] < 0
+90 | p0 p1 p2 q2 x0 x2 | + p2 (p1 q1 x0) ; - p2 (p0 q2 x2) | [x0 x2 q2 p0] < 0 , [x0 x2 q2 p1] < 0 , [x0 x2 p0 p1] > 0 , [x0 q2 p0 p1] < 0 , [x2 q2 p0 p1] < 0
+91 | p0 p1 p2 q2 x0 x2 | + p0 (p2 q2 x0) ; - p0 (p1 q3 x2) | [x0 x2 q2 p1] < 0 , [x0 x2 q2 p2] < 0 , [x0 x2 p1 p2] < 0 , [x0 q2 p1 p2] < 0 , [x2 q2 p1 p2] < 0
+92 | p0 p2 q3 q4 x0 x2 | + p0 (p2 q4 x2) ; - p0 (p3 q3 x0) | [x0 x2 q3 q4] < 0 , [x0 x2 q3 p2] > 0 , [x0 x2 q4 p2] > 0 , [x0 q3 q4 p2] > 0 , [x2 q3 q4 p2] > 0
+93 | p0 p2 p3 q3 x0 x2 | + p0 (p3 q3 x0) ; - p0 (p2 q4 x2) | [x0 x2 q3 p2] < 0 , [x0 x2 q3 p3] < 0 , [x0 x2 p2 p3] < 0 , [x0 q3 p2 p3] < 0 , [x2 q3 p2 p3] < 0
+94 | p0 p1 p2 q4 x0 x2 | + p0 (p2 q4 x2) ; - p0 (p1 q1 x0) | [x0 x2 q4 p1] < 0 , [x0 x2 q4 p2] < 0 , [x0 x2 p1 p2] < 0 , [x0 q4 p1 p2] > 0 , [x2 q4 p1 p2] > 0
+95 | p0 p1 p2 q1 q3 x0 | + p0 (p2 q3 x1) ; - p0 (p1 q1 x0) | [x0 q1 q3 p1] < 0 , [x0 q1 q3 p2] < 0 , [x0 q1 p1 p2] < 0 , [x0 q3 p1 p2] < 0 , [q1 q3 p1 p2] > 0
+96 | p0 p1 p2 q2 q3 x0 | + p0 (p2 q2 x0) ; - p0 (p1 q3 x2) | [x0 q2 q3 p1] < 0 , [x0 q2 q3 p2] < 0 , [x0 q2 p1 p2] > 0 , [x0 q3 p1 p2] > 0 , [q2 q3 p1 p2] < 0
+97 | p0 p1 p2 q1 x1 x2 | + p2 (p1 q3 x2) ; - p2 (p0 q1 x1) | [x1 x2 q1 p0] < 0 , [x1 x2 q1 p1] < 0 , [x1 x2 p0 p1] > 0 , [x1 q1 p0 p1] > 0 , [x2 q1 p0 p1] > 0
+98 | p0 p2 q2 q3 x1 x2 | + p0 (p2 q3 x1) ; - p0 (p0 q2 x2) | [x1 x2 q2 q3] < 0 , [x1 x2 q2 p2] > 0 , [x1 x2 q3 p2] > 0 , [x1 q2 q3 p2] < 0 , [x2 q2 q3 p2] < 0
+99 | p0 p1 q2 q3 x1 x2 | + p1 (p0 q2 x2) ; - p1 (p2 q3 x1) | [x1 x2 q2 q3] < 0 , [x1 x2 q2 p0] < 0 , [x1 x2 q3 p0] < 0 , [x1 q2 q3 p0] > 0 , [x2 q2 q3 p0] > 0
+100 | p0 p1 q2 q4 x1 x2 | + p1 (p0 q2 x2) ; - p1 (p3 q4 x1) | [x1 x2 q2 q4] < 0 , [x1 x2 q2 p0] < 0 , [x1 x2 q4 p0] < 0 , [x1 q2 q4 p0] > 0 , [x2 q2 q4 p0] > 0
+101 | p0 p1 p2 q2 x1 x2 | + p0 (p2 q4 x2) ; - p0 (p1 q2 x1) | [x1 x2 q2 p1] < 0 , [x1 x2 q2 p2] < 0 , [x1 x2 p1 p2] > 0 , [x1 q2 p1 p2] > 0 , [x2 q2 p1 p2] > 0
+102 | p0 p3 q3 q4 x1 x2 | + p0 (p3 q4 x1) ; - p0 (p1 q3 x2) | [x1 x2 q3 q4] < 0 , [x1 x2 q3 p3] > 0 , [x1 x2 q4 p3] > 0 , [x1 q3 q4 p3] < 0 , [x2 q3 q4 p3] < 0
+103 | p0 p1 q3 q4 x1 x2 | + p0 (p1 q3 x2) ; - p0 (p3 q4 x1) | [x1 x2 q3 q4] < 0 , [x1 x2 q3 p1] < 0 , [x1 x2 q4 p1] < 0 , [x1 q3 q4 p1] > 0 , [x2 q3 q4 p1] > 0
+104 | p0 p1 p2 q3 x1 x2 | + p2 (p1 q3 x2) ; - p2 (p0 q1 x1) | [x1 x2 q3 p0] < 0 , [x1 x2 q3 p1] < 0 , [x1 x2 p0 p1] < 0 , [x1 q3 p0 p1] > 0 , [x2 q3 p0 p1] > 0
+105 | p0 p1 p2 q4 x1 x2 | + p1 (p2 q4 x2) ; - p1 (p0 q1 x1) | [x1 x2 q4 p0] < 0 , [x1 x2 q4 p2] < 0 , [x1 x2 p0 p2] < 0 , [x1 q4 p0 p2] > 0 , [x2 q4 p0 p2] > 0
+106 | p0 p1 p2 q4 x1 x2 | + p0 (p2 q4 x2) ; - p0 (p1 q2 x1) | [x1 x2 q4 p1] < 0 , [x1 x2 q4 p2] < 0 , [x1 x2 p1 p2] < 0 , [x1 q4 p1 p2] > 0 , [x2 q4 p1 p2] > 0
+107 | p0 p1 p3 q1 q2 x1 | + p0 (p1 q2 x1) ; + p1 (p0 q1 x1) ; + q2 (p3 q4 x1) | [x1 q1 q2 p0] > 0 , [x1 q1 q2 p1] > 0 , [x1 q1 q2 p3] > 0 , [x1 q1 p0 p3] > 0 , [x1 q1 p1 p3] < 0 , [x1 q2 p1 p3] < 0 , [x1 p0 p1 p3] > 0
+108 | p2 q2 q3 q4 x1 x2 | + q2 (p2 q4 x2) ; + q4 (p2 q3 x1) ; - x1 (p0 q2 x2) | [x1 x2 q3 p2] > 0 , [x1 x2 q4 p2] > 0 , [x1 q2 q3 p2] < 0 , [x2 q2 q3 q4] > 0 , [x2 q2 q3 p2] < 0 , [x2 q2 q4 p2] > 0 , [x2 q3 q4 p2] > 0
+109 | p1 p3 q3 q4 x1 x2 | + p1 (p3 q4 x1) ; - p3 (p1 q3 x2) ; - q3 (p3 q4 x1) | [x1 x2 q3 q4] > 0 , [x1 x2 q3 p1] > 0 , [x1 x2 q4 p1] > 0 , [x1 x2 q4 p3] > 0 , [x1 q3 q4 p3] < 0 , [x1 q4 p1 p3] > 0 , [x2 q3 q4 p1] < 0
+110 | p2 p3 q3 q4 x1 x2 | - p2 (p3 q4 x1) ; + p3 (p1 q3 x2) ; - q4 (p2 q3 x1) | [x1 x2 q3 q4] > 0 , [x1 x2 q3 p2] < 0 , [x1 x2 q3 p3] < 0 , [x1 x2 q4 p3] < 0 , [x1 q3 q4 p3] > 0 , [x1 q3 p2 p3] > 0 , [x2 q3 q4 p2] > 0
+111 | p1 p2 q2 q3 x1 x2 | + p1 (p2 q3 x1) ; - q2 (p2 q4 x2) ; + q3 (p1 q2 x1) | [x1 x2 q2 p1] > 0 , [x1 x2 q2 p2] > 0 , [x1 x2 q3 p2] > 0 , [x1 x2 p1 p2] < 0 , [x1 q2 q3 p2] < 0 , [x1 q2 p1 p2] < 0 , [x2 q3 p1 p2] < 0
+112 | p1 q2 q3 q4 x1 x2 | - q2 (p1 q3 x2) ; + q3 (p3 q4 x1) ; - q4 (p1 q2 x1) | [x1 x2 q2 q4] > 0 , [x1 x2 q2 p1] > 0 , [x1 x2 q3 p1] > 0 , [x1 x2 q4 p1] > 0 , [x1 q2 q3 p1] > 0 , [x1 q2 q4 p1] < 0 , [x2 q3 q4 p1] < 0
+113 | p0 p2 q2 q4 x1 x2 | + p0 (p3 q4 x1) ; - p2 (p0 q2 x2) ; + x1 (p2 q4 x2) | [x1 x2 q2 q4] > 0 , [x1 x2 q2 p0] > 0 , [x1 x2 q4 p2] > 0 , [x1 q2 q4 p2] < 0 , [x2 q2 q4 p0] < 0 , [x2 q2 q4 p2] < 0 , [x2 q4 p0 p2] < 0
+114 | p0 p1 q2 q4 x1 x2 | + p0 (p3 q4 x1) ; - p1 (p0 q2 x2) ; - q4 (p1 q2 x1) | [x1 x2 q2 q4] > 0 , [x1 x2 q2 p0] > 0 , [x1 x2 q2 p1] > 0 , [x1 x2 q4 p1] > 0 , [x1 q2 q4 p1] < 0 , [x1 q2 p0 p1] > 0 , [x2 q2 q4 p0] < 0
+115 | p0 p1 q1 q3 x1 x2 | - p1 (p0 q1 x1) ; - q1 (p1 q3 x2) ; + x2 (p2 q3 x1) | [x1 x2 q1 p0] > 0 , [x1 x2 q3 p0] > 0 , [x1 x2 q3 p1] > 0 , [x1 q1 q3 p0] > 0 , [x1 q1 q3 p1] < 0 , [x1 q3 p0 p1] < 0 , [x2 q3 p0 p1] < 0
+116 | p0 p1 q1 q2 x1 x2 | - q1 (p1 q3 x2) ; + q2 (p0 q1 x1) ; + x2 (p1 q2 x1) | [x1 x2 q1 p0] > 0 , [x1 x2 q2 p1] > 0 , [x1 x2 p0 p1] < 0 , [x1 q1 q2 p1] < 0 , [x1 q1 p0 p1] < 0 , [x1 q2 p0 p1] < 0 , [x2 q2 p0 p1] < 0
+117 | p0 p1 q1 q3 x1 x2 | + p0 (p2 q3 x1) ; - p1 (p0 q1 x1) ; - q1 (p1 q3 x2) | [x1 x2 q1 q3] > 0 , [x1 x2 q1 p0] > 0 , [x1 x2 q3 p0] > 0 , [x1 x2 q3 p1] > 0 , [x1 q1 q3 p0] > 0 , [x1 q1 q3 p1] < 0 , [x2 q3 p0 p1] < 0
+118 | p1 p2 p3 q3 x0 x2 | - p1 (p3 q3 x0) ; + p3 (p1 q3 x2) ; - x0 (p2 q4 x2) | [x0 x2 q3 p1] > 0 , [x0 x2 q3 p2] > 0 , [x0 x2 q3 p3] > 0 , [x0 q3 p2 p3] > 0 , [x2 q3 p1 p2] > 0 , [x2 q3 p2 p3] > 0 , [x2 p1 p2 p3] < 0
+119 | p1 p2 p3 q3 x0 x2 | - p1 (p3 q3 x0) ; + p3 (p1 q3 x2) ; - x2 (p2 q2 x0) | [x0 x2 q3 p1] > 0 , [x0 x2 q3 p2] > 0 , [x0 x2 q3 p3] > 0 , [x0 q3 p1 p2] > 0 , [x0 q3 p2 p3] > 0 , [x0 p1 p2 p3] < 0 , [x2 q3 p1 p2] > 0
+120 | p2 q2 q3 q4 x0 x2 | + q2 (p2 q4 x2) ; - q4 (p2 q2 x0) ; + x0 (p2 q3 x1) | [x0 x2 q2 p2] > 0 , [x0 x2 q3 p2] > 0 , [x0 x2 q4 p2] > 0 , [x0 q2 q3 p2] > 0 , [x2 q2 q3 p2] > 0 , [x2 q3 q4 p2] > 0 , [q2 q3 q4 p2] < 0
+121 | p2 q2 q3 q4 x0 x2 | + q2 (p2 q4 x2) ; - q4 (p2 q2 x0) ; + x2 (p2 q3 x1) | [x0 x2 q2 p2] > 0 , [x0 x2 q3 p2] > 0 , [x0 x2 q4 p2] > 0 , [x0 q2 q3 p2] > 0 , [x0 q3 q4 p2] > 0 , [x2 q3 q4 p2] > 0 , [q2 q3 q4 p2] < 0
+122 | p2 q2 q3 q4 x0 x2 | + q2 (p2 q4 x2) ; - q4 (p2 q2 x0) ; + x0 (p1 q3 x2) | [x0 x2 q2 p2] > 0 , [x0 x2 q3 p2] > 0 , [x0 x2 q4 p2] > 0 , [x0 q2 q3 p2] > 0 , [x2 q2 q3 q4] < 0 , [x2 q2 q3 p2] > 0 , [x2 q3 q4 p2] > 0
+123 | p2 q2 q3 q4 x0 x2 | + q2 (p2 q4 x2) ; - q4 (p2 q2 x0) ; + x2 (p3 q3 x0) | [x0 x2 q2 p2] > 0 , [x0 x2 q3 p2] > 0 , [x0 x2 q4 p2] > 0 , [x0 q2 q3 q4] < 0 , [x0 q2 q3 p2] > 0 , [x0 q3 q4 p2] > 0 , [x2 q3 q4 p2] > 0
+124 | p0 p1 p2 q2 x0 x2 | - p0 (p2 q2 x0) ; + p2 (p0 q2 x2) ; - x0 (p1 q3 x2) | [x0 x2 q2 p0] > 0 , [x0 x2 q2 p1] > 0 , [x0 x2 q2 p2] > 0 , [x0 q2 p1 p2] > 0 , [x2 q2 p0 p1] > 0 , [x2 q2 p1 p2] > 0 , [x2 p0 p1 p2] < 0
+125 | p0 p1 p2 q2 x0 x2 | - p0 (p2 q2 x0) ; + p2 (p0 q2 x2) ; - x2 (p1 q1 x0) | [x0 x2 q2 p0] > 0 , [x0 x2 q2 p1] > 0 , [x0 x2 q2 p2] > 0 , [x0 q2 p0 p1] > 0 , [x0 q2 p1 p2] > 0 , [x0 p0 p1 p2] < 0 , [x2 q2 p0 p1] > 0
+126 | p1 q1 q2 q3 x0 x2 | + q1 (p1 q3 x2) ; - q3 (p1 q1 x0) ; + x0 (p0 q2 x2) | [x0 x2 q1 p1] > 0 , [x0 x2 q2 p1] > 0 , [x0 x2 q3 p1] > 0 , [x0 q1 q2 p1] > 0 , [x2 q1 q2 q3] < 0 , [x2 q1 q2 p1] > 0 , [x2 q2 q3 p1] > 0
+127 | p1 q1 q2 q3 x0 x2 | + q1 (p1 q3 x2) ; - q3 (p1 q1 x0) ; + x2 (p2 q2 x0) | [x0 x2 q1 p1] > 0 , [x0 x2 q2 p1] > 0 , [x0 x2 q3 p1] > 0 , [x0 q1 q2 q3] < 0 , [x0 q1 q2 p1] > 0 , [x0 q2 q3 p1] > 0 , [x2 q2 q3 p1] > 0
+128 | p0 p1 q1 q2 x0 x2 | - p0 (p1 q1 x0) ; + p1 (p0 q2 x2) ; + q1 (p0 q2 x2) | [x0 x2 q1 q2] > 0 , [x0 x2 q1 p1] > 0 , [x0 x2 q2 p0] > 0 , [x0 x2 q2 p1] > 0 , [x0 q1 q2 p1] > 0 , [x2 q1 q2 p0] > 0 , [x2 q2 p0 p1] > 0
+129 | p2 p3 q3 q4 x0 x1 | - p3 (p2 q3 x1) ; - q3 (p3 q4 x1) ; + q4 (p2 q2 x0) | [x0 x1 q3 p2] > 0 , [x0 x1 q4 p2] > 0 , [x0 x1 q4 p3] > 0 , [x0 x1 p2 p3] > 0 , [x0 q3 p2 p3] < 0 , [x1 q3 q4 p2] < 0 , [x1 q4 p2 p3] < 0
+130 | p1 p2 p3 q3 x0 x1 | + p2 (p1 q1 x0) ; - p3 (p2 q3 x1) ; - x1 (p3 q3 x0) | [x0 x1 q3 p1] > 0 , [x0 x1 q3 p2] > 0 , [x0 x1 p1 p3] > 0 , [x0 q3 p1 p2] < 0 , [x0 q3 p1 p3] < 0 , [x0 q3 p2 p3] > 0 , [x1 q3 p1 p2] < 0
+131 | p1 p2 p3 q3 x0 x1 | - p2 (p3 q3 x0) ; - p3 (p2 q3 x1) ; + x1 (p1 q1 x0) | [x0 x1 q3 p1] > 0 , [x0 x1 q3 p2] > 0 , [x0 x1 q3 p3] > 0 , [x0 q3 p1 p2] < 0 , [x0 q3 p1 p3] > 0 , [x0 p1 p2 p3] > 0 , [x1 q3 p1 p2] < 0
+132 | p1 p3 q2 q3 x0 x1 | + p1 (p3 q3 x0) ; - q3 (p3 q4 x1) ; - x0 (p1 q2 x1) | [x0 x1 q2 p3] > 0 , [x0 x1 q3 p3] > 0 , [x0 x1 p1 p3] < 0 , [x0 q2 q3 p3] < 0 , [x1 q2 q3 p1] < 0 , [x1 q2 q3 p3] < 0 , [x1 q2 p1 p3] < 0
+133 | p2 p3 q2 q4 x0 x1 | + p2 (p3 q4 x1) ; - q2 (p3 q4 x1) ; + q4 (p2 q2 x0) | [x0 x1 q2 p2] > 0 , [x0 x1 q2 p3] > 0 , [x0 x1 q4 p3] > 0 , [x0 x1 p2 p3] < 0 , [x0 q2 p2 p3] < 0 , [x1 q2 q4 p3] > 0 , [x1 q4 p2 p3] < 0
+134 | p2 p3 q2 q4 x0 x1 | + p2 (p3 q4 x1) ; + q4 (p2 q2 x0) ; - x0 (p1 q2 x1) | [x0 x1 q2 p2] > 0 , [x0 x1 q2 p3] > 0 , [x0 x1 q4 p3] > 0 , [x0 q2 p2 p3] < 0 , [x1 q2 q4 p2] < 0 , [x1 q2 q4 p3] > 0 , [x1 q2 p2 p3] < 0
+135 | p1 p2 p3 q2 x0 x1 | + p1 (p2 q2 x0) ; - p2 (p3 q4 x1) ; - x0 (p1 q2 x1) | [x0 x1 q2 p2] > 0 , [x0 x1 q2 p3] > 0 , [x0 x1 p1 p3] < 0 , [x0 q2 p2 p3] < 0 , [x1 q2 p1 p2] > 0 , [x1 q2 p1 p3] < 0 , [x1 q2 p2 p3] < 0
+136 | p2 p3 q2 q4 x0 x1 | - p2 (p3 q4 x1) ; + p3 (p1 q2 x1) ; - q4 (p2 q2 x0) | [x0 x1 q2 q4] > 0 , [x0 x1 q2 p2] < 0 , [x0 x1 q2 p3] < 0 , [x0 x1 q4 p3] < 0 , [x0 q2 p2 p3] > 0 , [x1 q2 q4 p2] > 0 , [x1 q2 q4 p3] < 0
+137 | p1 p2 q2 q3 x0 x1 | + p1 (p3 q3 x0) ; - p2 (p1 q2 x1) ; - q2 (p2 q3 x1) | [x0 x1 q2 q3] > 0 , [x0 x1 q2 p1] > 0 , [x0 x1 q3 p1] > 0 , [x0 x1 q3 p2] > 0 , [x0 q2 q3 p2] < 0 , [x1 q2 q3 p1] < 0 , [x1 q3 p1 p2] < 0
+138 | p1 q1 q2 q3 x0 x1 | - q1 (p1 q2 x1) ; - q2 (p1 q1 x0) ; - x1 (p3 q3 x0) | [x0 x1 q1 p1] > 0 , [x0 x1 q2 p1] > 0 , [x0 x1 q3 p1] > 0 , [x0 q1 q2 q3] > 0 , [x0 q1 q3 p1] > 0 , [x0 q2 q3 p1] < 0 , [x1 q2 q3 p1] < 0
+139 | p1 p2 q1 q2 x0 x1 | - p2 (p1 q1 x0) ; - q1 (p2 q2 x0) ; + q2 (p1 q1 x0) | [x0 x1 q1 p1] > 0 , [x0 x1 q2 p1] > 0 , [x0 x1 q2 p2] > 0 , [x0 x1 p1 p2] > 0 , [x0 q1 q2 p1] > 0 , [x0 q1 p1 p2] < 0 , [x0 q2 p1 p2] > 0
+140 | p0 p2 q1 q2 x0 x1 | + p0 (p2 q2 x0) ; + q2 (p0 q1 x1) ; + x0 (p2 q3 x1) | [x0 x1 q1 p0] > 0 , [x0 x1 q1 p2] > 0 , [x0 x1 q2 p2] > 0 , [x0 q1 q2 p2] < 0 , [x1 q1 q2 p2] < 0 , [x1 q1 p0 p2] > 0 , [x1 q2 p0 p2] < 0
+141 | p1 q1 q2 q3 x0 x1 | - q1 (p1 q2 x1) ; + q2 (p3 q3 x0) ; + x1 (p1 q1 x0) | [x0 x1 q1 q3] > 0 , [x0 x1 q2 p1] > 0 , [x0 x1 q3 p1] > 0 , [x0 q1 q2 p1] > 0 , [x0 q1 q3 p1] < 0 , [x0 q2 q3 p1] < 0 , [x1 q2 q3 p1] < 0
+142 | p0 p2 q1 q3 x0 x1 | + p0 (p3 q3 x0) ; - p2 (p0 q1 x1) ; - q1 (p2 q3 x1) | [x0 x1 q1 q3] > 0 , [x0 x1 q1 p0] > 0 , [x0 x1 q3 p0] > 0 , [x0 x1 q3 p2] > 0 , [x0 q1 q3 p2] < 0 , [x1 q1 q3 p0] < 0 , [x1 q3 p0 p2] < 0
+143 | p0 p1 q1 q2 x0 x1 | + p0 (p2 q2 x0) ; - p1 (p0 q1 x1) ; - q1 (p1 q2 x1) | [x0 x1 q1 q2] > 0 , [x0 x1 q1 p0] > 0 , [x0 x1 q2 p0] > 0 , [x0 x1 q2 p1] > 0 , [x0 q1 q2 p1] < 0 , [x1 q1 q2 p0] < 0 , [x1 q2 p0 p1] < 0
+144 | p0 p1 q1 q2 x0 x1 | - p0 (p2 q2 x0) ; + p1 (p0 q1 x1) ; + q1 (p1 q2 x1) | [x0 x1 q1 q2] < 0 , [x0 x1 q1 p0] < 0 , [x0 x1 q2 p0] < 0 , [x0 x1 q2 p1] < 0 , [x0 q1 q2 p1] > 0 , [x1 q1 q2 p0] > 0 , [x1 q2 p0 p1] > 0
+145 | p0 p2 q1 q3 x0 x1 | - p0 (p3 q3 x0) ; + p2 (p0 q1 x1) ; - x0 (p2 q3 x1) | [x0 x1 q1 q3] < 0 , [x0 x1 q1 p0] < 0 , [x0 x1 q3 p2] < 0 , [x0 q1 q3 p2] > 0 , [x1 q1 q3 p0] > 0 , [x1 q1 q3 p2] > 0 , [x1 q3 p0 p2] > 0
+146 | p0 p2 q1 q2 x0 x1 | - p0 (p2 q2 x0) ; - q2 (p0 q1 x1) ; - x0 (p2 q3 x1) | [x0 x1 q1 p0] < 0 , [x0 x1 q1 p2] < 0 , [x0 x1 q2 p2] < 0 , [x0 q1 q2 p2] > 0 , [x1 q1 q2 p2] > 0 , [x1 q1 p0 p2] < 0 , [x1 q2 p0 p2] > 0
+147 | p1 p3 q2 q4 x0 x1 | + p3 (p1 q2 x1) ; + q2 (p3 q4 x1) ; - q4 (p1 q1 x0) | [x0 x1 q2 p1] < 0 , [x0 x1 q4 p1] < 0 , [x0 x1 q4 p3] < 0 , [x0 x1 p1 p3] < 0 , [x0 q2 p1 p3] > 0 , [x1 q2 q4 p1] > 0 , [x1 q4 p1 p3] > 0
+148 | p1 p2 p3 q3 x0 x1 | + p2 (p3 q3 x0) ; + p3 (p2 q3 x1) ; - x1 (p1 q1 x0) | [x0 x1 q3 p1] < 0 , [x0 x1 q3 p2] < 0 , [x0 x1 q3 p3] < 0 , [x0 q3 p1 p2] > 0 , [x0 q3 p1 p3] < 0 , [x0 p1 p2 p3] < 0 , [x1 q3 p1 p2] > 0
+149 | p1 p2 p3 q3 x0 x1 | + p1 (p3 q3 x0) ; - p2 (p1 q1 x0) ; + p3 (p2 q3 x1) | [x0 x1 q3 p1] < 0 , [x0 x1 q3 p2] < 0 , [x0 x1 q3 p3] < 0 , [x0 x1 p1 p3] < 0 , [x0 q3 p1 p3] > 0 , [x0 q3 p2 p3] < 0 , [x1 q3 p1 p2] > 0
+150 | p2 p3 q3 q4 x0 x1 | + p3 (p2 q3 x1) ; + q3 (p3 q4 x1) ; - q4 (p2 q2 x0) | [x0 x1 q3 p2] < 0 , [x0 x1 q4 p2] < 0 , [x0 x1 q4 p3] < 0 , [x0 x1 p2 p3] < 0 , [x0 q3 p2 p3] > 0 , [x1 q3 q4 p2] > 0 , [x1 q4 p2 p3] > 0
+151 | p1 q1 q2 q3 x0 x2 | - q1 (p1 q3 x2) ; + q3 (p1 q1 x0) ; - x2 (p2 q2 x0) | [x0 x2 q1 p1] < 0 , [x0 x2 q2 p1] < 0 , [x0 x2 q3 p1] < 0 , [x0 q1 q2 q3] > 0 , [x0 q1 q2 p1] < 0 , [x0 q2 q3 p1] < 0 , [x2 q2 q3 p1] < 0
+152 | p1 q1 q2 q3 x0 x2 | - q1 (p1 q3 x2) ; + q3 (p1 q1 x0) ; - x0 (p0 q2 x2) | [x0 x2 q1 p1] < 0 , [x0 x2 q2 p1] < 0 , [x0 x2 q3 p1] < 0 , [x0 q1 q2 p1] < 0 , [x2 q1 q2 q3] > 0 , [x2 q1 q2 p1] < 0 , [x2 q2 q3 p1] < 0
+153 | p0 p1 p2 q2 x0 x2 | + p0 (p2 q2 x0) ; - p2 (p0 q2 x2) ; + x0 (p1 q3 x2) | [x0 x2 q2 p0] < 0 , [x0 x2 q2 p1] < 0 , [x0 x2 q2 p2] < 0 , [x0 q2 p1 p2] < 0 , [x2 q2 p0 p1] < 0 , [x2 q2 p1 p2] < 0 , [x2 p0 p1 p2] > 0
+154 | p2 q2 q3 q4 x0 x2 | - q2 (p2 q4 x2) ; + q4 (p2 q2 x0) ; - x2 (p3 q3 x0) | [x0 x2 q2 p2] < 0 , [x0 x2 q3 p2] < 0 , [x0 x2 q4 p2] < 0 , [x0 q2 q3 q4] > 0 , [x0 q2 q3 p2] < 0 , [x0 q3 q4 p2] < 0 , [x2 q3 q4 p2] < 0
+155 | p1 p2 p3 q3 x0 x2 | + p1 (p3 q3 x0) ; - p3 (p1 q3 x2) ; + x2 (p2 q2 x0) | [x0 x2 q3 p1] < 0 , [x0 x2 q3 p2] < 0 , [x0 x2 q3 p3] < 0 , [x0 q3 p1 p2] < 0 , [x0 q3 p2 p3] < 0 , [x0 p1 p2 p3] > 0 , [x2 q3 p1 p2] < 0
+156 | p1 p2 p3 q3 x0 x2 | + p1 (p3 q3 x0) ; - p3 (p1 q3 x2) ; + x0 (p2 q4 x2) | [x0 x2 q3 p1] < 0 , [x0 x2 q3 p2] < 0 , [x0 x2 q3 p3] < 0 , [x0 q3 p2 p3] < 0 , [x2 q3 p1 p2] < 0 , [x2 q3 p2 p3] < 0 , [x2 p1 p2 p3] > 0
+157 | p0 p1 q1 q3 x1 x2 | - p0 (p2 q3 x1) ; + p1 (p0 q1 x1) ; + q1 (p1 q3 x2) | [x1 x2 q1 q3] < 0 , [x1 x2 q1 p0] < 0 , [x1 x2 q3 p0] < 0 , [x1 x2 q3 p1] < 0 , [x1 q1 q3 p0] < 0 , [x1 q1 q3 p1] > 0 , [x2 q3 p0 p1] > 0
+158 | p0 p1 q1 q3 x1 x2 | + p1 (p0 q1 x1) ; + q1 (p1 q3 x2) ; - x2 (p2 q3 x1) | [x1 x2 q1 p0] < 0 , [x1 x2 q3 p0] < 0 , [x1 x2 q3 p1] < 0 , [x1 q1 q3 p0] < 0 , [x1 q1 q3 p1] > 0 , [x1 q3 p0 p1] > 0 , [x2 q3 p0 p1] > 0
+159 | p0 p2 q2 q3 x1 x2 | + p0 (p2 q3 x1) ; - p2 (p0 q2 x2) ; + q3 (p0 q2 x2) | [x1 x2 q2 q3] < 0 , [x1 x2 q2 p0] > 0 , [x1 x2 q2 p2] > 0 , [x1 x2 q3 p2] > 0 , [x1 q2 q3 p2] < 0 , [x2 q2 q3 p0] < 0 , [x2 q2 p0 p2] > 0
+160 | p0 p1 p2 q2 x1 x2 | - p0 (p1 q2 x1) ; - p1 (p0 q2 x2) ; - x1 (p2 q4 x2) | [x1 x2 q2 p0] < 0 , [x1 x2 q2 p1] < 0 , [x1 x2 q2 p2] < 0 , [x1 q2 p1 p2] > 0 , [x2 q2 p0 p2] < 0 , [x2 q2 p1 p2] > 0 , [x2 p0 p1 p2] < 0
+161 | p1 p2 q2 q3 x1 x2 | - p1 (p2 q3 x1) ; + q2 (p2 q4 x2) ; - q3 (p1 q2 x1) | [x1 x2 q2 p1] < 0 , [x1 x2 q2 p2] < 0 , [x1 x2 q3 p2] < 0 , [x1 x2 p1 p2] > 0 , [x1 q2 q3 p2] > 0 , [x1 q2 p1 p2] > 0 , [x2 q3 p1 p2] > 0
+162 | p2 q2 q3 q4 x1 x2 | - q3 (p2 q4 x2) ; - q4 (p2 q3 x1) ; + x1 (p0 q2 x2) | [x1 x2 q2 p2] < 0 , [x1 x2 q3 p2] < 0 , [x1 x2 q4 p2] < 0 , [x1 q2 q3 p2] > 0 , [x2 q2 q3 q4] < 0 , [x2 q2 q3 p2] > 0 , [x2 q2 q4 p2] < 0
+163 | p2 p3 q3 q4 x1 x2 | + p2 (p3 q4 x1) ; - p3 (p1 q3 x2) ; + q4 (p2 q3 x1) | [x1 x2 q3 q4] < 0 , [x1 x2 q3 p2] > 0 , [x1 x2 q3 p3] > 0 , [x1 x2 q4 p3] > 0 , [x1 q3 q4 p3] < 0 , [x1 q3 p2 p3] < 0 , [x2 q3 q4 p2] < 0
+164 | p0 p1 p2 q1 q2 x2 | + p0 (p1 q1 x0) ; + q1 (p0 q2 x2) ; + x2 (p2 q2 x0) | [x2 q1 q2 p1] > 0 , [x2 q1 p1 p2] > 0 , [x2 q2 p0 p1] < 0 , [x2 q2 p0 p2] > 0 , [x2 q2 p1 p2] > 0 , [q1 q2 p0 p2] < 0 , [q1 q2 p1 p2] > 0 , [q2 p0 p1 p2] > 0
+165 | p1 p2 p3 q4 x1 x2 | - p1 (p3 q4 x1) ; + p3 (p1 q3 x2) ; - x2 (p2 q3 x1) | [x1 x2 q4 p1] > 0 , [x1 x2 q4 p2] > 0 , [x1 x2 q4 p3] > 0 , [x1 x2 p1 p2] > 0 , [x1 q4 p1 p2] > 0 , [x1 q4 p2 p3] > 0 , [x1 p1 p2 p3] < 0 , [x2 q4 p1 p2] > 0
+166 | p1 p2 p3 q3 x1 x2 | + p2 (p1 q3 x2) ; - p3 (p2 q3 x1) ; - q3 (p3 q4 x1) | [x1 x2 q3 p1] > 0 , [x1 x2 q3 p2] > 0 , [x1 x2 p1 p2] > 0 , [x1 x2 p1 p3] > 0 , [x1 x2 p2 p3] < 0 , [x1 q3 p1 p2] > 0 , [x1 p1 p2 p3] > 0 , [x2 q3 p1 p3] > 0
+167 | p0 p1 p2 q3 x1 x2 | - p0 (p2 q3 x1) ; + p2 (p0 q2 x2) ; + q3 (p1 q2 x1) | [x1 x2 q3 p0] > 0 , [x1 x2 q3 p1] > 0 , [x1 x2 q3 p2] > 0 , [x1 x2 p0 p1] > 0 , [x1 x2 p1 p2] > 0 , [x1 q3 p1 p2] > 0 , [x1 p0 p1 p2] < 0 , [x2 q3 p0 p1] > 0
+168 | p0 p1 p2 q2 x1 x2 | + p0 (p1 q2 x1) ; - p1 (p2 q4 x2) ; + q2 (p0 q1 x1) | [x1 x2 q2 p1] > 0 , [x1 x2 q2 p2] > 0 , [x1 x2 p0 p1] > 0 , [x1 x2 p0 p2] < 0 , [x1 x2 p1 p2] < 0 , [x1 q2 p1 p2] < 0 , [x1 p0 p1 p2] < 0 , [x2 q2 p0 p2] < 0
+169 | p0 p1 p2 q2 x1 x2 | - p0 (p2 q3 x1) ; + p2 (p0 q2 x2) ; - x1 (p1 q3 x2) | [x1 x2 q2 p0] > 0 , [x1 x2 q2 p1] > 0 , [x1 x2 q2 p2] > 0 , [x1 x2 p1 p2] < 0 , [x1 q2 p1 p2] > 0 , [x2 q2 p0 p1] > 0 , [x2 q2 p1 p2] > 0 , [x2 p0 p1 p2] < 0
+170 | p0 p1 p2 q2 x1 x2 | + p0 (p1 q2 x1) ; + p2 (p0 q2 x2) ; + q2 (p2 q4 x2) | [x1 x2 q2 p0] > 0 , [x1 x2 q2 p1] > 0 , [x1 x2 p0 p1] < 0 , [x1 x2 p0 p2] < 0 , [x1 x2 p1 p2] > 0 , [x1 q2 p1 p2] < 0 , [x2 q2 p0 p1] > 0 , [x2 p0 p1 p2] > 0
+171 | p1 q2 q3 q4 x1 x2 | - p1 (p3 q4 x1) ; + q2 (p1 q3 x2) ; + q3 (p1 q2 x1) | [x1 x2 q2 q4] > 0 , [x1 x2 q2 p1] < 0 , [x1 x2 q3 q4] < 0 , [x1 x2 q3 p1] < 0 , [x1 x2 q4 p1] < 0 , [x1 q2 q3 q4] > 0 , [x1 q2 q4 p1] < 0 , [x2 q3 q4 p1] > 0
+172 | p1 q2 q3 q4 x1 x2 | + p1 (p2 q3 x1) ; + q2 (p2 q4 x2) ; - q4 (p1 q2 x1) | [x1 x2 q2 q3] > 0 , [x1 x2 q2 p1] > 0 , [x1 x2 q3 q4] > 0 , [x1 x2 q3 p1] > 0 , [x1 x2 q4 p1] > 0 , [x1 q2 q3 q4] < 0 , [x1 q2 q3 p1] > 0 , [x2 q3 q4 p1] > 0
+173 | p3 q2 q3 q4 x1 x2 | + p3 (p0 q2 x2) ; + q3 (p3 q4 x1) ; + q4 (p2 q3 x1) | [x1 x2 q2 q3] > 0 , [x1 x2 q2 q4] < 0 , [x1 x2 q2 p3] > 0 , [x1 x2 q3 p3] > 0 , [x1 x2 q4 p3] > 0 , [x1 q2 q3 p3] < 0 , [x1 q2 q4 p3] < 0 , [x2 q2 q3 q4] > 0
+174 | p2 q2 q3 q4 x1 x2 | + p2 (p0 q2 x2) ; + q2 (p2 q4 x2) ; + q4 (p2 q3 x1) | [x1 x2 q2 q3] > 0 , [x1 x2 q2 q4] < 0 , [x1 x2 q3 q4] < 0 , [x1 x2 q3 p2] > 0 , [x1 x2 q4 p2] > 0 , [x1 q2 q3 p2] < 0 , [x2 q2 q3 q4] > 0 , [x2 q3 q4 p2] > 0
+175 | p3 q2 q3 q4 x1 x2 | + p3 (p1 q3 x2) ; - q2 (p3 q4 x1) ; + q4 (p1 q2 x1) | [x1 x2 q2 q3] > 0 , [x1 x2 q2 p3] < 0 , [x1 x2 q3 q4] > 0 , [x1 x2 q3 p3] < 0 , [x1 x2 q4 p3] < 0 , [x1 q2 q3 p3] < 0 , [x1 q3 q4 p3] > 0 , [x2 q2 q3 q4] > 0
+176 | p2 p3 q2 q3 x1 x2 | + p2 (p0 q2 x2) ; - q2 (p2 q3 x1) ; + q3 (p3 q4 x1) | [x1 x2 q2 q3] > 0 , [x1 x2 q2 p3] < 0 , [x1 x2 q3 p2] < 0 , [x1 x2 q3 p3] < 0 , [x1 x2 p2 p3] > 0 , [x1 q2 p2 p3] < 0 , [x1 q3 p2 p3] > 0 , [x2 q2 q3 p3] > 0
+177 | p0 q1 q2 q3 x1 x2 | + q1 (p1 q3 x2) ; - q3 (p0 q1 x1) ; + x2 (p1 q2 x1) | [x1 x2 q1 p0] > 0 , [x1 x2 q2 q3] > 0 , [x1 x2 q2 p0] > 0 , [x1 x2 q3 p0] > 0 , [x1 q1 q2 q3] < 0 , [x1 q1 q2 p0] > 0 , [x1 q2 q3 p0] > 0 , [x2 q2 q3 p0] > 0
+178 | p0 p1 p2 q1 x1 x2 | - p0 (p2 q3 x1) ; + p2 (p0 q1 x1) ; - q1 (p1 q3 x2) | [x1 x2 q1 p0] > 0 , [x1 x2 q1 p1] > 0 , [x1 x2 q1 p2] > 0 , [x1 x2 p0 p1] < 0 , [x1 x2 p1 p2] < 0 , [x1 q1 p0 p1] < 0 , [x1 q1 p1 p2] > 0 , [x2 p0 p1 p2] < 0
+179 | p0 p1 p2 q1 x1 x2 | + p0 (p1 q2 x1) ; + p1 (p0 q1 x1) ; + q1 (p2 q4 x2) | [x1 x2 q1 p0] > 0 , [x1 x2 q1 p1] > 0 , [x1 x2 q1 p2] > 0 , [x1 x2 p0 p2] < 0 , [x1 x2 p1 p2] > 0 , [x1 q1 p0 p2] < 0 , [x1 q1 p1 p2] < 0 , [x2 p0 p1 p2] > 0
+180 | p1 q1 q2 q3 x1 x2 | + p1 (p0 q2 x2) ; - q1 (p1 q3 x2) ; + q3 (p0 q1 x1) | [x1 x2 q1 q2] > 0 , [x1 x2 q1 p1] < 0 , [x1 x2 q2 q3] > 0 , [x1 x2 q2 p1] < 0 , [x1 x2 q3 p1] < 0 , [x1 q1 q2 p1] < 0 , [x2 q1 q2 q3] > 0 , [x2 q2 q3 p1] < 0
+181 | p1 p2 q2 q4 x0 x2 | + p1 (p2 q4 x2) ; + q4 (p1 q1 x0) ; - x0 (p2 q4 x2) | [x0 x2 q2 p1] > 0 , [x0 x2 q2 p2] > 0 , [x0 x2 q4 p2] > 0 , [x0 x2 p1 p2] > 0 , [x0 q2 p1 p2] < 0 , [x2 q2 q4 p2] > 0 , [x2 q2 p1 p2] < 0 , [x2 q4 p1 p2] > 0
+182 | p1 p2 p3 q4 x0 x1 | + p1 (p2 q3 x1) ; - q4 (p1 q1 x0) ; - x0 (p3 q4 x1) | [x0 x1 q4 p2] > 0 , [x0 x1 p1 p2] < 0 , [x0 x1 p1 p3] > 0 , [x0 x1 p2 p3] > 0 , [x0 p1 p2 p3] > 0 , [x1 q4 p1 p3] < 0 , [x1 q4 p2 p3] > 0 , [x1 p1 p2 p3] > 0
+183 | p1 p2 p3 q4 x0 x1 | - p1 (p3 q4 x1) ; + p3 (p1 q1 x0) ; + q4 (p2 q3 x1) | [x0 x1 q4 p1] > 0 , [x0 x1 q4 p2] > 0 , [x0 x1 q4 p3] > 0 , [x0 x1 p1 p2] > 0 , [x0 x1 p2 p3] > 0 , [x0 q4 p1 p2] < 0 , [x1 q4 p2 p3] < 0 , [x1 p1 p2 p3] > 0
+184 | p1 p2 p3 q4 x0 x1 | - p1 (p3 q4 x1) ; + p3 (p1 q2 x1) ; + q4 (p2 q2 x0) | [x0 x1 q4 p1] > 0 , [x0 x1 q4 p2] > 0 , [x0 x1 q4 p3] > 0 , [x0 x1 p1 p2] > 0 , [x0 x1 p2 p3] > 0 , [x0 p1 p2 p3] < 0 , [x1 q4 p1 p2] > 0 , [x1 q4 p2 p3] < 0
+185 | p1 p2 p3 q3 x0 x1 | - p1 (p3 q3 x0) ; + p3 (p1 q2 x1) ; - x1 (p2 q2 x0) | [x0 x1 q3 p1] > 0 , [x0 x1 q3 p2] > 0 , [x0 x1 q3 p3] > 0 , [x0 x1 p1 p2] > 0 , [x0 q3 p1 p2] > 0 , [x0 q3 p2 p3] > 0 , [x0 p1 p2 p3] < 0 , [x1 q3 p1 p2] > 0
+186 | p1 p2 p3 q2 x0 x1 | + p1 (p2 q2 x0) ; - p2 (p3 q4 x1) ; + q2 (p1 q1 x0) | [x0 x1 q2 p2] > 0 , [x0 x1 q2 p3] > 0 , [x0 x1 p1 p2] > 0 , [x0 x1 p1 p3] < 0 , [x0 x1 p2 p3] < 0 , [x0 q2 p2 p3] < 0 , [x0 p1 p2 p3] < 0 , [x1 q2 p1 p3] < 0
+187 | p1 p2 p3 q2 x0 x1 | - p1 (p3 q3 x0) ; + p2 (p1 q2 x1) ; - q2 (p2 q3 x1) | [x0 x1 q2 p1] > 0 , [x0 x1 q2 p3] > 0 , [x0 x1 p1 p2] < 0 , [x0 x1 p1 p3] < 0 , [x0 x1 p2 p3] < 0 , [x0 q2 p2 p3] > 0 , [x1 q2 p1 p3] > 0 , [x1 p1 p2 p3] < 0
+188 | p1 p2 p3 q2 x0 x1 | + p1 (p2 q2 x0) ; + p2 (p1 q1 x0) ; - q2 (p3 q4 x1) | [x0 x1 q2 p1] > 0 , [x0 x1 q2 p2] > 0 , [x0 x1 q2 p3] > 0 , [x0 x1 p1 p3] > 0 , [x0 x1 p2 p3] < 0 , [x0 q2 p1 p3] < 0 , [x0 q2 p2 p3] < 0 , [x1 p1 p2 p3] < 0
+189 | p0 p1 p2 q2 x0 x1 | - p0 (p2 q2 x0) ; - p2 (p1 q1 x0) ; - q2 (p0 q1 x1) | [x0 x1 q2 p1] > 0 , [x0 x1 q2 p2] > 0 , [x0 x1 p0 p1] < 0 , [x0 x1 p0 p2] > 0 , [x0 x1 p1 p2] > 0 , [x0 q2 p0 p1] > 0 , [x0 q2 p1 p2] > 0 , [x1 p0 p1 p2] < 0
+190 | p1 q2 q3 q4 x0 x1 | + p1 (p3 q3 x0) ; - q3 (p1 q2 x1) ; + x0 (p3 q4 x1) | [x0 x1 q2 q3] > 0 , [x0 x1 q2 q4] > 0 , [x0 x1 q2 p1] > 0 , [x0 x1 q3 q4] > 0 , [x0 q2 q3 q4] < 0 , [x1 q2 q3 q4] < 0 , [x1 q2 q4 p1] < 0 , [x1 q3 q4 p1] > 0
+191 | p3 q2 q3 q4 x0 x1 | + p3 (p2 q3 x1) ; - q2 (p3 q4 x1) ; + q4 (p2 q2 x0) | [x0 x1 q2 q3] > 0 , [x0 x1 q2 p3] < 0 , [x0 x1 q3 q4] > 0 , [x0 x1 q3 p3] < 0 , [x0 x1 q4 p3] < 0 , [x0 q2 q3 p3] < 0 , [x1 q2 q3 q4] > 0 , [x1 q3 q4 p3] < 0
+192 | p1 q1 q2 q3 x0 x1 | + q1 (p2 q3 x1) ; - q3 (p1 q1 x0) ; + x1 (p2 q2 x0) | [x0 x1 q1 p1] > 0 , [x0 x1 q2 q3] > 0 , [x0 x1 q2 p1] > 0 , [x0 x1 q3 p1] > 0 , [x0 q1 q2 q3] < 0 , [x0 q1 q2 p1] > 0 , [x0 q2 q3 p1] > 0 , [x1 q2 q3 p1] > 0
+193 | p0 p1 p2 q1 x0 x1 | - p0 (p2 q2 x0) ; + p1 (p0 q1 x1) ; - q1 (p1 q2 x1) | [x0 x1 q1 p0] > 0 , [x0 x1 q1 p2] > 0 , [x0 x1 p0 p1] < 0 , [x0 x1 p0 p2] < 0 , [x0 x1 p1 p2] < 0 , [x0 q1 p1 p2] > 0 , [x1 q1 p0 p2] > 0 , [x1 p0 p1 p2] < 0
+194 | p1 q1 q2 q3 x0 x1 | - p1 (p3 q3 x0) ; + q1 (p1 q2 x1) ; + q2 (p0 q1 x1) | [x0 x1 q1 q3] > 0 , [x0 x1 q1 p1] < 0 , [x0 x1 q2 q3] < 0 , [x0 x1 q2 p1] < 0 , [x0 x1 q3 p1] < 0 , [x0 q1 q2 q3] > 0 , [x1 q1 q3 p1] > 0 , [x1 q2 q3 p1] > 0
+195 | p0 q1 q2 q3 x0 x1 | + p0 (p2 q2 x0) ; + q1 (p2 q3 x1) ; - q2 (p0 q1 x1) | [x0 x1 q1 q2] > 0 , [x0 x1 q1 q3] > 0 , [x0 x1 q1 p0] > 0 , [x0 x1 q2 q3] > 0 , [x0 x1 q3 p0] > 0 , [x0 q1 q2 q3] < 0 , [x1 q1 q3 p0] < 0 , [x1 q2 q3 p0] > 0
+196 | p1 q1 q2 q3 x0 x1 | + p1 (p0 q1 x1) ; + q1 (p1 q2 x1) ; - q2 (p3 q3 x0) | [x0 x1 q1 q2] > 0 , [x0 x1 q1 q3] < 0 , [x0 x1 q2 q3] < 0 , [x0 x1 q2 p1] < 0 , [x0 x1 q3 p1] < 0 , [x0 q1 q3 p1] > 0 , [x1 q1 q2 q3] > 0 , [x1 q2 q3 p1] > 0
+197 | p2 q1 q2 q3 x0 x1 | + p2 (p1 q2 x1) ; - q1 (p2 q3 x1) ; + q3 (p1 q1 x0) | [x0 x1 q1 q2] > 0 , [x0 x1 q1 p2] < 0 , [x0 x1 q2 q3] > 0 , [x0 x1 q2 p2] < 0 , [x0 x1 q3 p2] < 0 , [x0 q1 q2 p2] < 0 , [x1 q1 q2 q3] > 0 , [x1 q2 q3 p2] < 0
+198 | p3 q1 q2 q3 x0 x1 | - p3 (p2 q2 x0) ; + q1 (p3 q3 x0) ; - q3 (p0 q1 x1) | [x0 x1 q1 q2] < 0 , [x0 x1 q1 p3] > 0 , [x0 x1 q2 q3] < 0 , [x0 x1 q2 p3] > 0 , [x0 x1 q3 p3] > 0 , [x0 q1 q2 q3] > 0 , [x0 q2 q3 p3] < 0 , [x1 q1 q2 p3] < 0
+199 | p1 q1 q2 q3 x0 x1 | - p1 (p0 q1 x1) ; - q1 (p1 q2 x1) ; + q2 (p3 q3 x0) | [x0 x1 q1 q2] < 0 , [x0 x1 q1 q3] > 0 , [x0 x1 q2 q3] > 0 , [x0 x1 q2 p1] > 0 , [x0 x1 q3 p1] > 0 , [x0 q1 q3 p1] < 0 , [x1 q1 q2 q3] < 0 , [x1 q2 q3 p1] < 0
+200 | p0 q1 q2 q3 x0 x1 | - p0 (p2 q2 x0) ; + q2 (p0 q1 x1) ; - x0 (p2 q3 x1) | [x0 x1 q1 q2] < 0 , [x0 x1 q1 q3] < 0 , [x0 x1 q1 p0] < 0 , [x0 x1 q2 q3] < 0 , [x0 q1 q2 q3] > 0 , [x1 q1 q2 q3] > 0 , [x1 q1 q3 p0] > 0 , [x1 q2 q3 p0] < 0
+201 | p1 q1 q2 q3 x0 x1 | + p1 (p3 q3 x0) ; + q1 (p1 q2 x1) ; + q3 (p1 q1 x0) | [x0 x1 q1 q2] < 0 , [x0 x1 q1 q3] < 0 , [x0 x1 q1 p1] < 0 , [x0 x1 q2 q3] > 0 , [x0 x1 q2 p1] < 0 , [x0 q1 q2 q3] < 0 , [x0 q1 q2 p1] < 0 , [x1 q2 q3 p1] > 0
+202 | p0 q1 q2 q3 x0 x1 | + p0 (p3 q3 x0) ; + q1 (p1 q2 x1) ; + q2 (p0 q1 x1) | [x0 x1 q1 q3] < 0 , [x0 x1 q1 p0] < 0 , [x0 x1 q2 q3] > 0 , [x0 x1 q2 p0] < 0 , [x0 x1 q3 p0] < 0 , [x0 q1 q2 q3] < 0 , [x1 q1 q3 p0] > 0 , [x1 q2 q3 p0] > 0
+203 | p0 p1 p3 q1 x0 x1 | + p0 (p3 q3 x0) ; - p1 (p0 q1 x1) ; + x0 (p1 q2 x1) | [x0 x1 q1 p0] < 0 , [x0 x1 q1 p3] < 0 , [x0 x1 p1 p3] > 0 , [x0 q1 p1 p3] < 0 , [x1 q1 p0 p1] < 0 , [x1 q1 p0 p3] < 0 , [x1 q1 p1 p3] < 0 , [x1 p0 p1 p3] > 0
+204 | p1 q1 q2 q3 x0 x1 | - q1 (p2 q3 x1) ; + q3 (p1 q1 x0) ; - x1 (p2 q2 x0) | [x0 x1 q1 p1] < 0 , [x0 x1 q2 q3] < 0 , [x0 x1 q2 p1] < 0 , [x0 x1 q3 p1] < 0 , [x0 q1 q2 q3] > 0 , [x0 q1 q2 p1] < 0 , [x0 q2 q3 p1] < 0 , [x1 q2 q3 p1] < 0
+205 | p3 q2 q3 q4 x0 x1 | + q2 (p3 q4 x1) ; - q4 (p2 q2 x0) ; + x0 (p2 q3 x1) | [x0 x1 q2 q3] < 0 , [x0 x1 q2 p3] > 0 , [x0 x1 q3 p3] > 0 , [x0 x1 q4 p3] > 0 , [x0 q2 q3 p3] > 0 , [x1 q2 q3 q4] < 0 , [x1 q2 q3 p3] > 0 , [x1 q3 q4 p3] > 0
+206 | p1 q2 q3 q4 x0 x1 | - p1 (p3 q3 x0) ; + q3 (p1 q2 x1) ; - x0 (p3 q4 x1) | [x0 x1 q2 q3] < 0 , [x0 x1 q2 q4] < 0 , [x0 x1 q2 p1] < 0 , [x0 x1 q3 q4] < 0 , [x0 q2 q3 q4] > 0 , [x1 q2 q3 q4] > 0 , [x1 q2 q4 p1] > 0 , [x1 q3 q4 p1] < 0
+207 | p0 p1 p2 q2 x0 x1 | + p0 (p2 q2 x0) ; - p2 (p0 q1 x1) ; - q2 (p1 q1 x0) | [x0 x1 q2 p0] < 0 , [x0 x1 q2 p1] < 0 , [x0 x1 q2 p2] < 0 , [x0 x1 p0 p1] < 0 , [x0 x1 p1 p2] < 0 , [x0 q2 p1 p2] < 0 , [x0 p0 p1 p2] > 0 , [x1 q2 p0 p1] < 0
+208 | p1 p2 p3 q2 x0 x1 | + p2 (p3 q4 x1) ; + p3 (p2 q2 x0) ; - q2 (p1 q1 x0) | [x0 x1 q2 p1] < 0 , [x0 x1 q2 p2] < 0 , [x0 x1 q2 p3] < 0 , [x0 x1 p1 p2] < 0 , [x0 x1 p1 p3] > 0 , [x0 q2 p1 p2] < 0 , [x0 p1 p2 p3] > 0 , [x1 q2 p1 p3] > 0
+209 | p1 p2 p3 q2 x0 x1 | + p1 (p3 q3 x0) ; - p2 (p1 q2 x1) ; + x0 (p2 q3 x1) | [x0 x1 q2 p1] < 0 , [x0 x1 q2 p3] < 0 , [x0 x1 p2 p3] > 0 , [x0 q2 p2 p3] < 0 , [x1 q2 p1 p2] < 0 , [x1 q2 p1 p3] < 0 , [x1 q2 p2 p3] < 0 , [x1 p1 p2 p3] > 0
+210 | p1 p3 q2 q3 x0 x1 | + p3 (p1 q2 x1) ; - q2 (p1 q3 x2) ; + q3 (p3 q4 x1) | [x0 x1 q2 p1] < 0 , [x0 x1 q2 p3] < 0 , [x0 x1 q3 p1] < 0 , [x0 x1 p1 p3] > 0 , [x0 q3 p1 p3] > 0 , [x1 q2 q3 p1] > 0 , [x1 q2 p1 p3] > 0 , [x1 q3 p1 p3] < 0
+211 | p1 p2 p3 q2 x0 x1 | + p2 (p3 q4 x1) ; - p3 (p1 q1 x0) ; - x1 (p2 q2 x0) | [x0 x1 q2 p1] < 0 , [x0 x1 q2 p3] < 0 , [x0 x1 p1 p2] < 0 , [x0 x1 p1 p3] > 0 , [x0 q2 p1 p2] > 0 , [x0 q2 p1 p3] > 0 , [x0 q2 p2 p3] > 0 , [x1 q2 p1 p3] > 0
+212 | p1 p2 q2 q4 x0 x1 | + q2 (p2 q4 x2) ; - q4 (p1 q1 x0) ; + x0 (p1 q2 x1) | [x0 x1 q2 p1] < 0 , [x0 x1 q4 p2] < 0 , [x0 x1 p1 p2] < 0 , [x0 q2 p1 p2] > 0 , [x0 q4 p1 p2] < 0 , [x1 q2 q4 p1] > 0 , [x1 q2 p1 p2] > 0 , [x1 q4 p1 p2] > 0
+213 | p1 p2 p3 q3 x0 x1 | + p1 (p3 q3 x0) ; - p3 (p1 q2 x1) ; + x1 (p2 q2 x0) | [x0 x1 q3 p1] < 0 , [x0 x1 q3 p2] < 0 , [x0 x1 q3 p3] < 0 , [x0 x1 p1 p2] < 0 , [x0 q3 p1 p2] < 0 , [x0 q3 p2 p3] < 0 , [x0 p1 p2 p3] > 0 , [x1 q3 p1 p2] < 0
+214 | p1 p2 p3 q4 x0 x1 | + p1 (p3 q4 x1) ; - p3 (p1 q2 x1) ; - q4 (p2 q2 x0) | [x0 x1 q4 p1] < 0 , [x0 x1 q4 p2] < 0 , [x0 x1 q4 p3] < 0 , [x0 x1 p1 p2] < 0 , [x0 x1 p2 p3] < 0 , [x0 p1 p2 p3] > 0 , [x1 q4 p1 p2] < 0 , [x1 q4 p2 p3] > 0
+215 | p1 p2 p3 q4 x0 x1 | - p1 (p2 q3 x1) ; + q4 (p1 q1 x0) ; + x0 (p3 q4 x1) | [x0 x1 q4 p2] < 0 , [x0 x1 p1 p2] > 0 , [x0 x1 p1 p3] < 0 , [x0 x1 p2 p3] < 0 , [x0 p1 p2 p3] < 0 , [x1 q4 p1 p3] > 0 , [x1 q4 p2 p3] < 0 , [x1 p1 p2 p3] < 0
+216 | p0 p1 p2 q2 x0 x2 | - p0 (p1 q1 x0) ; - p2 (p0 q2 x2) ; - q2 (p2 q4 x2) | [x0 x2 q2 p0] < 0 , [x0 x2 q2 p1] < 0 , [x0 x2 p0 p1] > 0 , [x0 x2 p0 p2] > 0 , [x0 x2 p1 p2] < 0 , [x0 q2 p1 p2] > 0 , [x2 q2 p0 p1] < 0 , [x2 p0 p1 p2] < 0
+217 | p0 p1 p2 q2 x0 x2 | + p0 (p2 q2 x0) ; - p2 (p0 q2 x2) ; - q2 (p1 q1 x0) | [x0 x2 q2 p0] < 0 , [x0 x2 q2 p1] < 0 , [x0 x2 q2 p2] < 0 , [x0 x2 p0 p1] < 0 , [x0 x2 p1 p2] < 0 , [x0 q2 p1 p2] < 0 , [x0 p0 p1 p2] > 0 , [x2 q2 p0 p1] < 0
+218 | p0 p1 p2 q2 x0 x2 | - p0 (p1 q1 x0) ; - p1 (p0 q2 x2) ; - x0 (p2 q2 x0) | [x0 x2 q2 p0] < 0 , [x0 x2 q2 p1] < 0 , [x0 x2 q2 p2] < 0 , [x0 x2 p1 p2] < 0 , [x0 q2 p1 p2] > 0 , [x2 q2 p0 p2] < 0 , [x2 q2 p1 p2] > 0 , [q2 p0 p1 p2] > 0
+219 | p1 p2 q2 q4 x0 x2 | - p1 (p2 q4 x2) ; - q4 (p1 q1 x0) ; + x0 (p2 q4 x2) | [x0 x2 q2 p1] < 0 , [x0 x2 q2 p2] < 0 , [x0 x2 q4 p2] < 0 , [x0 x2 p1 p2] < 0 , [x0 q2 p1 p2] > 0 , [x2 q2 q4 p2] < 0 , [x2 q2 p1 p2] > 0 , [x2 q4 p1 p2] < 0
+220 | p0 p1 p2 q4 x0 x2 | + p0 (p2 q4 x2) ; - p2 (p0 q2 x2) ; - q4 (p1 q1 x0) | [x0 x2 q4 p0] < 0 , [x0 x2 q4 p1] < 0 , [x0 x2 q4 p2] < 0 , [x0 x2 p0 p1] < 0 , [x0 x2 p1 p2] < 0 , [x0 p0 p1 p2] > 0 , [x2 q4 p0 p1] < 0 , [x2 q4 p1 p2] > 0
+221 | p1 q1 q2 q3 x1 x2 | - p1 (p0 q2 x2) ; + q1 (p1 q3 x2) ; - q3 (p0 q1 x1) | [x1 x2 q1 q2] < 0 , [x1 x2 q1 p1] > 0 , [x1 x2 q2 q3] < 0 , [x1 x2 q2 p1] > 0 , [x1 x2 q3 p1] > 0 , [x1 q1 q2 p1] > 0 , [x2 q1 q2 q3] < 0 , [x2 q2 q3 p1] > 0
+222 | p0 p1 p2 q1 x1 x2 | + p0 (p2 q3 x1) ; - p2 (p0 q1 x1) ; + q1 (p1 q3 x2) | [x1 x2 q1 p0] < 0 , [x1 x2 q1 p1] < 0 , [x1 x2 q1 p2] < 0 , [x1 x2 p0 p1] > 0 , [x1 x2 p1 p2] > 0 , [x1 q1 p0 p1] > 0 , [x1 q1 p1 p2] < 0 , [x2 p0 p1 p2] > 0
+223 | p0 q1 q2 q3 x1 x2 | - q1 (p1 q3 x2) ; + q3 (p0 q1 x1) ; - x2 (p1 q2 x1) | [x1 x2 q1 p0] < 0 , [x1 x2 q2 q3] < 0 , [x1 x2 q2 p0] < 0 , [x1 x2 q3 p0] < 0 , [x1 q1 q2 q3] > 0 , [x1 q1 q2 p0] < 0 , [x1 q2 q3 p0] < 0 , [x2 q2 q3 p0] < 0
+224 | p3 q2 q3 q4 x1 x2 | - p3 (p1 q3 x2) ; + q2 (p3 q4 x1) ; - q4 (p1 q2 x1) | [x1 x2 q2 q3] < 0 , [x1 x2 q2 p3] > 0 , [x1 x2 q3 q4] < 0 , [x1 x2 q3 p3] > 0 , [x1 x2 q4 p3] > 0 , [x1 q2 q3 p3] > 0 , [x1 q3 q4 p3] < 0 , [x2 q2 q3 q4] < 0
+225 | p3 q2 q3 q4 x1 x2 | - p3 (p0 q2 x2) ; - q3 (p3 q4 x1) ; - q4 (p2 q3 x1) | [x1 x2 q2 q3] < 0 , [x1 x2 q2 q4] > 0 , [x1 x2 q2 p3] < 0 , [x1 x2 q3 p3] < 0 , [x1 x2 q4 p3] < 0 , [x1 q2 q3 p3] > 0 , [x1 q2 q4 p3] > 0 , [x2 q2 q3 q4] < 0
+226 | p1 q2 q3 q4 x1 x2 | - p1 (p2 q3 x1) ; - q2 (p2 q4 x2) ; + q4 (p1 q2 x1) | [x1 x2 q2 q3] < 0 , [x1 x2 q2 p1] < 0 , [x1 x2 q3 q4] < 0 , [x1 x2 q3 p1] < 0 , [x1 x2 q4 p1] < 0 , [x1 q2 q3 q4] > 0 , [x1 q2 q3 p1] < 0 , [x2 q3 q4 p1] < 0
+227 | p2 q2 q3 q4 x1 x2 | + p2 (p3 q4 x1) ; - q2 (p2 q3 x1) ; - q3 (p0 q2 x2) | [x1 x2 q2 q4] < 0 , [x1 x2 q2 p2] > 0 , [x1 x2 q3 q4] > 0 , [x1 x2 q3 p2] > 0 , [x1 x2 q4 p2] > 0 , [x1 q2 q3 q4] < 0 , [x1 q3 q4 p2] > 0 , [x2 q2 q4 p2] < 0
+228 | p0 p1 p2 q2 x1 x2 | + p0 (p2 q3 x1) ; - p2 (p0 q2 x2) ; + x1 (p1 q3 x2) | [x1 x2 q2 p0] < 0 , [x1 x2 q2 p1] < 0 , [x1 x2 q2 p2] < 0 , [x1 x2 p1 p2] > 0 , [x1 q2 p1 p2] < 0 , [x2 q2 p0 p1] < 0 , [x2 q2 p1 p2] < 0 , [x2 p0 p1 p2] > 0
+229 | p0 p1 p2 q2 x1 x2 | + p0 (p2 q3 x1) ; - p2 (p0 q2 x2) ; + x1 (p1 q2 x1) | [x1 x2 q2 p0] < 0 , [x1 x2 q2 p1] < 0 , [x1 x2 q2 p2] < 0 , [x1 x2 p1 p2] > 0 , [x1 q2 p1 p2] < 0 , [x2 q2 p0 p1] < 0 , [x2 q2 p1 p2] < 0 , [q2 p0 p1 p2] < 0
+230 | p0 p2 q3 q4 x1 x2 | + p0 (p2 q4 x2) ; - p2 (p1 q3 x2) ; + q4 (p0 q1 x1) | [x1 x2 q3 q4] < 0 , [x1 x2 q3 p0] > 0 , [x1 x2 q3 p2] > 0 , [x1 x2 q4 p2] > 0 , [x1 x2 p0 p2] > 0 , [x1 q3 p0 p2] < 0 , [x2 q3 q4 p0] < 0 , [x2 q3 q4 p2] > 0
+231 | p0 p1 p2 q3 x1 x2 | + p1 (p2 q4 x2) ; + p2 (p1 q3 x2) ; - q3 (p0 q1 x1) | [x1 x2 q3 p0] < 0 , [x1 x2 q3 p1] < 0 , [x1 x2 q3 p2] < 0 , [x1 x2 p0 p1] < 0 , [x1 x2 p0 p2] > 0 , [x1 p0 p1 p2] > 0 , [x2 q3 p0 p1] > 0 , [x2 q3 p0 p2] > 0
+232 | p0 p1 p2 q3 x1 x2 | + p0 (p2 q3 x1) ; - p2 (p0 q2 x2) ; - q3 (p1 q2 x1) | [x1 x2 q3 p0] < 0 , [x1 x2 q3 p1] < 0 , [x1 x2 q3 p2] < 0 , [x1 x2 p0 p1] < 0 , [x1 x2 p1 p2] < 0 , [x1 q3 p1 p2] < 0 , [x1 p0 p1 p2] > 0 , [x2 q3 p0 p1] < 0
+233 | p1 p2 q2 q3 q4 x1 | - p2 (p3 q4 x1) ; - q2 (p1 q3 x2) ; - q4 (p2 q2 x0) | [x1 q2 q3 q4] > 0 , [x1 q2 q3 p1] > 0 , [x1 q2 q3 p2] > 0 , [x1 q2 q4 p1] > 0 , [x1 q2 p1 p2] < 0 , [x1 q3 q4 p1] < 0 , [x1 q3 p1 p2] < 0 , [q2 q3 p1 p2] < 0 , [q3 q4 p1 p2] < 0
+234 | p2 q1 q2 q3 x0 x1 | - p2 (p1 q2 x1) ; + q1 (p2 q3 x1) ; + x1 (p1 q1 x0) | [x0 x1 q1 q2] < 0 , [x0 x1 q2 q3] < 0 , [x0 x1 q3 p2] > 0 , [x0 q1 q2 q3] < 0 , [x0 q1 q2 p2] > 0 , [x0 q1 q3 p2] < 0 , [x0 q2 q3 p2] < 0 , [x1 q1 q2 q3] < 0 , [x1 q2 q3 p2] > 0
+235 | p0 q1 q2 q3 x0 x1 | + p0 (p3 q3 x0) ; - q1 (p0 q2 x2) ; - q2 (p0 q1 x1) | [x0 x1 q1 q3] < 0 , [x0 x1 q1 p0] > 0 , [x0 x1 q2 q3] > 0 , [x0 x1 q2 p0] > 0 , [x0 x1 q3 p0] > 0 , [x0 q1 q2 q3] < 0 , [x0 q2 q3 p0] > 0 , [x1 q1 q3 p0] < 0 , [x1 q2 q3 p0] < 0
+236 | p1 p2 p3 q2 x0 x1 | + p1 (p3 q4 x1) ; - p2 (p1 q1 x0) ; - x0 (p2 q2 x0) | [x0 x1 q2 p1] < 0 , [x0 x1 q2 p3] < 0 , [x0 x1 p1 p3] < 0 , [x0 x1 p2 p3] > 0 , [x0 q2 p1 p3] > 0 , [x1 q2 p1 p2] > 0 , [x1 q2 p1 p3] > 0 , [x1 q2 p2 p3] > 0 , [q2 p1 p2 p3] > 0
+237 | p1 p3 q2 q3 x0 x1 | + p3 (p1 q2 x1) ; + q2 (p3 q4 x1) ; - x1 (p3 q3 x0) | [x0 x1 q2 p1] < 0 , [x0 x1 q3 p1] < 0 , [x0 x1 q3 p3] < 0 , [x0 x1 p1 p3] > 0 , [x0 q2 q3 p1] < 0 , [x0 q2 q3 p3] > 0 , [x0 q3 p1 p3] > 0 , [x1 q2 q3 p1] > 0 , [x1 q3 p1 p3] > 0
+238 | p1 p2 p3 q3 x0 x1 | + p1 (p3 q4 x1) ; - p3 (p1 q3 x2) ; - x1 (p2 q2 x0) | [x0 x1 q3 p1] < 0 , [x0 x1 q3 p2] < 0 , [x0 x1 q3 p3] < 0 , [x0 x1 p2 p3] > 0 , [x0 q3 p1 p2] > 0 , [x0 q3 p2 p3] > 0 , [x0 p1 p2 p3] < 0 , [x1 q3 p1 p2] < 0 , [x1 q3 p2 p3] > 0
+239 | p0 p2 q2 q3 x1 x2 | - p0 (p1 q3 x2) ; - q3 (p0 q2 x2) ; + x2 (p2 q3 x1) | [x1 x2 q2 q3] < 0 , [x1 x2 q2 p0] < 0 , [x1 x2 q2 p2] < 0 , [x1 x2 q3 p2] < 0 , [x1 q2 q3 p2] < 0 , [x1 q2 p0 p2] > 0 , [x1 q3 p0 p2] < 0 , [x2 q2 q3 p2] < 0 , [x2 q2 p0 p2] < 0
+240 | p1 p2 p3 q2 x1 x2 | - p1 (p2 q2 x0) ; - p3 (p1 q3 x2) ; + q2 (p3 q4 x1) | [x1 x2 q2 p1] < 0 , [x1 x2 q2 p2] < 0 , [x1 x2 p1 p2] < 0 , [x1 x2 p1 p3] < 0 , [x1 x2 p2 p3] > 0 , [x1 q2 p2 p3] > 0 , [x1 p1 p2 p3] < 0 , [x2 q2 p1 p2] < 0 , [x2 q2 p2 p3] < 0
+241 | p1 p2 q2 q3 q4 x1 | + p2 (p3 q4 x1) ; + q2 (p1 q3 x2) ; + q4 (p2 q2 x0) | [x1 q2 q3 q4] < 0 , [x1 q2 q3 p1] < 0 , [x1 q2 q3 p2] < 0 , [x1 q2 q4 p1] < 0 , [x1 q2 p1 p2] > 0 , [x1 q3 q4 p1] > 0 , [x1 q3 p1 p2] > 0 , [q2 q3 p1 p2] > 0 , [q3 q4 p1 p2] > 0
+242 | p0 p1 p2 q1 q2 q3 | - p1 (p0 q1 x1) ; + p2 (p1 q2 x1) ; - q2 (p2 q3 x1) | [q1 q2 q3 p0] < 0 , [q1 q2 q3 p1] < 0 , [q1 q2 p0 p1] > 0 , [q1 q2 p0 p2] < 0 , [q1 q3 p0 p1] > 0 , [q1 q3 p0 p2] > 0 , [q1 q3 p1 p2] < 0 , [q2 q3 p0 p1] > 0 , [q3 p0 p1 p2] < 0
+243 | p0 p1 p2 q1 q2 q3 | + p1 (p2 q3 x1) ; + p2 (p1 q2 x1) ; + q2 (p0 q1 x1) | [q1 q2 q3 p0] < 0 , [q1 q2 q3 p1] < 0 , [q1 q2 q3 p2] < 0 , [q1 q2 p0 p1] > 0 , [q1 q3 p0 p1] > 0 , [q1 q3 p0 p2] < 0 , [q1 p0 p1 p2] < 0 , [q2 q3 p0 p1] > 0 , [q2 q3 p0 p2] > 0
+244 | p0 p1 p2 q1 q2 q3 | + p0 (p2 q3 x1) ; - p2 (p0 q1 x1) ; + q1 (p1 q2 x1) | [q1 q2 q3 p0] < 0 , [q1 q2 q3 p1] < 0 , [q1 q2 q3 p2] < 0 , [q1 q2 p0 p1] < 0 , [q1 q3 p0 p1] > 0 , [q1 q3 p1 p2] < 0 , [q2 q3 p0 p1] > 0 , [q2 q3 p1 p2] > 0 , [q2 p0 p1 p2] < 0
+245 | p1 p2 p3 q2 q3 q4 | + p2 (p3 q4 x1) ; + p3 (p2 q3 x1) ; + q3 (p1 q2 x1) | [q2 q3 q4 p1] < 0 , [q2 q3 q4 p2] < 0 , [q2 q3 q4 p3] < 0 , [q2 q3 p1 p2] > 0 , [q2 q4 p1 p2] > 0 , [q2 q4 p1 p3] < 0 , [q2 p1 p2 p3] < 0 , [q3 q4 p1 p2] > 0 , [q3 q4 p1 p3] > 0

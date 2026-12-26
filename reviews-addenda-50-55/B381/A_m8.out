@@ -1,0 +1,7 @@
+m=8 mode=A(no diagonal back) starts=132
+states=2925872 distinct maximal Occ sets=371264
+MAX FAMILY = 8
+  family size 6: 4752 Occ sets
+  family size 7: 190528 Occ sets
+  family size 8: 175984 Occ sets
+exit 0

@@ -1,0 +1,35 @@
+=== PART A: Proof 1 (two-row rule) ===
+row1 delta 0 tau -12 sigma 8 kappa 3
+  side L m = ['3', '-12', '8', '0', '1']  evals c=-4..4 positive: True  min m/|P| = 0.260606 at c=1  P>=0 on w>=256: True  tail hi: True  P<=0 on w<=1/256: True  tail lo: True
+  side R m = ['3', '12', '-16', '0', '1']  evals c=-4..4 positive: True  min m/|P| = 0.051515 at c=-1  P>=0 on w>=256: True  tail hi: True  P<=0 on w<=1/256: True  tail lo: True
+turn delta 1 tau 8 sigma -2815/288 kappa 223/288
+  side L m = ['223/288', '8', '-2815/288', '0', '1']  evals c=-4..4 positive: True  min m/|P| = 0.547330 at c=-1  P>=0 on w>=256: True  tail hi: True  P<=0 on w<=1/256: True  tail lo: True
+  side R m = ['223/288', '-8', '2815/144', '0', '1']  evals c=-4..4 positive: True  min m/|P| = 0.250073 at c=-4  P>=0 on w>=256: True  tail hi: True  P<=0 on w<=1/256: True  tail lo: True
+row3 delta 2 tau 1 sigma -135167/66048 kappa 3071/66048
+  side L m = ['3071/66048', '1', '-135167/66048', '0', '1']  evals c=-4..4 positive: True  min m/|P| = 0.946632 at c=-1  P>=0 on w>=256: True  tail hi: True  P<=0 on w<=1/256: True  tail lo: True
+  side R m = ['3071/66048', '-1', '135167/33024', '0', '1']  evals c=-4..4 positive: True  min m/|P| = 0.250014 at c=-4  P>=0 on w>=256: True  tail hi: True  P<=0 on w<=1/256: True  tail lo: True
+smallest ratio m/|P| over the 48 evaluations: 0.051515
+two A=1: identity P1 equal on 10 margins; max|beta| = 2.748e-06; bound 2/(L-1) = 3.125e-05; ratio 8.793e-02; P3/P4 sign pattern holds: True
+two A=2: identity P1 equal on 28 margins; max|beta| = 4.292e-08; bound 2/(L-1) = 4.883e-07; ratio 8.789e-02; P3/P4 sign pattern holds: True
+two A=3: identity P1 equal on 54 margins; max|beta| = 6.706e-10; bound 2/(L-1) = 7.629e-09; ratio 8.789e-02; P3/P4 sign pattern holds: True
+two A=5: identity P1 equal on 130 margins; max|beta| = 1.637e-13; bound 2/(L-1) = 1.863e-12; ratio 8.789e-02; P3/P4 sign pattern holds: True
+two A=8: identity P1 equal on 304 margins; max|beta| = 6.245e-19; bound 2/(L-1) = 7.105e-18; ratio 8.789e-02; P3/P4 sign pattern holds: True
+two A=13: identity P1 equal on 754 margins; max|beta| = 5.816e-28; bound 2/(L-1) = 6.617e-27; ratio 8.789e-02; P3/P4 sign pattern holds: True
+two A=21: identity P1 equal on 1890 margins; max|beta| = 2.066e-42; bound 2/(L-1) = 2.351e-41; ratio 8.789e-02; P3/P4 sign pattern holds: True
+two A=40: identity P1 equal on 6640 margins; max|beta| = 9.949e-77; bound 2/(L-1) = 1.132e-75; ratio 8.789e-02; P3/P4 sign pattern holds: True
+two A=64: identity P1 equal on 16768 margins; max|beta| = 4.461e-120; bound 2/(L-1) = 5.076e-119; ratio 8.789e-02; P3/P4 sign pattern holds: True
+
+=== PART B: Proof 2 certificates (boxes) ===
+bottom row1  delta 2 box corners 2 K found (left,right) per corner: [(1, 3), (1, 3)] ALL PASS
+bottom turn: q_2 - 768 = -2.9526e-13, q_1 = -4.8466e-13, l_h(xi_3) = -0.48362, l_w(xi_3) = 0.000246
+bottom turn q_2 the same rational number for A = 1, 2, 3, 8, 40: True
+bottom turn (all integers c) delta 3 box corners 1 K found (left,right) per corner: [(1, 4)] ALL PASS
+bottom turn (c >= 0 only)    delta 3 box corners 1 K found (left,right) per corner: [(1, 4)] ALL PASS
+bottom row3  delta 4 box corners 4 K found (left,right) per corner: [(1, 5), (1, 5), (1, 5), (1, 5)] ALL PASS
+three row1   delta 0 box corners 2 K found (left,right) per corner: [(1, 1), (1, 1)] ALL PASS
+three turn1  delta 1 box corners 2 K found (left,right) per corner: [(1, 2), (1, 2)] ALL PASS
+three row3   delta 2 box corners 2 K found (left,right) per corner: [(1, 3), (1, 3)] ALL PASS
+three turn2 (c >= 0 only) delta 3 box corners 2 K found (left,right) per corner: [(1, 4), (1, 4)] ALL PASS
+three turn2 (all integers c) delta 3 box corners 2 K found (left,right) per corner: [(1, 4), (1, 4)] ALL PASS
+three row5   delta 4 box corners 4 K found (left,right) per corner: [(1, 5), (1, 5), (1, 5), (1, 5)] ALL PASS
+four front   delta -1 box corners 4 K found (left,right) per corner: [(1, 2), (1, 2), (1, 2), (1, 2)] ALL PASS

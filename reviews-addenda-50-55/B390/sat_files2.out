@@ -1,0 +1,8 @@
+hc_3_4.json: n=20, 13 members, perturbation eps=1/1000000000: general position, members still lower faces (planes); ALL 15504 five-sets: R5 violations 0; M violations 0  => explicit model, my system is SAT: True [2s]
+Traceback (most recent call last):
+  File "/home/claude/blitz-D-2026-12-26/readers/B390/sat_files2.py", line 14, in <module>
+    assert all(O(Z[i], Z[j], Z[k]) > 0 for i, j, k in combinations(range(n), 3))
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+twotop_4_first16.json corners are clockwise: numbering reversed (i -> n-1-i)
+twotop_4_first16.json: n=22, 16 members, perturbation eps=0: general position, members still lower faces (planes); ALL 26334 five-sets: R5 violations 0; M violations 0  => explicit model, my system is SAT: True [9s]

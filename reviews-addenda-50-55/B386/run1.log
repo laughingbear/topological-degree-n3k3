@@ -1,0 +1,48 @@
+PART A: direct exact check of the rule
+A=  2 m= 10 members=  4 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A=  3 m= 12 members=  6 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A=  4 m= 14 members=  8 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A=  5 m= 16 members= 10 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A=  6 m= 18 members= 12 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A=  8 m= 22 members= 16 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A= 12 m= 30 members= 24 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A= 16 m= 38 members= 32 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A= 24 m= 54 members= 48 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+A= 32 m= 70 members= 64 convex_in_stated_order=True (turn clockwise) times_increasing=True all_lower_faces=True pairs_share_at_most_one=True unused_corners=[('Y', 1), ('Y', 2)]
+  all pass: True (0.3s)
+PART B: same members with s'=s-d, t'=s+d, theta'=(theta+1)/2 in (0,1)
+   {2: True, 3: True, 4: True, 8: True, 16: True}
+PART C: certificates for the proof for all A (eps0 = 1/1000)
+  row 1 (Z_1), theta=-12 q^a: sigma=8 kappa=-l(0)=3 (~3.000000); mL(1)=0, mR(4^-0)=0
+     left : finite |c|<=4 ok=True (min of m/|P| = 0.26061); tail w>=4^4 ok=True; tail w<=4^-4 ok=True; sign of P on tails ok=True
+     right: finite |c|<=4 ok=True (min of m/|P| = 0.05152); tail w>=4^4 ok=True; tail w<=4^-4 ok=True; sign of P on tails ok=True
+  turn (Z_2), theta=8 q^A: sigma=-2815/288 kappa=-l(0)=223/288 (~0.774306); mL(1)=0, mR(4^-1)=0
+     left : finite |c|<=4 ok=True (min of m/|P| = 0.54733); tail w>=4^4 ok=True; tail w<=4^-4 ok=True; sign of P on tails ok=True
+     right: finite |c|<=4 ok=True (min of m/|P| = 0.25007); tail w>=4^4 ok=True; tail w<=4^-4 ok=True; sign of P on tails ok=True
+  row 3 (Z_3), theta=q^a: sigma=-135167/66048 kappa=-l(0)=3071/66048 (~0.046496); mL(1)=0, mR(4^-2)=0
+     left : finite |c|<=4 ok=True (min of m/|P| = 0.94663); tail w>=4^4 ok=True; tail w<=4^-4 ok=True; sign of P on tails ok=True
+     right: finite |c|<=4 ok=True (min of m/|P| = 0.25001); tail w>=4^4 ok=True; tail w<=4^-4 ok=True; sign of P on tails ok=True
+  all certificates ok: True
+PART D: line-picture windows of tau = theta*64^a
+  bridge (X_a, Y_j=a+0): tau in (-15 ~ -15.00000, -255/32 ~ -7.96875)
+  bridge (X_a, Y_j=a+1): tau in (21165/11264 ~ 1.87900, 23205/1312 ~ 17.68674)
+  bridge (X_a, Y_j=a+2): tau in (23205/83968 ~ 0.27636, 21165/11264 ~ 1.87900)
+PART E: identity margin = [H_k - l(x_k)] + beta (x_k-x_i)(x_k-x_j)/1000 (arc), far corners likewise
+  A=2: identity exact=True, max |beta| = 4.292e-08
+  A=3: identity exact=True, max |beta| = 6.706e-10
+  A=5: identity exact=True, max |beta| = 1.637e-13
+  A=8: identity exact=True, max |beta| = 6.245e-19
+  A=16: identity exact=True, max |beta| = 2.219e-33
+PART F: controls, A=6 (number of members that are lower faces, out of 12)
+   as stated -> 12
+   times of rows 1 and 3 exchanged -> 0
+   row-1 partner shifted by one (X_a, Y_(A+3-a), Z_1) -> 6
+   far corners with heights 0 -> 11
+   convex test after swapping X_1, X_2 in the order (must be False) -> False
+PART G: one-interval statement on a line, random exact test: violations = 0
+PART H: true configuration, sampled times: is 'X_a in a lower face with a far corner' contiguous in time?
+  A=3 (97 sampled times): {1: (True, (-40.0, 40.0), 97), 2: (True, (-0.078125, 0.0029296875), 67), 3: (True, (-0.001220703125, 4.57763671875e-05), 51)}
+  A=4 (113 sampled times): {1: (True, (-40.0, 40.0), 113), 2: (True, (-0.078125, 0.0029296875), 83), 3: (True, (-0.001220703125, 4.57763671875e-05), 67), 4: (True, (-1.9073486328125e-05, 7.152557373046875e-07), 51)}
+total 9.7s
+
+--- stderr ---

@@ -1,0 +1,6 @@
+pts 17 mem 16 vars 2100 cl 2938348 19s
+closed 20 6
+path 204 8
+star 36 48
+one 236 48
+RESULT unsat it 1 239s

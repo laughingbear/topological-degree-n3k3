@@ -1,0 +1,8 @@
+different (6 rays; left-out rays): 2647
+variables 2057 sign-rule clauses 2114936 member-rule clauses 60486
+11 members together, exact: True
+../../h10-build/p3/m43_1.txt without 02 : broken clauses 0 of 2175422
+different (6 rays; left-out rays): 2647
+variables 2057 sign-rule clauses 2114936 member-rule clauses 61704
+11 members together, exact: True
+../../h10-build/p3/m43_5.txt without 12 : broken clauses 0 of 2176640

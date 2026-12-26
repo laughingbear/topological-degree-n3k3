@@ -1,0 +1,14 @@
+tetrahedron types 1686
+min E4+E6/2: status 0 value 0.0
+  edge shares (of V^2/2): {3: np.float64(0.5), 5: np.float64(0.1172), 7: np.float64(0.2143), 10: np.float64(0.0022), 14: np.float64(0.1025), 15: np.float64(0.0638)}
+  tetra (3, 5, 5, 5, 5, 10) 0.0216
+  tetra (3, 5, 7, 7, 7, 3) 0.5
+  tetra (3, 14, 14, 14, 15, 15) 0.4784
+min E4+E6/2 with no degree >= 9: status 0 value 0.0
+  edge shares (of V^2/2): {3: np.float64(0.1045), 5: np.float64(0.4627), 7: np.float64(0.0896), 8: np.float64(0.3433)}
+  tetra (3, 5, 5, 5, 7, 7) 0.3134
+  tetra (5, 5, 8, 8, 8, 8) 0.6866
+min E4+E6/2 with no degree >= 8: status 0 value 0.0
+  edge shares (of V^2/2): {3: np.float64(0.1136), 5: np.float64(0.2727), 7: np.float64(0.6136)}
+  tetra (3, 5, 5, 5, 5, 7) 0.3409
+  tetra (7, 7, 7, 7, 7, 7) 0.6591

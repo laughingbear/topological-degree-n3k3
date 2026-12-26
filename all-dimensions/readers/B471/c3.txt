@@ -1,0 +1,12 @@
+restarts 771 n=3 mode 1 exact-full-checks 813; Tool2 faces 7141, equality 4987, p_e=0 3, link triangle 2209
+  V=4 min slack 0.0000 (|d|=1)  max |d|=1 (slack 0.0000)  max |d|/bound 1.0000
+  V=5 min slack 0.7500 (|d|=1)  max |d|=1 (slack 0.7500)  max |d|/bound 0.5714
+  V=6 min slack 0.5000 (|d|=2)  max |d|=2 (slack 0.5000)  max |d|/bound 0.8000
+  V=7 min slack 0.2500 (|d|=3)  max |d|=3 (slack 0.2500)  max |d|/bound 0.9231
+  V=8 min slack 0.0000 (|d|=4)  max |d|=4 (slack 0.0000)  max |d|/bound 1.0000
+  V=9 min slack 0.7500 (|d|=4)  max |d|=4 (slack 0.7500)  max |d|/bound 0.8421
+  V=10 min slack 0.5000 (|d|=5)  max |d|=5 (slack 0.5000)  max |d|/bound 0.9091
+  V=11 min slack 0.2500 (|d|=6)  max |d|=6 (slack 0.2500)  max |d|/bound 0.9600
+  V=12 min slack 0.0000 (|d|=7)  max |d|=7 (slack 0.0000)  max |d|/bound 1.0000
+  V=13 min slack 0.7500 (|d|=7)  max |d|=7 (slack 0.7500)  max |d|/bound 0.9032
+  V=14 min slack 0.5000 (|d|=8)  max |d|=8 (slack 0.5000)  max |d|/bound 0.9412

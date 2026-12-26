@@ -2,7 +2,7 @@ import LeanShapes.ClosedSurface2
 import LeanShapes.RowO
 
 /-!
-# Shapes with 5 and 6 corners : the six bounds hold there, too
+# Shapes with 5 and 6 corners (7.3 of the text): the six bounds hold there, too
 For 6 corners no list of shapes is needed: every edge has degree at least 3 and the degrees sum to `6F = 6(E - 6)`; this alone
 gives enough edges of degree 3.
 -/
@@ -298,7 +298,7 @@ def SixBoundsFor (X : Finset V5) (d : ℤ) : Prop :=
   144 * |d| ≤ 24 * (X.card : ℤ) ^ 2 - 84 * X.card - 12 * missing X - 5 * E4 X ∧
   192 * |d| ≤ 32 * (X.card : ℤ) ^ 2 - 112 * X.card + 14 * missing X - 10 * E4 X
 
-/-- **Theorem 1.1 of Addendum 55 for all shapes with at least 5 corners.** -/
+/-- **Theorem 1 of the text, complete, for all shapes with at least 5 corners.** -/
 theorem theorem_1 (hall : (surf X hX h5).verts = X) {C : V5 → V4} {z : V4} (hC : General X C z) :
     SixBoundsFor X (shapeDegree X hX h5 C z) := by
   have a1 := E3_ge hX h5 hall

@@ -1,7 +1,7 @@
 import LeanShapes.Chain
 
 /-!
-# Proof of `c* ≤ 1/6`, part 3: one direction `u` and its opposite `-u`
+# Second task, part 3: one direction `u` and its opposite `-u` (step 1 of the plan)
 -/
 open Finset TwoPolygons
 

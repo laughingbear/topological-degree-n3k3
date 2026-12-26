@@ -1,0 +1,9 @@
+m 4: columns 3, columns with one member 0, end members at most 6, (m-2) + that = 8, 3m-4 = 8, rows 1 and m only end members: True, largest R1-free set 7
+m 5: columns 5, columns with one member 2, end members at most 8, (m-2) + that = 11, 3m-4 = 11, rows 1 and m only end members: True, largest R1-free set 10
+m 6: columns 5, columns with one member 0, end members at most 10, (m-2) + that = 14, 3m-4 = 14, rows 1 and m only end members: True, largest R1-free set 13
+m 7: columns 7, columns with one member 2, end members at most 12, (m-2) + that = 17, 3m-4 = 17, rows 1 and m only end members: True, largest R1-free set 16
+m 8: columns 7, columns with one member 0, end members at most 14, (m-2) + that = 20, 3m-4 = 20, rows 1 and m only end members: True, largest R1-free set 19
+m 9: columns 9, columns with one member 2, end members at most 16, (m-2) + that = 23, 3m-4 = 23, rows 1 and m only end members: True, largest R1-free set 22
+m 10: columns 9, columns with one member 0, end members at most 18, (m-2) + that = 26, 3m-4 = 26, rows 1 and m only end members: True, largest R1-free set 25
+m 11: columns 11, columns with one member 2, end members at most 20, (m-2) + that = 29, 3m-4 = 29, rows 1 and m only end members: True, largest R1-free set not run
+m 12: columns 11, columns with one member 0, end members at most 22, (m-2) + that = 32, 3m-4 = 32, rows 1 and m only end members: True, largest R1-free set not run

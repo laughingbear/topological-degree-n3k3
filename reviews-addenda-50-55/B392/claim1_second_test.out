@@ -1,0 +1,4 @@
+r2_m9_12.json members lower at the middle of their interval (determinant test): True | number of lower faces at those times: [7] expected 7
+r2_m10_13.json members lower at the middle of their interval (determinant test): True | number of lower faces at those times: [8] expected 8
+fam_m10_k13_s1_n12_REAL2_seed1.json members lower at the middle of their interval (determinant test): True | number of lower faces at those times: [8] expected 8
+six_claim5_order.json members lower at the middle of their interval (determinant test): True | number of lower faces at those times: [9] expected 9

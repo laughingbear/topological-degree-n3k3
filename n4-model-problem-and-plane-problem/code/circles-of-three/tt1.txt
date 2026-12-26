@@ -1,0 +1,2 @@
+Pak m=6 crossings 0 {'V': 10, "V'": 10}
+families 394 mean size 7.697969543147208 max 14 {'same side': 532, 'M col tested': 122, 'M row tested': 168, "V'": 1}

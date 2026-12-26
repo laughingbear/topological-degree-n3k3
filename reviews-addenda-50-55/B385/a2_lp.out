@@ -1,0 +1,4 @@
+A=2 R=4 m=18 walk of 17 central triangles: LP margin 1.71e-03 after 1 starts (start type 1); EXACT on rationalised data (whole walk at listed times, subsequence of sweep, sweep length): (True, 19)
+A=2 R=5 m=22 walk of 23 central triangles: LP margin 9.50e-04 after 1 starts (start type 1); EXACT on rationalised data (whole walk at listed times, subsequence of sweep, sweep length): (True, 26)
+A=2 R=6 m=26 walk of 27 central triangles: LP margin 7.05e-04 after 1 starts (start type 1); EXACT on rationalised data (whole walk at listed times, subsequence of sweep, sweep length): (True, 30)
+time 1.0

@@ -1,0 +1,53 @@
+V 25 classes 12 types 110 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+  hull 3 chains (0, 0, 20) x 1
+  hull 3 chains (0, 1, 19) x 1
+  hull 3 chains (0, 5, 15) x 1
+  hull 5 chains (0, 0, 0, 0, 18) x 1
+  hull 5 chains (0, 0, 6, 0, 12) x 1
+  hull 6 chains (0, 0, 0, 0, 0, 17) x 1
+  hull 6 chains (0, 0, 3, 0, 0, 14) x 1
+  hull 6 chains (0, 0, 7, 0, 0, 10) x 1
+  hull 6 chains (0, 0, 8, 0, 0, 9) x 1
+  hull 7 chains (0, 0, 0, 0, 0, 0, 16) x 1
+  hull 8 chains (0, 0, 0, 2, 0, 0, 0, 13) x 1
+  hull 8 chains (0, 0, 0, 4, 0, 0, 0, 11) x 1
+time 4s
+V 31 classes 15 types 149 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+  hull 3 chains (0, 0, 26) x 1
+  hull 3 chains (0, 1, 25) x 1
+  hull 5 chains (0, 0, 0, 0, 24) x 1
+  hull 5 chains (0, 0, 2, 0, 22) x 1
+  hull 5 chains (0, 0, 4, 0, 20) x 1
+  hull 5 chains (0, 0, 5, 0, 19) x 1
+  hull 5 chains (0, 0, 7, 0, 17) x 1
+  hull 5 chains (0, 0, 8, 0, 16) x 1
+  hull 5 chains (0, 0, 10, 0, 14) x 1
+  hull 6 chains (0, 0, 0, 0, 0, 23) x 1
+  hull 6 chains (0, 0, 11, 0, 0, 12) x 1
+  hull 7 chains (0, 0, 0, 9, 0, 0, 13) x 1
+  hull 8 chains (0, 0, 0, 0, 0, 0, 0, 21) x 1
+  hull 8 chains (0, 0, 0, 3, 0, 0, 0, 18) x 1
+  hull 8 chains (0, 0, 0, 6, 0, 0, 0, 15) x 1
+time 9s
+V 41 classes 20 types 214 status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+  hull 3 chains (0, 0, 36) x 1
+  hull 3 chains (0, 1, 35) x 1
+  hull 3 chains (0, 2, 34) x 1
+  hull 3 chains (0, 8, 28) x 1
+  hull 3 chains (0, 10, 26) x 1
+  hull 5 chains (0, 0, 5, 0, 29) x 1
+  hull 5 chains (0, 0, 11, 0, 23) x 1
+  hull 5 chains (0, 0, 13, 0, 21) x 1
+  hull 6 chains (0, 0, 0, 0, 0, 33) x 1
+  hull 6 chains (0, 0, 3, 0, 0, 30) x 1
+  hull 6 chains (0, 0, 14, 0, 0, 19) x 1
+  hull 6 chains (0, 0, 15, 0, 0, 18) x 1
+  hull 6 chains (0, 0, 16, 0, 0, 17) x 1
+  hull 7 chains (0, 0, 0, 0, 0, 0, 32) x 1
+  hull 7 chains (0, 0, 0, 12, 0, 0, 20) x 1
+  hull 8 chains (0, 0, 0, 0, 0, 0, 0, 31) x 1
+  hull 8 chains (0, 0, 0, 4, 0, 0, 0, 27) x 1
+  hull 8 chains (0, 0, 0, 6, 0, 0, 0, 25) x 1
+  hull 8 chains (0, 0, 0, 7, 0, 0, 0, 24) x 1
+  hull 8 chains (0, 0, 0, 9, 0, 0, 0, 22) x 1
+time 33s

@@ -1,8 +1,8 @@
 import LeanShapes.Pencil
-import LeanShapes.FlagSum
+import LeanShapes.Grid3
 
 /-!
-# Proof of `c* ≤ 1/6`, part 2: sums over all flags
+# Second task, part 2: sums over all flags
 A flag is an ordered tetrahedron.  `Σ sgn(f) ψ(f1, f2, f3) = 0` over all flags of a closed oriented surface, for EVERY
 function `ψ` of three corners (exchange `f0` for the corner on the other side).
 Consequences: the degree does not depend on the counting point; the sums over the star of a corner can be moved to the
@@ -210,7 +210,7 @@ lemma hole_sum {ψ : α → α → α → ℤ} (h1 : ∀ a b, ψ v a b = 0) (h2 
   unfold newFlags
   linarith
 
-/-- **The bound at one corner**: `24 A_v ≤ 2 |new flags| + 4 B_v`. -/
+/-- **The bound at one corner**, steps 3 and 4 of the plan: `24 A_v ≤ 2 |new flags| + 4 B_v`. -/
 lemma corner_bound {C : α → V4} {u : V4}
     (g0 : ∀ f, K'.IsFlag f → D (C (f 0)) (C (f 1)) (C (f 2)) (C (f 3)) ≠ 0)
     (g1 : ∀ f, K'.IsFlag f → D (C v) (C (f 1)) (C (f 2)) (C (f 3)) ≠ 0)

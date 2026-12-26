@@ -1,0 +1,14 @@
+Lemma 4: 20000 random integer pentagons (EXACT): violations of the cyclic-monotone rule: 0; wrong directions: 0; sign patterns seen: 10; (pattern, time order) types seen: 20
+  time 9.4
+Lemma 3: m=10: apex rule tested 1152 times, failures 0; consequence (X-corner by apex in Y or Z) tested 192, failures 0 (EXACT)
+  time 9.9
+Lemma 1/2:  m=9 cut (p,q)=(3,6) trials=1500 (EXACT): {'changes': 7485, 'l1bad': 0, 'signchecks': 12458, 'signbad': 0, 'returns': 237, 'retbad': 0, 'ret_special': 85, 'ret_specialbad': 0, 'posbad': 0, 'slopebad': 0, 'notile': 0, 'twocorner': 0}
+  time 13.9
+Lemma 1/2:  m=12 cut (p,q)=(4,8) trials=1200 (EXACT): {'changes': 7341, 'l1bad': 0, 'signchecks': 19602, 'signbad': 0, 'returns': 158, 'retbad': 0, 'ret_special': 59, 'ret_specialbad': 0, 'posbad': 0, 'slopebad': 0, 'notile': 0, 'twocorner': 0}
+  time 22.0
+Lemma 1/2:  m=12 cut (p,q)=(2,7) trials=800 (EXACT): {'changes': 4500, 'l1bad': 0, 'signchecks': 3671, 'signbad': 0, 'returns': 82, 'retbad': 0, 'ret_special': 25, 'ret_specialbad': 0, 'posbad': 0, 'slopebad': 0, 'notile': 0, 'twocorner': 0}
+  time 26.9
+Lemma 1/2:  m=14 cut (p,q)=(5,9) trials=600 (EXACT): {'changes': 4118, 'l1bad': 0, 'signchecks': 15034, 'signbad': 0, 'returns': 96, 'retbad': 0, 'ret_special': 41, 'ret_specialbad': 0, 'posbad': 0, 'slopebad': 0, 'notile': 0, 'twocorner': 0}
+  time 34.1
+Lemma 1/2:  m=16 cut (p,q)=(3,11) trials=300 (EXACT): {'changes': 2033, 'l1bad': 0, 'signchecks': 3597, 'signbad': 0, 'returns': 34, 'retbad': 0, 'ret_special': 7, 'ret_specialbad': 0, 'posbad': 0, 'slopebad': 0, 'notile': 0, 'twocorner': 0}
+  time 38.0

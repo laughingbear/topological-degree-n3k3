@@ -1,4 +1,4 @@
-# The corners A_i, B_j, C_k (coordinates: Pak, hexagon:2612.06757) and signed borders, whole numbers only
+# Straight filling of the free triangle family A_(j-k) B_j C_k (coordinates: Pak, hexagon:2612.06757), whole numbers only
 import sys, itertools
 from collections import defaultdict
 def det(M):
@@ -40,3 +40,26 @@ def border(tets):
 def pos(X,t):
     o=orient(X,t); assert o!=0,t
     return t if o>0 else (t[1],t[0])+t[2:]
+if __name__=="__main__":
+    for m in range(3,9):
+        X=build(m)
+        cells=defaultdict(list); signs=set()
+        for j in range(1,m):
+            for k in range(1,m):
+                t=(('B',j),('B',j+1),('C',k),('C',k+1)); signs.add(orient(X,t))
+                cells[2*((j-k)//2)].append(pos(X,t))
+        tets=[]; dropped=0
+        for i,cs in sorted(cells.items()):
+            for f,s in border(cs).items():
+                if len(s)==1:
+                    ap=('A',i)
+                    # outward triangle f with sign s[0]; the cone from the apex inside has the same turning as the cell
+                    o=orient(X,(ap,)+f)*s[0]
+                    if o>0: tets.append(pos(X,(ap,)+f))
+                    else: dropped+=1
+        b=border(tets)
+        bad=[f for f,s in b.items() if len(s)>2 or (len(s)==2 and sum(s)!=0)]
+        free={f:s[0] for f,s in b.items() if len(s)==1}
+        mem=[(('A',i),('B',j),('C',j-i)) for i in cells for j in range(1,m+1) if 1<=j-i<=m]
+        have=sum(1 for t in mem if t in b)
+        print("m",m,"cell signs",signs,"tets",len(tets),"end triangles",dropped,"bad",len(bad),"free triangles",len(free),"members",have,"of",len(mem))

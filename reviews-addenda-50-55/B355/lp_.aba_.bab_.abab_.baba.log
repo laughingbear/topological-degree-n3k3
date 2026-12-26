@@ -1,0 +1,4 @@
+.aba: tries 384 LP feasible 384 degenerate 0 exact max runs 5 ababa
+.bab: tries 470 LP feasible 470 degenerate 0 exact max runs 5 babab
+.abab: tries 300 LP feasible 300 degenerate 0 exact max runs 6 abababb
+.baba: tries 437 LP feasible 437 degenerate 0 exact max runs 5 babbabb

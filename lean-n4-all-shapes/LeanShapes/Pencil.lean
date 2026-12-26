@@ -1,7 +1,7 @@
-import LeanShapes.Value
+import LeanShapes.Rect
 
 /-!
-# Proof of `c* ≤ 1/6`, part 1: sign counts for linear relations
+# Second task (`c* ≤ 1/6`), part 1: sign counts for linear relations
 A vector `u` has the representations `u = Σ (c j - s δ j) p j`, `s` real, when `Σ δ j p j = 0`.  The signed number of
 representations with one coefficient zero and all others positive depends only on the signs of `δ`.
 * four vectors modulo a fifth one: `tri4`; * five vectors in 4-space: `five`.

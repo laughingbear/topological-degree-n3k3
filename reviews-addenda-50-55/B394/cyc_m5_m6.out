@@ -1,0 +1,6 @@
+m=5 inside cadical153 L=0: full model alone SAT; relations=35 compared pairs=10; with a cycle of comparisons: UNSAT (no cycle)  0.0s
+m=5 general cadical153 L=0: full model alone SAT; relations=35 compared pairs=10; with a cycle of comparisons: UNSAT (no cycle)  0.0s
+m=6 inside cadical153 L=0: full model alone SAT; relations=280 compared pairs=60; with a cycle of comparisons: UNSAT (no cycle)  0.2s
+m=6 general cadical153 L=0: full model alone SAT; relations=280 compared pairs=60; with a cycle of comparisons: UNSAT (no cycle)  0.2s
+m=6 inside glucose4 L=0: full model alone SAT; relations=280 compared pairs=60; with a cycle of comparisons: UNSAT (no cycle)  0.2s
+m=6 general minisat22 L=0: full model alone SAT; relations=280 compared pairs=60; with a cycle of comparisons: UNSAT (no cycle)  0.1s

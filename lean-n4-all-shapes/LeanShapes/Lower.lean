@@ -379,7 +379,7 @@ theorem maxDeg_ge {n : ℕ} (hn : 5 ≤ n) : ((n - 1) / 2).choose 2 ≤ maxDeg n
     le_csSup (bddAbove_degSizes n) ⟨cyc n, cyc_config n, h5, altMap, g4 n, cyc_card n, cyc_verts h5, cyc_general, rfl⟩
   omega
 
-/-- **The lower bound**: `c* ≥ 1/8`. -/
+/-- **The lower bound**: `c* ≥ 1/8`, without any hypothesis. -/
 theorem le_cstar : 1 / 8 ≤ cstar := by
   refine le_of_forall_pos_le_add fun ε hε => ?_
   rw [← sub_le_iff_le_add]
@@ -405,5 +405,11 @@ theorem le_cstar : 1 / 8 ≤ cstar := by
     rw [h3] at h1
     nlinarith
   · exact isBoundedUnder_of ⟨1 / 2, ratio_le⟩
+
+/-- **THE CONDITIONAL THEOREM.**  If the two-groups statement (2C) holds, then `c* = 1/8`. -/
+theorem cstar_eq_of_twoC (h : TwoC) : cstar = 1 / 8 := le_antisymm (cstar_le_of_twoC h) le_cstar
+
+/-- The same with (LOW\*). -/
+theorem cstar_eq_of_lowstar (h : LOWstar) : cstar = 1 / 8 := cstar_eq_of_twoC (twoC_iff_lowstar.mpr h)
 
 end Shapes

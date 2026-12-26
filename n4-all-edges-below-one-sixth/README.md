@@ -1,7 +1,9 @@
 # Below 1/6 when every two corners are joined by an edge (Addendum 51)
 
-> **Status.** Written on 25 December 2026; the main result and section 12.1 were changed on 26 December. It was read by sessions of Claude that did not write it, last by B562; their repairs are worked in; the last small repairs have been read only by the session that put them in (section 13).
+> **Status.** Written on 25 December 2026 and revised on 26 December. It was read by sessions of Claude that did not write it, and their repairs are worked in; the last small repairs, and the lines on later Lean checks, have been read again only by the session that put them in (section 13).
+>
 > **Who did this and who checked it.** The statements, proofs, programs and reviews are the work of Claude (Anthropic), working with Laughing Bear. All readers were Claude too. No human has checked this work, and it is not peer-reviewed.
+>
 > **Lean.** Checked in Lean 4, for corners and maps in general position: **the main result, Theorem 51.1(a), the bound (1/6 − 3.11·10⁻⁵)V²**; the first step towards it, Theorem 51.1(b), with 1.54·10⁻⁵; and the earlier Theorem 51.4. No assumption is left in any of them. **Not** checked in Lean: Theorems 51.2 and 51.3.
 
 **This addendum is about shapes with all edges present only.** If some pair of corners is not joined by an edge, the theorems here do not apply as they stand; missing edges are open in general (section 12.1). For all shapes the best bounds stay 1/8 ≤ c\* ≤ 1/6 ([n4-bounds](../n4-bounds/README.md) and [Addendum 50](../n4-one-sixth-all-shapes/README.md)).
@@ -421,21 +423,28 @@ We found no earlier source for the bound 1/6 or for a bound below 1/6, and none 
 - Theorem 51.2 is not below V²/6, so it does not by itself give a constant below 1/6.
 - Tests on real shapes say little about the patterns: in real shapes with few corners only 8 of the patterns occurred with all border triangles clean, all with 5 or 6 ring corners.
 
-### 12.1 Missing edges are open
+### 12.1 Missing edges are open: what is known about the method there
 
-Let M be the number of pairs of corners that are not joined by an edge. Two ends are covered.
+Let M be the number of pairs of corners that are not joined, and let I be the sum over all corners v of the number of edges of the hull of the other corners that are not edges of the shape. Always I ≤ 3M for V ≥ 7. The first three points were checked by one reader (B403); who checked the fourth is said there; the fifth is one line from a bound that is checked in Lean.
 
-- **Few missing pairs (a short consequence of Theorem 51.1(a)).** Let t corners be enough to meet every missing pair, V − t ≥ 7. Take these t corners away one after the other. An edge between two corners that stay remains an edge, so the shape that is left at the end has all edges present. When a corner v is taken away, the surface before minus the surface after is, as a signed sum, the sum of the borders of the simplices v + T, where T runs over the hole tetrahedra at v (as in Step 3 of Lemma 3; this part of the step does not use that all edges are present), and the degree on the border of one simplex is −1, 0 or 1. So the degree changes by at most the number of hole tetrahedra at v. That number is at most V − 4 + i_v, where i_v is the number of pairs that are an edge without v but not with v (Addendum 50, section 2.1, formula (2)). Each such pair was missing before and is joined afterwards, so all i_v together are at most M ≤ tV. Hence |d| ≤ (1/6 − 3.11·10⁻⁵)(V − t)² + t(V − 4) + M ≤ (1/6 − 3.11·10⁻⁵)V² + 2tV. This is below V²/6 by a fixed share of V² when t is less than about 1.5·10⁻⁵·V, in particular for any fixed number of missing pairs and V large.
-- **Many missing pairs.** If M ≥ cV², then |d| ≤ (1/6 − c/12)V² by 12|d| ≤ 2V² − 7V − M (Addendum 50, section 2.5).
-- **Open.** Everything between: shapes with fewer than order V² missing pairs that cannot be met by a very small share of the corners. There we have no constant below 1/6. So there is none for all shapes.
+- **A missing pair pays a price (proved).** The exact count behind Lemma 3 reads for all shapes 2V² − 12d = 7V + M + (3M − I) + (5/2)q + 3D + Σ def (Addendum 50, section 4). Let V ≥ 7. Taking corners away in random order gives 2D ≥ V − 3 − M + Σ π(L), summed over the even pairs. (By Theorem 8 of Addendum 50 a step from s to s − 1 corners adds 1 + (even − I)/s to 2D. With m_s the average number of missing edges at s corners, the average of I/s is ((s − 2)/s)·m_s − m_(s−1). Summed over s = 6, …, V this is at most m_V − m_5 = M. The five corners at the start give 2 + [even].) If one uses only half of the term 3D, this gives
+
+  2V² − 12d ≥ (31/4)V − 9/4 + M/4 + (3M − I) + (5/2)q + Σ def + (3/4)·Σ π(L).
+
+  So every missing pair pays at least 1/4, but the prices of the even pairs (Σ π) are halved. The prices of negative tetrahedra, (5/2)q, and of def stay as they are.
+- **Bounded terms (proved).** The number of hole pairs is V(V − 4) − 2M + I, and the counts of the marks z and j change by at most a fixed multiple of M + I + q.
+- **Terms that are not bounded by M.** There are real shapes with M = V/3 missing pairs and about V²/3 stars that have both ends of a missing pair among their corners. In the same shapes a single extra edge at a corner lies in V − 3 hole tetrahedra. (Built for V = 9, 12 and 15.)
+- **Few missing pairs (a short consequence of Theorem 51.1(a); found by reader B547, derived again by B560 and, in this form, by B562).** Let t corners be enough to meet every missing pair, V − t ≥ 7. Take these t corners away one after the other. An edge between two corners that stay remains an edge, so the shape that is left at the end has all edges present. When a corner v is taken away, the surface before minus the surface after is, as a signed sum, the sum of the borders of the simplices v + T, where T runs over the hole tetrahedra at v (as in Step 3 of Lemma 3; this part of the step does not use that all edges are present), and the degree on the border of one simplex is −1, 0 or 1. So the degree changes by at most the number of hole tetrahedra at v. That number is at most V − 4 + i_v, where i_v is the number of pairs that are an edge without v but not with v (Addendum 50, section 2.1, formula (2)). Each such pair was missing before and is joined afterwards, so all i_v together are at most M ≤ tV. Hence |d| ≤ (1/6 − 3.11·10⁻⁵)(V − t)² + t(V − 4) + M ≤ (1/6 − 3.11·10⁻⁵)V² + 2tV. This is below V²/6 by a fixed share of V² when t is less than about 1.5·10⁻⁵·V, in particular for any fixed number of missing pairs and V large.
+- **Many missing pairs.** If M ≥ cV², then |d| ≤ (1/6 − c/12)V² by 12|d| ≤ 2V² − 7V − M (Addendum 50, section 3).
+- **Open.** Everything between: shapes with fewer than order V² missing pairs that cannot be met by a very small share of the corners. There we do not know whether the losses from the terms above stay below the gain, and we have no constant below 1/6. So there is none for all shapes.
 
 ## 13. Checks and files
 
 *Codes.* B with a number is the name of a reader (a fresh session of Claude that did not write what it read).
 
-*Letters.* On 26 December the letters of Theorem 51.1 were exchanged, so that the better bound, now checked in Lean, comes first. Reports written before (B541, B547, B560) call it 51.1(b). On the same day section 12.1 was rewritten.
+*Letters.* On 26 December the letters of Theorem 51.1 were exchanged, so that the better bound, now checked in Lean, comes first. Reports written before (B541, B547, B560) call it 51.1(b).
 
-*Reading of this text.* B541 compared this write-up with its source pages and derived the parts again that nobody had read before; its repairs are worked in. B560 read the repaired sentences and their proofs, and B561 every place where the letters (a) and (b) occur. None of them found a false theorem. B562 then read every place that was changed after that, and the whole of section 12.1.
+*Reading of this text.* Reader B541 compared this write-up with its source pages and derived the parts again that nobody had read before. No theorem fell. The repairs are worked in; the repaired sentences and their proofs were then read by one more fresh reader (B560: no theorem fell); the small repairs of that reading, and lines on later Lean checks, have been read again only by the session that put them in. B561 read every place where the letters (a) and (b) occur. B562 then read the shorter version of this text that was published first on 26 December (commit a077a61 of this repository); its repairs are worked in here too. B547 read section 12.1 (tested on 8,238 random shapes with 6 to 10 corners).
 
 **Readers** (all Claude, none wrote what it read).
 
@@ -464,7 +473,7 @@ No solver answer for 51.1 on paper comes with a DRAT proof file. In Lean the ref
 - `code/priced-rules/`: the author's programs for section 4 (search for patterns and weights, and checks). The programs that were written separately for checking are those of B401, B402 and B403 in the readers' folder.
 - `theorem-51.4/`: the full text of the earlier theorem (`PROOF.md`), the 134 patterns (`patterns.pat`) and the programs. One file of tables, `table2.txt`, is included.
 - Lean: [../lean-n4-all-shapes/](../lean-n4-all-shapes/README.md), folder `Priced2/` for the main result, Theorem 51.1(a), `Priced/` for Theorem 51.1(b) and `BelowSixth/` for Theorem 51.4. Checksums of these files: `LEAN-FILES.sha256` (check with `sha256sum -c LEAN-FILES.sha256` in this folder).
-- Reports of readers: [../reviews-addenda-50-55/](../reviews-addenda-50-55/README.md).
+- Readers: [../reviews-addenda-50-55/](../reviews-addenda-50-55/README.md).
 - `SHA256SUMS`.
 
 Not included because of their size: two large intermediate tables of B402 (7 MB; the programs in the readers' folder write them again) and the proof files of the sign solvers for Theorem 51.3.

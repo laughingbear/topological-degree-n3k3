@@ -3,7 +3,7 @@ import LeanShapes.Point
 import LeanShapes.Lower
 
 /-!
-# Proof of `c* ≤ 1/6`, part 5: `12 |deg| ≤ 2n² - 7n` for every shape with `n ≥ 6` corners, and `c* ≤ 1/6`
+# Second task, part 5: `12 |deg| ≤ 2n² - 7n` for every shape with `n ≥ 6` corners, and `c* ≤ 1/6`
 -/
 open Finset Filter Topology TwoPolygons
 
@@ -319,7 +319,7 @@ lemma General.refl {C : V5 → V4} {z : V4} (h : General X C z) : General X (fun
   constructor <;> rw [D_refl] <;> apply neg_ne_zero.mpr <;> assumption
 
 /-- **The new bound, explicit**: `12 |deg| ≤ 2n² - 7n` for every convex shape with `n ≥ 6` corners, every vertex map in
-general position and every counting point. -/
+general position and every counting point.  No open hypothesis. -/
 theorem twelve_degree_le (h6 : 6 ≤ X.card) (hall : (surf X hX h5).verts = X) {C : V5 → V4} {z : V4} (hC : General X C z) :
     12 * |shapeDegree X hX h5 C z| ≤ 2 * (X.card : ℤ) ^ 2 - 7 * X.card := by
   have one : ∀ (C : V5 → V4) (z : V4), General X C z → 12 * shapeDegree X hX h5 C z ≤ 2 * (X.card : ℤ) ^ 2 - 7 * X.card := by
@@ -343,7 +343,7 @@ theorem maxDeg_le_sixth {n : ℕ} (hn : 6 ≤ n) : 12 * (maxDeg n : ℝ) ≤ 2 *
     rw [Nat.cast_natAbs, Int.cast_abs]; linarith
   linarith
 
-/-- **`c* ≤ 1/6`** for all convex shapes. -/
+/-- **`c* ≤ 1/6`** for all convex shapes, with no hypothesis. -/
 theorem cstar_le_sixth : cstar ≤ 1 / 6 := by
   refine limsup_le_of_le (IsCoboundedUnder.of_frequently_ge (a := 0) (Frequently.of_forall fun n => by positivity)) ?_
   filter_upwards [eventually_ge_atTop 6] with n hn
@@ -352,7 +352,7 @@ theorem cstar_le_sixth : cstar ≤ 1 / 6 := by
   rw [div_le_iff₀ (by positivity)]
   nlinarith
 
-/-- The two bounds for `c*`. -/
+/-- What is known without any hypothesis. -/
 theorem cstar_bounds : 1 / 8 ≤ cstar ∧ cstar ≤ 1 / 6 := ⟨le_cstar, cstar_le_sixth⟩
 
 end Shapes

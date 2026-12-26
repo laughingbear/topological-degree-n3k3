@@ -1,0 +1,4 @@
+cyclic done {'shapes': 15, 'corners': 195, 'case_iii': 7} {'c/b': 0.5, 'i/b': 0.0, 'ii/b': 0.0, 'iii/b': 0.0, 'sumc/beta': 1.0}
+{'shapes': 5753, 'corners': 58872, 'case_iii': 4313, 'fallback': 4840, 'lex': 4603, 'stuck': 1497, 'V9': 432, 'V11': 374, 'sew': 6267, 'V13': 250, 'V12': 293, 'V10': 433, 'V14': 173, 'V8': 122, 'V15': 112, 'V16': 59, 'V17': 23, 'V19': 2, 'V18': 9}
+{'c/b': 2.25, 'i/b': 1.125, 'ii/b': 0.5, 'iii/b': 0.25, 'sumc/beta': 2.8}
+fails 0

@@ -1,0 +1,8 @@
+slot_3_2_v0 zeros, violated, , clauses (0, 0) wrong separator (must fail): 41
+slot_3_2_v2 zeros, violated, , clauses (0, 0) wrong separator (must fail): 57
+random vectors S zeros 0 violated GP clauses 0
+random vectors B zeros 0 violated GP clauses 0
+
+real	0m40.731s
+user	0m37.114s
+sys	0m3.533s

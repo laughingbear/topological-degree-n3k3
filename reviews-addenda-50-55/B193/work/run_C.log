@@ -1,0 +1,9 @@
+maps checked 180 time 8.1
+eps values (product rule sign convention): {1}
+min slack Theorem 2: 2 {'cs0': 0, 'csn': 7, 'V': 7, 'E': 21, 'M': 0, 'I': 0, 'E3': 7, 'd': -3, 'q': 14, 'D': '5', 'even': 21, 'slack2': '2', 'mult': 0, 'eps': [1], 'npairs': 21, 'kind': 'cyclic'}
+V distribution Counter({7: 99, 6: 81})
+kinds Counter({('cyclic', True): 60, ('cube', False): 36, ('sphere', False): 33, ('sphere', True): 27, ('cube', True): 24})
+max |d|: 3 max mult 4
+maps with M>0: 69  with E3>0: 180  q=0: 16
+corner N1-bound: tight corners 116 of 1179
+|d| distribution Counter({0: 82, 1: 81, 3: 11, 2: 6})

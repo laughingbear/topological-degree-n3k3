@@ -1,7 +1,7 @@
 import StraightSph.Cx
 
 /-!
-# Lemmas 3, 4, 5 of Addendum 52: all tetrahedra turn positively, one vector is covered once, the complex is a straight sphere
+# P822, Lemmas 3, 4, 5: all tetrahedra turn positively, one vector is covered once, the complex is a straight sphere
 -/
 open Finset TwoPolygons
 

@@ -1,0 +1,5 @@
+members in order of time (a,b): [(0, 1), (2, 1), (2, 0), (1, 1), (1, 0), (0, 2), (2, 2), (1, 2), (0, 0)]
+elements 19 vars 6123 GP relations 371332 clauses 4580983 (member+sym 7959)
+
+real family against its CNF: zeros, violated = (0, 0)
+same family against the slot pattern CNF: violated = 633

@@ -1,0 +1,5 @@
+first core: 23 R5 five-sets, 31 member conditions, ORDER in core: True [8.8s]
+after re-extraction: 26 constraints [9.0s]
+MINIMAL core (no single constraint can be dropped): 9 five-sets, 14 member conditions, ORDER True [9.3s]
+five-sets: ['0,1,2,4,6', '0,1,2,6,7', '0,1,4,6,9', '0,1,4,9,10', '0,1,6,7,8', '0,1,6,8,9', '1,2,3,4,9', '1,2,4,6,9', '1,2,5,6,7']
+member conditions (Mk_vV = member k (0-based) against corner V): ['M0_v0', 'M0_v2', 'M1_v1', 'M1_v6', 'M2_v1', 'M2_v7', 'M2_v9', 'M3_v0', 'M3_v2', 'M3_v6', 'M4_v1', 'M4_v4', 'M5_v1', 'M5_v9']

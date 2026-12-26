@@ -1,0 +1,10 @@
+product rule everywhere: radius 1 corners 6 + 0 SAT 0.0
+product rule everywhere: radius 1 corners 7 + 0 SAT 0.0
+product rule everywhere: radius 1 corners 8 + 0 SAT 0.0
+product rule everywhere: radius 1 corners 9 + 0 SAT 0.1
+product rule everywhere: radius 1 corners 10 + 0 SAT 0.1
+product rule everywhere: radius 1 corners 7 + 1 SAT 0.0
+product rule everywhere: radius 1 corners 8 + 1 SAT 0.1
+product rule everywhere: radius 1 corners 9 + 1 SAT 0.2
+product rule everywhere: radius 1 corners 8 + 2 SAT 0.1
+product rule everywhere: radius 2 corners 9 + 0 UNSAT 53.2

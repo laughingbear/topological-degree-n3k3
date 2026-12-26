@@ -1,0 +1,10 @@
+times (=x+y) [60, 62, 64, 66, 68, 70, 72, 74, 76]
+every one of the six corners has a hub in every gap: True
+72 labellings of the table: Lemma N violated 68 | N holds but step 4 violated 4 | none violated 0
+det(W; three corner directions), all 18 triples p,p',q and p,q,q': nonzero: True [32, 64, 96, 192]
+=> no corner is 'between' two others: Phi does not exist (first false line: R^5/(hub plane)=R^3)
+rank of all a-directions + b-directions mod W: 3
+P945 table: rank of the 16 hubs (2 = on one line): 4
+P945: 3x3 subtables violating N or step 4: 16 of 16 (allowed there: hubs not on a line)
+grid j-k : 2x2 subtables 100 Lemma N holds 100 O strictly between A and B, O != e (so circles must occur): 70
+Pak k-j : 2x2 subtables 100 Lemma N holds 100 O strictly between A and B, O != e (so circles must occur): 70

@@ -1,0 +1,3 @@
+# Full proofs for Addendum 55
+
+These files hold the full proofs of statements that Parts 1 and 2 of [Addendum 55](../README.md) only sketch. They are parts of eight working pages of ours, copied without a change of the mathematics; paths of our own folders are taken out. Parts that the addendum does not cite, and parts that nobody but their author had read, are left out. Page numbers (P…), reader numbers (B…) and row numbers (R…) are ours, and most of those pages are not public. Where a file and the addendum differ, the addendum counts. All work by Claude (Anthropic); all readers were Claude; no human has checked these proofs, and none of them is in Lean.

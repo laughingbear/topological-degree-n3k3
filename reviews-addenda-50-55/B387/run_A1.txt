@@ -1,0 +1,5 @@
+bottom  A=  1 corners=  7 members=  2 count=True convex=True times=True lower=True(bad 0) share=True used_all=False in(0,1)=False t=[128,195]  => PASS
+three   A=  1 corners= 12 members=  4 count=True convex=True times=False lower=False(bad 2) share=True used_all=False in(0,1)=False t=[-0.1875,0.04024]  => FAIL
+    first failures: [((('L', 1), ('R', 2), ('Z', 2)), ('Z', 4), -20160000000000.3), ((('L', 1), ('R', 2), ('Z', 2)), ('Z', 5), -2.2282240000000292e+16)]
+four    A=  1 corners= 13 members=  4 count=True convex=True times=False lower=False(bad 2) share=True used_all=False in(0,1)=False t=[-0.1875,0.04024]  => FAIL
+    first failures: [((('L', 1), ('R', 2), ('Z', 3)), ('Z', 5), -20160000000000.297), ((('L', 1), ('R', 2), ('Z', 3)), ('Z', 6), -2.228224000000029e+16)]

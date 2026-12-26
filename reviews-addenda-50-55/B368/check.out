@@ -1,0 +1,83 @@
+@[reducible] def Shapes.Curve.Aff : Type :=
+ℝ × ℝ × ℝ
+def Shapes.Curve.ev : Aff → ℝ × ℝ → ℝ :=
+fun (p : Aff) (v : ℝ × ℝ) => p.1 * v.1 + p.2.1 * v.2 + p.2.2
+@[reducible] def Shapes.JThm.R5 : Type :=
+ℝ × ℝ × ℝ × ℝ × ℝ
+structure Shapes.JThm.Conf (P Q X : Type) : Type
+number of parameters: 3
+fields:
+  Shapes.JThm.Conf.a2 : P → ℝ
+  Shapes.JThm.Conf.p : P → Aff
+  Shapes.JThm.Conf.q : Q → Aff
+  Shapes.JThm.Conf.t : X → ℝ
+  Shapes.JThm.Conf.w : X → Aff
+constructor:
+  Shapes.JThm.Conf.mk {P Q X : Type} (a2 : P → ℝ) (p : P → Aff) (q : Q → Aff) (t : X → ℝ) (w : X → Aff) :
+    Shapes.JThm.Conf P Q X
+def Shapes.JThm.Conf.va : {P Q X : Type} → Shapes.JThm.Conf P Q X → P → R5 :=
+fun {P Q X : Type} (K : Shapes.JThm.Conf P Q X) (i : P) => (1, K.a2 i, K.p i)
+def Shapes.JThm.Conf.vb : {P Q X : Type} → Shapes.JThm.Conf P Q X → Q → R5 :=
+fun {P Q X : Type} (K : Shapes.JThm.Conf P Q X) (j : Q) => (0, 1, K.q j)
+def Shapes.JThm.Conf.vx : {P Q X : Type} → Shapes.JThm.Conf P Q X → X → R5 :=
+fun {P Q X : Type} (K : Shapes.JThm.Conf P Q X) (x : X) => (1, K.t x, K.w x)
+def Shapes.JThm.Member : {P Q X : Type} → Shapes.JThm.Conf P Q X → P × Q × X → Prop :=
+fun {P Q X : Type} (K : Shapes.JThm.Conf P Q X) (m : P × Q × X) =>
+  ∃ (y : R5 →ₗ[ℝ] ℝ),
+    y (K.va m.1) = 0 ∧
+      y (K.vb m.2.1) = 0 ∧
+        y (K.vx m.2.2) = 0 ∧
+          (∀ (i : P), i ≠ m.1 → 0 < y (K.va i)) ∧
+            (∀ (j : Q), j ≠ m.2.1 → 0 < y (K.vb j)) ∧ ∀ (x : X), x ≠ m.2.2 → 0 < y (K.vx x)
+def Shapes.JThm.Family : {P Q X : Type} → Shapes.JThm.Conf P Q X → Finset (P × Q × X) → Prop :=
+fun {P Q X : Type} (K : Shapes.JThm.Conf P Q X) (M : Finset (P × Q × X)) =>
+  (∀ m ∈ M, Shapes.JThm.Member K m) ∧
+    ∀ m ∈ M,
+      ∀ m' ∈ M,
+        m ≠ m' → ¬(m.1 = m'.1 ∧ m.2.1 = m'.2.1) ∧ ¬(m.1 = m'.1 ∧ m.2.2 = m'.2.2) ∧ ¬(m.2.1 = m'.2.1 ∧ m.2.2 = m'.2.2)
+def Shapes.JThm.dot : Aff → Aff → ℝ :=
+fun (u v : Aff) => u.1 * v.1 + u.2.1 * v.2.1 + u.2.2 * v.2.2
+def Shapes.JThm.Uphill : {P Q X : Type} → Shapes.JThm.Conf P Q X → Prop :=
+fun {P Q X : Type} (K : Shapes.JThm.Conf P Q X) =>
+  (∀ (i : P) (x : X), 0 < K.t x - K.a2 i) ∧
+    ∃ (e : Aff), ∀ (i : P) (j : Q) (x : X), 0 < dot e (K.p i + (K.t x - K.a2 i) • K.q j - K.w x)
+def Shapes.JThm.TheoremJ : Prop :=
+∃ (C : ℝ),
+  ∀ (n : ℕ) (P Q X : Type) [inst : Fintype P] [inst_1 : Fintype Q] [inst_2 : Fintype X] (K : Shapes.JThm.Conf P Q X)
+    (M : Finset (P × Q × X)),
+    Fintype.card P ≤ n →
+      Fintype.card Q ≤ n → Fintype.card X ≤ n → Uphill K → Shapes.JThm.Family K M → ↑(#M) ≤ C * ↑n ^ (2 - 1 / 60)
+def Shapes.JThm.At : {P Q X : Type} → Shapes.JThm.Conf P Q X → P × Q × X → ℝ × ℝ → Prop :=
+fun {P Q X : Type} (K : Shapes.JThm.Conf P Q X) (m : P × Q × X) (v : ℝ × ℝ) =>
+  (∀ (i : P), i ≠ m.1 → ev (K.p m.1) v - K.a2 m.1 * ev (K.q m.2.1) v < ev (K.p i) v - K.a2 i * ev (K.q m.2.1) v) ∧
+    (∀ (j : Q), j ≠ m.2.1 → ev (K.q m.2.1) v < ev (K.q j) v) ∧
+      ev (K.p m.1) v + (K.t m.2.2 - K.a2 m.1) * ev (K.q m.2.1) v - ev (K.w m.2.2) v = 0 ∧
+        ∀ (y : X), y ≠ m.2.2 → ev (K.p m.1) v + (K.t y - K.a2 m.1) * ev (K.q m.2.1) v - ev (K.w y) v < 0
+structure Shapes.JThm.Up {P Q X : Type} (K : Shapes.JThm.Conf P Q X) : Prop
+number of parameters: 4
+fields:
+  Shapes.JThm.Up.s : ∀ (i : P) (x : X), 0 < K.t x - K.a2 i
+  Shapes.JThm.Up.d : ∀ (i : P) (j : Q) (x : X), 0 < (K.p i).1 + (K.t x - K.a2 i) * (K.q j).1 - (K.w x).1
+constructor:
+  Shapes.JThm.Up.mk {P Q X : Type} {K : Shapes.JThm.Conf P Q X} (s : ∀ (i : P) (x : X), 0 < K.t x - K.a2 i)
+    (d : ∀ (i : P) (j : Q) (x : X), 0 < (K.p i).1 + (K.t x - K.a2 i) * (K.q j).1 - (K.w x).1) : Up K
+def Shapes.JThm.Disj : {P Q X : Type} → Finset (P × Q × X) → Prop :=
+fun {P Q X : Type} (M : Finset (P × Q × X)) =>
+  ∀ m ∈ M,
+    ∀ m' ∈ M,
+      m ≠ m' → ¬(m.1 = m'.1 ∧ m.2.1 = m'.2.1) ∧ ¬(m.1 = m'.1 ∧ m.2.2 = m'.2.2) ∧ ¬(m.2.1 = m'.2.1 ∧ m.2.2 = m'.2.2)
+def Shapes.JThm.Sorted : {P Q X : Type} → Finset (P × Q × X) → (P × Q × X → ℝ × ℝ) → Prop :=
+fun {P Q X : Type} (M : Finset (P × Q × X)) (v : P × Q × X → ℝ × ℝ) =>
+  ∀ m1 ∈ M, ∀ m2 ∈ M, ∀ m3 ∈ M, (v m1).2 < (v m2).2 → (v m2).2 < (v m3).2 → m1.2.1 = m3.2.1 → m2.2.1 = m1.2.1
+def Shapes.JThm.SortedJ : Prop :=
+∃ (C : ℝ),
+  ∀ (n : ℕ) (P Q X : Type) [inst : Fintype P] [inst_1 : Fintype Q] [inst_2 : Fintype X] (K : Shapes.JThm.Conf P Q X)
+    (M : Finset (P × Q × X)) (v : P × Q × X → ℝ × ℝ),
+    Fintype.card P ≤ n →
+      Fintype.card Q ≤ n →
+        Fintype.card X ≤ n → Up K → (∀ m ∈ M, At K m (v m)) → Disj M → Sorted M v → ↑(#M) ≤ C * ↑n ^ (7 / 4)
+theoremJ : TheoremJ
+sortedJ : SortedJ
+'Shapes.JThm.theoremJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.JThm.sortedJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'example_ok' depends on axioms: [propext, Classical.choice, Quot.sound]

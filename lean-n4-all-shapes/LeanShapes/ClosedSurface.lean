@@ -2,7 +2,7 @@ import LeanShapes.Winding
 import LeanShapes.Sixth
 
 /-!
-# (O) for every closed oriented surface (Proposition 1.11 of Addendum 55)
+# (O) for every closed oriented surface (section 7.1 of the text)
 `K` is a finite list of tetrahedra in which every triangle lies in exactly two tetrahedra, with an orientation.  Nothing about
 convexity, links, connectedness or Euler's relation is used.  With `F` tetrahedra, `q` of them negative, `E` edges, `Even` of
 them of even degree:  `8 d ≤ 4F - E - Even + 5q`.
@@ -200,7 +200,7 @@ open Classical in
 noncomputable def EE (o : Orient K) (C : α → V4) (z : V4) : ℤ :=
   ∑ f ∈ K.flags, (if Cov2 (C (f 0)) (C (f 1)) (C (f 2)) (C (f 3)) z then ss o C f else 0)
 
-/-- **The identity**: `Σ_v (W_v(z) + W_v(-z)) = Σ_e (W_e(z) + W_e(-z)) - 2(p - q)`. -/
+/-- **The identity of 7.1**: `Σ_v (W_v(z) + W_v(-z)) = Σ_e (W_e(z) + W_e(-z)) - 2(p - q)`. -/
 lemma corner_edge_identity (o : Orient K) {C : α → V4} {z : V4}
     (h : ∀ f, K.IsFlag f → D (C (f 0)) (C (f 1)) (C (f 2)) (C (f 3)) ≠ 0)
     (hz : ∀ f, K.IsFlag f → D z (C (f 1)) (C (f 2)) (C (f 3)) ≠ 0) :

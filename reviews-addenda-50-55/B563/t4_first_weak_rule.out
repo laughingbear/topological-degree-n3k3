@@ -1,0 +1,10 @@
+straight 9 hubs, 3 slots charts (1,) POSSIBLE for the signs [9885 sign variables, 368888 relations, 4452425 clauses, 2s]
+straight 9 hubs, 3 slots charts (1, -1) POSSIBLE for the signs [9885 sign variables, 368888 relations, 4454297 clauses, 3s]
+straight CONTROL 9 hubs, only the six members of slots 1 and 2: POSSIBLE for the signs 2.4 s
+bent 9 hubs, 3 slots charts (1,) POSSIBLE for the signs [9903 sign variables, 371332 relations, 4574905 clauses, 3s]
+bent 9 hubs, 3 slots charts (1, -1) POSSIBLE for the signs [9903 sign variables, 371332 relations, 4576777 clauses, 3s]
+bent CONTROL 9 hubs, only the six members of slots 1 and 2: POSSIBLE for the signs 1.8 s
+
+real	0m33.035s
+user	0m32.112s
+sys	0m0.895s

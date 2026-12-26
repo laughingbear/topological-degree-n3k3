@@ -2,7 +2,7 @@
 from s1 import *
 import random
 def sphere(m,h=2,off=0,choice=None,M=1):
-    """returns vectors and positively turned tetrahedra"""
+    """returns vectors, positively turned tetrahedra, set of members"""
     X=build(m,M); q=4*(M+m); e=2*m+2
     for i in range(-2*m-4,2*m+5): X[('A',i)]=[0,0,q**(4*m+8),q**(4*m+8+2*i)]
     X['o']=[-1,0,-q**2,-q]
@@ -69,4 +69,10 @@ if __name__=="__main__":
     for m in range(3,13):
         X,K,na,nb,neg,_=sphere(m)
         r=check(X,K,rng,12 if m>7 else 30)
-        print("width 2: m",m,"V,E,F,cover",r,"bad",nb,neg)
+        tr=border(K); mem=[(j,k) for j in range(1,m+1) for k in range(1,m+1) if (('A',j-k),('B',j),('C',k)) in tr and (j-k)%2==0]
+        print("width 2: m",m,"V,E,F,cover",r,"members",len(mem),"m^2//2",m*m//2,"V^2/18",round(r[0]**2/18,1),"bad",nb,neg)
+    for m in range(4,12):
+        for off in (0,1,2):
+            X,K,na,nb,neg,sw=sphere(m,3,off,lambda j,k:rng.random()<.5)
+            if nb or neg: print("width 3 FAIL m",m,off,nb,neg); continue
+            print("width 3: m",m,"off",off,"switch cells",sw,"V,E,F,cover",check(X,K,rng,8))

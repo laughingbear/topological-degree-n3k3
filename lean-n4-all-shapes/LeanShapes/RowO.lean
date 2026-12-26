@@ -221,7 +221,7 @@ lemma wind_dvd (C : V5 → V4) (u : V5) : (6 : ℤ) ∣ windSum X hX h5 h6 v hv 
   rw [w3_eq, w3_eq, Surface.oth_flag (fun f σ i => Surface.Neg_perm _ C v f σ i), h]
 
 include T hall in
-/-- **Lemma 1.7 of Addendum 55**: `x₁ + x₃ ≥ i_vu`, and one more if the degree of the edge `v u` is even and it lies in no
+/-- **Lemma 4 of the text**: `x₁ + x₃ ≥ i_vu`, and one more if the degree of the edge `v u` is even and it lies in no
 negative tetrahedron. -/
 lemma fan_odd_ge {u : V5} (hu : u ∈ X) :
     6 * (newAt X v u : ℤ) ≤ fanSum X hX h5 h6 v hv C u (fun k => if Odd k then 1 else 0) ∧

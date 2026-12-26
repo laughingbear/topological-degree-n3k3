@@ -1,7 +1,7 @@
 import LeanShapes.SmallShapes
 
 /-!
-# Corollaries 1.2 and 1.10 of Addendum 55
+# Corollaries 2 and 3 of the text
 -/
 open TwoPolygons
 

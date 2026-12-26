@@ -1,0 +1,34 @@
+different (6 rays; left-out rays): 1519
+variables 1159 sign-rule clauses 821956 member-rule clauses 52850
+start 821882 52850
+sign clauses 5405 member clauses 730 time 15
+sign clauses 2462 member clauses 379 time 15
+sign clauses 1946 member clauses 339 time 15
+sign clauses 1706 member clauses 322 time 15
+sign clauses 1608 member clauses 309 time 15
+sign clauses 1567 member clauses 300 time 15
+sign clauses 1536 member clauses 295 time 15
+sign clauses 1506 member clauses 293 time 15
+sign clauses 1486 member clauses 287 time 15
+sign clauses 1475 member clauses 287 time 15
+sign clauses 1458 member clauses 283 time 15
+sign clauses 1447 member clauses 282 time 15
+sign clauses 1442 member clauses 282 time 15
+sign clauses 1438 member clauses 282 time 15
+sign clauses 1418 member clauses 279 time 15
+sign clauses 1410 member clauses 279 time 15
+sign clauses 1407 member clauses 279 time 15
+sign clauses 1405 member clauses 279 time 16
+sign clauses 1401 member clauses 279 time 16
+sign clauses 1399 member clauses 279 time 16
+sign clauses 1393 member clauses 277 time 16
+sign clauses 1389 member clauses 277 time 16
+sign clauses 1388 member clauses 277 time 16
+member clauses 277 block 34 time 16
+member clauses 277 block 17 time 16
+member clauses 277 block 8 time 16
+member clauses 276 block 4 time 16
+member clauses 276 block 2 time 16
+member clauses 270 block 1 time 17
+variables used 716 pair rules 111 circle rules 159 6-ray sets 94 clause lengths 9
+members used [('p0', 'q1', 'x1'), ('p0', 'q2', 'x2'), ('p1', 'q1', 'x0'), ('p1', 'q2', 'x1'), ('p1', 'q3', 'x2'), ('p2', 'q2', 'x0'), ('p2', 'q3', 'x1'), ('p2', 'q4', 'x2'), ('p3', 'q3', 'x0'), ('p3', 'q4', 'x1')] axes in used variables {'e1': 111, 'e2': 200, 'e3': 183, 'e4': 177}

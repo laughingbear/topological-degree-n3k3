@@ -1,6 +1,6 @@
 name = "LeanShapes"
 version = "0.1.0"
-defaultTargets = ["TwoPolygons", "LeanShapes", "StraightSph", "BelowSixth", "Priced", "Priced2"]
+defaultTargets = ["TwoPolygons", "LeanShapes", "StraightSph", "Curve", "JThm", "MThree", "Grid", "BelowSixth", "Priced", "Priced2"]
 
 [[require]]
 name = "mathlib"
@@ -20,6 +20,14 @@ name = "StraightSph"
 globs = ["StraightSph.+"]
 
 [[lean_lib]]
+name = "Curve"
+globs = ["Curve.+"]
+
+[[lean_lib]]
+name = "Grid"
+globs = ["Grid.+"]
+
+[[lean_lib]]
 name = "BelowSixth"
 globs = ["BelowSixth.+"]
 
@@ -30,3 +38,11 @@ globs = ["Priced.+"]
 [[lean_lib]]
 name = "Priced2"
 globs = ["Priced2.+"]
+
+[[lean_lib]]
+name = "JThm"
+globs = ["JThm.+"]
+
+[[lean_lib]]
+name = "MThree"
+globs = ["MThree.+"]

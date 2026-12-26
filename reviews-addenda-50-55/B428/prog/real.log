@@ -1,0 +1,9 @@
+STS7 N 7 faces 7 / 7 tries 1 sec 0
+Z3 N 9 faces 9 / 9 tries 2 sec 0
+G3x3 N 11 faces 9 / 9 tries 1 sec 0
+Z4 N 12 faces 16 / 16 tries 3 sec 0
+V4 N 12 faces 16 / 16 tries 100 sec 13
+STS9 N 9 faces 12 / 12 tries 62 sec 6
+Z5 N 15 faces 23 / 25 tries 400 sec 108
+G4x4 N 15 faces 16 / 16 tries 1 sec 0
+G4x5 N 17 faces 20 / 20 tries 2 sec 1

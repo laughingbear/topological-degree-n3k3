@@ -1,0 +1,25 @@
+12 different corners: True ; non-degenerate: True
+pairwise disjoint (exact LP, no common point): True
+pairwise disjoint (edge-against-triangle test): True
+triple (0, 1, 2) common heights: True
+   direct search for a viewpoint seeing a 3-cycle (finite off the triangles / at infinity): False ; viewpoint on a triangle: False
+triple (0, 1, 3) common heights: True
+   direct search for a viewpoint seeing a 3-cycle (finite off the triangles / at infinity): False ; viewpoint on a triangle: False
+triple (0, 2, 3) common heights: True
+   direct search for a viewpoint seeing a 3-cycle (finite off the triangles / at infinity): False ; viewpoint on a triangle: False
+triple (1, 2, 3) common heights: True
+   direct search for a viewpoint seeing a 3-cycle (finite off the triangles / at infinity): False ; viewpoint on a triangle: False
+all four common heights (z3): False
+balanced system of views exists (z3): sat
+  checked in fractions: phi_ij in cone t_j - cone t_i, balance at every j, total weight 1. So NO common heights (PROVED by this certificate).
+  phi (0, 1) = ['-2065/23997', '-4130/23997', '-2275/23997', '70/23997']  weights on t_j ['0', '0', '0']  on t_i ['35/421', '0', '70/23997']
+  phi (0, 2) = ['315/7999', '945/7999', '-630/7999', '1260/7999']  weights on t_j ['0', '315/7999', '0']  on t_i ['0', '0', '0']
+  phi (0, 3) = ['1120/23997', '1295/23997', '4165/23997', '-3850/23997']  weights on t_j ['0', '1925/23997', '0']  on t_i ['0', '805/23997', '0']
+  phi (1, 2) = ['-1183/119985', '-70364/119985', '-10997/119985', '-10486/39995']  weights on t_j ['18533/119985', '0', '1991/39995']  on t_i ['0', '17642/119985', '8047/119985']
+  phi (1, 3) = ['-9142/119985', '49714/119985', '-126/39995', '31808/119985']  weights on t_j ['0', '4382/119985', '0']  on t_i ['0', '0', '4508/39995']
+  phi (2, 3) = ['3542/119985', '-56189/119985', '-20447/119985', '-4186/39995']  weights on t_j ['0', '0', '13363/119985']  on t_i ['0', '9821/119985', '0']
+  pairs with phi not 0: [(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]
+closed chain (0, 1, 2, 3) : four affine functions compatible along the chain (checked in fractions): True
+closed chain (0, 1, 3, 2) : four affine functions compatible along the chain (checked in fractions): True
+closed chain (0, 2, 1, 3) : four affine functions compatible along the chain (checked in fractions): True
+direct search for 4-cycles (order, finite off, on a triangle, at infinity): [((0, 1, 2, 3), False, False, False), ((0, 1, 3, 2), False, False, False), ((0, 2, 1, 3), False, False, False), ((0, 2, 3, 1), False, False, False), ((0, 3, 1, 2), False, False, False), ((0, 3, 2, 1), False, False, False)]

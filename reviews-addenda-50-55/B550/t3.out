@@ -1,0 +1,4 @@
+{'pairs': 2430, 'free': 1545, 'viol': 0, 'atH': 480, 'shared': 557, 'R2': 0, 'R2viol': 0}
+example where Phi has the wrong sign AT h (t,h,p,q,r,s)= ['-9', '6', ('6', '-1', '6', '-5/2'), ('11/4', '-1', '-8', '-5/4'), ('125/16', '-9/4', '-11/2', '-11/2'), ('-17/2', '-1', '-27/4', '7')]
+Lemma R2 cases 150 violations 0 tries 1230
+Fact 1 form versus Phi(h)>0: disagreements 0 of 3000

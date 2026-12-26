@@ -1,0 +1,11 @@
+LeanShapes/S14Tests.lean:62:6: warning: Variable name `X` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _X
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Shapes.Check.exA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Check.exB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Check.exD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Check.thm1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Check.no_1' depends on axioms: [propext, Classical.choice, Quot.sound]

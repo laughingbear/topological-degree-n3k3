@@ -1,0 +1,7 @@
+V drop None unsat 0.0
+W drop None unsat 0.0
+V' drop None unsat 0.0
+W' drop None unsat 0.0
+V drop 0 sat 0.0
+V drop 1 sat 0.0
+V drop circle sat 0.0

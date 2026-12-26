@@ -1,0 +1,6 @@
+mode 2 radius 2 corners 8 + 0 UNSAT 1.1 s 
+mode 2 radius 2 corners 9 + 0 SAT 0.4 s [(2, 1, 0), (1, 5, 4), (0, 15, 16)]
+mode 2 radius 2 corners 10 + 0 SAT 0.5 s [(2, 1, 0), (1, 5, 4), (0, 13, 15)]
+mode 2 radius 2 corners 9 + 1 UNSAT 72.5 s 
+mode 2 radius 2 corners 10 + 1 SAT 3.9 s [(2, 1, 0), (1, 5, 4), (0, 15, 18)]
+mode 2 radius 2 corners 11 + 0 SAT 2.2 s [(2, 1, 0), (1, 5, 4), (0, 15, 17)]

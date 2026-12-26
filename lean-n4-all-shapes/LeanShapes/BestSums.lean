@@ -1,8 +1,8 @@
 import Mathlib
 
 /-!
-# "These are the best sums" (Proposition 1.9 of Addendum 55)
-For given numbers `V, M ≥ 0, E3, E4, Odd` a real number `d` satisfies the six inequalities of Proposition 1.8 with SOME `I` and `q`,
+# "These are the best sums" (section 5 of the text)
+For given numbers `V, M ≥ 0, E3, E4, Odd` a real number `d` satisfies the six inequalities of section 4 with SOME `I` and `q`,
 `0 ≤ I ≤ 3M`, `q ≥ 0`, exactly if it satisfies the six bounds (1) to (6).  So no other way to add the six inequalities can
 give more.  (Pure calculation; nothing about shapes is used.)
 The proof is shorter than in the text: take `I = 3M` and the largest `q` that (S) allows.

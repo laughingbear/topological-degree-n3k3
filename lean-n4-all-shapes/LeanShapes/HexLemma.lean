@@ -5,7 +5,7 @@ import LeanShapes.Geom
 Let `v u` be an edge with the six tetrahedra `v u p1 p2, ..., v u p6 p1`.  Suppose that `u p1 p3 p5` becomes a tetrahedron when
 `v` is removed, and `v p2 p4 p6` when `u` is removed.  Then `p1 p4`, `p2 p5`, `p3 p6` are not all edges (`Hex.false`).
 Everything is written with the supporting linear functions; nothing about surfaces is used.  This replaces Lemma 5 and the second
-half of Lemma 2.6 of Addendum 55 (no set W, no boundaries).
+half of Lemma 8 of the text (no set W, no boundaries).
 -/
 namespace Shapes
 
@@ -114,7 +114,7 @@ lemma Ring.rot (H : Ring v u p1 p2 p3 p4 p5 p6) : Ring v u p2 p3 p4 p5 p6 p1 :=
 lemma Ring.refl (H : Ring v u p1 p2 p3 p4 p5 p6) : Ring v u p3 p2 p1 p6 p5 p4 :=
   ⟨H.iv, H.iu, H.g23.rev, H.g12.rev, H.g61.rev, H.g56.rev, H.g45.rev, H.g34.rev⟩
 
-/-- **Same middle triangle in both holes**: then `p1 p3` is not an edge.  (Lemma 2.4 of Addendum 55, for this case.) -/
+/-- **Same middle triangle in both holes**: then `p1 p3` is not an edge.  (Lemma 6 of the text, for this case.) -/
 lemma Ring.same (H : Ring v u p1 p2 p3 p4 p5 p6) (m : Mid v u p1 p3 p5 p2 p4 p6) (m' : Mid u v p1 p3 p5 p2 p4 p6) {f : Fm}
     (hf : IsEd f p1 p3 v u p2 p4 p5 p6) : False := by
   obtain ⟨α, β, γ, δ, l, k, a1, a2, a3, a4, e⟩ := quad (a := p1) (b := p2) (c := p3) (d := p4) H.iv H.iu

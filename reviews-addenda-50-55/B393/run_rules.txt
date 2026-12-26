@@ -1,0 +1,35 @@
+two A=1 corners 8 members 2 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2), ('Z', 3)] PASS 0.0s
+two A=2 corners 10 members 4 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2)] PASS 0.0s
+two A=3 corners 12 members 6 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2)] PASS 0.0s
+two A=5 corners 16 members 10 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2)] PASS 0.0s
+two A=8 corners 22 members 16 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2)] PASS 0.0s
+two A=13 corners 32 members 26 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2)] PASS 0.0s
+two A=21 corners 48 members 42 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2)] PASS 0.0s
+two A=40 corners 86 members 80 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('Y', 1), ('Y', 2)] PASS 0.2s
+bottom A=1 corners 7 members 2 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 3), ('Z', 1)] PASS 0.0s
+bottom A=2 corners 9 members 4 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [] PASS 0.0s
+bottom A=3 corners 11 members 6 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [] PASS 0.0s
+bottom A=5 corners 15 members 10 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [] PASS 0.0s
+bottom A=8 corners 21 members 16 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [] PASS 0.0s
+bottom A=13 corners 31 members 26 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [] PASS 0.0s
+bottom A=21 corners 47 members 42 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [] PASS 0.1s
+bottom A=40 corners 85 members 80 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [] PASS 0.2s
+three A=1 corners 12 members 4 convex True orient -1 times False faces_failed 1 pairs_bad 0 unused [('R', 6), ('R', 3), ('Z', 3)] FAIL 0.0s
+   first failures: [((('L', 1), ('R', 2), ('Z', 2)), ('Z', 4)), ((('L', 1), ('R', 2), ('Z', 2)), ('Z', 5))]
+three A=2 corners 14 members 7 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 7)] PASS 0.0s
+three A=3 corners 16 members 10 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 8)] PASS 0.0s
+three A=5 corners 20 members 16 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 10)] PASS 0.0s
+three A=8 corners 26 members 25 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 13)] PASS 0.0s
+three A=13 corners 36 members 40 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 18)] PASS 0.0s
+three A=21 corners 52 members 64 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 26)] PASS 0.1s
+three A=40 corners 90 members 121 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 45)] PASS 0.3s
+four A=1 corners 13 members 4 convex True orient -1 times False faces_failed 1 pairs_bad 0 unused [('R', 6), ('R', 3), ('Z', 1), ('Z', 4)] FAIL 0.0s
+   first failures: [((('L', 1), ('R', 2), ('Z', 3)), ('Z', 5)), ((('L', 1), ('R', 2), ('Z', 3)), ('Z', 6))]
+four A=2 corners 15 members 8 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 7)] PASS 0.0s
+four A=3 corners 17 members 12 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 8)] PASS 0.0s
+four A=5 corners 21 members 20 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 10)] PASS 0.0s
+four A=8 corners 27 members 32 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 13)] PASS 0.0s
+four A=13 corners 37 members 52 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 18)] PASS 0.0s
+four A=21 corners 53 members 84 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 26)] PASS 0.1s
+four A=40 corners 91 members 160 convex True orient -1 times True faces_failed 0 pairs_bad 0 unused [('R', 45)] PASS 0.5s
+done

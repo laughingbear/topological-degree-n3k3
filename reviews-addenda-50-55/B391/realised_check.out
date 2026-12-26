@@ -1,0 +1,7 @@
+files 2 entries passing my exact check: 134  failing: 0
+distinct time orders realised (members in order of time): 134
+123456 realised: False  654321 realised: False
+213456 realised in these files: True (reversal 654312: False)
+123546 realised in these files: True (reversal 645321: False)
+654312 realised in these files: False (reversal 213456: True)
+645321 realised in these files: False (reversal 123546: True)

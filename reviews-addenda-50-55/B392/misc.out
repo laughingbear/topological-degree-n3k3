@@ -1,0 +1,11 @@
+r2_m9_12.json members by smallest step between two corners: {1: 7, 2: 4, 3: 1} | members containing a polygon side: 7 | polygon sides covered: 9 of 9 | pairs covered 36 of 36
+r2_m10_13.json members by smallest step between two corners: {1: 8, 2: 3, 3: 2} | members containing a polygon side: 8 | polygon sides covered: 9 of 10 | pairs covered 39 of 45
+unsat_m10_k13.json: family size 13 packing True core in file == list in the report: True core inside family: True
+m 6 bound floor(m*floor((m-1)/2)/3) = 4 
+m 7 bound floor(m*floor((m-1)/2)/3) = 7 
+m 8 bound floor(m*floor((m-1)/2)/3) = 8 
+m 9 bound floor(m*floor((m-1)/2)/3) = 12 
+m 10 bound floor(m*floor((m-1)/2)/3) = 13 
+m 11 bound floor(m*floor((m-1)/2)/3) = 18 (minus 1 when m = 5 mod 6: 17)
+m 12 bound floor(m*floor((m-1)/2)/3) = 20 
+m 13 bound floor(m*floor((m-1)/2)/3) = 26 

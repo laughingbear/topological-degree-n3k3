@@ -1,0 +1,27 @@
+unknown 2057 S clauses 2114936 members 11 18.418307542800903
+S alone sat? True 18.669135093688965
+pair clauses 330
+round 1 broken uses 160 new 160 20.0746910572052
+round 2 broken uses 256 new 256 20.360986948013306
+round 3 broken uses 176 new 176 20.542855501174927
+round 4 broken uses 136 new 136 20.915628671646118
+round 5 broken uses 168 new 168 21.304381847381592
+round 6 broken uses 288 new 288 21.640380144119263
+round 7 broken uses 104 new 104 22.044486045837402
+round 8 broken uses 96 new 96 22.22218084335327
+round 9 broken uses 240 new 240 23.726490020751953
+round 10 broken uses 176 new 176 23.998895168304443
+round 11 broken uses 176 new 176 24.34875512123108
+round 12 broken uses 160 new 160 24.611867666244507
+round 13 broken uses 8 new 8 24.733726263046265
+round 14 broken uses 232 new 232 25.095413208007812
+round 15 broken uses 232 new 232 25.38479256629944
+round 16 broken uses 32 new 32 25.67470407485962
+round 17 broken uses 8 new 8 25.912311792373657
+round 18 broken uses 152 new 152 26.06550168991089
+round 19 broken uses 64 new 64 26.347105264663696
+round 20 broken uses 176 new 176 26.51758050918579
+round 21 broken uses 16 new 16 26.64026165008545
+round 22 broken uses 40 new 40 26.782944202423096
+round 23 broken uses 120 new 120 27.027862787246704
+UNSAT round 24 triple clauses 3216 27.686993837356567

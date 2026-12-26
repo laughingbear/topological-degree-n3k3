@@ -1,0 +1,21 @@
+(0, 2) NEEDED loss 2.74e-11 8s
+(2, 2) NEEDED loss 2.61e-12 28s
+(0, 0) NEEDED loss 2.46e-12 37s
+(3, 2) NEEDED loss 1.67e-11 44s
+(1, 2) removable loss 28.3 63s
+(1, 1) removable loss 25.1 74s
+(0, 3) NEEDED loss 4.55e-12 86s
+(2, 0) NEEDED loss 3.66e-12 95s
+(1, 3) NEEDED loss 6.8e-11 108s
+(2, 3) NEEDED loss 1.62e-11 128s
+(3, 3) NEEDED loss 2.66e-12 138s
+(0, 1) NEEDED loss 6.03e-12 145s
+(3, 0) NEEDED loss 6.27e-13 152s
+(3, 1) NEEDED loss 4.86e-12 176s
+(2, 1) removable loss 23.6 202s
+(1, 0) NEEDED loss 1.91e-12 208s
+CORE 13
+xxxx
+x..x
+x.xx
+xxxx

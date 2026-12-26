@@ -1,0 +1,26 @@
+A = 4
+   row 1 (('L', 3), ('R', 5)) alive for theta*64^a in (0.2764, 1.8790), member at 1.0000
+   row 1 (('L', 2), ('R', 4)) alive for theta*64^a in (0.2764, 1.8790), member at 1.0000
+   row 1 (('L', 1), ('R', 3)) alive for theta*64^a in (0.2764, 4096.0000), member at 1.0000
+   turn  (('L', 1), ('R', 4)) alive for theta in (64.8556, 192.0000), member at 128.0000
+   row 3 (('L', 1), ('R', 5)) alive for theta in (192 + 2.055e-06, 192 + 3.717e-05); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 2), ('R', 6)) alive for theta in (192 + 1.315e-04, 192 + 2.379e-03); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 3), ('R', 7)) alive for theta in (192 + 8.416e-03, 192 + 1.524e-01); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 4), ('R', 8)) alive for theta in (192 + 5.401e-01, 192 + inf); f_3/(64^a theta) in (0.1795, inf), member at 1.0000
+A = 8
+   row 1 (('L', 7), ('R', 9)) alive for theta*64^a in (0.2764, 1.8790), member at 1.0000
+   row 1 (('L', 6), ('R', 8)) alive for theta*64^a in (0.2764, 1.8790), member at 1.0000
+   row 1 (('L', 5), ('R', 7)) alive for theta*64^a in (0.2764, 1.8790), member at 1.0000
+   row 1 (('L', 4), ('R', 6)) alive for theta*64^a in (0.2764, 1.8790), member at 1.0000
+   row 1 (('L', 3), ('R', 5)) alive for theta*64^a in (0.2764, 1.8790), member at 1.0000
+   row 1 (('L', 2), ('R', 4)) alive for theta*64^a in (0.2764, 1.8790), member at 1.0000
+   row 1 (('L', 1), ('R', 3)) alive for theta*64^a in (0.2764, 4096.0000), member at 1.0000
+   turn  (('L', 1), ('R', 4)) alive for theta in (64.8556, 192.0000), member at 128.0000
+   row 3 (('L', 1), ('R', 5)) alive for theta in (192 + 1.225e-13, 192 + 2.215e-12); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 2), ('R', 6)) alive for theta in (192 + 7.838e-12, 192 + 1.418e-10); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 3), ('R', 7)) alive for theta in (192 + 5.016e-10, 192 + 9.074e-09); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 4), ('R', 8)) alive for theta in (192 + 3.210e-08, 192 + 5.807e-07); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 5), ('R', 9)) alive for theta in (192 + 2.055e-06, 192 + 3.717e-05); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 6), ('R', 10)) alive for theta in (192 + 1.315e-04, 192 + 2.379e-03); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 7), ('R', 11)) alive for theta in (192 + 8.416e-03, 192 + 1.524e-01); f_3/(64^a theta) in (0.1795, 3.2477), member at 1.0000
+   row 3 (('L', 8), ('R', 12)) alive for theta in (192 + 5.401e-01, 192 + inf); f_3/(64^a theta) in (0.1795, inf), member at 1.0000

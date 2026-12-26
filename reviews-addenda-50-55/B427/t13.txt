@@ -1,0 +1,9 @@
+universal edges 13:
+universal edges 11:
+universal edges 10:
+universal edges 9:
+universal edges 8:
+universal edges 6:
+universal edges 5:
+n=13 steps 3772300 accepted 1705634 degree-vectors 116, finer invariants (lower bound for types) 205
+univ 5: 5733; univ 6: 8971; univ 7: 23410; univ 8: 80271; univ 9: 106794; univ 10: 239026; univ 11: 403123; univ 13: 838306; 

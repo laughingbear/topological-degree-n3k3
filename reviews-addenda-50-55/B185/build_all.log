@@ -1,0 +1,33 @@
+TwoPolygons/Signs exit=0 4s errors=0 sorry=0
+TwoPolygons/Finite exit=0 176s errors=0 sorry=0
+TwoPolygons/Finite2 exit=0 12s errors=0 sorry=0
+TwoPolygons/Zig exit=0 6s errors=0 sorry=0
+TwoPolygons/ThmZ exit=0 6s errors=0 sorry=0
+TwoPolygons/Perturb exit=0 8s errors=0 sorry=0
+TwoPolygons/ZClosed exit=0 9s errors=0 sorry=0
+TwoPolygons/Main exit=0 3s errors=0 sorry=0
+TwoPolygons/Final exit=0 6s errors=0 sorry=0
+LeanShapes/Defs exit=0 2s errors=0 sorry=0
+LeanShapes/Transport exit=0 3s errors=0 sorry=0
+LeanShapes/Lemma1 exit=0 3s errors=0 sorry=0
+LeanShapes/Blocks exit=0 4s errors=0 sorry=0
+LeanShapes/Reduction exit=0 14s errors=0 sorry=0
+LeanShapes/Sanity exit=0 4s errors=0 sorry=0
+LeanShapes/Complex exit=0 5s errors=0 sorry=0
+LeanShapes/Beta exit=0 12s errors=0 sorry=0
+LeanShapes/Moves exit=0 64s errors=0 sorry=0
+LeanShapes/Flags exit=0 3s errors=0 sorry=0
+LeanShapes/Rect exit=0 4s errors=0 sorry=0
+LeanShapes/Grid exit=0 5s errors=0 sorry=0
+LeanShapes/Grid2 exit=0 5s errors=0 sorry=0
+LeanShapes/Grid3 exit=0 12s errors=0 sorry=0
+LeanShapes/Geom exit=0 6s errors=0 sorry=0
+LeanShapes/Link exit=0 6s errors=0 sorry=0
+LeanShapes/Final exit=0 13s errors=0 sorry=0
+LeanShapes/Lower exit=0 17s errors=0 sorry=0
+LeanShapes exit=0 3s errors=0 sorry=0
+DONE
+
+real	6m54.858s
+user	6m9.243s
+sys	0m24.678s

@@ -1,0 +1,24 @@
+L=open('page/P833.md').read().split('\n')
+def rep(start,new,n=1):
+    k=[i for i,l in enumerate(L) if l.startswith(start)]
+    assert len(k)==1,(start,k)
+    L[k[0]:k[0]+n]=new if isinstance(new,list) else [new]
+rep("Blitz window C","Blitz window C, 2026-12-25 (found by helper 14, ~22:19 PT). All work by Claude; no human has read it. **PROVED (3: B356, B357, and since 12-25, ~23:05 PT, B520 of the \"big review\": whole chain, each alone; small repairs, worked in here, marked [R] and [B520]). It rests on P926 / ledger R129 (window G, computer-assisted, two readers, the grid theorem itself also in Lean), on the circle lemma R120 (P922), and on published theorems (Balog-Szemeredi-Gowers, Pluennecke, Freiman-Ruzsa, Furstenberg-Katznelson, Davenport-Schinzel; Hales-Jewett inside P926). Quotations compared with published statements: section \"Quoted theorems\". No rate. This chain itself is not in Lean.** The coordinator went through Lemmas 1*, 2*, Theorems 6, 9, 10 by hand once and found no error.")
+rep("- **R4",["- **R4 (Balog-Szemeredi-Gowers with density on A1 x B1; the usual statement leaves this out; published as Theorem 3.1 of Fox and Sudakov, arXiv 0706.1920 [B520]; own proof by B357, derived again by B520 and by the coordinator of the big review).** Let |S| >= c n^2, A0 = {degree >= cn/2}, d = c^3/256, U = N(b0) intersected with A0 for a random b0; a pair is bad if it has fewer than dn common neighbours. The mean of |U|^2 - (c^2/8d)#bad is >= c^2 n^2/8, so some |U| >= cn/3 has at most (8d/c^2)|U|^2 bad pairs. A1 = the a in U with at most (c/16)|U| bad partners, |A1| >= |U|/2. B1 = the b with at least (c/4)|A1| neighbours in A1, |B1| >= cn/4. Then a in A1 and b in B1 are joined by at least c'n^2 paths a b' a' b, and a + b = (a+b') - (a'+b') + (a'+b) gives |A1 + B1| <= Cn. Freiman-Ruzsa is applied to the union of A1 and B1 (Pluennecke), so both lie in ONE progression, no translate is needed.",
+"","## Quoted theorems, compared with published statements (B520 and the coordinator, 12-25; read partly through machine summaries, the 1978 paper itself was not read)",
+"| theorem | published statement looked at | used as published? |","|---|---|---|",
+"| Balog-Szemeredi-Gowers, two different sets, restricted sums | Sudakov, Szemeredi, Vu, as quoted in arXiv 0805.3305 (Theorem 2) and 1208.4714 (Theorem A.1) | yes; the density on A1 x B1 is not in it: R4 |",
+"| that density | Fox and Sudakov, arXiv 0706.1920, Theorem 3.1 | yes (constants depend on the density only) |",
+"| Pluennecke; Freiman in Z | lecture notes MIT 18.217, chapter 7, Theorems 7.24, 7.11; t-proper form: Chang, as in Green and Tao, arXiv math/0511069, Proposition 1.3 | yes; \"proper\" is not even needed (repair in step (6)) |",
+"| Furstenberg-Katznelson 1978, finite form | Fox and Zhao, arXiv 1307.4679, Theorem 2: every subset of [N]^d of density delta, N large, contains a + t v_1, ..., a + t v_k with a POSITIVE whole number t | yes |",
+"| Davenport-Schinzel, order 2 | Klazar's survey: at most 2n - 1 | yes |"])
+rep("3. Real triangles","3. Real triangles: x1 p + x2 q + x3 x = c u gives c l_m(u) = 0, so c = 0, and by R1 all x_i = 0. Different vectors v, w give different rays [B520]: in a common member by independence; otherwise let v' = lambda w', lambda > 0: a member through v gives h(v) < lambda h(w), a member through w gives h(v) > lambda h(w), a contradiction.")
+rep("**Corollary 7.","**Corollary 7. M3 with (DIR), in one chart (z_3 = 1 or -1) [B520]: at most 4|X| + 39 (|P||Q||X|)^(1/2) members; for M3 itself at most twice this.** (Corollary 8 and Theorem 9 absorb the factor 2.)")
+i=[k for k,l in enumerate(L) if l.startswith("| block step of Theorem 9")][0]
+L.insert(i+1,"| the same again with own programs: Lemma 1*, block step, transfer, seven inequalities of R4, passage from R^5 on complete grids | B520: 14,154 configurations; 304,758; 109,320; 4,214 graphs (weak: no bad pair occurred); 767 + 850 grids, all EXACT | 0 failures; controls fail as they must |")
+i=[k for k,l in enumerate(L) if l.startswith("(6) *Quoted.*")][0]
+print("\n".join(L[i-1:i+4])); print("---"); print("\n".join(l for l in L if l.startswith("Steps (2)")))
+L[i:i+4]=["(6) *Quoted.* Balog-Szemeredi-Gowers (in the form whose proof gives every b in B1 at least c|A1| neighbours in A1): A1, B1 with |A1 + B1| <= C n and |S n (A1 x B1)| >= c5 n^2. Pluennecke, Freiman, Ruzsa [B520]: the union of A1 and B1 lies in one progression of bounded",
+" dimension D and volume <= C n. Choose for each element one point of the box in Z^D that gives it (the progression need not be proper). Its longest side N goes to infinity with n. By averaging over the other coordinates there is a plane slice in which S is a subset of [N]^2 of density >= c6. Furstenberg-Katznelson: it contains",
+" {(u + i t, v + j t) : 0 <= i, j < M0}, t >= 1. The hub depends on the sum, so on i+j only. These are the wanted members. QED"]
+open('page/P833new.md','w').write('\n'.join(L))

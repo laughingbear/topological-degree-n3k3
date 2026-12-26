@@ -1,0 +1,11 @@
+shapes 4047
+(e,A,B)                                 405144
+O between                               10180
+dropped x0,x1                           71912
+members                                 339603
+nonsimplex facet                        24272
+opposite sides, all R2 hubs             5285
+pairs checked (step 0, no crossing)     1059826
+same side                               162117
+same side, all R2 hubs                  156
+same side, both have gap hubs           2633

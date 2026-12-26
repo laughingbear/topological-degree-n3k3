@@ -1,0 +1,4 @@
+control 1 (heights s + t^2 d, Rule 1 must fail):
+seed ['1', '40'] quad-sequences 2334 viol 101 | rule2 cases 6048 viol 0 | pentagon-times 11700 viol 0 | pentagon-times skipped (4 coplanar) 0
+control 2 (Rules 2 and 3 stated the wrong way round, must fail):
+seed ['1', '40'] quad-sequences 2334 viol 0 | rule2 cases 6048 viol 6048 | pentagon-times 11700 viol 11700 | pentagon-times skipped (4 coplanar) 0

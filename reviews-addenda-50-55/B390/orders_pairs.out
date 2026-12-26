@@ -1,0 +1,13 @@
+SAT 268 UNSAT 452
+pairs run in both directions: 0 disagreements: 0
+SAT orders with member i before member j (of 268):
+  i=1:    -  134  134  134  134  134
+  i=2:  134    -  134  134  134  134
+  i=3:  134  134    -  134  134  134
+  i=4:  134  134  134    -  134  134
+  i=5:  134  134  134  134    -  134
+  i=6:  134  134  134  134  134    -
+first member in SAT orders: {1: 40, 2: 45, 3: 45, 4: 40, 5: 49, 6: 49}
+first member in UNSAT orders: {1: 80, 2: 75, 3: 75, 4: 80, 5: 71, 6: 71}
+three members in an order of time that never occurs in a SAT order: []
+four members (not containing one of the triples) never in this order in a SAT order: ['1542', '2415', '2451', '5142', '1624', '4261', '1534', '4351', '1643', '3416', '3461', '6143', '4265', '5624', '4356', '6534']

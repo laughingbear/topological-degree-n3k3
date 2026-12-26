@@ -1,0 +1,5 @@
+R5 table and compact form agree on all 32*120 combinations; accepted: 20
+pentagons: 6000 tested, 0 skipped (not general), violations 0, types seen 20 of 20
+all five-sets tested: 18120, R5 violations: 0, types seen: 20 of 20 (min count 574)
+rule (M) vs direct plane test: 21412 triangle-time pairs, disagreements 0 (each time gave exactly n-2 lower faces)
+time 2.4s

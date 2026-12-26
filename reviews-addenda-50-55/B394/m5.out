@@ -1,0 +1,8 @@
+(a) of 3840 (directions, order): translation is a chirotope for 1200 ; equals the 20 types of the R5 table: False
+    the sign of the five corners is the same from all 20 ordered pairs of quadruples for 20 ; equals the table: True
+    all 20 types of the table translate into a chirotope: True
+    the 20 types give 20 different chirotopes
+    relations with A = {i,j,u}, X = {a,b,c,v} (10 of them, they involve directions only) hold for 10 direction vectors; = 'at most one sign change along 0..4': True
+(b) chirotopes on 5 corners + u + v with the polygon signs: 120 of 2048 ; with chi(Q,u) = chi(Q,v) for all Q: 20 ; these are exactly the translations of the 20 types: True
+    translations of the 20 types with every window position: 120 ; equal to the set of all chirotopes: True
+    converse: of the 120 chirotopes, 120 give a total order of the five change points and one of the 20 types (direction := -chi(Q,v))

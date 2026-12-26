@@ -1,0 +1,64 @@
+def Shapes.SixBoundsFor : Finset V5 → ℤ → Prop :=
+fun X d =>
+  12 * |d| ≤ 2 * ↑X.card ^ 2 - 7 * ↑X.card - ↑(missing X) ∧
+    64 * |d| ≤ 9 * ↑X.card ^ 2 - 39 * ↑X.card + 18 * ↑(missing X) + 10 * ↑(E3 X) ∧
+      64 * |d| ≤ 9 * ↑X.card ^ 2 - 39 * ↑X.card + 18 * ↑(missing X) + 5 * ↑(oddEdges X) ∧
+        32 * |d| ≤ 5 * ↑X.card ^ 2 - 19 * ↑X.card - 4 * ↑(missing X) + ↑(oddEdges X) ∧
+          144 * |d| ≤ 24 * ↑X.card ^ 2 - 84 * ↑X.card - 12 * ↑(missing X) - 5 * ↑(E4 X) ∧
+            192 * |d| ≤ 32 * ↑X.card ^ 2 - 112 * ↑X.card + 14 * ↑(missing X) - 10 * ↑(E4 X)
+@theorem_1 : ∀ {X : Finset V5} (hX : Config X) (h5 : 5 ≤ X.card),
+  (surf X hX h5).verts = X →
+    ∀ {C : V5 → TwoPolygons.V4} {z : TwoPolygons.V4}, General X C z → SixBoundsFor X (shapeDegree X hX h5 C z)
+@corollary_2 : ∀ {X : Finset V5} (hX : Config X) (h5 : 5 ≤ X.card),
+  (surf X hX h5).verts = X →
+    ∀ {C : V5 → TwoPolygons.V4} {z : TwoPolygons.V4},
+      General X C z →
+        56 * |shapeDegree X hX h5 C z| ≤ 9 * ↑X.card ^ 2 - 33 * ↑X.card + 2 * ↑(E3 X) ∧
+          416 * |shapeDegree X hX h5 C z| ≤ 63 * ↑X.card ^ 2 - 249 * ↑X.card + 19 * ↑(oddEdges X) ∧
+            432 * |shapeDegree X hX h5 C z| ≤ 72 * ↑X.card ^ 2 - 252 * ↑X.card - 19 * ↑(E4 X)
+@corollary_3 : ∀ {X : Finset V5} (hX : Config X) (h5 : 5 ≤ X.card),
+  (surf X hX h5).verts = X →
+    ∀ {C : V5 → TwoPolygons.V4} {z : TwoPolygons.V4},
+      General X C z →
+        ∀ {δ : ℝ},
+          (1 / 6 - δ) * ↑X.card ^ 2 ≤ |↑(shapeDegree X hX h5 C z)| →
+            ↑(missing X) ≤ 12 * δ * ↑X.card ^ 2 ∧
+              (1 / 6 - 28 * δ) * ↑X.card ^ 2 ≤ ↑(E3 X) ∧
+                (1 / 3 - 416 / 19 * δ) * ↑X.card ^ 2 ≤ ↑(oddEdges X) ∧ ↑(E4 X) ≤ 432 / 19 * δ * ↑X.card ^ 2
+@best_sums : ∀ {V M E3 E4 Od d : ℝ},
+  0 ≤ M → ((∃ I q, 0 ≤ I ∧ I ≤ 3 * M ∧ 0 ≤ q ∧ SixRows V M E3 E4 Od d I q) ↔ SixBounds V M E3 E4 Od d)
+@Surface.closed_O : ∀ {α : Type u_1} [inst : DecidableEq α] {K : Surface α} (o : K.Orient) {C : α → TwoPolygons.V4}
+  {z : TwoPolygons.V4},
+  (∀ (f : Fin 4 → α), K.IsFlag f → TwoPolygons.Reg (C (f 0)) (C (f 1)) (C (f 2)) (C (f 3)) z) →
+    192 * Surface.degree o C z ≤ 96 * ↑K.facets.card - 24 * ↑K.edges.card - 24 * ↑K.evenE + 5 * ↑(Surface.negF o C)
+cyc6_numbers : missing (cyc 6) = 0 ∧ E3 (cyc 6) = 6 ∧ E4 (cyc 6) = 9 ∧ oddEdges (cyc 6) = 6
+DP_numbers : missing DP = 1 ∧ E3 DP = 8 ∧ E4 DP = 6 ∧ oddEdges DP = 8
+'Shapes.theorem_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.corollary_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.corollary_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.rowS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.rowT' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.rowZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.rowO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.rowFa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.rowFb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.sum_newE_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.new_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.neg_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.fan_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.fan_odd_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.simplex_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.best_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Surface.closed_O' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Surface.closed_O_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.cyc6_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.DP_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]

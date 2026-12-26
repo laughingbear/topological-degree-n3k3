@@ -1,0 +1,6 @@
+c parsing input formula with 1080 variables and 683791 clauses
+c 4846 of 683791 clauses in core                            
+c 1883 of 30083 lemmas in core using 45253 resolution steps
+c 0 RAT lemmas in core; 1040 redundant literals in core lemmas
+s VERIFIED
+c verification time: 0.891 seconds

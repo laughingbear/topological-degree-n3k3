@@ -1,0 +1,6 @@
+straight relations on <=3 hubs, charts free, full order rule: POSSIBLE for the signs; charts +--+---+- 3s
+   all charts 1 False
+   all charts -1 False
+bent relations on <=3 hubs, charts free, full order rule: POSSIBLE for the signs; charts --+--+++- 6s
+   all charts 1 False
+   all charts -1 False

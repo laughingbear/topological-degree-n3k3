@@ -1,0 +1,15 @@
+V 6 shapes 40 maps tested 14786 M=0 shapes 23 z-dependence 0
+max |d| found 1 Theorem-1 cap (2V^2-7V-M)/12 for M=0: 2.5
+violations 0
+V 7 shapes 40 maps tested 14536 M=0 shapes 4 z-dependence 0
+max |d| found 2 Theorem-1 cap (2V^2-7V-M)/12 for M=0: 4.083333333333333
+violations 0
+V 8 shapes 40 maps tested 14277 M=0 shapes 0 z-dependence 0
+max |d| found 3 Theorem-1 cap (2V^2-7V-M)/12 for M=0: 6.0
+violations 0
+V 9 shapes 40 maps tested 14202 M=0 shapes 0 z-dependence 0
+max |d| found 4 Theorem-1 cap (2V^2-7V-M)/12 for M=0: 8.25
+violations 0
+V 10 shapes 40 maps tested 13988 M=0 shapes 0 z-dependence 0
+max |d| found 5 Theorem-1 cap (2V^2-7V-M)/12 for M=0: 10.833333333333334
+violations 0

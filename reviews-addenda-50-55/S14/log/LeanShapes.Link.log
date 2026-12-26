@@ -1,0 +1,28 @@
+LeanShapes/Link.lean:18:0: warning: automatically included section variable(s) unused in theorem `Shapes.exists_nf`:
+  hX
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hX in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+LeanShapes/Link.lean:47:10: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LeanShapes/Link.lean:110:14: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LeanShapes/Link.lean:114:51: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LeanShapes/Link.lean:195:13: warning: This simp argument is unused:
+  forall_mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mem_insert, mem_singleton, forall_eq_or_imp, forall_eq, ne_eq, not_true, false_imp_iff, true_and,
+    and_true, h1, h2, h3, h1.symm, h2.symm, h3.symm, not_false_eq_true, true_imp_iff]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

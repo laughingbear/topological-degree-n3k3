@@ -1,0 +1,4 @@
+v 45 e 27 least v-e [2, 2, 2, 2] convex 3 of 4 ['ok 1.47', 'ok 0.11', 'ok 0.11', 'FOUND t']
+v 45 e 31 least v-e [2, 2, 2, 2] convex 3 of 4 ['ok 1.76', 'ok 0.08', 'ok 7.56', 'FOUND t']
+v 45 e 36 least v-e [2, 2, 2, 2] convex 4 of 4 ['ok 1.72', 'ok 7.32', 'ok 20.27', 'ok 2.93']
+v 45 e 40 least v-e [2, 2, 2, 2] convex 4 of 4 ['ok 43.52', 'ok 25.90', 'ok 15.83', 'ok 5.90']

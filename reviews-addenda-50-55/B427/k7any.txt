@@ -1,0 +1,5 @@
+k=7 maxz=3 fam=0 minz=3: tested 22481940 certs 0 nomatching 856905
+
+real	0m6.587s
+user	0m1.644s
+sys	0m0.000s

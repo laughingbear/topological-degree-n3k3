@@ -1,0 +1,8 @@
+different (6 rays; left-out rays): 1519
+variables 1159 sign-rule clauses 821956 member-rule clauses 52850
+start 1 core 1591 time 16
+start 6 core 1568 time 32
+start 11 core 1543 time 49
+start 29 core 1530 time 119
+after single deletions 1427 complete time 249
+sign clauses 1182 3-term identities 1018 member clauses 245 pair 106 circle 139 6-ray sets 87 variables 680

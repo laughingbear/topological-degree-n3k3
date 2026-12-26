@@ -1,14 +1,14 @@
-import StraightSph.Many
+import StraightSph.Final
 
 /-!
-# All the spheres of Theorem 1 on ONE set of rays
-The placement `x` of the corners is chosen before the complexes.  The proofs repeat `many` and `manySpheres` of Many with this order.
+# P822, Remark B341: all the spheres of Theorem 2 on ONE set of rays
+The placement `x` of the corners is chosen before the complexes.  The proofs repeat `many` and `theorem2` of Thm2 with this order.
 -/
 open Finset TwoPolygons
 
 namespace Straight
 
-/-- **One set of rays**: for every `ε > 0` and all large `n` there are `n` vectors `x 0, ..., x (n-1)` of 4-space and at least
+/-- **Remark B341**: for every `ε > 0` and all large `n` there are `n` vectors `x 0, ..., x (n-1)` of 4-space and at least
 `2^((3/64 - ε) n²)` complexes on the names `0, ..., n-1`, such that EVERY one of them, with the corners at these same vectors, is a
 straight 3-sphere using all `n` corners, and no two are equal up to a change of names. -/
 def OneSet : Prop := ∀ ε : ℝ, 0 < ε → ∃ n0 : ℕ, ∀ n : ℕ, n0 ≤ n → ∃ x : Fin n → V4, Function.Injective x ∧
@@ -23,7 +23,7 @@ def OneSetFillings : Prop := ∀ ε : ℝ, 0 < ε → ∃ n0 : ℕ, ∀ n : ℕ,
   ∃ 𝒦 : Finset (Finset (Finset V4)), (∀ K ∈ 𝒦, StraightSphere K ∧ corners K = X) ∧
     (2 : ℝ) ^ ((3 / 64 - ε) * (n : ℝ) ^ 2) ≤ (𝒦.card : ℝ)
 
-/-- as `many` in Many, with one placement `x` of the corners for all complexes -/
+/-- as `many` in Thm2, with one placement `x` of the corners for all complexes -/
 lemma many_rays (n N : ℕ) (hn : 2 ≤ n) (hN : 1 + ((n - 1) / 3 + n / 3 + 1) + 2 * (n + 1) ≤ N) : ∃ x : Fin N → V4, Function.Injective x ∧ ∃ F : Finset (Finset (Finset (Fin N))),
     (∀ A ∈ F, StraightSphere (A.image fun T => T.image x) ∧ corners A = univ) ∧ (∀ A ∈ F, ∀ B ∈ F, A ≠ B → ¬ SameType A B) ∧ 2 ^ ((n - 2) * ((n - 2) / 3)) ≤ N.factorial * F.card := by
   classical
@@ -97,7 +97,7 @@ lemma many_rays (n N : ℕ) (hn : 2 ≤ n) (hN : 1 + ((n - 1) / 3 + n / 3 + 1) +
     rw [card_image_of_injective _ iA, card_univ, Fintype.card_coe, card_powerset]
     exact Nat.pow_le_pow_right (by norm_num) (card_Free n)
 
-/-- **one set of rays** -/
+/-- **Remark B341 of P822** -/
 theorem oneSet : OneSet := by
   intro ε hε
   -- `log N` is small compared with `N`
@@ -218,6 +218,13 @@ theorem oneSetFillings : OneSetFillings := by
     obtain ⟨A, hA, rfl⟩ := mem_image.mp hK
     exact ⟨(h1 A hA).1, cor A hA⟩
   · rw [card_image_of_injective _ (image_injective (image_injective xi))]; exact h3
+
+/-- Remark B341 contains Theorem 2 -/
+theorem theorem2_of_oneSet (h : OneSet) : Theorem2 := fun ε hε => by
+  obtain ⟨n0, h⟩ := h ε hε
+  refine ⟨n0, fun n hn => ?_⟩
+  obtain ⟨x, xi, F, h1, h2, h3⟩ := h n hn
+  exact ⟨F, fun A hA => ⟨x, xi, h1 A hA⟩, h2, h3⟩
 
 end Straight
 #print axioms Straight.oneSet

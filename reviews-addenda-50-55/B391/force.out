@@ -1,0 +1,51 @@
+== hand proof A-F for list 1, each step with the named pentagon only ==
+A
+  pentagon q,r,y3,y4,z1 at t2: fans left ['z1'] (expected ['z1']) OK
+     (q,r,y4,z1) at t2: r-z1 (text says r-z1) OK
+     M1 gives (q,r,y4,z1) at t1: q-y4
+     one change (q,r,y4,z1): t1:q-y4 t2:r-z1 t3:r-z1 t4:r-z1 t5:r-z1 t6:r-z1  => at t3 r-z1 (text says r-z1)
+B
+     M4 gives (q,r,y2,z3) at t4: q-y2
+  pentagon q,r,y1,y2,z3 at t5: fans left ['z3'] (expected ['z3']) OK
+     (q,r,y2,z3) at t5: r-z3 (text says r-z3) OK
+     one change (q,r,y2,z3): t1:q-y2 t2:q-y2 t3:q-y2 t4:q-y2 t5:r-z3 t6:r-z3  => at t6 r-z3 (text says r-z3)
+C
+  pentagon p,r,y2,z3,z4 at t6: fans left ['y2'] (expected ['y2']) OK
+     (p,r,y2,z3) at t6: p-y2 (text says p-y2) OK
+  pentagon p,q,r,y2,z3 at t6: fans left ['p'] (expected ['p']) OK
+     (p,q,r,z3) at t6: p-r (text says p-r) OK
+D
+  pentagon p,q,r,y2,z3 at t4: fans left ['q'] (expected ['q']) OK
+     (p,q,r,z3) at t4: q-z3 (text says q-z3) OK
+     one change (p,q,r,z3): t1:q-z3 t2:q-z3 t3:q-z3 t4:q-z3 t5:? t6:p-r  => at t3 q-z3 (text says q-z3)
+E
+  pentagon p,r,y4,z1,z2 at t3: fans left ['y4'] (expected ['y4']) OK
+     (r,y4,z1,z2) at t3: y4-z2 (text says y4-z2) OK
+  pentagon q,r,y4,z1,z2 at t3: fans left ['z2'] (expected ['z2']) OK
+     (q,r,y4,z2) at t3: r-z2 (text says r-z2) OK
+  pentagon p,q,r,y4,z2 at t3: fans left ['p'] (expected ['p']) OK
+     (p,q,r,z2) at t3: p-r (text says p-r) OK
+  pentagon p,q,y4,z2,z3 at t3: fans left ['p'] (expected ['p']) OK
+     (p,q,z2,z3) at t3: p-z2 (text says p-z2) OK
+F
+     fan at p excluded by: [(('p', 'q', 'r', 'z3'), 'q-z3')]
+     fan at q excluded by: [(('p', 'q', 'z2', 'z3'), 'p-z2'), (('p', 'q', 'r', 'z2'), 'p-r')]
+     fan at r excluded by: [(('p', 'q', 'r', 'z3'), 'q-z3')]
+     fan at z2 excluded by: [(('p', 'q', 'r', 'z2'), 'p-r')]
+     fan at z3 excluded by: [(('p', 'q', 'z2', 'z3'), 'p-z2')]
+   pentagon ('p', 'q', 'r', 'z2', 'z3') at 3: no fan fits
+== plain forcing to a fixpoint ==
+list 1, order 123456: CONTRADICTION by forcing: pentagon ('p', 'q', 'r', 'y4', 'z3') at 3: no fan fits
+list 1, order 654321: CONTRADICTION by forcing: pentagon ('p', 'q', 'r', 'y4', 'z3') at 4: no fan fits
+list 2, order 123456: CONTRADICTION by forcing: pentagon ('p', 'q', 'r', 'y4', 'z5') at 3: no fan fits
+list 1, members in time order 123465: CONTRADICTION by forcing: pentagon ('p', 'q', 'r', 'y4', 'z3') at 3: no fan fits
+list 1, members in time order 213456: no contradiction by forcing (4 rounds, 603 states fixed)
+list 1, members in time order 123546: no contradiction by forcing (5 rounds, 651 states fixed)
+list 1, members in time order 132456: CONTRADICTION by forcing: pentagon ('q', 'r', 'y2', 'z1', 'z3') at 3: no fan fits
+list 1, members in time order 124356: CONTRADICTION by forcing: pentagon ('p', 'r', 'y2', 'y4', 'z3') at 1: no fan fits
+list 1 without member 1: no contradiction by forcing (5 rounds, 597 states fixed)
+list 1 without member 2: no contradiction by forcing (5 rounds, 491 states fixed)
+list 1 without member 3: no contradiction by forcing (4 rounds, 399 states fixed)
+list 1 without member 4: no contradiction by forcing (4 rounds, 407 states fixed)
+list 1 without member 5: no contradiction by forcing (5 rounds, 558 states fixed)
+list 1 without member 6: no contradiction by forcing (4 rounds, 492 states fixed)

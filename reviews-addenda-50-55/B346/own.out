@@ -1,0 +1,172 @@
+FAMILY a 1 k 1 members 1 sizes 1 1 1 mu 1 R 1 pairs ok; moved: faces survive with ONE level per x, eps 0.001 gen.pos True
+FAMILY a 2 k 2 members 8 sizes 4 4 4 mu 1/2 R 64 pairs ok; moved: faces survive with ONE level per x, eps 1.953125e-06 gen.pos True
+  moved family, all faces: m 8 X 4 faces 40 (T,L) [(20, 13), (12, 4), (11, 6), (17, 9), (16, 7), (8, 4)] max T/bound 0.318
+FAMILY a 3 k 3 members 27 sizes 9 9 9 mu 1/2 R 256 pairs ok; moved: faces survive with ONE level per x, eps 2.44140625e-07 gen.pos n/a
+  moved family, all faces: m 18 X 9 faces 152 (T,L) [(60, 27), (11, 2), (37, 12), (37, 13), (53, 19), (27, 9)] max T/bound 0.303
+FAMILY a 4 k 4 members 64 sizes 16 16 16 mu 1/2 R 256 pairs ok; moved: faces survive with ONE level per x, eps 2.44140625e-07 gen.pos n/a
+FAMILY a 2 k 1 members 4 sizes 2 2 4 mu 1 R 1 pairs ok; moved: faces survive with ONE level per x, eps 1.953125e-06 gen.pos True
+  moved family, all faces: m 4 X 4 faces 17 (T,L) [(6, 4), (5, 3), (3, 2), (5, 3), (6, 4), (4, 4)] max T/bound 0.300
+FAMILY a 1 k 4 members 4 sizes 4 4 1 mu 1/2 R 16 pairs ok; moved: faces survive with ONE level per x, eps 0.001 gen.pos n/a
+FAMILY a 2 k 7 members 28 sizes 14 14 4 mu 1/2 R 64 pairs ok; moved: faces survive with ONE level per x, eps 2.44140625e-07 gen.pos n/a
+FAMILY a 3 k 1 members 9 sizes 3 3 9 mu 1 R 1 pairs ok; moved: faces survive with ONE level per x, eps 2.44140625e-07 gen.pos n/a
+  moved family, all faces: m 6 X 9 faces 44 (T,L) [(15, 10), (4, 2), (11, 6), (15, 10), (14, 9), (9, 9)] max T/bound 0.341
+random: repeated hub vector, skipped
+random kind 1 m 8 X 5 faces 49 (T,L) [(18, 10), (9, 2), (18, 7), (13, 4), (14, 5)] max T/bound 0.358
+random kind 2 m 12 X 8 faces 40 (T,L) [(15, 10), (9, 3), (5, 2), (14, 7), (12, 5)] max T/bound 0.185
+random kind 3 m 9 X 5 faces 42 (T,L) [(24, 11), (5, 2), (5, 2), (24, 10), (19, 7)] max T/bound 0.364
+random kind 0 m 8 X 6 faces 36 (T,L) [(18, 10), (5, 2), (9, 3), (6, 3), (17, 8)] max T/bound 0.319
+random kind 1 m 7 X 3 faces 27 (T,L) [(15, 7), (9, 2), (9, 2), (7, 2), (15, 5)] max T/bound 0.392
+random kind 2 m 13 X 4 faces 9 (T,L) [(9, 3)] max T/bound 0.155
+random kind 3 m 8 X 3 faces 24 (T,L) [(18, 7), (15, 5), (15, 5), (9, 3), (15, 5)] max T/bound 0.358
+random kind 0 m 6 X 7 faces 31 (T,L) [(12, 8), (4, 2), (10, 5), (8, 4), (9, 5)] max T/bound 0.305
+random kind 1 m 4 X 3 faces 14 (T,L) [(6, 5), (5, 2), (4, 1), (5, 2), (5, 2)] max T/bound 0.333
+random kind 2 m 4 X 3 faces 11 (T,L) [(6, 4), (6, 4), (2, 1), (6, 4), (3, 2)] max T/bound 0.300
+random kind 3 m 13 X 8 faces 61 (T,L) [(40, 18), (19, 6), (9, 3), (24, 8), (34, 12)] max T/bound 0.330
+random kind 0 m 13 X 5 faces 72 (T,L) [(42, 20), (13, 4), (20, 6), (35, 13), (30, 12)] max T/bound 0.328
+random kind 1 m 12 X 3 faces 50 (T,L) [(30, 10), (20, 5), (13, 3), (17, 4), (23, 7)] max T/bound 0.341
+random kind 2 m 8 X 9 faces 9 (T,L) [(9, 3), (9, 3)] max T/bound 0.252
+random kind 3 m 11 X 4 faces 45 (T,L) [(28, 17), (3, 1), (12, 5), (12, 5), (25, 12)] max T/bound 0.287
+random kind 0 m 10 X 8 faces 62 (T,L) [(27, 14), (8, 3), (19, 7), (21, 9), (21, 10)] max T/bound 0.318
+random kind 1 m 7 X 3 faces 28 (T,L) [(15, 7), (8, 2), (9, 3), (11, 3), (12, 4)] max T/bound 0.352
+random kind 2 m 13 X 3 faces 28 (T,L) [(18, 7), (16, 6), (5, 1), (7, 2), (7, 2)] max T/bound 0.220
+random kind 3 m 12 X 4 faces 15 (T,L) [(15, 7), (15, 7)] max T/bound 0.199
+random kind 0 m 10 X 4 faces 36 (T,L) [(24, 8), (17, 6), (5, 2), (10, 3), (23, 8)] max T/bound 0.361
+random kind 1 m 6 X 8 faces 51 (T,L) [(12, 8), (7, 2), (9, 3), (9, 3), (12, 5)] max T/bound 0.365
+random kind 2 m 6 X 8 faces 15 (T,L) [(12, 6), (6, 3), (9, 4)] max T/bound 0.339
+random kind 3 m 10 X 4 faces 15 (T,L) [(15, 7), (15, 7), (15, 7)] max T/bound 0.238
+random kind 0 m 11 X 7 faces 66 (T,L) [(30, 14), (12, 4), (21, 8), (30, 13), (30, 13)] max T/bound 0.332
+random kind 1 m 6 X 4 faces 28 (T,L) [(12, 6), (7, 2), (7, 2), (8, 3), (12, 5)] max T/bound 0.365
+random kind 2 m 9 X 8 faces 15 (T,L) [(14, 6), (14, 6)] max T/bound 0.264
+random kind 3 m 4 X 5 faces 24 (T,L) [(6, 6), (5, 2), (5, 2), (5, 2), (6, 3)] max T/bound 0.336
+random kind 0 m 9 X 6 faces 51 (T,L) [(24, 13), (4, 1), (15, 7), (21, 9), (21, 9)] max T/bound 0.333
+random kind 1 m 4 X 4 faces 18 (T,L) [(6, 5), (4, 1), (4, 1), (5, 2), (5, 2)] max T/bound 0.333
+random kind 2 m 13 X 6 faces 27 (T,L) [(15, 8), (5, 2), (14, 6), (5, 2), (15, 7)] max T/bound 0.183
+random kind 3 m 4 X 9 faces 26 (T,L) [(6, 4), (6, 3), (5, 2), (6, 3)] max T/bound 0.336
+random kind 0 m 11 X 8 faces 73 (T,L) [(31, 17), (16, 5), (31, 13), (25, 10), (31, 14)] max T/bound 0.343
+random kind 1 m 9 X 8 faces 78 (T,L) [(21, 11), (9, 1), (10, 2), (15, 5), (21, 7)] max T/bound 0.371
+random kind 2 m 9 X 8 faces 25 (T,L) [(18, 8), (17, 6), (5, 2), (5, 2), (5, 2)] max T/bound 0.320
+random kind 3 m 8 X 9 faces 49 (T,L) [(20, 12), (8, 3), (10, 4), (19, 8), (20, 10)] max T/bound 0.357
+random kind 0 m 12 X 8 faces 61 (T,L) [(33, 14), (11, 4), (16, 6), (26, 10), (26, 10)] max T/bound 0.324
+random kind 1 m 13 X 4 faces 61 (T,L) [(33, 12), (16, 4), (16, 4), (23, 7), (31, 10)] max T/bound 0.326
+random kind 2 m 4 X 4 faces 12 (T,L) [(6, 3), (6, 3), (6, 3)] max T/bound 0.336
+random kind 3 m 11 X 6 faces 33 (T,L) [(27, 12), (15, 7), (15, 7), (15, 7), (27, 12)] max T/bound 0.310
+random kind 0 m 10 X 5 faces 48 (T,L) [(29, 12), (11, 4), (18, 6), (23, 8), (29, 11)] max T/bound 0.380
+random kind 1 m 9 X 5 faces 40 (T,L) [(21, 11), (10, 3), (10, 4), (19, 9), (20, 10)] max T/bound 0.306
+random kind 2 m 8 X 5 faces 12 (T,L) [(12, 5), (12, 5), (12, 5), (12, 5)] max T/bound 0.274
+random kind 3 m 8 X 5 faces 27 (T,L) [(18, 7), (12, 4), (13, 5), (18, 7)] max T/bound 0.358
+random kind 0 m 11 X 8 faces 63 (T,L) [(30, 12), (9, 3), (21, 7), (20, 7), (28, 11)] max T/bound 0.344
+random kind 1 m 12 X 3 faces 50 (T,L) [(30, 9), (16, 2), (16, 2), (19, 5), (24, 6)] max T/bound 0.357
+random kind 2 m 11 X 7 faces 29 (T,L) [(15, 8), (10, 4), (3, 1), (12, 5), (15, 7)] max T/bound 0.217
+random kind 3 m 9 X 5 faces 20 (T,L) [(15, 8), (3, 2), (15, 8), (3, 2), (3, 2)] max T/bound 0.250
+random kind 0 m 6 X 5 faces 29 (T,L) [(14, 9), (6, 3), (9, 4), (11, 5), (11, 6)] max T/bound 0.335
+random kind 1 m 10 X 4 faces 52 (T,L) [(24, 11), (9, 1), (15, 4), (24, 8), (24, 9)] max T/bound 0.361
+random kind 2 m 11 X 5 faces 31 (T,L) [(18, 9), (16, 6), (18, 6), (18, 7), (18, 7)] max T/bound 0.277
+random kind 3 m 8 X 6 faces 42 (T,L) [(21, 10), (7, 2), (21, 9), (20, 8)] max T/bound 0.376
+random kind 0 m 10 X 5 faces 50 (T,L) [(29, 13), (8, 3), (24, 9), (21, 9), (25, 10)] max T/bound 0.353
+random kind 1 m 5 X 9 faces 44 (T,L) [(9, 6), (6, 2), (5, 2), (8, 3), (9, 4)] max T/bound 0.360
+random kind 2 m 5 X 9 faces 30 (T,L) [(9, 7), (2, 1), (9, 6), (9, 6), (9, 6)] max T/bound 0.305
+random kind 3 m 13 X 4 faces 19 (T,L) [(15, 7), (14, 6), (15, 7), (5, 2)] max T/bound 0.183
+random kind 0 m 8 X 3 faces 42 (T,L) [(23, 13), (15, 7), (15, 7), (12, 5), (22, 11)] max T/bound 0.360
+random kind 1 m 8 X 7 faces 66 (T,L) [(18, 8), (8, 1), (13, 3), (18, 5), (13, 3)] max T/bound 0.411
+random kind 2 m 12 X 5 faces 27 (T,L) [(12, 7), (4, 1), (11, 5), (12, 6), (12, 6)] max T/bound 0.170
+random kind 3 m 11 X 8 faces 49 (T,L) [(31, 14), (9, 3), (23, 7), (29, 10), (29, 11)] max T/bound 0.360
+random kind 0 m 6 X 9 faces 47 (T,L) [(12, 9), (4, 1), (8, 3), (12, 6), (12, 7)] max T/bound 0.339
+random kind 1 m 9 X 5 faces 55 (T,L) [(21, 10), (13, 4), (10, 2), (16, 5), (16, 5)] max T/bound 0.325
+random kind 2 m 8 X 8 faces 43 (T,L) [(15, 11), (4, 1), (7, 3), (7, 3), (7, 3)] max T/bound 0.246
+random kind 3 m 11 X 3 faces 22 (T,L) [(16, 8), (11, 5), (11, 5), (11, 5), (11, 5)] max T/bound 0.219
+random kind 0 m 13 X 7 faces 67 (T,L) [(38, 17), (16, 6), (24, 10), (24, 10), (32, 15)] max T/bound 0.316
+random kind 1 m 7 X 8 faces 64 (T,L) [(15, 9), (11, 3), (7, 1), (15, 6), (11, 3)] max T/bound 0.363
+random kind 2 m 8 X 6 faces 32 (T,L) [(18, 9), (5, 1), (7, 3), (17, 7)] max T/bound 0.338
+random kind 3 m 4 X 6 faces 16 (T,L) [(6, 5), (1, 1), (6, 4), (5, 3)] max T/bound 0.300
+random kind 0 m 11 X 7 faces 65 (T,L) [(30, 13), (13, 3), (18, 7), (21, 8), (21, 9)] max T/bound 0.332
+random kind 1 m 12 X 4 faces 63 (T,L) [(30, 13), (11, 1), (11, 1), (14, 3), (22, 7)] max T/bound 0.306
+random kind 2 m 7 X 5 faces 19 (T,L) [(12, 8), (1, 1), (1, 1), (5, 3), (12, 7)] max T/bound 0.272
+random kind 3 m 10 X 3 faces 34 (T,L) [(21, 11), (8, 3), (12, 5), (8, 3), (18, 7)] max T/bound 0.286
+random kind 0 m 4 X 6 faces 20 (T,L) [(5, 4), (5, 3), (5, 3), (4, 2), (5, 3)] max T/bound 0.280
+random kind 1 m 5 X 3 faces 19 (T,L) [(9, 5), (5, 1), (7, 2), (7, 3), (7, 2)] max T/bound 0.366
+random kind 2 m 6 X 3 faces 20 (T,L) [(12, 6), (11, 4), (11, 4), (5, 2), (12, 5)] max T/bound 0.367
+random kind 3 m 5 X 6 faces 29 (T,L) [(9, 5), (6, 2), (5, 2), (8, 4), (9, 5)] max T/bound 0.329
+random kind 0 m 13 X 8 faces 76 (T,L) [(37, 17), (3, 1), (13, 5), (20, 6), (37, 16)] max T/bound 0.316
+random kind 1 m 13 X 8 faces 115 (T,L) [(33, 16), (21, 6), (21, 8), (24, 9), (33, 14)] max T/bound 0.299
+random kind 2 m 13 X 3 faces 24 (T,L) [(24, 10), (24, 10), (24, 10)] max T/bound 0.252
+random kind 3 m 13 X 8 faces 61 (T,L) [(33, 14), (14, 5), (29, 11), (23, 10), (28, 12)] max T/bound 0.299
+random kind 0 m 9 X 7 faces 52 (T,L) [(21, 11), (8, 2), (16, 5), (17, 6), (19, 7)] max T/bound 0.336
+random kind 1 m 6 X 8 faces 37 (T,L) [(12, 9), (3, 1), (10, 6), (10, 6), (12, 8)] max T/bound 0.300
+random kind 2 m 6 X 5 faces 18 (T,L) [(13, 7), (9, 5), (9, 4), (13, 7)] max T/bound 0.344
+random kind 3 m 5 X 5 faces 15 (T,L) [(9, 5), (6, 3), (3, 1), (6, 3), (9, 5)] max T/bound 0.329
+random kind 0 m 13 X 7 faces 69 (T,L) [(38, 20), (17, 6), (20, 9), (31, 11), (35, 14)] max T/bound 0.317
+random kind 1 m 6 X 9 faces 60 (T,L) [(12, 10), (6, 1), (6, 1), (12, 5), (12, 5)] max T/bound 0.365
+random kind 2 m 6 X 9 faces 30 (T,L) [(12, 8), (2, 1), (8, 5), (8, 4), (8, 5)] max T/bound 0.300
+random kind 3 m 8 X 9 faces 50 (T,L) [(21, 12), (17, 6), (21, 9), (18, 8)] max T/bound 0.375
+random kind 0 m 5 X 8 faces 38 (T,L) [(9, 7), (4, 1), (7, 3), (7, 3), (9, 5)] max T/bound 0.329
+random kind 1 m 10 X 4 faces 49 (T,L) [(24, 11), (8, 1), (15, 4), (24, 8), (19, 5)] max T/bound 0.361
+random kind 2 m 12 X 9 faces 45 (T,L) [(21, 11), (3, 1), (3, 1), (20, 8), (21, 9)] max T/bound 0.250
+random kind 3 m 12 X 4 faces 26 (T,L) [(18, 8), (8, 3), (8, 3), (17, 7), (18, 8)] max T/bound 0.225
+random kind 0 m 9 X 8 faces 51 (T,L) [(23, 14), (4, 1), (12, 5), (16, 6), (19, 9)] max T/bound 0.302
+random kind 1 m 11 X 7 faces 81 (T,L) [(27, 11), (13, 3), (17, 4), (16, 4), (21, 6)] max T/bound 0.324
+random kind 2 m 5 X 7 faces 18 (T,L) [(10, 5), (9, 4), (9, 4), (10, 6)] max T/bound 0.365
+random kind 3 m 4 X 4 faces 18 (T,L) [(6, 3), (6, 3), (6, 3), (6, 3), (6, 3)] max T/bound 0.336
+random kind 0 m 13 X 4 faces 47 (T,L) [(33, 17), (9, 3), (17, 8), (15, 6), (28, 13)] max T/bound 0.275
+random kind 1 m 10 X 5 faces 60 (T,L) [(24, 11), (9, 1), (13, 4), (19, 7), (18, 6)] max T/bound 0.314
+random kind 2 m 11 X 9 faces 27 (T,L) [(12, 7), (3, 1), (6, 3), (6, 3), (12, 6)] max T/bound 0.185
+random kind 3 m 12 X 5 faces 29 (T,L) [(21, 10), (17, 6), (8, 4), (21, 9), (21, 9)] max T/bound 0.250
+random kind 0 m 5 X 4 faces 21 (T,L) [(8, 5), (8, 4), (3, 1), (8, 4), (8, 4)] max T/bound 0.320
+random kind 1 m 8 X 8 faces 67 (T,L) [(18, 10), (8, 1), (10, 2), (15, 5), (15, 5)] max T/bound 0.343
+random kind 2 m 13 X 7 faces 32 (T,L) [(12, 7), (6, 3), (9, 3), (12, 5), (10, 4)] max T/bound 0.169
+random kind 3 m 12 X 4 faces 36 (T,L) [(25, 11), (18, 7), (18, 7)] max T/bound 0.273
+random kind 0 m 5 X 3 faces 16 (T,L) [(9, 5), (3, 1), (8, 4), (5, 2), (5, 2)] max T/bound 0.329
+random kind 1 m 11 X 4 faces 55 (T,L) [(27, 10), (15, 3), (9, 1), (20, 5), (21, 6)] max T/bound 0.335
+random kind 2 m 4 X 6 faces 20 (T,L) [(6, 4), (3, 2), (5, 3), (6, 4), (6, 4)] max T/bound 0.300
+random kind 3 m 13 X 6 faces 42 (T,L) [(26, 13), (11, 5), (20, 9), (7, 2), (26, 12)] max T/bound 0.252
+random kind 0 m 12 X 6 faces 65 (T,L) [(38, 15), (3, 1), (18, 6), (28, 9), (33, 13)] max T/bound 0.362
+random kind 1 m 6 X 4 faces 25 (T,L) [(12, 9), (10, 5), (7, 4), (12, 7), (12, 7)] max T/bound 0.318
+random kind 2 m 10 X 7 faces 43 (T,L) [(21, 11), (7, 2), (5, 2), (14, 6), (20, 9)] max T/bound 0.286
+random kind 3 m 7 X 6 faces 31 (T,L) [(15, 9), (11, 5), (8, 4), (6, 2), (15, 9)] max T/bound 0.306
+random kind 0 m 10 X 5 faces 53 (T,L) [(25, 13), (8, 3), (16, 6), (16, 6), (22, 8)] max T/bound 0.330
+random kind 1 m 11 X 4 faces 55 (T,L) [(27, 12), (15, 6), (15, 6), (21, 7), (27, 11)] max T/bound 0.322
+random kind 2 m 5 X 9 faces 38 (T,L) [(10, 7), (3, 1), (5, 2), (5, 2), (10, 5)] max T/bound 0.365
+random kind 3 m 11 X 3 faces 30 (T,L) [(21, 10), (5, 2), (5, 2), (9, 3), (20, 8)] max T/bound 0.273
+random kind 0 m 7 X 5 faces 46 (T,L) [(14, 8), (9, 3), (11, 5), (14, 7), (14, 7)] max T/bound 0.318
+random kind 1 m 12 X 9 faces 113 (T,L) [(30, 14), (11, 1), (23, 8), (23, 7), (23, 8)] max T/bound 0.306
+random kind 2 m 9 X 3 faces 25 (T,L) [(15, 6), (13, 4), (13, 4), (5, 1), (13, 4)] max T/bound 0.289
+random kind 3 m 8 X 4 faces 24 (T,L) [(19, 7), (12, 4), (19, 8), (12, 4)] max T/bound 0.377
+random kind 0 m 9 X 9 faces 73 (T,L) [(23, 15), (9, 2), (9, 2), (23, 11), (23, 11)] max T/bound 0.335
+random kind 1 m 5 X 9 faces 41 (T,L) [(9, 8), (7, 3), (7, 3), (4, 1), (8, 4)] max T/bound 0.320
+random kind 2 m 11 X 4 faces 33 (T,L) [(15, 8), (7, 2), (7, 2), (9, 3), (15, 6)] max T/bound 0.231
+random kind 3 m 13 X 5 faces 57 (T,L) [(40, 17), (18, 8), (32, 13), (40, 18)] max T/bound 0.333
+random kind 0 m 5 X 3 faces 17 (T,L) [(9, 5), (7, 3), (5, 2), (5, 2), (8, 4)] max T/bound 0.329
+random kind 1 m 13 X 7 faces 101 (T,L) [(33, 14), (17, 6), (23, 7), (22, 8), (33, 13)] max T/bound 0.309
+random kind 2 m 6 X 9 faces 18 (T,L) [(14, 6), (14, 5)] max T/bound 0.426
+random kind 3 m 13 X 4 faces 43 (T,L) [(31, 12), (14, 5), (25, 8), (31, 12)] max T/bound 0.301
+random kind 0 m 11 X 3 faces 31 (T,L) [(24, 11), (8, 4), (11, 4), (11, 4), (20, 8)] max T/bound 0.286
+random kind 1 m 13 X 5 faces 70 (T,L) [(33, 12), (17, 4), (29, 8), (20, 6), (33, 10)] max T/bound 0.347
+random kind 2 m 12 X 6 faces 12 (T,L) [(12, 5), (12, 5), (12, 5)] max T/bound 0.183
+random kind 3 m 4 X 7 faces 14 (T,L) [(4, 2), (2, 1), (2, 1), (4, 2), (4, 2)] max T/bound 0.261
+random kind 0 m 7 X 3 faces 28 (T,L) [(16, 8), (8, 4), (12, 4), (12, 4), (12, 5)] max T/bound 0.343
+random kind 1 m 10 X 6 faces 67 (T,L) [(24, 12), (12, 3), (13, 4), (19, 7), (24, 10)] max T/bound 0.328
+random kind 2 m 5 X 7 faces 27 (T,L) [(9, 5), (6, 3), (5, 2), (6, 3), (8, 4)] max T/bound 0.329
+random kind 3 m 10 X 3 faces 31 (T,L) [(21, 7), (5, 2), (17, 6), (5, 2), (20, 7)] max T/bound 0.334
+random kind 0 m 4 X 6 faces 22 (T,L) [(5, 5), (3, 1), (3, 1), (5, 3), (5, 3)] max T/bound 0.280
+random kind 1 m 10 X 9 faces 84 (T,L) [(24, 13), (11, 2), (11, 2), (16, 5), (24, 9)] max T/bound 0.343
+random kind 2 m 10 X 9 faces 33 (T,L) [(21, 9), (4, 1), (21, 7), (21, 7)] max T/bound 0.334
+random kind 3 m 12 X 9 faces 58 (T,L) [(22, 15), (17, 7), (13, 5), (22, 11)] max T/bound 0.240
+random kind 0 m 6 X 8 faces 56 (T,L) [(11, 7), (7, 2), (9, 4), (11, 5), (11, 5)] max T/bound 0.335
+random kind 1 m 6 X 4 faces 27 (T,L) [(12, 6), (5, 1), (10, 4), (7, 2), (12, 5)] max T/bound 0.365
+random kind 2 m 8 X 3 faces 0 (T,L) [] max T/bound 0.000
+random kind 3 m 13 X 5 faces 41 (T,L) [(30, 12), (17, 5), (29, 10), (30, 11)] max T/bound 0.305
+random kind 0 m 6 X 7 faces 35 (T,L) [(12, 7), (5, 2), (8, 3), (11, 4), (11, 4)] max T/bound 0.367
+random kind 1 m 5 X 8 faces 38 (T,L) [(9, 8), (4, 1), (9, 5), (7, 4), (7, 4)] max T/bound 0.329
+random kind 2 m 4 X 4 faces 16 (T,L) [(6, 6), (5, 3), (3, 1), (5, 3), (5, 3)] max T/bound 0.280
+random kind 3 m 8 X 8 faces 47 (T,L) [(16, 8), (5, 2), (11, 4), (12, 6), (16, 8)] max T/bound 0.300
+random kind 0 m 12 X 3 faces 39 (T,L) [(30, 12), (6, 2), (22, 8), (22, 8), (13, 5)] max T/bound 0.315
+random kind 1 m 9 X 9 faces 86 (T,L) [(21, 12), (7, 1), (11, 3), (15, 5), (21, 7)] max T/bound 0.371
+random kind 2 m 11 X 3 faces 15 (T,L) [(15, 5), (15, 5), (15, 5)] max T/bound 0.249
+random kind 3 m 8 X 9 faces 39 (T,L) [(18, 10), (18, 9), (14, 6), (17, 8)] max T/bound 0.321
+random kind 0 m 13 X 7 faces 81 (T,L) [(41, 21), (7, 2), (15, 5), (37, 15), (41, 15)] max T/bound 0.361
+random kind 1 m 5 X 6 faces 29 (T,L) [(9, 8), (5, 2), (6, 2), (8, 4), (8, 4)] max T/bound 0.320
+random kind 2 m 13 X 3 faces 23 (T,L) [(18, 8), (7, 3), (7, 3), (16, 5)] max T/bound 0.225
+random kind 3 m 5 X 9 faces 30 (T,L) [(8, 5), (8, 4), (8, 4)] max T/bound 0.320
+random kind 0 m 8 X 7 faces 48 (T,L) [(19, 9), (7, 3), (9, 3), (19, 8), (11, 5)] max T/bound 0.357
+random kind 1 m 6 X 8 faces 54 (T,L) [(12, 9), (6, 1), (9, 3), (9, 3), (9, 3)] max T/bound 0.336
+random kind 2 m 9 X 3 faces 0 (T,L) [] max T/bound 0.000
+random kind 3 m 12 X 9 faces 56 (T,L) [(30, 13), (16, 4), (20, 7), (25, 9), (30, 12)] max T/bound 0.315

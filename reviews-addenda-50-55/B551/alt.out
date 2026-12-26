@@ -1,0 +1,22 @@
+N, e<A<B, extra hubs                                                        tries   26 exact examples 3
+N, e<A<B, extra hubs gP                                                     tries   60 exact examples 2
+N, e<A<B, extra hubs gQ                                                     tries   60 exact examples 0
+N, e<A<B, extra hubs afterB_P                                               tries   60 exact examples 1
+N, e<A<B, extra hubs afterA_Q                                               tries   29 exact examples 3
+N, e<A<B, extra hubs gP,gQ                                                  tries   60 exact examples 0
+N, e<A<B, extra hubs gP,afterB_P                                            tries   60 exact examples 0
+N, e<A<B, extra hubs gP,afterA_Q                                            tries   60 exact examples 1
+N, e<A<B, extra hubs gQ,afterB_P                                            tries   60 exact examples 0
+N, e<A<B, extra hubs gQ,afterA_Q                                            tries   60 exact examples 0
+N, e<A<B, extra hubs afterB_P,afterA_Q                                      tries   60 exact examples 0
+N, e<A<B, extra hubs gP,gQ,afterB_P                                         tries   60 exact examples 0
+N, e<A<B, extra hubs gP,gQ,afterA_Q                                         tries   60 exact examples 0
+N, e<A<B, extra hubs gP,afterB_P,afterA_Q                                   tries   60 exact examples 0
+N, e<A<B, extra hubs gQ,afterB_P,afterA_Q                                   tries   60 exact examples 0
+N, e<A<B, extra hubs gP,gQ,afterB_P,afterA_Q                                tries   60 exact examples 0
+V, no hub a                                                                 tries   60 exact examples 1
+V, with hub a of p' in (e,B)                                                tries   80 exact examples 0
+
+real	0m47.810s
+user	0m47.358s
+sys	0m0.412s

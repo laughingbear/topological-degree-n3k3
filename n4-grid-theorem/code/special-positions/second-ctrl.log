@@ -1,0 +1,6 @@
+p=3 m=4 JK: 20 position orders, 20 satisfiable, 1180 conflicts
+p=4 m=4 JK: 336 position orders, 20 satisfiable, 99915 conflicts
+p=4 m=5 -: 93 position orders, 20 satisfiable, 30033 conflicts
+p=4 m=5 K: 2397 position orders, 20 satisfiable, 796422 conflicts
+p=4 m=5 J: 2880 position orders, 0 satisfiable, 907597 conflicts
+1500 cases, 0 satisfiable, 504999 conflicts

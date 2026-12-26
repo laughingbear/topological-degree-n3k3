@@ -1,0 +1,7 @@
+SIX11 without member 1: sat [4s]
+SIX11 without member 2: sat [8s]
+SIX11 without member 3: sat [12s]
+SIX11 without member 4: sat [16s]
+SIX11 without member 5: sat [21s]
+SIX11 without member 6: sat [26s]
+SIX11 with only t1<t2<t3<t4, t4<t5, t4<t6: unsat [31s]

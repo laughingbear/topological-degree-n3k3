@@ -1,0 +1,15 @@
+== arc certificates on the parameter boxes (None = FAILED) ==
+   front  delta=-1 vertices=4 certificates (K left, K right) per vertex: [(3, 3), (3, 3), (3, 3), (3, 3)]
+   row1   delta= 0 vertices=2 certificates (K left, K right) per vertex: [(3, 3), (3, 3)]
+   turn1  delta= 1 vertices=2 certificates (K left, K right) per vertex: [(3, 3), (3, 3)]
+   row3   delta= 2 vertices=2 certificates (K left, K right) per vertex: [(3, 3), (3, 3)]
+   turn2  delta= 3 vertices=2 certificates (K left, K right) per vertex: [(3, 4), (3, 4)]
+   row5   delta= 4 vertices=4 certificates (K left, K right) per vertex: [(3, 5), (3, 5), (3, 5), (3, 5)]
+== exact: scaled identity holds, far-corner margins = (q - q_e)(D_e - l_w) > 0, member parameters inside the boxes ==
+   three A 2 (77, True, True)   four A 2 (96, True, True)
+   three A 3 (130, True, True)   four A 3 (168, True, True)
+   three A 5 (272, True, True)   four A 5 (360, True, True)
+   three A 8 (575, True, True)   four A 8 (768, True, True)
+   three A 16 (1911, True, True)   four A 16 (2560, True, True)
+   three A 24 (4015, True, True)   four A 24 (5376, True, True)
+   three A 32 (6887, True, True)   four A 32 (9216, True, True)

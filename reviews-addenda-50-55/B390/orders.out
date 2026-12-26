@@ -1,0 +1,5 @@
+R4 only: sat for 720 of 720 orders, unsat 0 [1.9s]
+123456 unsat [5s]
+123465 unsat [8s]
+123546 sat [11s]
+123564 sat [22s]

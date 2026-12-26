@@ -1,0 +1,15 @@
+m=5 mode=sanity solver=cadical153 vars=157 clauses=4449 relations=35 -> SAT  0.0s
+m=5 mode=line solver=cadical153 vars=157 clauses=4450 relations=35 -> UNSAT  0.0s
+m=5 mode=local solver=cadical153 vars=157 clauses=4450 relations=35 -> UNSAT  0.0s
+m=5 mode=fiveonly solver=cadical153 vars=157 clauses=4450 relations=35 -> UNSAT  0.0s
+m=5 mode=noline solver=cadical153 vars=157 clauses=4390 relations=35 -> SAT  0.0s
+   violated relation (A, X): ((2, 3, 5), (0, 1, 4, 6))
+m=6 mode=sanity solver=cadical153 vars=1247 clauses=30179 relations=280 -> SAT  0.0s
+m=6 mode=line solver=cadical153 vars=1247 clauses=30180 relations=280 -> UNSAT  0.4s
+m=6 mode=local solver=cadical153 vars=1247 clauses=27930 relations=280 -> UNSAT  0.4s
+m=6 mode=fiveonly solver=cadical153 vars=1247 clauses=27810 relations=280 -> SAT  0.0s
+   violated relation (A, X): ((3, 4, 5), (0, 1, 2, 7))
+m=6 mode=noline solver=cadical153 vars=1247 clauses=27450 relations=280 -> SAT  0.0s
+   violated relation (A, X): ((0, 1, 6), (2, 4, 5, 7))
+m=6 mode=line solver=glucose4 vars=1247 clauses=30180 relations=280 -> UNSAT  0.3s
+m=6 mode=local solver=minisat22 vars=1247 clauses=27930 relations=280 -> UNSAT  0.2s

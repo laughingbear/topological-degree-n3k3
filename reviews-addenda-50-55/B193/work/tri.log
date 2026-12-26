@@ -1,0 +1,29 @@
+k 4 triangulations 2 classes 1 pass counting test 0
+   fail (1, 2, 1, 2)
+k 5 triangulations 5 classes 1 pass counting test 1
+   pass (1, 2, 2, 1, 3) (a,b) = [(1, 0)]
+k 6 triangulations 14 classes 3 pass counting test 1
+   pass (1, 3, 1, 3, 1, 3) (a,b) = [(0, 1)]
+   fail (1, 2, 2, 2, 1, 4)
+   fail (1, 2, 3, 1, 2, 3)
+k 7 triangulations 42 classes 4 pass counting test 4
+   pass (1, 2, 2, 2, 2, 1, 5) (a,b) = [(2, 0)]
+   pass (1, 2, 2, 3, 1, 2, 4) (a,b) = [(2, 0)]
+   pass (1, 2, 3, 1, 3, 1, 4) (a,b) = [(2, 0)]
+   pass (1, 2, 3, 2, 1, 3, 3) (a,b) = [(2, 0)]
+k 8 triangulations 132 classes 12 pass counting test 3
+   pass (1, 2, 2, 3, 1, 3, 1, 5) (a,b) = [(1, 1)]
+   pass (1, 2, 4, 1, 3, 1, 3, 3) (a,b) = [(1, 1)]
+   pass (1, 3, 1, 4, 1, 3, 1, 4) (a,b) = [(1, 1)]
+   fail (1, 2, 2, 2, 2, 2, 1, 6)
+   fail (1, 2, 2, 2, 3, 1, 2, 5)
+   fail (1, 2, 2, 3, 2, 1, 3, 4)
+   fail (1, 2, 2, 4, 1, 2, 2, 4)
+   fail (1, 2, 3, 1, 3, 2, 1, 5)
+   fail (1, 2, 3, 1, 4, 1, 2, 4)
+   fail (1, 2, 3, 2, 1, 4, 1, 4)
+   fail (1, 2, 3, 3, 1, 2, 3, 3)
+   fail (1, 2, 4, 2, 1, 3, 2, 3)
+k 9 triangulations 429 classes 27 pass counting test 27
+k 10 triangulations 1430 classes 82 pass counting test 32
+k 11 triangulations 4862 classes 228 pass counting test 228

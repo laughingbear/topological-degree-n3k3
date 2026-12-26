@@ -2,7 +2,7 @@ import LeanShapes.Final
 import LeanShapes.Chain
 
 /-!
-# Proof of `c* ≤ 1/6`, part 4: removing one corner of a convex shape
+# Second task, part 4: removing one corner of a convex shape (steps 5 and 6 of the plan)
 -/
 open Finset
 

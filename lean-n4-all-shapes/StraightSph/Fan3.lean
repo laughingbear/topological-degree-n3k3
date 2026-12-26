@@ -1,7 +1,7 @@
 import StraightSph.Fan2
 
 /-!
-# Lemma 5 of Addendum 52: a closed positive family that covers one vector once is a straight sphere
+# Lemma 5 of P822: a closed positive family that covers one vector once is a straight sphere
 -/
 open Finset TwoPolygons Filter Topology
 
@@ -202,7 +202,7 @@ lemma cnt_two {u : V4} {t t' : T4} (ht : t ∈ K) (ht' : t' ∈ K) (hne : t ≠ 
   rw [Multiset.map_cons, Multiset.sum_cons, ite_eq_left (empty_subset _), ite_eq_left hu]
   linarith
 
-/-- **Lemma 5 of Addendum 52.** -/
+/-- **Lemma 5 of P822.** -/
 theorem fan_of_closed (hK : Closed K) (pos : ∀ t ∈ K, 0 < t.dt) {t0 : T4} {K' : Multiset T4} (h0 : K = t0 ::ₘ K') {z : V4} (hz : t0.Cov z) (hn : ∀ t ∈ K', z ∉ cone t.cs) :
     StraightSphere (K.toFinset.image T4.cs) := by
   classical

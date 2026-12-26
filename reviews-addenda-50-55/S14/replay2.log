@@ -1,0 +1,5 @@
+LeanShapes.S14Check replay exit 0 6 s
+LeanShapes.HexLemma replay exit 0 6 s
+LeanShapes.SixFan replay exit 0 5 s
+LeanShapes.RowFc replay exit 0 5 s
+LeanShapes.S14Tests6 replay exit 0 27 s

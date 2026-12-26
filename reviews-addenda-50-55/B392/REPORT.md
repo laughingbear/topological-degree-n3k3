@@ -1,0 +1,53 @@
+# REPORT of COLD READER B392 on step5/r5-class/REPORT.md
+
+Everything ran in the cloud workspace (folder /home/claude/blitz-D-2026-12-26/readers/B392/, about 16 minutes of wall time, 2 shared cores; longest runs: the 720-order search, about 5 minutes in the background on one core, and one z3 run of 82 s; all others under 50 s). Nothing outside this folder was changed. No web search, no other agents.
+Status words: PROVED (short argument, written here), EXACT (my own program, fractions), FLOAT, SEARCH, READ ONLY. "z3" = answer of the z3 solver on my own encoding; a "sat" answer was re-checked with fractions, an "unsat" answer has no independent certificate.
+
+## The definition used (checked first)
+CP-STATEMENT.md, Form 2: a family is a set of triangles of Occ (lower faces for the heights (1 - theta)·s + theta·t at some 0 < theta < 1), "no two with two common corners (polygon sides count as edges too)". So two members may not share a polygon side either (this is the same rule as for any other pair of corners). Members that CONTAIN a polygon side are NOT forbidden. I used exactly this. With it the trivial upper bound is the packing number P(m) on all pairs. (If members containing a side were forbidden, the two record families would not qualify: 7 of 12 and 8 of 13 members contain a side.)
+
+## Verdicts
+| # | claim | verdict | status | what I did |
+|---|---|---|---|---|
+| 1a | r2_m9_12.json is a real family of 12 on 9 corners | CORRECT | EXACT | own checker check.py: all 84 triples one orientation; for each member the open interval of theta in (0,1) where every other corner is strictly above its plane is non-empty; no two members share a pair; count 12. Second test check2.py (4x4 determinants at the middle of each interval; number of lower faces at that time = m - 2 = 7): passed |
+| 1b | r2_m10_13.json is a real family of 13 on 10 corners | CORRECT | EXACT | same; 120 triples; 13 members; second test passed (8 lower faces) |
+| 1c | P(9) = 12, P(10) = 13, hence R2(9) = 12, R2(10) = 13 | CORRECT | PROVED + EXACT | each corner lies in at most floor((m-1)/2) triangles of a packing, so P(m) <= floor(m·floor((m-1)/2)/3) = 12, 13; the two files reach it |
+| 1d | further "REAL" files | CORRECT | EXACT | all 18 *REAL*.json files pass (12 files of 12 members at m = 9 in 11 classes; 4 files of 13 at m = 10; 2 files of 14 at m = 11), also at the times listed in the files |
+| 1e | "R2(m) = P(m) for m = 6..10" | CORRECT | EXACT + PROVED | cp-break/r2_m6, m7, m8.json are valid families of 4, 7, 8 = bound above |
+| 2 | older cp-break values consistent | CORRECT | EXACT | cp-break/r2_m6..m20.json all valid, sizes 4, 7, 8, 10, 12, 14, 16, 19, 19, 22, 22, 24, 24, 28, 29; r2_m9 (10) and r2_m10 (12) are smaller valid families, no contradiction |
+| 3 | six-list consistent with the rules in the order (0,6,8) (0,4,10) (1,4,9) (1,6,7) (2,5,7) (2,3,9) | CORRECT, and more is true: this order has REAL heights | EXACT | LP search (FLOAT) found heights at the first position set; six_claim5_order.json passes check.py and check2.py with increasing times 0..5. My z3 rule test of this order: sat (model re-checked) |
+| 4 | the 11-triangle sub-family on 10 corners is excluded by the two rules for every order of times | CORRECT | z3 unsat (28 s), one solver, one encoding | own encoding rules5.py, free real member times; controls on the same code: the real families of 12 (m = 9) and 13 (m = 10) give sat, models re-checked with fractions. The 13-packing of unsat_m10_k13.json contains this sub-family and is a packing, so it is excluded too |
+| 5 | table R5max(m) = P(m), m = 7..12 | CORRECT (for my statement of the two rules) | EXACT + PROVED | every model file checked with fractions: members at their times and the five-corner rule at ALL generic times: m = 7 (7), 8 (8), 9 (12; 53 files), 10 (13; 31 files), 11 (17; 3 files), 12 (20; 1 file): 90 of 90 pass, each family is a packing. Upper bound P(m): the counting bound, with one more line for m = 11 (below). I did not re-derive "excluded"/"not finished" counts except the one at m = 10 |
+| 6 | meaning for "R2(m) = o(m^2)?" | see below | | |
+
+## Numbers
+- Narrowest member interval: m = 9: (1,6,8), length 7.4e-4 of theta; m = 10: (0,1,4), length 3.4e-4. Exact, but the examples are tight.
+- |Occ| by my count: 49 (m = 9), 62 (m = 10); the authors' cp-break/exact.py, run after my result was written to claim1_records.out, prints the same two numbers and "verified EXACT".
+- Record at m = 9: all 9 polygon sides are covered, 36 of 36 pairs; smallest step between two corners of a member: 1 (7 members), 2 (4), 3 (1). m = 10: 39 of 45 pairs covered; steps 1 (8), 2 (3), 3 (2).
+- m = 9: I recomputed that there are 840 systems of 12 triples covering every pair and 53 classes under rotation and reflection; the 53 files max_m9_k12_sts0..52.json are 53 different classes (all of them). So "53 of 53" is CORRECT (EXACT).
+- P(11) = 17 (PROVED): the counting bound gives 18; 18 triangles would use 54 = 55 - 1 corner places, so one corner has 4 triangles and two pairs not covered, the other ends of these pairs have 5 triangles and every pair covered: contradiction. Files give 17. P(7) = 7, P(8) = 8, P(12) = 20: counting bound = file size. P(13) = 26: upper bound PROVED, lower bound not checked here (no file of 26).
+- Claim 3, all 720 orders of the six-list (own LP search, circle and free convex positions, fixed and random times; every hit verified EXACT): 266 orders realised with 40 position sets per order, the last 2 (453126 and 621354) with up to 700: **268 of 720 realised (EXACT)**. Comparison with six-break/orders_table.txt after my run: the same 268 orders; no order they call IMPOSSIBLE was realised by me. Both sets are closed under time reversal. Rule test with my encoding: order 123456 unsat; two random samples of orders they call IMPOSSIBLE: 24 of 24 and 20 of 20 unsat (5 to 46 s each). The other 408 IMPOSSIBLE entries: NOT CHECKED.
+- Claim 4: z3 unsat after 28.0 s (210 quadruples, 252 five-sets). Controls: 12 on 9 corners sat in 14.7 s, 13 on 10 corners sat in 23.9 s.
+
+## My statement of the two rules (what "EXACT for the rules" means here)
+Quadruple i<j<k<l: lower diagonal is i-k or j-l; it is one of them before a change time and the other after (at most one change). Five corners: at every time that is not a change time of its five quadruples there is a corner v such that the four quadruples containing v have their lower diagonal at v. Member (a,b,c) at its time: for every other corner p the quadruple {a,b,c,p} has the lower diagonal that does not end at p. Sanity test: change times and directions computed exactly from real heights (7 real files, m = 9..13) satisfy this at all generic times (0 violations in 16 542 tests). In the z3 runs the five-corner rule is asked only for times in a window that contains all member times: this is weaker than the rule on the whole line, so "unsat" is the stronger answer and holds for the whole-line rule too. In the authors' model files the direction flag 1 means "i-k before the change" (found by trying both readings; only this one makes the members valid). I did not read rules.py; if the authors' rule R5 differs from the sentence above, row 5 is about my sentence.
+
+## Claim 6: what this means and does not mean
+- It means: for m <= 10 the trivial bound is reached, R2(m) = P(m) (m = 6..10: 4, 7, 8, 12, 13). For m = 11, 12, 13 only R2 >= 14, 16, 19 is shown, against P = 17, 20, 26; the row "real R2(m), now" of the table gives lower bounds there, not values.
+- It means: the two rules alone do not bound families below P(m) for m = 7..12, so a proof of CP cannot rest on them alone at these sizes; they do exclude some labelings (one packing at m = 10, checked).
+- It does NOT mean anything about o(m^2). o(m^2) is a statement about growth; five sizes at the trivial bound m^2/6 fit both answers. The general problem behaves the same way: small sizes are almost complete, while the best large families known have about n^(3/2) members. The known facts in CP-STATEMENT.md have no force at these sizes: members with two corners closer than eps·m steps number fewer than eps·m^2, but with eps = 1/6 (at m = 9, 10 these are the members that contain a polygon side: 7 of 12 and 8 of 13) the bound eps·m^2 is 13.5 and 16.7, above P(m) itself; and 11 of 12 resp. 11 of 13 members have two corners at most 2 steps apart, so there are almost no "fat" members for the other fact to act on.
+- "R5max(m) = P(m) for all m" (GUESS A) and "R2(11) = 17" (GUESS B) are guesses; the shares "1 of 32" and "2 of 3 decided" are too small to carry a trend. The failed searches at m = 11, 12 are SEARCH results, not exclusions.
+- Claim 5 of the text, sharpened: the six-list is real in 268 of 720 orders of time, so the six-list alone excludes nothing unless the order is fixed.
+
+## What I did not check
+- Results-first 1: "31 of 32" at m = 10 beyond the 31 model files and the one excluded packing; "3 of 4" at m = 11 and "1 of 4, 2 excluded" at m = 12 (only the model files that exist were checked); m = 13.
+- Results-first 3: the failed searches for real heights at m = 11, 12.
+- "Walk order: unsat, 407 of 462 five-sets suffice": I do not know which of my orders is the walk order of six.py; order 123456 (members as listed in my task) is unsat in my encoding.
+- Task 2 (honeycomb table), Task 3 (a), (b), (c) except that the two pattern files fam_m12_k10_sig_4_4_1_1_-1.json and fam_m12_k12_sig_4_8_1_1_1.json pass my rule check (10 and 12 members on 12 corners); sym5 ("20 types"); the timing statements.
+- That the 11-triangle sub-family is smallest (not claimed by the authors).
+- Slip in my own procedure: my first listing command printed the first 29 lines of six-break/orders_table.txt before my own run. The line of the order under review (364125) was not among them, and my search does not use the table.
+
+## Files (all in readers/B392/)
+check.py (exact family checker), check2.py (second test), six_lp.py (claim 3 search + exact check), rules5.py (rules: exact checker, quadruple data from heights, z3 encoding), claim4.py, claim5.py, claim5_all.py, six_z3.py;
+outputs: claim1_records.out, claim1_intervals.out, claim1_more_and_claim2.out, claim1_second_test.out, occ_count.out, authors_exact.out, misc.out, claim3_one.out, claim3_two_missing.out, claim3_compare.out, six_all_orders.txt (first pass, 266), six_all_orders_final.txt (268), six_z3_first.out, six_z3_sample.out, six_z3_sample2.out, claim4_core.out, claim4_real12.out, claim4_real13.out, claim5.out, claim5_all.out;
+data: six_claim5_order.json (real heights for the order under review), six_order_453126.json, six_order_621354.json.

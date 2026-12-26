@@ -1,0 +1,4 @@
+n 5 normalised sign patterns obeying the product rule for all 5-subsets: 1
+n 6 normalised sign patterns obeying the product rule for all 5-subsets: 60
+n 7 normalised sign patterns obeying the product rule for all 5-subsets: 10440
+n 8 normalised sign patterns obeying the product rule for all 5-subsets: 20000

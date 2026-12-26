@@ -1,0 +1,10 @@
+identity 1: 0 0 0
+identity 2: 0 0 0
+c1/l-c2 = (xp - xq)/(xQ - xq)  c1*m/l = -(xQ - xp)/(xQ - xq)  c2 = -(xP - xp)/(xP - xQ)
+V cases 250 not a circle 0 | control without the conditions: circles 226 of 250
+W cases 250 not a circle 0 | control without the conditions: circles 211 of 250
+5-space faces 16 ranks of the three groups [3, 3, 3]
+kept hubs (u1,u2,u3,x,t): [('0', '0', '0', '1', '0'), ('0', '0', '0', '3', '-5')]
+v positive on all witnesses: True
+kept faces have common heights over a hub LINE in R^5: True
+third corners whose direction lies even in the PLANE of u_p,u_q: 0 (Rule R never applies if 0)

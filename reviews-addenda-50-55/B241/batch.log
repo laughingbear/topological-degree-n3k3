@@ -1,0 +1,33 @@
+grid 20 1 {'S': '10', 'nb': '60', 'T': '0'}
+ lines {'lines': 180, 'rights': 197, 'lefts': 197, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 6}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 15, 'f': 6, 'family_not_edges': 0, 'sum_avg_reach': 10.6, 'aa1': 400, 'R': 133, 'kept': 6, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.0, 'viol_hub': 0, 'max_hub_ratio': 0.015037593984962405, 'step5_worst_ratio_all_R': 1.0, 'kept_inIb': 6, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.00600320341758671, 'kept_over_half_f': 2.0}
+grid 20 2 {'S': '10', 'nb': '60', 'T': '0'}
+ lines {'lines': 180, 'rights': 200, 'lefts': 200, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 5}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 14, 'f': 6, 'family_not_edges': 0, 'sum_avg_reach': 10.0, 'aa1': 400, 'R': 133, 'kept': 6, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.0, 'viol_hub': 0, 'max_hub_ratio': 0.007518796992481203, 'step5_worst_ratio_all_R': 1.0, 'kept_inIb': 6, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.00600320341758671, 'kept_over_half_f': 2.0}
+grid 20 3 {'S': '10', 'nb': '60', 'T': '0'}
+ lines {'lines': 180, 'rights': 184, 'lefts': 184, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 7}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 15, 'f': 5, 'family_not_edges': 0, 'sum_avg_reach': 11.0, 'aa1': 400, 'R': 160, 'kept': 5, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.0, 'viol_hub': 0, 'max_hub_ratio': 0.00625, 'step5_worst_ratio_all_R': 1.0, 'kept_inIb': 5, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.005002669514655592, 'kept_over_half_f': 2.0}
+grid 20 1 {'S': '10', 'nb': '60', 'T': '20'}
+ lines {'lines': 180, 'rights': 411, 'lefts': 411, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 10}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 25, 'f': 10, 'family_not_edges': 0, 'sum_avg_reach': 21.2, 'aa1': 400, 'R': 80, 'kept': 10, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.11739583333333334, 'viol_hub': 0, 'max_hub_ratio': 0.011111111111111112, 'step5_worst_ratio_all_R': 0.13333333333333333, 'kept_inIb': 10, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.010005339029311184, 'kept_over_half_f': 2.0}
+grid 20 2 {'S': '10', 'nb': '60', 'T': '20'}
+ lines {'lines': 180, 'rights': 312, 'lefts': 312, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 13}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 21, 'f': 9, 'family_not_edges': 0, 'sum_avg_reach': 24.3, 'aa1': 400, 'R': 88, 'kept': 9, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.10814393939393939, 'viol_hub': 0, 'max_hub_ratio': 0.01098901098901099, 'step5_worst_ratio_all_R': 0.1111111111111111, 'kept_inIb': 9, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.009004805126380066, 'kept_over_half_f': 2.0}
+grid 20 3 {'S': '10', 'nb': '60', 'T': '20'}
+ lines {'lines': 180, 'rights': 123, 'lefts': 123, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 6}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 6, 'f': 2, 'family_not_edges': 0, 'sum_avg_reach': 3.0, 'aa1': 400, 'R': 400, 'kept': 2, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.023729166666666666, 'viol_hub': 0, 'max_hub_ratio': 0.0024154589371980675, 'step5_worst_ratio_all_R': 0.06666666666666667, 'kept_inIb': 2, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.002001067805862237, 'kept_over_half_f': 2.0}
+grid 20 1 {'S': '10', 'nb': '60', 'T': '200'}
+ lines {'lines': 180, 'rights': 187, 'lefts': 187, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 7}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 16, 'f': 3, 'family_not_edges': 0, 'sum_avg_reach': 4.0, 'aa1': 400, 'R': 266, 'kept': 3, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.03612155388471178, 'viol_hub': 0, 'max_hub_ratio': 0.00425531914893617, 'step5_worst_ratio_all_R': 0.1111111111111111, 'kept_inIb': 3, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.003001601708793355, 'kept_over_half_f': 2.0}
+grid 20 2 {'S': '10', 'nb': '60', 'T': '200'}
+ lines {'lines': 180, 'rights': 180, 'lefts': 180, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 5}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 15, 'f': 4, 'family_not_edges': 0, 'sum_avg_reach': 20.0, 'aa1': 400, 'R': 200, 'kept': 4, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.04620833333333333, 'viol_hub': 0, 'max_hub_ratio': 0.0025, 'step5_worst_ratio_all_R': 0.01639344262295082, 'kept_inIb': 4, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.004002135611724474, 'kept_over_half_f': 2.0}
+grid 20 3 {'S': '10', 'nb': '60', 'T': '200'}
+ lines {'lines': 180, 'rights': 21, 'lefts': 21, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 5}
+ family {'a': 20, 'ap': 20, 'N': 60, 'pieces': 1, 'f': 1, 'family_not_edges': 0, 'sum_avg_reach': 1.0, 'aa1': 400, 'R': 800, 'kept': 1, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.011708333333333333, 'viol_hub': 0, 'max_hub_ratio': 0.00099601593625498, 'step5_worst_ratio_all_R': 0.07692307692307693, 'kept_inIb': 1, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.0010005339029311184, 'kept_over_half_f': 2.0}
+lattice 30 1 {'S': '10', 'T': '50'}
+ lines {'lines': 280, 'rights': 124, 'lefts': 124, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 5}
+ family {'a': 30, 'ap': 30, 'N': 4, 'pieces': 11, 'f': 2, 'family_not_edges': 0, 'sum_avg_reach': 5.0, 'aa1': 900, 'R': 900, 'kept': 2, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.01591975308641975, 'viol_hub': 0, 'max_hub_ratio': 0.0009689922480620155, 'step5_worst_ratio_all_R': 0.041666666666666664, 'kept_inIb': 2, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.0028741132653703934, 'kept_over_half_f': 2.0}
+lattice 30 2 {'S': '10', 'T': '50'}
+ lines {'lines': 280, 'rights': 118, 'lefts': 118, 'viol_reach_pos': 0, 'viol_sum': 0, 'viol_samem': 0, 'viol_sum_left': 0, 'viol_samem_left': 0, 'maxsum': 6}
+ family {'a': 30, 'ap': 30, 'N': 4, 'pieces': 10, 'f': 2, 'family_not_edges': 0, 'sum_avg_reach': 6.0, 'aa1': 900, 'R': 900, 'kept': 2, 'kept_without_IB_point': 0, 'sum_d_over_6aR': 0.016012345679012347, 'viol_hub': 0, 'max_hub_ratio': 0.0009671179883945841, 'step5_worst_ratio_all_R': 0.03333333333333333, 'kept_inIb': 2, 'viol_m': 0, 'viol_same_m_row': 0, 'f_over_bound': 0.0028741132653703934, 'kept_over_half_f': 2.0}

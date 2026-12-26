@@ -1,0 +1,14 @@
+A= 2: walk length 13, members with a+b+c=s: 7 (formula A*R+ceil(R/2)-1 = 7), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A= 3: walk length 19, members with a+b+c=s: 10 (formula A*R+ceil(R/2)-1 = 10), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A= 4: walk length 25, members with a+b+c=s: 13 (formula A*R+ceil(R/2)-1 = 13), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A= 5: walk length 31, members with a+b+c=s: 16 (formula A*R+ceil(R/2)-1 = 16), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A= 6: walk length 37, members with a+b+c=s: 19 (formula A*R+ceil(R/2)-1 = 19), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A= 8: walk length 49, members with a+b+c=s: 25 (formula A*R+ceil(R/2)-1 = 25), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A=12: walk length 73, members with a+b+c=s: 37 (formula A*R+ceil(R/2)-1 = 37), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A=16: walk length 97, members with a+b+c=s: 49 (formula A*R+ceil(R/2)-1 = 49), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A=24: walk length 145, members with a+b+c=s: 73 (formula A*R+ceil(R/2)-1 = 73), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+A=32: walk length 193, members with a+b+c=s: 97 (formula A*R+ceil(R/2)-1 = 97), all walk triples distinct: True, three-row members == honeycomb members in walk order: True
+member count A*R + ceil(R/2) - 1 for 2<=A<=11, 1<=R<=8: True
+bottom author json == my build from the text (corners, order, s, d, members, order of members, times): [(2, True), (3, True), (4, True), (5, True), (6, True), (8, True), (12, True), (16, True), (24, True), (32, True)]
+three author json == my build from the text (corners, order, s, d, members, order of members, times): [(2, True), (3, True), (4, True), (5, True), (6, True), (8, True), (12, True), (16, True), (24, True)]
+four author json == my build from the text (corners, order, s, d, members, order of members, times): [(3, True), (4, True), (6, True), (8, True), (12, True), (16, True), (24, True)]

@@ -1,0 +1,2 @@
+bad 2 restart 25 t 21 s=2.12
+J5 K5 mode1 best bad 2 of members 25 restarts 97

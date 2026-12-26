@@ -1,0 +1,27 @@
+@bound_E6 : ∀ {X : Finset V5} (hX : Config X) (h5 : 5 ≤ #X),
+  (surf X hX h5).verts = X →
+    missing X = 0 →
+      ∀ {C : V5 → V4} {z : V4},
+        General X C z → 192 * |shapeDegree X hX h5 C z| ≤ 32 * ↑(#X) ^ 2 - 112 * ↑(#X) - 10 * ↑(E4 X) - 5 * ↑(E6 X)
+@bound_R6 : ∀ {X : Finset V5} (hX : Config X) (h5 : 5 ≤ #X),
+  (surf X hX h5).verts = X →
+    missing X = 0 →
+      ∀ {C : V5 → V4} {z : V4},
+        General X C z →
+          48 * |shapeDegree X hX h5 C z| ≤ 8 * ↑(#X) ^ 2 - 28 * ↑(#X) - ↑(E6 X) ∧
+            288 * |shapeDegree X hX h5 C z| ≤ 48 * ↑(#X) ^ 2 - 168 * ↑(#X) - 10 * ↑(E4 X) - 5 * ↑(E6 X)
+@rowFc : ∀ {X : Finset V5} (hX : Config X) (h5 : 5 ≤ #X) {C : V5 → V4} {x z : V4},
+  6 ≤ #X →
+    (surf X hX h5).verts = X →
+      missing X = 0 →
+        Tot X C x z →
+          1152 * shapeDegree X hX h5 C z ≤
+            384 * ↑(#(shapeEdges X)) - 480 * ↑(#X) - 96 * ↑(E4 X) - 48 * ↑(E6 X) +
+              6 * ↑(Surface.negF (orient X hX h5) C)
+'Shapes.bound_E6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.bound_R6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.rowFc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.no_two_middles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Ring.different' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Check.exD6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.Check.no_E6' depends on axioms: [propext, Classical.choice, Quot.sound]

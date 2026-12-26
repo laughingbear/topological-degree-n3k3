@@ -1,0 +1,1 @@
+two best margins {6: (np.float64(-3.95103332140323e-06),)}

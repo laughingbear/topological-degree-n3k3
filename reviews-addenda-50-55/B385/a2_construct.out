@@ -1,0 +1,7 @@
+A=2 R=2 m=10: eps=1/10 convex=True sweep has 9 central triangles, intervals tile: True, sweep begins with the whole honeycomb walk (7 triangles): True
+A=2 R=3 m=14: eps=1/10 convex=True sweep has 15 central triangles, intervals tile: True, sweep begins with the whole honeycomb walk (13 triangles): True
+A=2 R=4 m=18: eps=1/10 convex=True sweep has 19 central triangles, intervals tile: True, sweep begins with the whole honeycomb walk (17 triangles): True
+A=2 R=5 m=22: eps=1/10 convex=True sweep has 25 central triangles, intervals tile: True, sweep begins with the whole honeycomb walk (23 triangles): True
+A=2 R=6 m=26: eps=1/10 convex=True sweep has 29 central triangles, intervals tile: True, sweep begins with the whole honeycomb walk (27 triangles): True
+A=2 R=8 m=34: eps=1/10 convex=True sweep has 39 central triangles, intervals tile: True, sweep begins with the whole honeycomb walk (37 triangles): True
+A=2 R=10 m=42: eps=1/10 convex=True sweep has 49 central triangles, intervals tile: True, sweep begins with the whole honeycomb walk (47 triangles): True

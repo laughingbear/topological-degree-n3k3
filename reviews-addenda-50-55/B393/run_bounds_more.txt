@@ -1,0 +1,20 @@
+bottom A=1 identity E and scaled form P1 equal to the true margin on 8 margins; bound failures: 0
+bottom A=4 identity E and scaled form P1 equal to the true margin on 80 margins; bound failures: 0
+bottom A=6 identity E and scaled form P1 equal to the true margin on 168 margins; bound failures: 0
+bottom A=7 identity E and scaled form P1 equal to the true margin on 224 margins; bound failures: 0
+bottom A=10 identity E and scaled form P1 equal to the true margin on 440 margins; bound failures: 0
+bottom A=16 identity E and scaled form P1 equal to the true margin on 1088 margins; bound failures: 0
+bottom A=32 identity E and scaled form P1 equal to the true margin on 4224 margins; bound failures: 0
+three A=4 identity E and scaled form P1 equal to the true margin on 195 margins; bound failures: 0
+three A=6 identity E and scaled form P1 equal to the true margin on 361 margins; bound failures: 0
+three A=7 identity E and scaled form P1 equal to the true margin on 462 margins; bound failures: 0
+three A=10 identity E and scaled form P1 equal to the true margin on 837 margins; bound failures: 0
+three A=16 identity E and scaled form P1 equal to the true margin on 1911 margins; bound failures: 0
+three A=32 identity E and scaled form P1 equal to the true margin on 6887 margins; bound failures: 0
+four A=4 identity E and scaled form P1 equal to the true margin on 256 margins; bound failures: 0
+four A=6 identity E and scaled form P1 equal to the true margin on 480 margins; bound failures: 0
+four A=7 identity E and scaled form P1 equal to the true margin on 616 margins; bound failures: 0
+four A=10 identity E and scaled form P1 equal to the true margin on 1120 margins; bound failures: 0
+four A=16 identity E and scaled form P1 equal to the true margin on 2560 margins; bound failures: 0
+four A=32 identity E and scaled form P1 equal to the true margin on 9216 margins; bound failures: 0
+total bound failures: 0

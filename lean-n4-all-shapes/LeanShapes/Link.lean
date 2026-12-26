@@ -1,11 +1,11 @@
 import LeanShapes.Geom
 
 /-!
-# Counting around a corner: Euler's relation for convex shapes
+# Counting around a corner: planar count and Euler's relation for convex shapes
 No topology is used.  Every facet `t` gets a height (the value of its normalised supporting function at a generic
 vector `g`).  A facet that is lower than its neighbours is the lowest (linear programming), also inside the set of
 facets around a corner or around an edge.  Counting lowest and highest facets gives, for every corner `v`:
-`(facets at v) + 4 = 2 (neighbours of v)`.  Consequences: `E = F + V`.
+`(facets at v) + 4 = 2 (neighbours of v)`.  Consequences: `E = F + V`, and the planar count.
 -/
 open Finset
 
@@ -400,6 +400,89 @@ theorem euler : (surf X hX h5).edges.card = (surf X hX h5).facets.card + (surf X
   have h4 := sum_congr (rfl : K.verts = K.verts) h1
   rw [sum_add_distrib, sum_const, smul_eq_mul, ← mul_sum, h2, h3] at h4
   omega
+
+/-- The triangles at one corner of a shape number at most `3 (|X| - 1)`. -/
+lemma tris_at_corner (v : V5) (hv : v ∈ X) :
+    ((surf X hX h5).tris.filter fun s => v ∈ s).card ≤ 3 * (X.card - 1) := by
+  classical
+  set K := surf X hX h5
+  have h := sum_card_bipartiteAbove_eq_sum_card_bipartiteBelow (s := K.tris.filter fun s => v ∈ s)
+    (t := star hX h5 {v}) (fun s t => s ⊆ t)
+  have a : ∀ s ∈ K.tris.filter fun s => v ∈ s, (bipartiteAbove (fun s t => s ⊆ t) (star hX h5 {v}) s).card = 2 := by
+    intro s hs
+    obtain ⟨hs, hvs⟩ := mem_filter.mp hs
+    rw [← Surface.two' hs]; congr 1; ext t
+    simp only [bipartiteAbove, mem_filter, mem_star, singleton_subset_iff]
+    rw [mem_facets]
+    exact ⟨fun h => ⟨h.1.1, h.2⟩, fun h => ⟨⟨h.1, h.2 hvs⟩, h.2⟩⟩
+  have b : ∀ t ∈ star hX h5 {v}, (bipartiteBelow (fun s t => s ⊆ t) (K.tris.filter fun s => v ∈ s) t).card = 3 := by
+    intro t ht
+    obtain ⟨ht, hvt⟩ := (mem_star hX h5).mp ht
+    rw [singleton_subset_iff] at hvt
+    have : bipartiteBelow (fun s t => s ⊆ t) (K.tris.filter fun s => v ∈ s) t
+        = ((t.erase v).powersetCard 2).image fun p => insert v p := by
+      ext s
+      simp only [bipartiteBelow, mem_filter, mem_image, mem_powersetCard]
+      constructor
+      · rintro ⟨⟨hs, hvs⟩, hst⟩
+        exact ⟨s.erase v, ⟨erase_subset_erase _ hst, by rw [card_erase_of_mem hvs, Surface.tris_card hs]⟩, insert_erase hvs⟩
+      · rintro ⟨p, ⟨hp, hp2⟩, rfl⟩
+        have hvp : v ∉ p := fun h => (mem_erase.mp (hp h)).1 rfl
+        have hsub : insert v p ⊆ t := insert_subset hvt (hp.trans (erase_subset _ _))
+        exact ⟨⟨Surface.mem_tris.mpr ⟨t, mem_facets.mpr ht, hsub, by rw [card_insert_of_notMem hvp, hp2]⟩,
+          mem_insert_self _ _⟩, hsub⟩
+    rw [this, card_image_of_injOn, card_powersetCard, card_erase_of_mem hvt, ht.2.1]
+    · rfl
+    · intro p hp q hq e
+      have f : ∀ p ∈ (t.erase v).powersetCard 2, v ∉ p := fun p hp h =>
+        (mem_erase.mp ((mem_powersetCard.mp hp).1 h)).1 rfl
+      simp only at e
+      rw [← erase_insert (f p hp), e, erase_insert (f q hq)]
+  rw [sum_congr rfl a, sum_congr rfl b, sum_const, sum_const, smul_eq_mul, smul_eq_mul] at h
+  have hn : (nbrs hX h5 v).card ≤ X.card - 1 := by
+    rw [← card_erase_of_mem hv]
+    exact card_le_card fun a ha => mem_erase.mpr ⟨(mem_filter.mp ha).2.1, (mem_filter.mp ha).1⟩
+  rcases (star hX h5 {v}).eq_empty_or_nonempty with h0 | h0
+  · rw [h0, card_empty] at h; omega
+  · have := corner_count hX h5 h0
+    omega
+
+/-- **The planar count** holds for the surface of every convex shape. -/
+theorem planar : (surf X hX h5).PlanarLinks := by
+  classical
+  intro v H hvH
+  set K := surf X hX h5
+  set S := (H.powersetCard 2).filter fun p => insert v p ∈ K.tris
+  rcases S.eq_empty_or_nonempty with h0 | ⟨p0, hp0⟩
+  · rw [h0]; simp
+  have hvX : v ∈ X := (mem_tris_surf.mp (mem_filter.mp hp0).2).1 (mem_insert_self _ _)
+  set H' := H ∩ X
+  have hvH' : v ∉ H' := fun h => hvH (mem_inter.mp h).1
+  have hH' : H'.card ≤ H.card := card_le_card inter_subset_left
+  have hS : S ⊆ H'.powersetCard 2 := by
+    intro p hp
+    obtain ⟨hp1, hp2⟩ := mem_filter.mp hp
+    obtain ⟨hp1, hc⟩ := mem_powersetCard.mp hp1
+    exact mem_powersetCard.mpr ⟨subset_inter hp1 ((subset_insert _ _).trans (mem_tris_surf.mp hp2).1), hc⟩
+  have hYX : insert v H' ⊆ X := insert_subset hvX inter_subset_right
+  have hYc : (insert v H').card = H'.card + 1 := card_insert_of_notMem hvH'
+  rcases Nat.lt_or_ge H'.card 4 with h4 | h4
+  · have h1 := card_le_card hS
+    rw [card_powersetCard] at h1
+    have : H'.card.choose 2 ≤ 3 * H'.card := by
+      interval_cases H'.card <;> decide
+    omega
+  · have hY := hX.mono hYX
+    have hY5 : 5 ≤ (insert v H').card := by omega
+    have h1 : S.card ≤ ((surf (insert v H') hY hY5).tris.filter fun s => v ∈ s).card := by
+      refine card_le_card_of_injOn (fun p => insert v p) (fun p hp => ?_) fun p hp q hq e => ?_
+      · refine mem_filter.mpr ⟨mem_tris_surf.mpr ((mem_tris_surf.mp (mem_filter.mp hp).2).mono hYX
+          (insert_subset_insert _ (mem_powersetCard.mp (hS hp)).1)), mem_insert_self _ _⟩
+      · have f : ∀ p ∈ S, v ∉ p := fun p hp h => hvH' ((mem_powersetCard.mp (hS hp)).1 h)
+        simp only at e
+        rw [← erase_insert (f p hp), e, erase_insert (f q hq)]
+    have h2 := tris_at_corner hY hY5 v (mem_insert_self _ _)
+    omega
 
 end
 

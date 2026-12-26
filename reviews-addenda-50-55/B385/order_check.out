@@ -1,0 +1,9 @@
+rule_real_4_3      family 13, pairs  78, overlapping (positive common area)  78, life intervals not disjoint 0, order lemma violated 0, strict 78
+rule_real_3_3      family 10, pairs  45, overlapping (positive common area)  45, life intervals not disjoint 0, order lemma violated 0, strict 45
+rule_ordered_3_3   family 10, pairs  45, overlapping (positive common area)  45, life intervals not disjoint 0, order lemma violated 0, strict 45
+r2_m15             family 22, pairs 231, overlapping (positive common area) 135, life intervals not disjoint 0, order lemma violated 0, strict 135
+r2_m16             family 22, pairs 231, overlapping (positive common area) 107, life intervals not disjoint 0, order lemma violated 0, strict 107
+r2_m17             family 24, pairs 276, overlapping (positive common area) 127, life intervals not disjoint 0, order lemma violated 0, strict 127
+r2_m18             family 24, pairs 276, overlapping (positive common area) 120, life intervals not disjoint 0, order lemma violated 0, strict 120
+r2_m19             family 28, pairs 378, overlapping (positive common area) 140, life intervals not disjoint 0, order lemma violated 0, strict 140
+r2_m20             family 29, pairs 406, overlapping (positive common area) 151, life intervals not disjoint 0, order lemma violated 0, strict 151

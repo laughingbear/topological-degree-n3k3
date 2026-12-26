@@ -1,0 +1,12 @@
+V=6 shapes 200 (missing edges 67) maps 2396 max|d| 1 max ratio Thm A 0.6667 max sum Thm B -0.0229 violations 0
+V=7 shapes 200 (missing edges 142) maps 2394 max|d| 3 max ratio Thm A 0.7143 max sum Thm B -0.0336 violations 0
+V=8 shapes 200 (missing edges 155) maps 2389 max|d| 3 max ratio Thm A 0.6250 max sum Thm B -0.0557 violations 0
+V=9 shapes 200 (missing edges 161) maps 2400 max|d| 6 max ratio Thm A 0.6000 max sum Thm B -0.0616 violations 0
+V=10 shapes 200 (missing edges 148) maps 2377 max|d| 6 max ratio Thm A 0.6000 max sum Thm B -0.0795 violations 0
+V=11 shapes 200 (missing edges 158) maps 2398 max|d| 10 max ratio Thm A 0.5714 max sum Thm B -0.0833 violations 0
+V=12 shapes 200 (missing edges 139) maps 2350 max|d| 10 max ratio Thm A 0.5833 max sum Thm B -0.0983 violations 0
+V=13 shapes 200 (missing edges 154) maps 2397 max|d| 15 max ratio Thm A 0.5556 max sum Thm B -0.1009 violations 0
+V=14 shapes 200 (missing edges 146) maps 2317 max|d| 15 max ratio Thm A 0.5714 max sum Thm B -0.1138 violations 0
+V=15 shapes 200 (missing edges 152) maps 2398 max|d| 21 max ratio Thm A 0.5455 max sum Thm B -0.1157 violations 0
+V=16 shapes 200 (missing edges 149) maps 2280 max|d| 21 max ratio Thm A 0.5625 max sum Thm B -0.1270 violations 0
+tests 4467192 pairs 4033190 violations 0; largest ratio averaged inequality 0.7143; largest Theorem-B sum -0.0229; largest over windows -0.0019

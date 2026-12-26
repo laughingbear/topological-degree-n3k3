@@ -1,0 +1,12 @@
+Ans_S elements 13 vars 1062 GP relations 55464 clauses 650781 (member+sym 1389)
+  author clauses 644541 mine (relations) 643155 | only his 1386 , of these member clauses of mine 1386 | my member clauses 1389 missing in his 0 | only mine among relations 0
+  his file with another solver: ('IMPOSSIBLE', 0.5)
+Ans_B elements 13 vars 1080 GP relations 56708 clauses 683789 (member+sym 1389)
+  author clauses 676401 mine (relations) 675015 | only his 1386 , of these member clauses of mine 1386 | my member clauses 1389 missing in his 0 | only mine among relations 0
+  his file with another solver: ('IMPOSSIBLE', 1.0)
+O2_S elements 19 vars 6105 GP relations 368888 clauses 4458503 (member+sym 7959)
+  author clauses 4420655 mine (relations) 4412699 | only his 7956 , of these member clauses of mine 7956 | my member clauses 7959 missing in his 0 | only mine among relations 0
+  his file with another solver: ('IMPOSSIBLE', 6.4)
+O2_B elements 19 vars 6123 GP relations 371332 clauses 4580983 (member+sym 7959)
+  author clauses 4540619 mine (relations) 4532663 | only his 7956 , of these member clauses of mine 7956 | my member clauses 7959 missing in his 0 | only mine among relations 0
+  his file with another solver: ('IMPOSSIBLE', 10.7)

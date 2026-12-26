@@ -1,0 +1,13 @@
+slot_3_2_v0 (a,b,slot): [(0, 2, 0), (1, 0, 0), (2, 1, 0), (0, 1, 1), (1, 2, 1), (2, 0, 1)]
+slot_3_2_v0 true slots | members exact: yes | violated relations 0 | POSSIBLE for the signs
+slot_3_2_v0 slots shifted by one member (must fail) | members exact: yes | violated relations 0 | IMPOSSIBLE
+slot_3_2_v2 (a,b,slot): [(0, 2, 0), (1, 1, 0), (2, 0, 0), (0, 1, 1), (1, 0, 1), (2, 2, 1)]
+slot_3_2_v2 true slots | members exact: yes | violated relations 0 | POSSIBLE for the signs
+slot_3_2_v2 slots shifted by one member (must fail) | members exact: yes | violated relations 0 | IMPOSSIBLE
+slot_3_3_v1noslots (a,b,slot): [(0, 0, 2), (1, 1, 1), (2, 2, 2), (0, 2, 1), (1, 0, 1), (2, 1, 0), (0, 1, 0), (1, 2, 2), (2, 0, 0)]
+slot_3_3_v1noslots true slots | members exact: yes | violated relations 0 | POSSIBLE for the signs
+slot_3_3_v1noslots slots shifted by one member (must fail) | members exact: yes | violated relations 0 | IMPOSSIBLE
+str_6 members 18 of 18 on 6 hubs -> after splitting: own hub for each, all still members, (DIR) kept: True
+bent_9 members 24 of 24 on 9 hubs -> after splitting: own hub for each, all still members, (DIR) kept: True
+both_9 members 27 of 27 on 9 hubs -> after splitting: own hub for each, all still members, (DIR) kept: True
+one_8 members 26 of 26 on 8 hubs -> after splitting: own hub for each, all still members, (DIR) kept: True

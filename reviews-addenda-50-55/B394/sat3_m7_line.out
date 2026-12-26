@@ -1,0 +1,1 @@
+m=7 mode=line solver=cadical153 vars=5692 clauses=139820 relations=1260 -> UNSAT  70.7s

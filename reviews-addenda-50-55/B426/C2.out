@@ -1,0 +1,1 @@
+Counter({'special points': 4272, 'remark ok': 356, ('r4 half', True, 'cov two layers', True): 356, ('r5', False, 'half', True): 280, ('r4 half', False, 'cov two layers', False): 241, ('r5', True, 'half', True): 94, 'resampled': 67, ('r4 no half', False): 66, ('r4 no half', True): 54, ('r4 half', False, 'cov two layers', True): 50, ('r5', False, 'half', False): 29})

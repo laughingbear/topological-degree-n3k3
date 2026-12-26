@@ -1,0 +1,12 @@
+planted 1:     864 VIOLATION NEW identity 2H+#even = 8D+I-V
+planted 2:    1366 VIOLATION NEW identity 2H+#even = 8D+I-V
+planted 2:    6490 VIOLATION T2/T3 A1 diff = sum g
+planted 2:    4560 VIOLATION d diff
+planted 2:      32 VIOLATION rule exceptions <= 8D+I-V+def
+planted 2:    1366 VIOLATION step2 hole total
+planted 3:     610 VIOLATION Theorem A
+planted 3:       1 VIOLATION averaged inequality
+planted 4:    1284 VIOLATION 12d identity
+planted 4:    1284 VIOLATION T1 sum w
+planted 4:      88 VIOLATION rule exceptions <= 8D+I-V+def
+planted 4:    5932 VIOLATION w_v=sum c

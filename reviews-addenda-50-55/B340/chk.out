@@ -1,0 +1,26 @@
+T1 M 1 m 2 f (6, 15, 18, 9) members 2 2 vectors 309
+T1 M 1 m 3 f (9, 31, 44, 22) members 4 4 vectors 322
+T1 M 1 m 4 f (12, 51, 78, 39) members 8 8 vectors 339
+T1 M 1 m 5 f (15, 75, 120, 60) members 12 12 vectors 360
+T1 M 1 m 6 f (18, 103, 170, 85) members 18 18 vectors 385
+T1 M 1 m 7 f (21, 135, 228, 114) members 24 24 vectors 414
+T1 M 1 m 8 f (24, 171, 294, 147) members 32 32 vectors 360
+T1 M 1 m 9 f (27, 211, 368, 184) members 40 40 vectors 360
+T1 M 1 m 10 f (30, 255, 450, 225) members 50 50 vectors 360
+T1 M 3 m 2 f (6, 15, 18, 9) members 2 2 vectors 309
+T1 M 3 m 3 f (9, 31, 44, 22) members 4 4 vectors 322
+T1 M 3 m 4 f (12, 51, 78, 39) members 8 8 vectors 339
+T1 M 3 m 5 f (15, 75, 120, 60) members 12 12 vectors 360
+T1 M 3 m 6 f (18, 103, 170, 85) members 18 18 vectors 385
+T2 m 3 V 8 free 0 tets 17 ok
+T2 m 4 V 11 free 0 tets 31 ok
+T2 m 5 V 14 free 1 tets 48 ok
+T2 m 6 V 16 free 3 tets 64 ok
+T2 m 7 V 19 free 5 tets 86 ok
+T2 m 8 V 22 free 8 tets 111 ok
+T2 m 9 V 24 free 12 tets 135 ok
+T2 m 10 V 27 free 16 tets 165 ok
+T2 m 11 V 30 free 21 tets 198 ok
+all switches m 6 choices 8 different 8 corner sets 1 types at least 8
+all switches m 7 choices 32 different 32 corner sets 1 types at least 32
+all switches m 8 choices 256 different 256 corner sets 1 types at least 256

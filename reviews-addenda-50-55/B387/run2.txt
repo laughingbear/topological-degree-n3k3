@@ -1,0 +1,13 @@
+bottom  A= 32 corners= 69 members= 64 count=True convex=True times=True lower=True(bad 0) share=True used_all=True in(0,1)=False t=[1.02e-56,195]  => PASS
+bottom  A= 48 corners=101 members= 96 count=True convex=True times=True lower=True(bad 0) share=True used_all=True in(0,1)=False t=[1.287e-85,195]  => PASS
+bottom  A= 64 corners=133 members=128 count=True convex=True times=True lower=True(bad 0) share=True used_all=True in(0,1)=False t=[1.624e-114,195]  => PASS
+three   A= 32 corners= 74 members= 97 count=True convex=True times=True lower=True(bad 0) share=True used_all=False in(0,1)=False t=[-0.1875,0.04024]  => PASS
+three   A= 48 corners=106 members=145 count=True convex=True times=True lower=True(bad 0) share=True used_all=False in(0,1)=False t=[-0.1875,0.04024]  => PASS
+three   A= 64 corners=138 members=193 count=True convex=True times=True lower=True(bad 0) share=True used_all=False in(0,1)=False t=[-0.1875,0.04024]  => PASS
+four    A= 32 corners= 75 members=128 count=True convex=True times=True lower=True(bad 0) share=True used_all=False in(0,1)=False t=[-0.25,0.04024]  => PASS
+four    A= 48 corners=107 members=192 count=True convex=True times=True lower=True(bad 0) share=True used_all=False in(0,1)=False t=[-0.25,0.04024]  => PASS
+four    A= 64 corners=139 members=256 count=True convex=True times=True lower=True(bad 0) share=True used_all=False in(0,1)=False t=[-0.25,0.04024]  => PASS
+
+real	0m19.815s
+user	0m19.795s
+sys	0m0.008s

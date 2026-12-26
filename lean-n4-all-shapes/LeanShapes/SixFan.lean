@@ -3,7 +3,7 @@ import LeanShapes.Bounds
 
 /-!
 # An edge with exactly six tetrahedra, when all pairs of corners are edges
-Lemma 2.6 of Addendum 55 for shapes with all edges present: at least one of the two fans of an edge of degree 6 contains a tetrahedron
+Lemma 8 of the text for shapes with all edges present: at least one of the two fans of an edge of degree 6 contains a tetrahedron
 with exactly one negative inner side.  Proof: otherwise each fan has a tetrahedron with three inner sides (parity); then the four
 tetrahedra of the fan of `(v,u)` and the six tetrahedra at `v u` are known, and `Ring.same`, `Ring.different` give a contradiction.
 -/

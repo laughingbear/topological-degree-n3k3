@@ -1,0 +1,20 @@
+identity ok   I0 H=G+beta F
+identity ok   I1 si d(p1)+rho d(q)-d(q1)=-xF
+identity ok   I2 al d(p)+be d(q1)-d(p1)=-xG
+identity ok   I3 al d(p)+be rho d(q)-(1-be si)d(p1)=-xH
+identity ok   I4 si S=-(1-be si)d(q1)+rho d(q)+xF
+identity ok   I5 S=-al d(p)-xG
+unsat  step 0: 1-be si>0  (0.01s)
+unsat  step 1: pair A-O => F>0  (0.00s)
+unsat  step 2: pair a-B => G<0  (0.00s)
+unsat  step 3: d12 => H(t1)<0  (0.00s)
+unsat  step 4: d23 => H(t2)>0  (0.00s)
+unsat  step 5: => F(t1)>0 and G(t2)<0  (0.01s)
+unsat  step 6: S(d12)>0  (0.00s)
+unsat  step 7: S(d23)>0  (0.00s)
+unsat  step 8: S(d13)<0  (0.00s)
+ALL STEPS CONFIRMED
+unsat  whole Lemma V, order AOeaB, pairs used [('A', 'O'), ('a', 'B')]  (0.02s)
+unsat  whole Lemma W, order BaeOA, pairs used [('A', 'O'), ('a', 'B')]  (0.02s)
+unsat  whole Lemma V', order AaeOB, pairs used [('B', 'O'), ('a', 'A')]  (0.02s)
+unsat  whole Lemma W', order BOeaA, pairs used [('B', 'O'), ('a', 'A')]  (0.02s)

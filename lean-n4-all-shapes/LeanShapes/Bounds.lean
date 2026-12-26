@@ -2,7 +2,7 @@ import LeanShapes.Rows
 
 /-!
 # Summing over the corners, and the bounds that follow from (S), (Z), (Fb)
-The numbers (1) to (9) of the bounds are those of Addendum 55, section 1.
+The numbers (1) to (9) of the bounds are those of the text PROOF-final.md.
 -/
 open Finset TwoPolygons Function
 
@@ -14,7 +14,7 @@ variable {X : Finset V5} (hX : Config X) (h5 : 5 ≤ X.card)
 /-- `I`: the number of new edges, summed over all corners that are removed -/
 noncomputable def Inew (X : Finset V5) : ℕ := ∑ v ∈ X, (newE X v).card
 
-/-- **Lemma 1.6 of Addendum 55** in flags: `8 · 24 d ≤ 2 Σ_v W_v + 24 q`, with any upper bound `B v` for `k W_v`. -/
+/-- **Lemma 3 of the text** in flags: `8 · 24 d ≤ 2 Σ_v W_v + 24 q`, with any upper bound `B v` for `k W_v`. -/
 lemma degree_le_W (h6 : 6 ≤ X.card) {C : V5 → V4} {x z : V4} (T : Tot X C x z) {k : ℤ} (hk : 0 ≤ k) (B : V5 → ℤ)
     (hB : ∀ v (hv : v ∈ X), k * Wsum X hX h5 h6 C v hv ≤ B v) :
     192 * (k * shapeDegree X hX h5 C z) ≤ 2 * ∑ v ∈ X, B v + k * Surface.negF (orient X hX h5) C := by

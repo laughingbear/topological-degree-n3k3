@@ -1,0 +1,9 @@
+radius 2 corners 7 + 0 UNSAT 0.0 s 
+radius 2 corners 8 + 0 SAT 0.0 s [(2, 1, 0), (1, 5, 4), (0, 11, 18)]
+radius 2 corners 9 + 0 SAT 0.1 s [(2, 1, 0), (1, 5, 4), (0, 14, 18)]
+radius 2 corners 7 + 1 UNSAT 0.0 s 
+radius 2 corners 8 + 1 SAT 0.1 s [(2, 1, 0), (1, 5, 4), (0, 13, 16)]
+radius 2 corners 9 + 1 SAT 0.4 s [(2, 1, 0), (1, 5, 4), (0, 12, 16)]
+radius 2 corners 8 + 2 SAT 0.1 s [(2, 1, 0), (1, 5, 5), (0, 12, 16)]
+radius 2 corners 10 + 0 SAT 0.1 s [(2, 1, 0), (1, 5, 4), (0, 14, 20)]
+radius 2 corners 10 + 1 SAT 0.4 s [(2, 1, 0), (1, 5, 4), (0, 16, 17)]

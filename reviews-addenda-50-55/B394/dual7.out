@@ -1,0 +1,7 @@
+z = 0 : relations with z not in A hold ( 20 ) and one with z in A fails ( 15 ): UNSAT
+z = 1 : relations with z not in A hold ( 20 ) and one with z in A fails ( 15 ): UNSAT
+z = 2 : relations with z not in A hold ( 20 ) and one with z in A fails ( 15 ): UNSAT
+z = 3 : relations with z not in A hold ( 20 ) and one with z in A fails ( 15 ): UNSAT
+z = 4 : relations with z not in A hold ( 20 ) and one with z in A fails ( 15 ): UNSAT
+z = 5 : relations with z not in A hold ( 20 ) and one with z in A fails ( 15 ): UNSAT
+z = 6 : relations with z not in A hold ( 20 ) and one with z in A fails ( 15 ): UNSAT

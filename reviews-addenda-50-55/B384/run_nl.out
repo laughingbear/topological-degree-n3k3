@@ -1,0 +1,7 @@
+disjoint seed 21 range 3: triples 60, queries 240, agree 222, disagree 0, no answer in 8 s 18, queries with a cycle 8, seconds 180
+one seed 21 range 3: triples 60, queries 240, agree 236, disagree 0, no answer in 8 s 4, queries with a cycle 4, seconds 69
+path seed 21 range 3: triples 60, queries 240, agree 234, disagree 0, no answer in 8 s 6, queries with a cycle 2, seconds 63
+tri seed 21 range 3: triples 60, queries 240, agree 235, disagree 0, no answer in 8 s 5, queries with a cycle 0, seconds 55
+common seed 21 range 3: triples 60, queries 240, agree 239, disagree 0, no answer in 8 s 1, queries with a cycle 0, seconds 15
+prism seed 21 range 3: triples 60, queries 240, agree 238, disagree 0, no answer in 8 s 2, queries with a cycle 48, seconds 29
+pinwheel seed 21 range 3: triples 60, queries 240, agree 236, disagree 0, no answer in 8 s 4, queries with a cycle 90, seconds 43

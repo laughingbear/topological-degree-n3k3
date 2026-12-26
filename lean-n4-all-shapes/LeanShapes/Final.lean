@@ -1,9 +1,9 @@
-import LeanShapes.FlagSum
+import LeanShapes.Grid3
 import LeanShapes.Link
 import LeanShapes.Sanity
 
 /-!
-# The degree of a vertex map of a convex shape and the constant `c*`
+# The degree of a vertex map of a convex shape, the constant `c*`, and the conditional theorem
 -/
 open Finset Filter Topology TwoPolygons Asymptotics
 
@@ -185,7 +185,91 @@ lemma facets_le : ((surf X hX h5).facets.card : ℝ) ≤ (X.card : ℝ) ^ 2 / 2 
   have h4 : (surf X hX h5).facets.card ≤ X.card.choose 2 := by omega
   exact (Nat.cast_le.mpr h4).trans h3
 
+/-- **All shapes, all maps, explicit** (formula (3) of P648 with L19 inserted): for all `m ≥ 1`, `D ≥ 1`,
+`|deg| ≤ F/4 + 3n²/m + 9m² n + 126 m² (27 (3D-5) L(n) + 495 n²/D)`; no open hypothesis. -/
+theorem degree_le (C : V5 → V4) (z : V4) (hC : General X C z) {m D : ℕ} (hm : 1 ≤ m) (hD : 1 ≤ D) :
+    (|shapeDegree X hX h5 C z| : ℝ) ≤ (surf X hX h5).facets.card / 4 + 3 * (X.card : ℝ) ^ 2 / m
+      + 9 * (m : ℝ) ^ 2 * X.card
+      + 126 * (m : ℝ) ^ 2 * (27 * ((3 * D - 5 : ℕ) * L X.card) + 495 * (X.card : ℝ) ^ 2 / D) := by
+  have hm0 : (0 : ℝ) < m := by exact_mod_cast hm
+  have hD0 : (0 : ℝ) < D := by exact_mod_cast hD
+  have hE := euler hX h5
+  have g := Surface.grid (planar hX h5) hE.le (orient X hX h5) C z (fun a b c d h => hC a b c d (mem_facets.mp h)) hm
+  have b := Surface.beta_le (planar hX h5) (by omega) D
+  have t := lowTris_le (hX := hX) (h5 := h5) le_rfl D
+  have hF := facets_le hX h5
+  have hV : (((surf X hX h5).verts.card : ℕ) : ℝ) ≤ X.card := by exact_mod_cast card_le_card verts_subset
+  set F := (surf X hX h5).facets.card
+  set β := (surf X hX h5).non4.card
+  set TD := ((surf X hX h5).lowTris D).card
+  have b' : (D : ℝ) * β ≤ 27 * (D * TD) + 990 * F := by exact_mod_cast b
+  have t' : (TD : ℝ) ≤ (3 * D - 5 : ℕ) * L X.card := by exact_mod_cast t
+  have hβ : (β : ℝ) ≤ 27 * ((3 * D - 5 : ℕ) * L X.card) + 495 * (X.card : ℝ) ^ 2 / D := by
+    have h1 : (β : ℝ) ≤ 27 * TD + 990 * F / D := by
+      rw [← sub_le_iff_le_add', le_div_iff₀ hD0]; linarith
+    have h2 : 990 * (F : ℝ) / D ≤ 495 * (X.card : ℝ) ^ 2 / D := by
+      gcongr ?_ / D; linarith
+    linarith
+  have h1 : 6 * (F : ℝ) / m ≤ 3 * (X.card : ℝ) ^ 2 / m := by gcongr ?_ / m; linarith
+  have h2 : 9 * (m : ℝ) ^ 2 * (surf X hX h5).verts.card ≤ 9 * (m : ℝ) ^ 2 * X.card := by gcongr
+  have h3 : 126 * (m : ℝ) ^ 2 * β ≤ 126 * (m : ℝ) ^ 2 * (27 * ((3 * D - 5 : ℕ) * L X.card) + 495 * (X.card : ℝ) ^ 2 / D) := by
+    gcongr
+  change (|(shapeDegree X hX h5 C z : ℝ)|) ≤ _
+  change (|(shapeDegree X hX h5 C z : ℝ)|) ≤ _ at g
+  linarith
+
 end
+
+/-- **(LOW\*) implies the constant 1/8, uniformly over all shapes, all vertex maps and all counting points.** -/
+theorem degree_bound_of_lowstar (h : LOWstar) {ε : ℝ} (hε : 0 < ε) : ∃ n0 : ℕ, ∀ (X : Finset V5) (hX : Config X)
+    (h5 : 5 ≤ X.card) (C : V5 → V4) (z : V4), n0 ≤ X.card → General X C z →
+    (|shapeDegree X hX h5 C z| : ℝ) ≤ (1 / 8 + ε) * (X.card : ℝ) ^ 2 := by
+  -- first `m`, then `D`, then the size
+  obtain ⟨m, hm⟩ := exists_nat_gt (12 / ε)
+  have hm0 : (0 : ℝ) < m := lt_trans (by positivity) hm
+  have hm1 : 1 ≤ m := by exact_mod_cast hm0
+  obtain ⟨D, hD⟩ := exists_nat_gt (4 * (126 * (m : ℝ) ^ 2 * 495) / ε)
+  have hD0 : (0 : ℝ) < D := lt_trans (by positivity) hD
+  have hD1 : 1 ≤ D := by exact_mod_cast hD0
+  have hc : 0 < ε / (4 * (126 * (m : ℝ) ^ 2 * 27 * ((3 * D - 5 : ℕ) + 1))) := by positivity
+  obtain ⟨n1, h1⟩ := eventually_atTop.mp (isLittleO_iff.mp h hc)
+  obtain ⟨n2, hn2⟩ := exists_nat_gt (4 * (9 * (m : ℝ) ^ 2) / ε)
+  refine ⟨max n1 n2, fun X hX h5 C z hn hC => ?_⟩
+  have key := degree_le hX h5 C z hC hm1 hD1
+  have hF := facets_le hX h5
+  have hL := h1 X.card ((le_max_left _ _).trans hn)
+  have hnn : (n2 : ℝ) ≤ X.card := by exact_mod_cast (le_max_right _ _).trans hn
+  have hn0 : (0 : ℝ) < X.card := by
+    have : 0 < X.card := by omega
+    exact_mod_cast this
+  set n : ℝ := (X.card : ℝ) with hn'
+  rw [Real.norm_of_nonneg (by positivity), Real.norm_of_nonneg (by positivity)] at hL
+  have a1 : 3 * n ^ 2 / m ≤ ε / 4 * n ^ 2 := by
+    rw [div_le_iff₀ hm0]
+    have : 12 < m * ε := by rwa [div_lt_iff₀ hε] at hm
+    nlinarith [sq_nonneg n]
+  have a2 : 9 * (m : ℝ) ^ 2 * n ≤ ε / 4 * n ^ 2 := by
+    have : 4 * (9 * (m : ℝ) ^ 2) < n * ε := by
+      rw [div_lt_iff₀ hε] at hn2; exact hn2.trans_le (by gcongr)
+    nlinarith
+  have a3 : 126 * (m : ℝ) ^ 2 * (495 * n ^ 2 / D) ≤ ε / 4 * n ^ 2 := by
+    rw [mul_div_assoc', div_le_iff₀ hD0]
+    have : 4 * (126 * (m : ℝ) ^ 2 * 495) < D * ε := by rwa [div_lt_iff₀ hε] at hD
+    nlinarith [sq_nonneg n]
+  have a4 : 126 * (m : ℝ) ^ 2 * (27 * ((3 * D - 5 : ℕ) * L X.card)) ≤ ε / 4 * n ^ 2 := by
+    calc 126 * (m : ℝ) ^ 2 * (27 * ((3 * D - 5 : ℕ) * L X.card))
+        ≤ 126 * (m : ℝ) ^ 2 * (27 * (((3 * D - 5 : ℕ) + 1) *
+          (ε / (4 * (126 * (m : ℝ) ^ 2 * 27 * ((3 * D - 5 : ℕ) + 1))) * n ^ 2))) := by
+          gcongr; linarith
+      _ = _ := by field_simp
+  rw [mul_add] at key
+  linarith
+
+/-- **(2C) implies `|deg| ≤ (1/8 + ε) V²`** for all shapes with sufficiently many corners. -/
+theorem degree_bound_of_twoC (h : TwoC) {ε : ℝ} (hε : 0 < ε) : ∃ n0 : ℕ, ∀ (X : Finset V5) (hX : Config X)
+    (h5 : 5 ≤ X.card) (C : V5 → V4) (z : V4), n0 ≤ X.card → General X C z →
+    (|shapeDegree X hX h5 C z| : ℝ) ≤ (1 / 8 + ε) * (X.card : ℝ) ^ 2 :=
+  degree_bound_of_lowstar (twoC_iff_lowstar.mp h) hε
 
 lemma degSizes_le {n k : ℕ} (hk : k ∈ degSizes n) : (k : ℝ) ≤ (n : ℝ) ^ 2 / 2 := by
   obtain ⟨X, hX, h5, C, z, rfl, _, _, rfl⟩ := hk
@@ -208,5 +292,22 @@ lemma ratio_le (n : ℕ) : (maxDeg n : ℝ) / (n : ℝ) ^ 2 ≤ 1 / 2 := by
   · norm_num
   · have : (0 : ℝ) < n := by exact_mod_cast hn
     rw [div_le_iff₀ (by positivity)]; linarith
+
+/-- **(2C) implies `c* ≤ 1/8`.** -/
+theorem cstar_le_of_twoC (h : TwoC) : cstar ≤ 1 / 8 := by
+  refine le_of_forall_pos_le_add fun ε hε => ?_
+  obtain ⟨n0, hn0⟩ := degree_bound_of_twoC h hε
+  refine limsup_le_of_le ?_ ?_
+  · exact IsCoboundedUnder.of_frequently_ge (a := 0) (Frequently.of_forall fun n => by positivity)
+  · filter_upwards [eventually_ge_atTop (max n0 1)] with n hn
+    have hn1 : (0 : ℝ) < n := by
+      have : 0 < n := lt_of_lt_of_le one_pos ((le_max_right _ _).trans hn)
+      exact_mod_cast this
+    rw [div_le_iff₀ (by positivity)]
+    refine maxDeg_le_of (by positivity) fun k hk => ?_
+    obtain ⟨X, hX, h5, C, z, h1, _, h3, rfl⟩ := hk
+    have := hn0 X hX h5 C z (by rw [h1]; exact (le_max_left _ _).trans hn) h3
+    rw [h1] at this
+    rw [Nat.cast_natAbs]; exact_mod_cast this
 
 end Shapes

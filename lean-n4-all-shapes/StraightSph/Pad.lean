@@ -1,7 +1,7 @@
-import StraightSph.Corners
+import StraightSph.Thm1
 
 /-!
-# Adding corners inside a tetrahedron
+# P822: adding corners inside a tetrahedron
 -/
 open Finset TwoPolygons
 
@@ -264,4 +264,21 @@ theorem pad (r : ℕ) : ∀ T : Finset V4, ∃ (P : Finset (Finset V4)) (X : Fin
         exact ⟨U, mem_union_right _ hU, hU'⟩
       · exact ⟨_, mem_union_left _ (mem_erase.mpr ⟨hcc, mem_image_of_mem _ hc⟩), sub⟩
 
+/-- **The bracket of Theorem 1: every number of corners from 9 on** -/
+theorem theorem1all : Theorem1all := by
+  classical
+  intro n hn
+  obtain ⟨K, M, h1, h2, ⟨h3, h3'⟩, h4⟩ := theorem1 (n / 3) (by omega)
+  obtain ⟨T, hT, _⟩ := h1.cover 0
+  obtain ⟨P, X, h⟩ := pad (n - 3 * (n / 3)) T
+  obtain ⟨g1, g2, g3, g4, _, g6⟩ := h K h1 hT
+  refine ⟨_, M, g1, ?_, ⟨fun t ht => ⟨(h3 t ht).1, ?_⟩, h3'⟩, h4⟩
+  · rw [g4, card_union_of_disjoint g3.symm, h2, g2]; omega
+  · obtain ⟨U, hU, htU⟩ := (h3 t ht).2
+    by_cases hUT : U = T
+    · obtain ⟨U', hU', q⟩ := g6 t (hUT ▸ htU) (h3 t ht).1.le
+      exact ⟨U', mem_union_right _ hU', q⟩
+    · exact ⟨U, mem_union_left _ (mem_erase.mpr ⟨hUT, hU⟩), htU⟩
+
 end Straight
+#print axioms Straight.theorem1all

@@ -1,0 +1,3 @@
+SIX13 n=13  R4 only (R5 form: -): sat  [0.1s]
+SIX13 n=13  R4+R5 (R5 form: table): unsat  [35.9s]
+SIX13 n=13  R4+R5 (R5 form: compact): unsat  [97.5s]

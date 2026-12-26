@@ -1,4 +1,4 @@
-import LeanShapes.Defs
+import LeanShapes.Reduction
 import LeanShapes.Complex
 
 /-!
@@ -244,6 +244,12 @@ lemma verts_subset : (surf X hX h5).verts ⊆ X := by
   obtain ⟨t, ht, hxt⟩ := Surface.mem_verts.mp hx
   exact (mem_facets.mp ht).1 hxt
 
+/-- **L19 for shapes**: `T_D ≤ (3D-5) L(n)`. -/
+theorem lowTris_le {n : ℕ} (hn : X.card ≤ n) (D : ℕ) :
+    ((surf X hX h5).lowTris D).card ≤ (3 * D - 5) * L n := by
+  obtain ⟨𝓛, h1, h2, h3⟩ := (surf X hX h5).exists_edgeDisj D
+  refine h3.trans (Nat.mul_le_mul_left _ ?_)
+  exact LinFam.card_le_L ⟨fun t ht => mem_tris_surf.mp (mem_filter.mp (h1 ht)).1, h2⟩ hX hn
 end
 
 end Shapes

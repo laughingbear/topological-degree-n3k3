@@ -1,0 +1,2 @@
+bad 0 restart 3 t 2 s=2.87
+J5 K5 mode0 best bad 0 of members 25 restarts 3

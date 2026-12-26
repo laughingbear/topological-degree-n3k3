@@ -1,0 +1,6 @@
+O2_S: empty clause reached after 148064 added, 386937 deleted: VERIFIED
+O2_B: empty clause reached after 1566562 added, 2162682 deleted: VERIFIED
+A_S: empty clause reached after 39324 added, 102099 deleted: VERIFIED
+A_B: empty clause reached after 29735 added, 68245 deleted: VERIFIED
+control, proof cut short: no empty clause: NOT VERIFIED
+control, empty clause claimed at once: clause 1 NOT implied by propagation: NOT VERIFIED

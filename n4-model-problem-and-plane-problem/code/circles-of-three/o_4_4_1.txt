@@ -1,0 +1,2 @@
+bad 0 restart 3 t 1 s=1.36
+J4 K4 mode1 best bad 0 of members 16 restarts 3

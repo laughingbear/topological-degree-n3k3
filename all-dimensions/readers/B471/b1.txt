@@ -1,0 +1,6 @@
+tested 3164 exact, all identities ok; max missing edges 12; missing edges that return for exactly 5 corners: 116
+ V=7 min slack to (5V^2-40V+76)/16: 1.562 at |d|=1, max|d| 1
+ V=8 min slack to (5V^2-40V+76)/16: 1.750 at |d|=3, max|d| 3
+ V=9 min slack to (5V^2-40V+76)/16: 3.562 at |d|=4, max|d| 4
+ V=10 min slack to (5V^2-40V+76)/16: 5.000 at |d|=6, max|d| 6
+ V=11 min slack to (5V^2-40V+76)/16: 8.062 at |d|=7, max|d| 7

@@ -1,0 +1,15 @@
+no model in max_m10_k13.json ['m', 'k', 'result', 'secs', 'five_sets_used', 'five_sets_all']
+no model in max_m9_k12.json ['m', 'k', 'result', 'secs', 'five_sets_used', 'five_sets_all']
+m=7 members=7: files 1, all checks passed 1
+m=8 members=8: files 1, all checks passed 1
+m=9 members=10: files 1, all checks passed 1
+m=9 members=11: files 1, all checks passed 1
+m=9 members=12: files 53, all checks passed 53
+m=10 members=13: files 31, all checks passed 31
+m=11 members=17: files 3, all checks passed 3
+m=12 members=10: files 1, all checks passed 1
+m=12 members=12: files 1, all checks passed 1
+m=12 members=20: files 1, all checks passed 1
+systems of 12 triples covering every pair of 9 points: 840
+classes under rotation and reflection: 53
+sts files: 53 distinct classes among them: 53 all are systems covering every pair: True cover all classes: True

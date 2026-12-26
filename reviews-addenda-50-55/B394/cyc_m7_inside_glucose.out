@@ -1,0 +1,2 @@
+m=7 inside glucose4 L=0: full model alone SAT; relations=1260 compared pairs=210; with a cycle of comparisons: SAT (cycle exists)  0.4s
+   shortest cycle in this solution (each changes before the next, last before first): [(0, 1, 2, 3), (0, 1, 2, 5), (0, 2, 5, 6), (2, 3, 5, 6), (2, 3, 4, 5), (0, 2, 3, 4)]

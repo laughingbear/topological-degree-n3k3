@@ -1,0 +1,8 @@
+mode 2 radius 1 corners 6 + 0 SAT 0.0 s [(1, 1, 0), (0, 7, 4)]
+mode 2 radius 1 corners 7 + 0 SAT 0.0 s [(1, 1, 0), (0, 10, 4)]
+mode 2 radius 1 corners 8 + 0 SAT 0.0 s [(1, 1, 0), (0, 12, 4)]
+mode 2 radius 1 corners 9 + 0 SAT 0.1 s [(1, 2, 0), (0, 21, 9)]
+mode 2 radius 1 corners 7 + 1 SAT 0.0 s [(1, 1, 0), (0, 6, 4)]
+mode 2 radius 1 corners 8 + 1 SAT 0.1 s [(1, 1, 0), (0, 7, 4)]
+mode 2 radius 1 corners 9 + 1 SAT 0.3 s [(1, 1, 0), (0, 8, 4)]
+mode 2 radius 1 corners 10 + 1 SAT 0.5 s [(1, 1, 0), (0, 12, 4)]

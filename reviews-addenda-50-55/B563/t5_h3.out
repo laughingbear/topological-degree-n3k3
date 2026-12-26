@@ -1,0 +1,2 @@
+straight 9 hubs, 3 slots, relations on <=3 hubs (941516), weak rule -> IMPOSSIBLE [12534905 clauses, solve 36s, all 57s]
+bent 9 hubs, 3 slots, relations on <=3 hubs (943960), weak rule -> IMPOSSIBLE [12657385 clauses, solve 79s, all 103s]

@@ -1,0 +1,21 @@
+bottom A= 2: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.886
+bottom A= 3: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.886
+bottom A= 5: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.886
+bottom A= 8: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.886
+bottom A=16: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.979
+bottom A=24: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.979
+bottom A=32: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.979
+three  A= 2: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.443
+three  A= 3: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.443
+three  A= 5: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.472
+three  A= 8: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.888
+three  A=16: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.889
+three  A=24: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.889
+three  A=32: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.889
+four   A= 2: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.443
+four   A= 3: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.443
+four   A= 5: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.514
+four   A= 8: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.873
+four   A=16: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.873
+four   A=24: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.873
+four   A=32: all claimed bounds on |l_h|, |l_w| hold: True; largest (true value)/(bound) = 0.873

@@ -1,0 +1,4 @@
+order 123546: sat ; reversed 645321: sat [14s]
+order 213456: sat ; reversed 654312: sat [26s]
+order 132456: unsat ; reversed 654231: unsat [34s]
+order 142536: sat ; reversed 635241: sat [43s]

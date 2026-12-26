@@ -1,0 +1,5 @@
+m=7 mode=sanity solver=cadical153 vars=5692 clauses=139819 relations=1260 -> SAT  0.1s
+m=7 mode=fiveonly solver=cadical153 vars=5692 clauses=101810 relations=1260 -> SAT  0.1s
+   violated relation (A, X): ((4, 5, 6), (1, 2, 3, 8))
+m=7 mode=noline solver=cadical153 vars=5692 clauses=100550 relations=1260 -> SAT  0.1s
+   violated relation (A, X): ((0, 1, 7), (2, 5, 6, 8))

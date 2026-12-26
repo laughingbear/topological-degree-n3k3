@@ -1,0 +1,20 @@
+hc_2_4.json file has 9 members; equal to the first 9 of my 9 in walk order: True ; 3A+4 = 10
+hc_3_4.json file has 13 members; equal to the first 13 of my 13 in walk order: True ; 3A+4 = 13
+twotop_4_first16.json file has 16 members; equal to the first 16 of my 17 in walk order: True ; 3A+4 = 16
+twotop_5_first19.json file has 19 members; equal to the first 19 of my 21 in walk order: True ; 3A+4 = 19
+twotop_6_first22.json file has 22 members; equal to the first 22 of my 25 in walk order: True ; 3A+4 = 22
+A=4 R=4: first prefix containing a complete list 1 has 17 members (3A+5 = 17) of 17
+A=5 R=4: first prefix containing a complete list 1 has 20 members (3A+5 = 20) of 21
+A=6 R=4: first prefix containing a complete list 1 has 23 members (3A+5 = 23) of 25
+A=7 R=4: first prefix containing a complete list 1 has 26 members (3A+5 = 26) of 29
+A=8 R=4: first prefix containing a complete list 1 has 29 members (3A+5 = 29) of 33
+A=4 R=5: first prefix containing a complete list 1 has 17 members (3A+5 = 17) of 22
+A=5 R=5: first prefix containing a complete list 1 has 20 members (3A+5 = 20) of 27
+A=6 R=5: first prefix containing a complete list 1 has 23 members (3A+5 = 23) of 32
+A=7 R=5: first prefix containing a complete list 1 has 26 members (3A+5 = 26) of 37
+A=8 R=5: first prefix containing a complete list 1 has 29 members (3A+5 = 29) of 42
+A=4 R=6: first prefix containing a complete list 1 has 17 members (3A+5 = 17) of 26
+A=5 R=6: first prefix containing a complete list 1 has 20 members (3A+5 = 20) of 32
+A=6 R=6: first prefix containing a complete list 1 has 23 members (3A+5 = 23) of 38
+A=7 R=6: first prefix containing a complete list 1 has 26 members (3A+5 = 26) of 44
+A=8 R=6: first prefix containing a complete list 1 has 29 members (3A+5 = 29) of 50

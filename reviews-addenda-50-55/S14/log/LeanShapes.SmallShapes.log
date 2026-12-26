@@ -1,0 +1,3 @@
+LeanShapes/SmallShapes.lean:68:67: warning: Unused tactic linter: `skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

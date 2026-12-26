@@ -1,0 +1,1 @@
+stored configurations equal to my build (corners, order, s, d, members, their order, times): 26 of 26 different: []

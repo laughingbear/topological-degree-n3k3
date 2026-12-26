@@ -1,0 +1,9 @@
+3 4 Aline 0 loss 2.27e-10 nbad 0 LP bad=0 min=0.15 10s
+3 5 Aline 0 loss 2.27e-10 nbad 0 LP bad=0 min=0.061 19s
+4 4 Bline 0 loss 2.5 nbad 1 LP bad=1 min=-0 18s
+4 4 Bline 1 loss 36.4 nbad 14  36s
+4 4 Bline 2 loss 107 nbad 40  53s
+4 4 Bline 3 loss 1.04e-10 nbad 0 LP bad=0 min=0.046 73s
+4 4 Bpl 0 loss 6.15e-11 nbad 0 LP bad=0 min=0.026 18s
+4 4 Apl 0 loss 1.58e-10 nbad 0 LP bad=0 min=0.059 11s
+4 4 3pl 0 loss 1.51e-10 nbad 0 LP bad=0 min=0.062 10s

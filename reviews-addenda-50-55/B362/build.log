@@ -1,0 +1,167 @@
+['TwoPolygons.Signs', 'StraightSph.Statement', 'TwoPolygons.Finite', 'TwoPolygons.Finite2', 'TwoPolygons.Zig', 'TwoPolygons.ThmZ', 'TwoPolygons.Perturb', 'TwoPolygons.ZClosed', 'TwoPolygons.Main', 'TwoPolygons.Final', 'LeanShapes.Rect', 'LeanShapes.Pencil', 'LeanShapes.Complex', 'LeanShapes.Beta', 'LeanShapes.Moves', 'LeanShapes.Flags', 'LeanShapes.Grid', 'LeanShapes.Grid2', 'LeanShapes.Grid3', 'LeanShapes.Chain', 'StraightSph.Fan', 'StraightSph.Fan2', 'StraightSph.Fan3', 'StraightSph.Coord', 'StraightSph.Cx', 'StraightSph.Cx2', 'StraightSph.Thm1', 'StraightSph.Pad', 'StraightSph.Thm2', 'StraightSph.Final', 'StraightSph.Rays']
+TwoPolygons.Signs exit 0 3 s 
+StraightSph.Statement exit 0 2 s 
+TwoPolygons.Finite exit 0 107 s 
+TwoPolygons.Finite2 exit 0 7 s 
+TwoPolygons.Zig exit 0 2 s TwoPolygons/Zig.lean:202:0: warning: automatically included section variable(s) unused in theorem `TwoPolygons.Ladder.qk`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+TwoPolygons.ThmZ exit 0 2 s 
+TwoPolygons.Perturb exit 0 5 s 
+TwoPolygons.ZClosed exit 0 7 s 
+TwoPolygons.Main exit 0 3 s 
+TwoPolygons.Final exit 0 5 s 
+LeanShapes.Rect exit 0 2 s 
+LeanShapes.Pencil exit 0 7 s ter: `skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LeanShapes/Pencil.lean:400:6: warning: This simp argument is unused:
+  true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le, not_lt.mpr x3.le, and_true,
+    false_and, and_false, or_false, false_or, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeanShapes/Pencil.lean:400:26: warning: This simp argument is unused:
+  false_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [x0, x1, x2, x3, not_lt.mpr x0.le, not_lt.mpr x1.le, not_lt.mpr x2.le, not_lt.mpr x3.le, true_and,
+    and_true, and_false, or_false, false_or, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+LeanShapes.Complex exit 0 3 s 
+LeanShapes.Beta exit 0 10 s 
+LeanShapes.Moves exit 0 39 s eanShapes/Moves.lean:75:48: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LeanShapes/Moves.lean:77:11: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LeanShapes/Moves.lean:79:11: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+LeanShapes/Moves.lean:104:0: warning: automatically included section variable(s) unused in theorem `Shapes.Surface.flag_ext`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+LeanShapes.Flags exit 0 2 s 
+LeanShapes.Grid exit 0 2 s  linter can be disabled with `set_option linter.unusedSectionVars false`
+LeanShapes/Grid.lean:155:66: warning: Variable name `σ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _σ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LeanShapes/Grid.lean:155:68: warning: Variable name `τ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _τ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LeanShapes/Grid.lean:224:12: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+
+LeanShapes.Grid2 exit 0 2 s LeanShapes/Grid2.lean:215:33: warning: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+LeanShapes.Grid3 exit 0 7 s LeanShapes/Grid3.lean:57:0: warning: automatically included section variable(s) unused in theorem `Shapes.Surface.P_first`:
+  hf
+  hF
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hf hF in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+LeanShapes.Chain exit 0 3 s LeanShapes/Chain.lean:18:0: warning: automatically included section variable(s) unused in theorem `Shapes.Surface.sum_reorder`:
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+LeanShapes/Chain.lean:29:85: warning: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+StraightSph.Fan exit 0 3 s 
+StraightSph.Fan2 exit 0 2 s StraightSph/Fan2.lean:26:11: warning: `Submodule.closed_of_finiteDimensional` has been deprecated: Use `Submodule.isClosed_of_finiteDimensional` instead
+
+Hint: Replace the deprecated name:
+  Submodule.c̵i̲s̲C̲losed_of_finiteDimensional
+StraightSph/Fan2.lean:30:53: warning: `Set.nonempty_iff_ne_empty` has been deprecated: Use `Set.ne_empty_iff_nonempty` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u} {s : Set α}, s ≠ ∅ ↔ s.Nonempty
+instead of
+  ∀ {α : Type u} {s : Set α}, s.Nonempty ↔ s ≠ ∅
+
+StraightSph.Fan3 exit 0 3 s 'Straight.fan_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StraightSph.Coord exit 0 4 s StraightSph/Coord.lean:192:58: warning: Variable name `hjn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hjn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+StraightSph.Cx exit 0 3 s StraightSph/Cx.lean:202:72: warning: This simp argument is unused:
+  neg_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h, sub_zero, zero_sub, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+StraightSph.Cx2 exit 0 6 s 'Straight.Rule.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StraightSph.Thm1 exit 0 8 s 'Straight.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StraightSph.Pad exit 0 2 s oved.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+StraightSph/Pad.lean:82:162: warning: Unused tactic linter: `(try dsimp only)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+StraightSph/Pad.lean:105:4: warning: Unused tactic linter: `(try dsimp only)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+StraightSph/Pad.lean:171:8: warning: Unused tactic linter: `(try dsimp only)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+StraightSph/Pad.lean:176:8: warning: Unused tactic linter: `(try dsimp only)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Straight.theorem1all' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StraightSph.Thm2 exit 0 6 s 'Straight.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StraightSph.Final exit 0 2 s 'Straight.p822' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+StraightSph.Rays exit 0 4 s StraightSph/Rays.lean:173:51: warning: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Straight.oneSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Straight.oneSetFillings' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ALL DONE

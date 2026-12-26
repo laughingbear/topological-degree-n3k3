@@ -1,0 +1,9 @@
+line (i) checks: 24822 failures: 0 | triangles seen: 9642 | B&B cross-checks of the integer program: 60
+n reps skipped(orders with a point inside) Nmin Nmean Nmax n(n-1)/6 sqrt3*n^1.5 2.5n^1.5+n maxTets maxM_c
+ 8  40     8    5  6.42  7     9    39.2   64.6   14 3
+ 9  40    22    6  7.85  9    12    46.8   76.5   18 3
+10  40    27    7  9.40 11    15    54.8   89.1   24 3
+11  40    48   10 10.97 13    18    63.2  102.2   26 3
+12  20    18   10 12.20 13    22    72.0  115.9   27 4
+13  20    37   12 14.50 16    26    81.2  130.2   32 3
+14  20    62   14 15.70 17    30    90.7  145.0   35 4

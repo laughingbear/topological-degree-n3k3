@@ -1,0 +1,9 @@
+cvc5 step 0 unsat 0.01s
+cvc5 step 1 unsat 0.00s
+cvc5 step 2 unsat 0.00s
+cvc5 step 3 unsat 0.01s
+cvc5 step 4 unsat 0.01s
+cvc5 step 5 unsat 0.06s
+cvc5 step 6 unsat 0.04s
+cvc5 step 7 unsat 0.00s
+cvc5 step 8 unsat 0.00s

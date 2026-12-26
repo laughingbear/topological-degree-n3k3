@@ -1,0 +1,17 @@
+rejected (not all corners): 242
+V: shapes, all-edges shapes, max d, min d, max q, maps with mixed signs, smallest slack to (2V^2-7V)/12
+6: 636 470 1 -1 9 11586 1.500
+7: 581 225 3 -3 14 9894 1.083
+8: 576 152 4 -4 20 9954 2.000
+9: 603 114 6 -6 27 10803 2.250
+10: 604 120 6 -6 35 11089 4.833
+shapes where a missing edge is inner for at most 0 corners: 1081
+shapes where a missing edge is inner for at most 1 corners: 29
+shapes where a missing edge is inner for at most 2 corners: 116
+shapes where a missing edge is inner for at most 3 corners: 1608
+shapes where a missing edge is inner for at most 4 corners: 166
+maps checked 56726, maps with a corner where the w_v bound is sharp and w_v>=2: 4873, violations 0
+
+real	0m9.236s
+user	0m7.789s
+sys	0m0.004s

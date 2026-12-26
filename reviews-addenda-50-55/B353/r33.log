@@ -1,0 +1,8 @@
+unknown 1144 S clauses 799430 members 9 5.480578184127808
+S alone sat? True 5.520835638046265
+pair clauses 202
+round 1 broken uses 72 new 72 5.7449870109558105
+round 2 broken uses 16 new 16 5.78443169593811
+round 3 broken uses 64 new 64 5.8856024742126465
+round 4 broken uses 0 new 0 5.919914960861206
+SAT: model breaks no pair/triple rule

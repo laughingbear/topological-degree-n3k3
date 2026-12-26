@@ -1,0 +1,16 @@
+control two    A=5: rule True | times negated False | far heights 0 False | order swapped False | partner shifted False
+control bottom A=5: rule True | times negated False | far heights 0 False | order swapped False | partner shifted False
+control three  A=5: rule True | times negated False | far heights 0 False | order swapped False | partner shifted False
+control four   A=5: rule True | times negated False | far heights 0 False | order swapped False | partner shifted False
+cert on a quartic negative only at u = 4^-7 (must be None): None
+widened: bottom row1 with q in [-1, 1] fails: True
+widened: three row1 with tau = +12 fails: True
+widened: three row5 with t in [1/5, 6] fails: True
+brute force bottom row1 : 2 corners x 2 sides x 120 values of c, non-positive: 0, smallest value/(u^4+u^2+u+1) = 3.137e-02
+brute force bottom row3 : 4 corners x 2 sides x 120 values of c, non-positive: 0, smallest value/(u^4+u^2+u+1) = 2.627e-03
+brute force three row1  : 2 corners x 2 sides x 120 values of c, non-positive: 0, smallest value/(u^4+u^2+u+1) = 1.841e-01
+brute force three turn1 : 2 corners x 2 sides x 120 values of c, non-positive: 0, smallest value/(u^4+u^2+u+1) = 3.288e-01
+brute force three row3  : 2 corners x 2 sides x 120 values of c, non-positive: 0, smallest value/(u^4+u^2+u+1) = 3.137e-02
+brute force three turn2 : 2 corners x 2 sides x 120 values of c, non-positive: 0, smallest value/(u^4+u^2+u+1) = 1.919e-02
+brute force three row5  : 4 corners x 2 sides x 120 values of c, non-positive: 0, smallest value/(u^4+u^2+u+1) = 7.119e-03
+brute force four front  : 4 corners x 2 sides x 120 values of c, non-positive: 0, smallest value/(u^4+u^2+u+1) = 1.000e+00

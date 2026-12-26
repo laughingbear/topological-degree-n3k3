@@ -1,0 +1,12 @@
+P1030 sect.4 example, time reversed=0 reflected=0 order eOAB common heights: True
+P1030 sect.4 example, time reversed=0 reflected=1 order eOBA common heights: True
+P1030 sect.4 example, time reversed=1 reflected=0 order BAOe common heights: True
+P1030 sect.4 example, time reversed=1 reflected=1 order ABOe common heights: True
+pq_q1 slope 267/100 zero at 185/178 time of its triangle 1
+p1q_q1 slope 79/36 zero at 857/474 time of its triangle 9/2
+pq1_p1 slope -273/272 zero at 1058/273 time of its triangle 21/4
+Lemma M search: best number of crossing pairs 0
+{'p2': ('-61/8', '-1', '-21/8', '-21/4'), 'p1': ('-25/4', '-1', '-19/4', '-13/4'), 'r': ('-23/4', '-1', '-29/8', '-7/8'), 'q1': ('-9/2', '-1', '25/8', '-1/8'), 'q2': ('-33/8', '-1', '-9/2', '-5'), 's1': ('29/8', '1', '3/8', '-23/8'), 's2': ('-21/4', '-1', '7/8', '-3'), 't11': ('0', '0', '1', '-3/4'), 'h': ('0', '0', '1', '3/8'), 't12': ('0', '0', '1', '35/8'), 't22': ('0', '0', '1', '-9/4'), 'g': ('0', '0', '1', '-17/8'), 't21': ('0', '0', '1', '1/8')}
+pairs with a checked witness: 15 of 15; circles of three: 1 of 20
+
+[exited with code 0]

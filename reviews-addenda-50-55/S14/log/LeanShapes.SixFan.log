@@ -1,0 +1,6 @@
+LeanShapes/SixFan.lean:66:39: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LeanShapes/SixFan.lean:67:48: warning: Unused tactic linter: there are no goals left for `done`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

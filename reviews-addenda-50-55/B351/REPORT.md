@@ -1,0 +1,43 @@
+# REPORT B351 (cold reader, 2026-12-25): the zero-one law for tracks
+**Verdict.** The remark in P830 section 3 is CORRECT AFTER REPAIR (a proof and four limits were missing). The law holds. **The dimension count in COMMON4.md is WRONG for 3 x 4: four equations, not three.** Theorem of Furstenberg and Katznelson (FK): quoted, not proved here. No 3 x 4 or 4 x 3 track was found or excluded.
+
+## 1. Statement and proof
+A *partial K x R track* is a configuration in signs (+) with pieces p_k (k < K), q_j (j < K+R-1), hubs x (x < R), unused ones allowed, and a set S of index pairs (k,x) for which (p_k, q_(k+x), x) is a member. g(K,R) = largest |S|. No order of t, angles or lengths is assumed. Two members never share a pair, since two of k, x, k+x give the third: S is always a family.
+
+**Law for tracks.** Either g(K,R) = KR for all K, R, or g(m,m) = o(m^2). So one impossible track K0 x R0 gives o(m^2).
+
+*(a) Deleting.* If p, q are strictly smallest at v and x is the only hub with F_x(v) = 0, the others < 0, this stays true when other pieces or hubs go. Signs (+) are conditions on single gradients, so they stay. (P829's Lemma S is only about pieces; for hubs this line is the proof.)
+*(b) Adding.* Unused pieces with a huge constant and unused hubs with a huge h destroy no chosen member. So g(K',R') <= g(K,R) for K' <= K, R' <= R.
+*(c) Copies.* Let S contain (k0 + dk, x0 + dx) for all k < K, x < R, with d >= 1. Put p'_k = p_(k0+dk), x'_x = hub x0+dx, q'_j = q_(k0+x0+dj). The member at (k0+dk, x0+dx) uses the q with index k0+x0+d(k+x), which is q'_(k+x). As d is not 0, the K p's, R hubs and K+R-1 q's are different. By (a) this is a full K x R track.
+*(d) End.* If g(m,m) is not o(m^2), then g(m,m) >= delta m^2 for some delta > 0 and infinitely many m. Given K, R, FK for the pattern {0..K-1} x {0..R-1} and a large such m gives a copy in S; (c) gives a full track. QED
+
+**The same for grids a_(j-k) b_j c_k in the position of (PP).** Hubs = b (or c): reverse one index (k -> m+1-k); this is an m x m track, with p or q as the long group. Hubs = the difference group a: p_k, q_j, hub j-k, a slanted window with 2m-1 hubs. It lies in an m x (2m-1) track and contains tracks of size about m/2. So the law and "one impossible track gives o(m^2)" hold for all three. The exchange of f and g (v2 -> -v2, t -> 1/t, h -> h/t) keeps signs (+).
+**Without signs (+).** The law holds word for word. Theorem R, used on a partial track, gives g_PP(m,m) <= (4K+4)^2 g_+(m,m) + 2n^2/K + 2n, n = 2m-1, for each fixed K and large m. So one track impossible in signs (+) also gives o(m^2) for tracks in all of (PP), although a full 4 x 3 track exists there.
+
+**Warning for the prover (order).** The proof must exclude EVERY order of the hubs' t. Excluding only "t monotone in x" is not enough. The numbers 1..M can be ordered so that no 3-term progression appears in monotone order (first all odd ones, then all even ones, each part again in this way: the outer terms have equal parity, and a middle term of other parity is not between them). So a full M x M track need not contain a copy with monotone t.
+
+## 2. Numbers
+g(m,m) <= ceil(m/K0) ceil(m/R0) g(K0,R0): CORRECT (cut into windows, use (b)). It is useless for small m (m = 4: 22 > 16). Better, if K0 x R0 is impossible: **g(m,m) <= m^2 - floor(m/K0) floor(m/R0)**. For 3 x 4: at most 15 at 4 x 4, 132 at 12 x 12, share 11/12 + O(1/m). For the slanted windows the ceil formula fails at the border: (11/12) m^2 + O(m).
+11/12 becomes o(1) only through FK, with no useful rate. **No bound m^(2-d) can come from this argument:** take k in a set without 3-term progressions (Behrend, m e^(-c sqrt(log m)) numbers) and all x; these m^2 e^(-c sqrt(log m)) members contain no 3 x R track at all, whatever the names (see (T) below).
+
+## 3. What an impossible 3 x 4 does not give
+**(T)** Let labels in an abelian group satisfy label(q) = label(p) + label(x), different pieces having different labels. In any 3 x 4 track inside, p_(k+1) + x_x = p_k + x_(x+1), so all steps of the p's and of the hubs are one element d, and the six q's are q_0 + id. So d has order at least 6.
+- **A bound o(n^2) follows** for families with such labels in an interval of Z of length Cn, in a box of Z^r of order n points (r fixed; FK in Z^(2r)), or in Z_N with N <= Cn (the members with k + x < N or those with k + x >= N are at least half; there the labels are whole numbers).
+- **Nothing follows** for tables of F_2^r, F_3^r, F_5^r: by (T) they contain no 3 x 4 track, with n^2 triples.
+- **Nothing for general families.** K x R tracks have KR triples on 2(K+R)-1 points, which is less than triples + 3 exactly when (K-2)(R-2) > 0. The Steiner systems quoted in P924-D3 (any e <= 12 triples on at least e+3 points), split at random into three groups, keep about n^2/27 triples without any 3 x 3 or 3 x 4 track. So Remark N in P830 is too mild: for K0, R0 >= 3 "every dense linear system contains the track" is FALSE, not open. (Whether such systems occur in (PP) is not known.)
+- So it does not give (LIN), (PP), (LQ-B) = no, or n^(3/2).
+
+**Full tracks of all sizes make (LOW\*) false: CORRECT.** The m x m track has m^2 edge-disjoint members with n = 2m-1, so at least n^2/4, and V = 4m-1 corners, about V^2/16 faces. The m^2 linear functions of P828, Fact 2 are >= 0 on all vectors, and each vector is positive for some of them (m >= 2), so the cone is pointed and the faces are true triangles; a small move keeps them. By the law a fixed share delta for infinitely many m is already enough. c* = 1/8 would stay open.
+
+## 4. 3 x 4 against 4 x 3
+**No equivalence is known, and no symmetry of the position gives one.** As systems of triples they are the same (exchange p's and hubs), but the hubs lie in a 3-space of R^5 and the p's only in a hyperplane. The exchange of f and g turns 3 x 4 into "6 p's, 3 q's, 4 hubs", not into 4 x 3. For the law either one is enough.
+**New, one direction, with a condition (PROVED; tested exactly).** Three p's always span only a 3-space, so for K = 3 p's and hubs CAN change places. Let Z be the point where p0 = p1 = p2 (gradients not on a line). *If some direction e with e.grad > 0 for all p and q has all member points strictly on one side of the line Z + Re, then the 3 x R track gives an R x 3 track in (PP) with all members kept.*
+Proof. Vectors (1,0,p), (0,1,q), (1,t,0,0,h) with coordinates (y1,y2,w), w(v) = w1 v1 + w2 v2 + w0. New coordinates: y1, e.w, y2, w(Z) - f(Z) y1, and s w2 with s = 1 or -1 (e not parallel to the v2-axis). Hubs become pieces (1, 0, t, h - f(Z), 0); each q, divided by e.grad q, a piece (0,1,..); each p a hub (1, e.grad p, 0, 0, s p_2). The faces are the same; the last coefficient of each supporting function has the sign of s det(e, v - Z) up to one common sign, so the condition makes them all positive for one s. QED
+Test: the builder's m34_5, 11, 12, 13 (missing (p0,q2,x2)) satisfy the condition and give 11 of 12 members as 4 x 3 tracks in (PP); m34_1, 2 and TRACK33 do not satisfy it. Signs (+) were lost in all four; they survive exactly if the numbers (h_x - f(Z))/t_x are all above or all below the numbers q_j(Z). So no implication inside signs (+) is proved. The way back (4 x 3 to 3 x 4) needs four p's in a 3-space, which is special.
+
+## 5. Dimension count
+Rank <= r for N vectors in R^5 costs (N-r)(5-r) equations. **3 x 4: four hubs of rank 3 cost (4-3)(5-3) = 2, not 1; six q's of rank 4 cost 2; together 4.** 4 x 3: only 2, as stated. General: max(0,K-4) + max(0,K+R-5) + 2 max(0,R-3); 3 x 3: 1. Checked by the rank of the parametrisation (mod 2^31-1) for seven sizes: 1, 4, 2, 5, 7, 4, 10 for 3x3, 3x4, 4x3, 4x4, 3x5, 5x3, 5x5.
+General position needed: the ranks are exactly 3 and 4, and the hub space W, the p-hyperplane and the q-hyperplane meet in one line. Then coordinates as in P825, 3.3 exist. The strip is only a NECESSARY form: also needed are y1 > 0 on p's and hubs, y2 > 0 on q's and hubs, one sign of the last coefficient (eta_3) for all faces, and signs (+). These are inequalities and do not change the count. The count proves nothing about existence, but 3 x 4 is two equations harder than 4 x 3: a builder should try 4 x 3 first.
+
+## 6. What was checked
+Derived again: all of 1 to 5. By own program, fractions (code/chk.py, code/swap.py): TRACK33 has 9 of 9, signs (+); m34_1, 2, 5, 11, 12, 13 have 11 of 12 (missing (p2,q3,x1) twice, (p0,q2,x2) four times); m43_1, 2, 5, 12 have 11 of 12, m43_11 and m43_13 only 10. **In 4 x 3 the missing member varies:** (p0,q2,x2), (p2,q2,x0), (p1,q3,x2), (p3,q3,x0). Only read or quoted: FK, Behrend, the Steiner systems, Theorem R (B348), P828 Fact 2 beyond the check above, the 4 x 3 track outside signs (+) (its file was not checked).

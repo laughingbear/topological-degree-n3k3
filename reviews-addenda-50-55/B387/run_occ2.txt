@@ -1,0 +1,6 @@
+bottom  A= 12 m= 29 rule= 24 |Occ|= 219 (L,R,Z)-triangles in Occ=  70 pairs= 151 members in Occ at their times=True  largest family in Occ=48 (solver status 0)
+bottom  A= 16 m= 37 rule= 32 |Occ|= 291 (L,R,Z)-triangles in Occ=  94 pairs= 199 members in Occ at their times=True  largest family in Occ=64 (solver status 0)
+three   A= 12 m= 34 rule= 37 |Occ|= 356 (L,R,Z)-triangles in Occ=  78 pairs= 227 members in Occ at their times=True  largest family in Occ=67 (solver status 0)
+three   A= 16 m= 42 rule= 49 |Occ|= 460 (L,R,Z)-triangles in Occ= 102 pairs= 291 members in Occ at their times=True  largest family in Occ=86 (solver status 0)
+four    A= 12 m= 35 rule= 48 |Occ|= 421 (L,R,Z)-triangles in Occ= 102 pairs= 261 members in Occ at their times=True  largest family in Occ=80 (solver status 0)
+four    A= 16 m= 43 rule= 64 |Occ|= 541 (L,R,Z)-triangles in Occ= 134 pairs= 333 members in Occ at their times=True  largest family in Occ=102 (solver status 0)

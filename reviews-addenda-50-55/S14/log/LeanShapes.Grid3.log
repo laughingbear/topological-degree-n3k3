@@ -1,0 +1,7 @@
+LeanShapes/Grid3.lean:57:0: warning: automatically included section variable(s) unused in theorem `Shapes.Surface.P_first`:
+  hf
+  hF
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hf hF in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

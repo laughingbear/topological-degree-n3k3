@@ -1,0 +1,101 @@
+bottom A=1 identity E and scaled form P1 equal to the true margin on 8 margins; bound failures: 0
+bottom A=2 identity E and scaled form P1 equal to the true margin on 24 margins; bound failures: 0
+bottom A=3 identity E and scaled form P1 equal to the true margin on 48 margins; bound failures: 0
+bottom A=5 identity E and scaled form P1 equal to the true margin on 120 margins; bound failures: 0
+bottom A=8 identity E and scaled form P1 equal to the true margin on 288 margins; bound failures: 0
+bottom A=13 identity E and scaled form P1 equal to the true margin on 728 margins; bound failures: 0
+bottom A=21 identity E and scaled form P1 equal to the true margin on 1848 margins; bound failures: 0
+bottom A=40 identity E and scaled form P1 equal to the true margin on 6560 margins; bound failures: 0
+three A=2 identity E and scaled form P1 equal to the true margin on 77 margins; bound failures: 0
+three A=3 identity E and scaled form P1 equal to the true margin on 130 margins; bound failures: 0
+three A=5 identity E and scaled form P1 equal to the true margin on 272 margins; bound failures: 0
+three A=8 identity E and scaled form P1 equal to the true margin on 575 margins; bound failures: 0
+three A=13 identity E and scaled form P1 equal to the true margin on 1320 margins; bound failures: 0
+three A=21 identity E and scaled form P1 equal to the true margin on 3136 margins; bound failures: 0
+three A=40 identity E and scaled form P1 equal to the true margin on 10527 margins; bound failures: 0
+four A=2 identity E and scaled form P1 equal to the true margin on 96 margins; bound failures: 0
+four A=3 identity E and scaled form P1 equal to the true margin on 168 margins; bound failures: 0
+four A=5 identity E and scaled form P1 equal to the true margin on 360 margins; bound failures: 0
+four A=8 identity E and scaled form P1 equal to the true margin on 768 margins; bound failures: 0
+four A=13 identity E and scaled form P1 equal to the true margin on 1768 margins; bound failures: 0
+four A=21 identity E and scaled form P1 equal to the true margin on 4200 margins; bound failures: 0
+four A=40 identity E and scaled form P1 equal to the true margin on 14080 margins; bound failures: 0
+--- largest ratio true/bound over all runs (must be < 1; 0 = yes/no test that held) ---
+  F.front box                                                    0  (A=2)
+  F.front delta                                                  0  (A=2)
+  F.front others q_e<1e-9<q                                      0  (A=2)
+  F.front |l_h|                                                  0.08007  (A=3)
+  F.front |l_w|<=8243                                            0.01507  (A=2)
+  F.front |q/f-1|<1e-9                                           9.483e-05  (A=2)
+  F.old rows: front corner effective tilt < -1                   0  (A=2)
+  T.all |l_w|<8193 (four)                                        0.1667  (A=2)
+  T.all |l_w|<8193 (three)                                       0.1667  (A=2)
+  T.row1 box                                                     0  (A=2)
+  T.row1 competitor q_e/(2e-13*64^-A) (four)                     5.431e-12  (A=40)
+  T.row1 competitor q_e/(2e-13*64^-A) (three)                    2.45e-11  (A=40)
+  T.row1 competitors q_e<2e-13*64^-A<1.19e-8*64^-A<=q_1 (four)   0  (A=2)
+  T.row1 competitors q_e<2e-13*64^-A<1.19e-8*64^-A<=q_1 (three)  0  (A=2)
+  T.row1 delta,tau                                               0  (A=2)
+  T.row1 |l_h|<=0.19 (four)                                      0.06168  (A=2)
+  T.row1 |l_h|<=0.19 (three)                                     0.06168  (A=2)
+  T.row1 |q_1-f_1|<2.1e-13*64^-A (four)                          0.0558  (A=2)
+  T.row1 |q_1-f_1|<2.1e-13*64^-A (three)                         0.0558  (A=2)
+  T.row3 32e-9*64^-A<=f_3<=1.6e-11                               0  (A=2)
+  T.row3 box                                                     0  (A=2)
+  T.row3 correction<2e-14*64^-A (four)                           0.009091  (A=40)
+  T.row3 correction<2e-14*64^-A (three)                          0.009094  (A=40)
+  T.row3 delta,tau                                               0  (A=2)
+  T.row3 f_4<=-0.013, f_5<0                                      0  (A=2)
+  T.row3 |l_h|<=0.017 (four)                                     0.0107  (A=2)
+  T.row3 |l_h|<=0.017 (three)                                    0.0107  (A=2)
+  T.row3 |l_w|<=0.14 (four)                                      0.4432  (A=2)
+  T.row3 |l_w|<=0.14 (three)                                     0.4432  (A=2)
+  T.row5 box                                                     0  (A=2)
+  T.row5 delta, f_5=64^(a-1)                                     0  (A=2)
+  T.row5 q_4<0.062, q_123<1e-9, q_5>0.99                         0  (A=2)
+  T.row5 |l_h| (four)                                            0.7113  (A=40)
+  T.row5 |l_h| (three)                                           0.715  (A=40)
+  T.row5 |l_w|<=0.008 (four)                                     0.0001536  (A=2)
+  T.row5 |l_w|<=0.008 (three)                                    0.0001497  (A=2)
+  T.row5 |q_5-f_5|<1e-13 (four)                                  8.997e-08  (A=2)
+  T.row5 |q_5-f_5|<1e-13 (three)                                 9.032e-08  (A=2)
+  T.turn1 box                                                    0  (A=2)
+  T.turn1 corrections<1e-15*64^-A (four)                         0.01187  (A=2)
+  T.turn1 corrections<1e-15*64^-A (three)                        0.01189  (A=2)
+  T.turn1 delta,tau                                              0  (A=2)
+  T.turn1 f values                                               0  (A=2)
+  T.turn1 |l_h| (four)                                           0.8727  (A=40)
+  T.turn1 |l_h| (three)                                          0.8886  (A=40)
+  T.turn1 |l_w|<=0.13 (four)                                     0.4276  (A=2)
+  T.turn1 |l_w|<=0.13 (three)                                    0.4276  (A=2)
+  T.turn1 |q_2|<4e-16*64^-A (four)                               0.02959  (A=2)
+  T.turn1 |q_2|<4e-16*64^-A (three)                              0.02963  (A=2)
+  T.turn2 box                                                    0  (A=2)
+  T.turn2 correction<1e-15 (four)                                2.537e-05  (A=2)
+  T.turn2 correction<1e-15 (three)                               2.539e-05  (A=2)
+  T.turn2 delta,tau                                              0  (A=2)
+  T.turn2 f_1,f_2,f_3<=3e-11, f_5<0                              0  (A=2)
+  T.turn2 |l_h|<=0.024 (four)                                    0.004668  (A=2)
+  T.turn2 |l_h|<=0.024 (three)                                   0.004664  (A=2)
+  T.turn2 |l_w|<=0.009 (four)                                    0.02734  (A=2)
+  T.turn2 |l_w|<=0.009 (three)                                   0.02734  (A=2)
+  b.row1 box                                                     0  (A=2)
+  b.row1 delta,tau                                               0  (A=2)
+  b.row1 q_2,q_3<-700                                            0  (A=2)
+  b.row1 |l_h|<0.016                                             0.01136  (A=2)
+  b.row1 |l_w|<0.07                                              0.8864  (A=2)
+  b.row1 |q_1|<1.6e-14                                           0.01136  (A=2)
+  b.row3 box                                                     0  (A=1)
+  b.row3 competitors below 192*64^a(1-1e-12)<=q_3                0  (A=1)
+  b.row3 delta, f_3=tau                                          0  (A=1)
+  b.row3 q_1<1+1e-15*4^a                                         0  (A=1)
+  b.row3 q_2<1574+3e-16*4^a                                      0  (A=1)
+  b.row3 theta<195.1, tau>=192*64^a                              0  (A=1)
+  b.row3 |l_h|<=98+2e-4*4^a                                      0.979  (A=40)
+  b.row3 |l_w|<0.008                                             0.0001419  (A=1)
+  b.row3 |q_3/tau-1|<2e-14                                       0.0006971  (A=1)
+  b.turn delta,tau                                               0  (A=1)
+  b.turn q_1<q_2, q_3<0<q_2                                      0  (A=1)
+  far corner below the line (D_e > l_w)                          0  (A=1)
+  q_p > q_e for every e                                          0  (A=1)
+total bound failures: 0

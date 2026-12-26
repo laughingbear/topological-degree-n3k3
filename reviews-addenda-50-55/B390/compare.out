@@ -1,0 +1,15 @@
+first author's CHI (i<j): [[0, 1, 1, 1, 1], [-1, 0, 1, 1, 1], [-1, -1, 0, 1, 1], [-1, -1, -1, 0, 1], [-1, -1, -1, -1, 0]]
+(1) R5: first author's rule accepts 20 of 3840 (directions, order) combinations; agreement with my table on 3840 of 3840
+(1b) member rule: 1460 (triangle, corner) pairs compared, differences 0
+(2) SIX11 listed order               first author: unsat  mine: unsat  [5s]
+(2) SIX11 without member 3           first author: sat    mine: sat    [13s]
+(2) SIX11 time order 123465          first author: unsat  mine: unsat  [19s]
+(2) SIX11 time order 123546          first author: sat    mine: sat    [26s]
+(2) SIX11 time order 123564          first author: sat    mine: sat    [33s]
+(2) SIX11 time order 132456          first author: unsat  mine: unsat  [38s]
+(2) SIX11 time order 213456          first author: sat    mine: sat    [45s]
+(2) SIX11 time order 124356          first author: unsat  mine: unsat  [50s]
+(2) SIX11 time order 654321          first author: unsat  mine: unsat  [59s]
+(2) SIX11 time order 142536          first author: sat    mine: sat    [66s]
+(2) same verdict on 10 of 10 inputs
+first author's core file keys: ['n', 'members', 'fives', 'memcons']

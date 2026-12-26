@@ -1,0 +1,27 @@
+(a) rules derived from exact real heights (must hold: sanity test of MY statement of the rules)
+r2_m9_12.json m 9 quads 126 never changing 0 five-sets violating R5 on the whole line: 0 tests 756
+r2_m10_13.json m 10 quads 210 never changing 0 five-sets violating R5 on the whole line: 0 tests 1512
+fam_m10_k13_s1_n12_REAL2_seed1.json m 10 quads 210 never changing 0 five-sets violating R5 on the whole line: 0 tests 1512
+max_m9_k12_sts0_REAL_seed1.json m 9 quads 126 never changing 0 five-sets violating R5 on the whole line: 0 tests 756
+r2_m10.json m 10 quads 210 never changing 0 five-sets violating R5 on the whole line: 0 tests 1512
+r2_m13.json m 13 quads 715 never changing 0 five-sets violating R5 on the whole line: 0 tests 7722
+six_claim5_order.json m 11 quads 330 never changing 0 five-sets violating R5 on the whole line: 0 tests 2772
+(b) authors model files: members at their times and R5 at all generic times
+fam_m10_k13_s1_n0.json m 10 k 13 quads 210 of 210 flag values {'0', '1'}
+    reading dir==0 means first diagonal i-k before the change: members ok False; five-sets violating R5 whole line 0 (tests 1512); in window of member times 0 (tests 1512); member time = change time 30
+    reading dir==1 means first diagonal i-k before the change: members ok True; five-sets violating R5 whole line 0 (tests 1512); in window of member times 0 (tests 1512); member time = change time 30
+fam_m11_k17_s1_n0.json m 11 k 17 quads 330 of 330 flag values {'0', '1'}
+    reading dir==0 means first diagonal i-k before the change: members ok False; five-sets violating R5 whole line 0 (tests 2772); in window of member times 0 (tests 2772); member time = change time 28
+    reading dir==1 means first diagonal i-k before the change: members ok True; five-sets violating R5 whole line 0 (tests 2772); in window of member times 0 (tests 2772); member time = change time 28
+fam_m12_k20_s5_n0.json m 12 k 20 quads 495 of 495 flag values {'0', '1'}
+    reading dir==0 means first diagonal i-k before the change: members ok False; five-sets violating R5 whole line 0 (tests 4752); in window of member times 0 (tests 4752); member time = change time 73
+    reading dir==1 means first diagonal i-k before the change: members ok True; five-sets violating R5 whole line 0 (tests 4752); in window of member times 0 (tests 4752); member time = change time 73
+max_m7_k7.json m 7 k 7 quads 35 of 35 flag values {'0', '1'}
+    reading dir==0 means first diagonal i-k before the change: members ok False; five-sets violating R5 whole line 0 (tests 126); in window of member times 0 (tests 126); member time = change time 9
+    reading dir==1 means first diagonal i-k before the change: members ok True; five-sets violating R5 whole line 0 (tests 126); in window of member times 0 (tests 126); member time = change time 9
+max_m8_k8.json m 8 k 8 quads 70 of 70 flag values {'0', '1'}
+    reading dir==0 means first diagonal i-k before the change: members ok False; five-sets violating R5 whole line 0 (tests 336); in window of member times 0 (tests 336); member time = change time 16
+    reading dir==1 means first diagonal i-k before the change: members ok True; five-sets violating R5 whole line 0 (tests 336); in window of member times 0 (tests 336); member time = change time 16
+max_m9_k12_sts0.json m 9 k 12 quads 126 of 126 flag values {'0', '1'}
+    reading dir==0 means first diagonal i-k before the change: members ok False; five-sets violating R5 whole line 0 (tests 756); in window of member times 0 (tests 756); member time = change time 20
+    reading dir==1 means first diagonal i-k before the change: members ok True; five-sets violating R5 whole line 0 (tests 756); in window of member times 0 (tests 756); member time = change time 20

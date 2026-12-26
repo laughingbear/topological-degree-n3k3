@@ -2,7 +2,7 @@ import StraightSph.Statement
 import LeanShapes.Chain
 
 /-!
-# Lemma 5 of Addendum 52 in general form
+# Lemma 5 of P822 in general form
 A family of positive ordered tetrahedra whose signed border is zero, and which covers one vector exactly once, is a straight sphere.
 -/
 open Finset TwoPolygons Filter Topology

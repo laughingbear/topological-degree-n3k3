@@ -1,0 +1,17 @@
+seed 0 inside Z on the two sides of a hyperplane through W [6, 6] distinct a2,b1: 5 5 distinct c3,c4 after: 11 11 faces 53 kept 33
+seed 1 touch Z on the two sides of a hyperplane through W [12, 0] distinct a2,b1: 5 3 distinct c3,c4 after: 12 12 faces 53 kept 34
+seed 2 inside Z on the two sides of a hyperplane through W [9, 3] distinct a2,b1: 5 5 distinct c3,c4 after: 12 12 faces 64 kept 45
+seed 3 touch Z on the two sides of a hyperplane through W [12, 0] distinct a2,b1: 5 2 distinct c3,c4 after: 12 12 faces 55 kept 37
+seed 4 inside Z on the two sides of a hyperplane through W [6, 6] distinct a2,b1: 5 5 distinct c3,c4 after: 12 12 faces 75 kept 50
+seed 5 touch Z on the two sides of a hyperplane through W [12, 0] distinct a2,b1: 5 6 distinct c3,c4 after: 12 12 faces 64 kept 41
+seed 6 inside Z on the two sides of a hyperplane through W [7, 5] distinct a2,b1: 5 5 distinct c3,c4 after: 12 12 faces 48 kept 39
+seed 7 touch Z on the two sides of a hyperplane through W [12, 0] distinct a2,b1: 6 6 distinct c3,c4 after: 12 12 faces 59 kept 42
+seed 8 inside Z on the two sides of a hyperplane through W [5, 6] distinct a2,b1: 5 5 distinct c3,c4 after: 12 12 faces 64 kept 49
+seed 9 touch Z on the two sides of a hyperplane through W [12, 0] distinct a2,b1: 5 2 distinct c3,c4 after: 10 10 faces 43 kept 29
+seed 10 inside Z on the two sides of a hyperplane through W [8, 4] distinct a2,b1: 6 5 distinct c3,c4 after: 12 12 faces 64 kept 46
+seed 11 touch Z on the two sides of a hyperplane through W [12, 0] distinct a2,b1: 5 5 distinct c3,c4 after: 12 12 faces 55 kept 36
+seed 12 inside Z on the two sides of a hyperplane through W [6, 6] distinct a2,b1: 5 5 distinct c3,c4 after: 12 12 faces 57 kept 39
+seed 13 touch Z on the two sides of a hyperplane through W [12, 0] distinct a2,b1: 2 5 distinct c3,c4 after: 12 12 faces 61 kept 47
+seed 14 inside Z on the two sides of a hyperplane through W [6, 6] distinct a2,b1: 4 4 distinct c3,c4 after: 12 12 faces 68 kept 42
+seed 15 touch Z on the two sides of a hyperplane through W [12, 0] distinct a2,b1: 5 6 distinct c3,c4 after: 12 12 faces 55 kept 37
+{'shapes': 16, 'faces': 938, 'kept': 646, 'pairs': 11138, 'pairbad': 0, 'ruleR': 4664, 'ruleRbad': 0, 'AB': 333, 'parallel': 157}

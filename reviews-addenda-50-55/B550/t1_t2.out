@@ -1,0 +1,19 @@
+Phi*det(u_p,u_q)-det(A,p,q,r) = 0
+planar fact sign 1 unsat
+planar fact sign -1 unsat
+N' with extra hubs (q' before e, q' after A, p' after B) = (0, 0, 0) sat
+N' with extra hubs (q' before e, q' after A, p' after B) = (0, 0, 1) sat
+N' with extra hubs (q' before e, q' after A, p' after B) = (0, 1, 0) sat
+N' with extra hubs (q' before e, q' after A, p' after B) = (0, 1, 1) unsat
+N' with extra hubs (q' before e, q' after A, p' after B) = (1, 0, 0) sat
+N' with extra hubs (q' before e, q' after A, p' after B) = (1, 0, 1) sat
+N' with extra hubs (q' before e, q' after A, p' after B) = (1, 1, 0) sat
+N' with extra hubs (q' before e, q' after A, p' after B) = (1, 1, 1) unsat
+M' all four extra hubs, negation of 'zero strictly between h and h'' unsat
+M' hypotheses consistent sat
+M' with extra hubs (0, 1, 0, 1) only, negation sat
+M' with extra hubs (0, 1, 1, 1) only, negation sat
+M' with extra hubs (1, 0, 1, 0) only, negation sat
+M' with extra hubs (1, 0, 1, 1) only, negation sat
+M' with extra hubs (1, 1, 0, 1) only, negation sat
+M' with extra hubs (1, 1, 1, 0) only, negation sat

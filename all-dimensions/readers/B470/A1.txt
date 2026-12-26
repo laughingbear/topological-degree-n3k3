@@ -1,0 +1,2 @@
+{(3, 'convex'): 160, (3, 'flips'): 226, (4, 'convex'): 209, (4, 'flips'): 226, (5, 'convex'): 224, (5, 'flips'): 226, (6, 'convex'): 226, (6, 'flips'): 226, (7, 'convex'): 226, (7, 'flips'): 226}
+max d/bound {(3, 'convex'): 1.0, (3, 'flips'): 1.0, (4, 'convex'): 0.8, (4, 'flips'): 0.8, (5, 'convex'): 0.75, (5, 'flips'): 0.75, (6, 'convex'): 0.571, (6, 'flips'): 0.308, (7, 'convex'): 0.469, (7, 'flips'): 0.172}

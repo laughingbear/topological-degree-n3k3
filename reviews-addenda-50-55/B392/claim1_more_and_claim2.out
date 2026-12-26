@@ -1,0 +1,35 @@
+REAL files in r5-class: 18
+fam_m10_k13_s1_n0_REAL3_seed1.json m 10 k 13 convex True shared 0 lower True listed times ok True -> VALID
+fam_m10_k13_s1_n12_REAL2_seed1.json m 10 k 13 convex True shared 0 lower True listed times ok True -> VALID
+fam_m10_k13_s1_n1_REAL3_seed1.json m 10 k 13 convex True shared 0 lower True listed times ok True -> VALID
+fam_m10_k13_s1_n2_REAL3_seed1.json m 10 k 13 convex True shared 0 lower True listed times ok True -> VALID
+fam_m11_k17_s1_n0_REAL4_seed2.json m 11 k 14 convex True shared 0 lower True listed times ok True -> VALID
+fam_m11_k17_s1_n3_REAL4_seed1.json m 11 k 14 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts0_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts0_REAL_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts10_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts11_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts14_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts15_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts1_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts2_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts3_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts4_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts8_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+max_m9_k12_sts9_REAL3_seed1.json m 9 k 12 convex True shared 0 lower True listed times ok True -> VALID
+--- cp-break older files
+r2_m6.json m 6 k 4 convex True shared 0 lower True -> VALID
+r2_m7.json m 7 k 7 convex True shared 0 lower True -> VALID
+r2_m8.json m 8 k 8 convex True shared 0 lower True -> VALID
+r2_m9.json m 9 k 10 convex True shared 0 lower True -> VALID
+r2_m10.json m 10 k 12 convex True shared 0 lower True -> VALID
+r2_m11.json m 11 k 14 convex True shared 0 lower True -> VALID
+r2_m12.json m 12 k 16 convex True shared 0 lower True -> VALID
+r2_m13.json m 13 k 19 convex True shared 0 lower True -> VALID
+r2_m14.json m 14 k 19 convex True shared 0 lower True -> VALID
+r2_m15.json m 15 k 22 convex True shared 0 lower True -> VALID
+r2_m16.json m 16 k 22 convex True shared 0 lower True -> VALID
+r2_m17.json m 17 k 24 convex True shared 0 lower True -> VALID
+r2_m18.json m 18 k 24 convex True shared 0 lower True -> VALID
+r2_m19.json m 19 k 28 convex True shared 0 lower True -> VALID
+r2_m20.json m 20 k 29 convex True shared 0 lower True -> VALID

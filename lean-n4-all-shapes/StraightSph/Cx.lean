@@ -1,7 +1,7 @@
 import StraightSph.Coord
 
 /-!
-# Stripes, the complex, its border, and that it is a straight sphere (Lemmas 2, 3, 4, 5)
+# P822, sections 3 to 5: stripes, the complex, its border, and that it is a straight sphere (Lemmas 2, 3, 4, 5)
 -/
 open Finset TwoPolygons
 

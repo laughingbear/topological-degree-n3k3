@@ -1,0 +1,9 @@
+m 2 V 14 OK splits 182 cycle 28 cuts through all members 42 {'collapse': 393, 'hom': 0}
+m 3 V 19 OK splits 342 cycle 56 cuts through all members 48 {'collapse': 1124, 'hom': 2}
+m 4 V 24 OK splits 552 cycle 88 cuts through all members 64 {'collapse': 2273, 'hom': 42}
+m 5 V 29 OK splits 812 cycle 132 cuts through all members 78 {'collapse': 3936, 'hom': 156}
+m 6 V 34 OK splits 1122 cycle 180 cuts through all members 98 {'collapse': 6251, 'hom': 370}
+
+real	0m11.376s
+user	0m3.754s
+sys	0m0.008s
