@@ -18,6 +18,7 @@ V ≤ 15 and for same-sign maps). This addendum does not prove it. It collects:
 What was already published and is used here: Theorem L (deg = ½·lk(Γ, −Γ)) and the remark deg = ½(n_0(u) + n_0(−u)) of its §6
 ([n4-linking/](../n4-linking/README.md)); Theorem M, Theorem C and the identity behind Theorem M ([n4-bounds/](../n4-bounds/README.md));
 Lemma W (|w_v| ≤ b), Theorem S, Σ_v w_v = 4·deg + X and the facts n_0 = n_4 = deg, n_1 = n_3 =: X independent of u
+(due to Hattori and Masuda, *Theory of multi-fans*, 2003, equation (3.1) and Corollary 3.2)
 ([n4-depth-law/](../n4-depth-law/README.md)); Lemma A (one-vertex deletion costs at most b; its proof is the deletion identity) and
 deg = M_4(v), the count at u = −C_v ([n4-two-removal/](../n4-two-removal/README.md)); D(V) exact for V ≤ 15
 ([n4-sparse-and-V14/](../n4-sparse-and-V14/README.md)); the same-sign theorem, the fold lemma and the closed form of Theorem C's map

@@ -20,7 +20,7 @@ The proof uses an exact identity that holds in every dimension n:
 
   n·deg = Σ_v w_v − X + Y,
 
-where w_v is the degree of the link map at the vertex v, and X, Y are the sums over the positive and negative facets of a "defect" D_t ∈ (0, 1/2): the measure of the points having exactly one negative coordinate in the basis of the facet t. For n = 4 the link degrees are then bounded by the spherical Gauss–Bonnet argument used for n = 3.
+where w_v is the degree of the link map at the vertex v, and X, Y are the sums over the positive and negative facets of a "defect" D_t ∈ (0, 1/2): the measure of the points having exactly one negative coordinate in the basis of the facet t. This identity is not new: it is equation (3.1) of Hattori and Masuda, *Theory of multi-fans* (2003), for m = n − 1, averaged over all directions. For n = 4 the link degrees are then bounded by the spherical Gauss–Bonnet argument used for n = 3.
 
 **Theorem C (lower bound).** Let V = 2m + 1 be odd, K the boundary of the cyclic polytope C(V,4), and
 

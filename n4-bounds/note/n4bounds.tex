@@ -23,7 +23,7 @@ For a polynomial map $F\colon\R^4_{>0}\to\R^4$ with $N$ monomials, generic expon
 \[
 \frac{(N-1)(N-3)}{8}\;\le\;\max|\deg F|\;<\;\frac{3N^2-11N}{16}\qquad(N\text{ odd}),
 \]
-and $(N-2)(N-4)/8\le\max|\deg F|$ for even $N$. The upper bound improves Bihan's bound $|\deg F|<N(N-3)/4$ for $N\ge 9$; the lower bound shows that the maximum grows like $cN^2$ with $1/8\le c\le 3/16$. The upper bound rests on an exact identity, valid in every dimension, between the degree of a piecewise linear map of a triangulated sphere, the degrees of its vertex links, and the measures of certain orthants. The lower bound is an explicit family on cyclic polytopes, with coefficients on the symmetric moment curve $(\cos t,\sin t,\cos 3t,\sin 3t)$.
+and $(N-2)(N-4)/8\le\max|\deg F|$ for even $N$. The upper bound improves Bihan's bound $|\deg F|<N(N-3)/4$ for $N\ge 9$; the lower bound shows that the maximum grows like $cN^2$ with $1/8\le c\le 3/16$. The upper bound rests on an identity, valid in every dimension and known in a stronger form from the theory of multi-fans of Hattori and Masuda, between the degree of a piecewise linear map of a triangulated sphere, the degrees of its vertex links, and the measures of certain orthants. The lower bound is an explicit family on cyclic polytopes, with coefficients on the symmetric moment curve $(\cos t,\sin t,\cos 3t,\sin 3t)$.
 \end{abstract}
 
 \section{Setting}
@@ -86,6 +86,8 @@ where $D_t$ is the $\mu$-measure of the set of points with exactly one negative 
 (b) Steps 1--3 work verbatim in every dimension: for a vertex map on a simplicial $(n-1)$-sphere, $n\deg=\sum_vw_v-X+Y$ with $0<D_t<\tfrac12$. For $n=3$ the defect is explicit, $D_t=(3\pi-\text{angle sum})/4\pi$.
 
 (c) The proof does not use that $K$ is a sphere or polytopal; it holds on every closed oriented combinatorial $3$-manifold.
+
+(d) Identity \eqref{eq:identity} is not new. For generic $u$ let $A_k$ be the sum of $s_t$ over the facets in which $u$ has exactly $k$ negative coordinates. By Hattori and Masuda \cite[equation (3.1) and Corollary~3.2]{HM}, applied to the multi-fan given by the vertex map, $A_k$ does not depend on $u$, $A_k=A_{4-k}$, and $\sum_vw_v=4\deg+A_1$. So $X-Y=A_1$ is an integer. The relation of Step~4 follows from the same two statements. The inequalities are not in \cite{HM}.
 \end{remark}
 
 \section{The lower bound}
@@ -166,6 +168,7 @@ The results, proofs and verifications were obtained with the AI assistant Claude
 \begin{thebibliography}{9}
 \bibitem[B]{B} F.~Bihan, \emph{Descartes' rule of signs for the topological degree}, arXiv:2611.34336 (2026).
 \bibitem[D]{D} F.~Bihan, \emph{Topological degree of sparse polynomial maps}, arXiv:2610.29808 (2026).
+\bibitem[HM]{HM} A.~Hattori and M.~Masuda, \emph{Theory of multi-fans}, Osaka J.\ Math.\ 40 (2003), 1--68; arXiv:math/0106229.
 \bibitem[BN]{BN} A.~Barvinok and I.~Novik, \emph{A centrally symmetric version of the cyclic polytope}, Discrete Comput.\ Geom.\ 39 (2008), 76--99.
 \end{thebibliography}
 \end{document}

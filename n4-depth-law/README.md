@@ -23,7 +23,7 @@ edges are disjoint (including the V blocks {i, i+1, i+2, i+3}); V(V−3)/2 facet
 A **map** is C_0, …, C_{V−1} ∈ R⁴ with all 4×4 minors nonzero. Facet sign s_G = sign det(C_i, C_{i+1}, C_j, C_{j+1}), rows in
 this order, the closing edge written (V−1, 0) (this is the coherent orientation, [n4-linking/](../n4-linking/README.md)
 Lemma B). For generic u and a facet G, P_G(u) ⊆ G is the set of vertices at which the coordinate of u in the basis C_G is
-negative, and n_k := Σ_G s_G [|P_G(u)| = k]. Known: n_k does not depend on u, n_0 = n_4 = deg, n_1 = n_3 =: X.
+negative, and n_k := Σ_G s_G [|P_G(u)| = k]. Known (Hattori and Masuda, *Theory of multi-fans*, 2003, Corollary 3.2): n_k does not depend on u, n_0 = n_4 = deg, n_1 = n_3 =: X.
 deg = ½·lk(Γ, −Γ) for the polygon Γ through the C_i/|C_i| on S³ ([n4-linking/](../n4-linking/README.md)).
 b := ⌊(V−3)/2⌋ = ⌈(V−4)/2⌉. D(V) := (V−1)(V−3)/8 for odd V and (V−2)(V−4)/8 for even V. C^{(U)}: the vectors of U negated.
 
@@ -65,7 +65,7 @@ This improves, on C(V,4), the Gauss–Bonnet link bound of [n4-bounds/](../n4-bo
 that of Lemma A in [n4-two-removal/](../n4-two-removal/README.md), applied to a different quantity (w_v differs from the
 deletion cost c_v on 4 of 10 test maps). The bound is attained at every vertex of the odd cyclic maps and on random
 maps for every V = 7..16 tested.
-**Corollary W1.** |4·deg + X| ≤ V·b, since Σ_v w_v = 4n_0 + n_1 (count at one u).
+**Corollary W1.** |4·deg + X| ≤ V·b, since Σ_v w_v = 4n_0 + n_1 (count at one u; this is their equation (3.1) for m = 3).
 
 **Theorem S (same-sign maps).** Suppose all s_G = +1. Then (S1) X ≥ V − 3 − w_v for every v, and
 (S2) 4·deg ≤ (V+1)·b − (V−3). For odd V this reads **deg ≤ D(V)**, attained by the cyclic maps

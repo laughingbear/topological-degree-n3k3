@@ -62,6 +62,8 @@ On the wall u has the same τ-coordinates in both; say m of them are negative. I
 the wall then s_G = s_G′ (coherence) and one facet has k = m, the other k = m + 1, and they exchange these values. If
 they lie on the same side then s_G = −s_G′ and both have the same k before and after, so they cancel in every n_k. ∎
 Since k(−u, G) = 4 − k(u, G), also n_0 = n_4 and n_1 = n_3.
+Lemma 1, n_1 = n_3 and the formula 4·deg + X = Σ_v w_v in 4.3 are Corollary 3.2 and equation (3.1) of Hattori and Masuda,
+*Theory of multi-fans* (2003).
 
 **Lemma 2.** For every vertex v let M_4(v) be the sum of s_G over the facets G not containing v for which all four
 coordinates of C_v in the basis C_G are negative. Then M_4(v) = deg. *Proof.* Take u = −C_v + εw with w generic and ε
