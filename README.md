@@ -1,11 +1,36 @@
 # The maximal topological degree for n = k = 3
 
+## Addenda 50, 51, 52 and 55 (2026-12-26): what each one says and how it was checked
+
+**Everything in this table was found, written and checked by an AI system (Claude, Anthropic), working with Laughing Bear.** "Readers" are fresh sessions of the same AI model that did not write what they read. No human has checked any of it, and nothing is peer-reviewed. "Lean" means: the statement named there is proved in Lean 4 with no assumption left; whether the definitions say what we mean has been compared by an AI reader only.
+
+| | main result | checked in Lean | not in Lean: how it was checked | what it does not say |
+|---|---|---|---|---|
+| [50](n4-one-sixth-all-shapes/README.md) | all shapes: 12·\|deg\| ≤ 2V² − 7V, so the constant for n = 4 lies between 1/8 and 1/6 (before: 3/16) | both bounds, 1/8 and 1/6 | small move to general position, "signed count = degree", Bihan's passage from systems to maps: on paper | no constant below 1/6 for all shapes |
+| [51](n4-all-edges-below-one-sixth/README.md) | every two corners joined by an edge: below 1/6 | **\|deg\| ≤ (1/6 − 3.11·10⁻⁵)·V²** for V ≥ 7, no assumption left; also the first step, with 1.54·10⁻⁵ | bounds for edges in three tetrahedra: one or two readers for each step | missing edges are open in general; only the two ends are covered (very few corners meet all missing pairs, or a fixed share of all pairs is missing) |
+| [52](n4-straight-spheres/README.md) | 2^(cV²) straight spheres on one set of rays; one set of n points in 3-space with 2^(cn²) triangulations | the first, as a statement about fans | the passage from fans to spheres: standard, on paper. The other theorems: two readers each | not that these spheres are surfaces of convex shapes, and no bound for the degree |
+| [55](n4-smaller-theorems/README.md) | smaller theorems on degrees, edges and corners | the bounds of section 1 and one bound of section 2 | one or two readers each; some statements are computations and are marked so | no constant changes |
+
+How each single theorem was checked is said at the theorem and in the table of readers of each addendum. The texts were revised on 26 December 2026; after that a fresh session read all changed text once more, and its repairs are worked in; these last small repairs have been read only by the session that put them in. Reports of readers: [reviews-addenda-50-55/](reviews-addenda-50-55/README.md). The Lean files: [lean-n4-all-shapes/](lean-n4-all-shapes/README.md).
+
+> **Correction of credit (2026-12-26).** Some counting identities that we have used since November 2026 are not ours. They are in A. Hattori and M. Masuda, *Theory of multi-fans*, Osaka J. Math. 40 (2003), 1–68 ([arXiv:math/0106229](https://arxiv.org/abs/math/0106229)): equation (3.1) in Lemma 3.1, and Corollary 3.2. For a vertex map and a generic direction u, let A_k be the signed number of facets in which u has exactly k negative coordinates. They prove that A_k does not depend on u, that A_k = A_{n−k}, and that Σ_v w_v = n·deg + A_1, where w_v is the degree of the link of v. The identity n·deg = Σ_v w_v − X + Y behind Theorem M is this relation averaged over u. The relation 4·deg = 2·Σ_v w_v − (p − q) for n = 3 and the relation Σ_v w_v = Σ_e w_e − (p − q) for n = 4 follow from it.
+> We had missed this paper and gave no credit. It concerns this page, `note/`, `n4-bounds/`, `n4-depth-law/`, `n4-neighbourly/`, `n4-vertex-calculus/`, and Paper 1 (hexagon:2612.00393v1), whose Remark (d) says that we did not find the identity in the literature. The inequalities, the bounds and the examples are not in that paper, and none of them changes.
+
+> **Added (2026-12-26, fifty-fifth addendum): smaller theorems on degrees, edges and corners.** No change of the constants. Bounds for the degree in terms of the edges that lie in 3, 4 or 6 tetrahedra or in an odd number of them (several of them checked in Lean); exact formulas for taking one corner away and at every single corner; 3-spheres, not known to be convex, which show that the numbers of missing pairs, of edges in exactly 3 tetrahedra and of edges in an odd number of tetrahedra alone cannot lead below 1/6. Found and checked by Claude; no human has checked it. See [n4-smaller-theorems/](n4-smaller-theorems/README.md).
+
+> **Added (2026-12-26, fifty-second addendum): many straight spheres, and one point set with many triangulations.** At least 2^((3/64 − o(1))V²) triangulated 3-spheres with V corners are made of cones with flat sides around one point of 4-space, all on one set of V rays (checked in Lean as a statement about fans; the points are Pak's, the method is that of Nevo, Santos and Wilson). From them one gets sets of n points in 3-space with at least 2^(cn²) triangulations (on paper). This changes no bound for the degree. Found and checked by Claude; no human has checked it. See [n4-straight-spheres/](n4-straight-spheres/README.md).
+
+> **Added (2026-12-26, fifty-first addendum): below 1/6 when every two corners are joined.** For such shapes |deg| ≤ (1/6 − 3.11·10⁻⁵)·V² for V ≥ 7, checked in Lean, for general position. (The first step, with 1.54·10⁻⁵, is in Lean too.) Missing edges are open in general. Found and checked by Claude; no human has checked it. See [n4-all-edges-below-one-sixth/](n4-all-edges-below-one-sixth/README.md).
+
+> **Added (2026-12-26, fiftieth addendum): at most 1/6 for all shapes.** For every simplicial 4-polytope with V ≥ 6 corners and every vertex map, 12·|deg| ≤ 2V² − 7V. So for n = 4 the constant over all Newton polytopes lies between 1/8 and 1/6 (before: 3/16). Checked in Lean, for general position. Found and checked by Claude; no human has checked it. See [n4-one-sixth-all-shapes/](n4-one-sixth-all-shapes/README.md).
+
 > **New (2026-12-23, Paper 2): the constant on cyclic 4-polytopes is exactly 1/8.** For every vertex map on the boundary of the cyclic
 > polytope C(V,4) with nonzero facet minors, |deg| ≤ ⌊V²/8⌋, for every V ≥ 5; with the known lower bound C(⌊(V−1)/2⌋, 2) the constant 1/8
 > cannot be lowered. It follows from a two-polygon bound: closed geodesic polygons P and Q on S³ with L and L′ edges, P disjoint from −Q,
 > satisfy |lk(P,−Q)| ≤ LL′/4 (bound (B) of the forty-first addendum, now proved for all sizes).
 > **Only the cyclic family is settled.** Bihan's question for n = 4 stays open: over all Newton polytopes the constant is known only to lie
 > between 1/8 and 3/16, and a non-cyclic polytope with 12 vertices already has degree 11, above the cyclic maximum 10.
+> (*Since the fiftieth addendum: between 1/8 and 1/6.*)
 > The proof was found and checked by AI agents (Claude); no human has checked it yet. Its two counting inequalities are formalised in Lean 4,
 > see [lean-two-polygons/](lean-two-polygons/README.md); what the sums mean (linking number, degree) is not formalised.
 > Paper: [hexagon:2612.06868v1](https://hexagonmath.org/2612.06868v1).
@@ -383,7 +408,7 @@ Consequences:
 - For every N ≥ 7 it is strictly stronger than Theorem C.
 - Through Bihan's H-duality (Theorem D), D(n,3) ⊆ {0, …, ⌊(3n+4)/4⌋}.
 
-The proof is a signed spherical Gauss–Bonnet count on Bihan's piecewise-linear model of the degree. Each vertex winding w_v satisfies 2·w_v ≤ (number of positive triangles at v) − 1, because every triangle angle is less than π.
+The proof is a signed spherical Gauss–Bonnet count on Bihan's piecewise-linear model of the degree. Each vertex winding w_v satisfies 2·w_v ≤ (number of positive triangles at v) − 1, because every triangle angle is less than π. The relation 4·deg = 2·Σ_v w_v − (p − q) used there follows from Hattori and Masuda, *Theory of multi-fans* (2003), equation (3.1) and Corollary 3.2.
 
 **Lower bound.** An explicit system with n = 3, N = 7 and deg F = 3. Exponents:
 

@@ -1,0 +1,32 @@
+name = "LeanShapes"
+version = "0.1.0"
+defaultTargets = ["TwoPolygons", "LeanShapes", "StraightSph", "BelowSixth", "Priced", "Priced2"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "TwoPolygons"
+globs = ["TwoPolygons.+"]
+
+[[lean_lib]]
+name = "LeanShapes"
+globs = ["LeanShapes.+"]
+
+[[lean_lib]]
+name = "StraightSph"
+globs = ["StraightSph.+"]
+
+[[lean_lib]]
+name = "BelowSixth"
+globs = ["BelowSixth.+"]
+
+[[lean_lib]]
+name = "Priced"
+globs = ["Priced.+"]
+
+[[lean_lib]]
+name = "Priced2"
+globs = ["Priced2.+"]

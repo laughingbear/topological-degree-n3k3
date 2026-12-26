@@ -1,0 +1,2 @@
+labels 165824
+possible 12928 distinct sign questions 112960 impossible 104160 433s

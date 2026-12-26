@@ -1,0 +1,5 @@
+ring corners: [(5, 10), (6, 33), (7, 60), (8, 21), (9, 9), (10, 1)]
+tetrahedra : [(2, 10), (3, 33), (4, 60), (5, 21), (6, 9), (7, 1)]
+corners beyond <= k+2-4 : 8
+sizes read from sec 9 L0 8 s0 7 A1 1774190592 K 1.11898e+12 eta(N>=V^2/4) 2.2342e-14 eta(N>=V^2/6) 1.4894e-14
+largest B used in my own refutations L0 6 s0 7 A1 290979840 K 1.83521e+11 eta(N>=V^2/4) 1.3622e-13 eta(N>=V^2/6) 9.0816e-14

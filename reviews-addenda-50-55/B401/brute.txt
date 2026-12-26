@@ -1,0 +1,20 @@
+== p707-rho3.pat w707.json 5 3
+degree 5 balls 10
+stars with weight below the bound 320 with a pattern (among those tested) 106 
+minimal total ('1/50', 'damage', 0, [(1, 2, 3, 0), (1, 3, 4, 0)], [])
+== p707-rho3.pat w8.json 5 30
+degree 5 balls 10
+stars with weight below the bound 320 with a pattern (among those tested) 106 
+minimal total ('-49/25', 'damage', 3, [(1, 2, 3, 0), (1, 3, 4, 0)], ['0', '0', '1', '1', '3', '3', '5', '5'])
+== /dev/null w707.json 7 1/2
+degree 7 balls 392
+stars with weight below the bound 35728 with a pattern (among those tested) 0 
+minimal total ('-3/10', 'damage', 0, [(1, 2, 3, 6), (1, 2, 6, 0), (3, 4, 5, 6), (3, 4, 6, 2)], [])
+== p707-rho3.pat w707.json 7 1/2
+degree 7 balls 392
+stars with weight below the bound 35728 with a pattern (among those tested) 2342 
+minimal total ('1/100', 'damage', 0, [(1, 4, 6, 0), (2, 3, 4, 1), (2, 4, 5, 6), (2, 4, 6, 1)], [])
+== p707-rho3.pat w8.json 7 4
+degree 7 balls 392
+stars with weight below the bound 35728 with a pattern (among those tested) 2342 
+minimal total ('2/25', 'damage', 0, [(1, 4, 6, 0), (2, 3, 4, 1), (2, 4, 5, 6), (2, 4, 6, 1)], [])

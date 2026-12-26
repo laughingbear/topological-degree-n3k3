@@ -1,0 +1,5 @@
+model 1092 199612 125176 2s
+core 3 ["('H', 0, (0, 3, 4))", "('H', 0, (0, 4, 6))", "('H', 0, (4, 5, 6))"] 103s
+core 3 ["('H', 0, (0, 4, 6))", "('H', 0, (0, 6, 7))", "('H', 0, (4, 5, 6))"] 157s
+core 2 ["('H', 0, (0, 1, 2))", "('H', 0, (0, 3, 4))"] 177s
+RESULT k 8 parity False stars with F<3/25: 352 own contradictions 3 surviving 0 learned facts 1516 177s

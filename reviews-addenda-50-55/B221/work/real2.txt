@@ -1,0 +1,4 @@
+shapes {'rec': 19, 'walk': 114, 'list': 113} stars 4786
+patterns met 130 never met [97, 100, 102, 103, 105, 106, 107]
+occurrences 4610
+{'impossible': 4610} 421s

@@ -1,0 +1,31 @@
+106 n 10 mode par IMPOSSIBLE ('objects', 'parity', 13) 89s
+107 n 10 mode par IMPOSSIBLE ('objects', 'parity', 180) 328s
+108 n 5 mode nopar IMPOSSIBLE ('objects', 'nopar', 9) 1s
+109 n 7 mode nopar IMPOSSIBLE ('objects', 'nopar', 61) 5s
+110 n 7 mode nopar IMPOSSIBLE ('objects', 'nopar', 51) 5s
+111 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 23) 4s
+112 n 7 mode nopar IMPOSSIBLE ('objects', 'nopar', 41) 3s
+113 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 145) 9s
+114 n 5 mode nopar IMPOSSIBLE ('objects', 'nopar', 2) 0s
+115 n 8 mode nopar IMPOSSIBLE ('with part', 'nopar', 68) 13s
+116 n 8 mode nopar IMPOSSIBLE ('with part', 'nopar', 1704) 455s
+117 n 8 mode nopar IMPOSSIBLE ('with part', 'nopar', 47) 14s
+118 n 8 mode nopar IMPOSSIBLE ('with part', 'nopar', 147) 57s
+119 n 8 mode nopar IMPOSSIBLE ('with part', 'nopar', 59) 17s
+120 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 77) 6s
+121 n 6 mode nopar IMPOSSIBLE ('with part', 'nopar', 2) 1s
+122 n 8 mode nopar IMPOSSIBLE ('with part', 'nopar', 47) 15s
+123 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 56) 4s
+124 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 48) 4s
+125 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 22) 2s
+126 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 25) 2s
+127 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 115) 8s
+128 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 229) 18s
+129 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 19) 2s
+130 n 8 mode nopar IMPOSSIBLE ('objects', 'nopar', 47) 14s
+131 n 8 mode nopar IMPOSSIBLE ('with part', 'nopar', 23) 9s
+132 n 8 mode nopar IMPOSSIBLE ('objects', 'nopar', 67) 15s
+133 n 7 mode nopar IMPOSSIBLE ('with part', 'nopar', 42) 4s
+134 n 6 mode nopar IMPOSSIBLE ('with part', 'nopar', 2) 0s
+135 n 8 mode nopar IMPOSSIBLE ('with part', 'nopar', 53) 17s
+136 n 9 mode nopar IMPOSSIBLE ('with part', 'nopar', 2103) 944s

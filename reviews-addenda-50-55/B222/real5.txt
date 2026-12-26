@@ -1,0 +1,1 @@
+stars 30 {5: 21, 7: 3, 8: 2, 6: 4} geometry clauses true 1431117 rule groups 3626 broken, equal to direct computation 1508

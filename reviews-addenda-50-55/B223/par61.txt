@@ -1,0 +1,1 @@
+61 nodes 4 corners 7 par P2 ok IMPOSSIBLE (8, 2201, 2.4132840633392334)

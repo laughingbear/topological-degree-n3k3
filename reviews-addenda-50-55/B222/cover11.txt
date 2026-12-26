@@ -1,0 +1,2 @@
+k 10 {'pattern': 21307, 'signs of one tetrahedron': 23} patterns used 34 24s
+k 11 {'pattern': 56508} patterns used 30 137s

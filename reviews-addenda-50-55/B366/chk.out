@@ -1,0 +1,29 @@
+Shapes.P707.Priced.D2.priced_bound2 : Shapes.P707.Priced.PricedBound (523987 / 20000000)
+def Shapes.P707.Priced.PricedBound : ℝ → Prop :=
+fun e =>
+  ∀ (X : Finset Shapes.V5) (hX : Shapes.Config X) (h5 : 5 ≤ #X) (C : Shapes.V5 → TwoPolygons.V4) (z : TwoPolygons.V4),
+    7 ≤ #X →
+      Shapes.P707.AllEdges X →
+        Shapes.General X C z → |↑(Shapes.shapeDegree X hX h5 C z)| ≤ (1 / 6 - e / 840) * ↑(#X) ^ 2
+def Shapes.P707.AllEdges : Finset Shapes.V5 → Prop :=
+fun X => ∀ a ∈ X, ∀ b ∈ X, a ≠ b → Shapes.EdgeOf X {a, b}
+def Shapes.EdgeOf : Finset Shapes.V5 → Finset Shapes.V5 → Prop :=
+fun Y e => ∃ t, Shapes.IsFacet Y t ∧ e ⊆ t ∧ #e = 2
+structure Shapes.Config (X : Finset Shapes.V5) : Prop
+number of parameters: 1
+fields:
+  Shapes.Config.indep : ∀ S ⊆ X, #S ≤ 5 → LinearIndepOn ℝ id ↑S
+  Shapes.Config.half : ∃ f, ∀ x ∈ X, 0 < f x
+constructor:
+  Shapes.Config.mk {X : Finset Shapes.V5} (indep : ∀ S ⊆ X, #S ≤ 5 → LinearIndepOn ℝ id ↑S)
+    (half : ∃ f, ∀ x ∈ X, 0 < f x) : Shapes.Config X
+def Shapes.General : Finset Shapes.V5 → (Shapes.V5 → TwoPolygons.V4) → TwoPolygons.V4 → Prop :=
+fun X C z => ∀ (a b c d : Shapes.V5), Shapes.IsFacet X {a, b, c, d} → TwoPolygons.Reg (C a) (C b) (C c) (C d) z
+def Shapes.IsFacet : Finset Shapes.V5 → Finset Shapes.V5 → Prop :=
+fun X t => t ⊆ X ∧ #t = 4 ∧ ∃ y, (∀ x ∈ t, y x = 0) ∧ ∀ x ∈ X, x ∉ t → 0 < y x
+def Shapes.shapeDegree : (X : Finset Shapes.V5) →
+  Shapes.Config X → 5 ≤ #X → (Shapes.V5 → TwoPolygons.V4) → TwoPolygons.V4 → ℤ :=
+fun X hX h5 C z => Shapes.Surface.degree (Shapes.orient X hX h5) C z
+'pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'hf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.D2.priced_bound2' depends on axioms: [propext, Classical.choice, Quot.sound]

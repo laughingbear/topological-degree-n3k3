@@ -1,0 +1,11 @@
+weights -100 0 32 0 25 19 -21 2 16 3 23 / den 10
+== H1 (closed)
+FIXED round 23 least total 1 arms 1710 least arm 0
+states 1710 productions 5158 root forms 192 inequalities checked 43783 least total 1
+== H2' (open ends, D = 20)
+FIXED round 23 least total 1 arms 1784 least arm 0
+states 1784 productions 5158 root forms 13696 inequalities checked 809254 least total 1
+== table of one tetrahedron, proof files
+== patterns, proof files
+types 2200 verified 2200 facts 473 not verified 0
+patterns verified: 134 of 134

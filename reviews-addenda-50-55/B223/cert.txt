@@ -1,0 +1,13 @@
+0 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 4 of 4
+7 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 1 of 1
+22 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 10 of 10
+29 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 7 of 7
+30 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 6 of 6
+48 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 27 of 27
+85 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 21 of 21
+91 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 9 of 9
+115 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 176 of 176
+131 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 147 of 147
+87 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 137 of 137
+106 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 25 of 25
+107 final clauses: DRAT VERIFIED | learned statements confirmed by glucose 87 of 87

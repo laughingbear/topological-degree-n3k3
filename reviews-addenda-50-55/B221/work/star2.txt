@@ -1,0 +1,28 @@
+V=13 23
+V=14 12
+V=15 19
+V=16 23
+V=17 19
+V=18 24
+V=19 11
+V=20 9
+V=21 8
+V=22 14
+V=23 9
+right assignments k=5 79
+shapes 171
+stars k=10 359
+stars k=4 6632
+stars k=5 4010
+stars k=6 1825
+stars k=7 1071
+stars k=8 391
+stars k=9 395
+stars with a right assignment k=10 0
+stars with a right assignment k=4 0
+stars with a right assignment k=5 79
+stars with a right assignment k=6 0
+stars with a right assignment k=7 0
+stars with a right assignment k=8 0
+stars with a right assignment k=9 0
+least F by degree {5: '33/10'} 503s

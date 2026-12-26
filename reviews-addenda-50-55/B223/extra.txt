@@ -1,0 +1,2 @@
+sides pq cc in K used without a fan triangle on them: [] | named corners outside the part: []
+weakened patterns: possible 34 impossible 10 open 0

@@ -1,0 +1,10 @@
+rho+1 {'SAT/ok': 91}
+noV {'SAT/ok': 93, 'UNSAT': 2}
+drop listed {'SAT/ok': 157, 'UNSAT': 10}
+weaken {'SAT/ok': 285, 'UNSAT': 11}
+mark->clean {'SAT/ok': 74, 'UNSAT': 5}
+bare {'SAT/ok': 95}
+drop S {'SAT/ok': 37}
+rho+1 UNSAT ids None
+bare UNSAT ids None
+noV UNSAT ids [33, 114]

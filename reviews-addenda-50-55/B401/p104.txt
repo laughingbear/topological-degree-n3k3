@@ -1,0 +1,3 @@
+pattern 104 n 10 nodes 7 rho 1 FAILS (sign model has a solution with charges < rho) it 80 lemmas 1004 124.6s
+   charged facts in solution: []
+TOTAL 1 failed ['104']

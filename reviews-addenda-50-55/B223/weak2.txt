@@ -1,0 +1,10 @@
+0 without T p 4 1 2 * | told [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+0 without T q 3 1 2 * | told [(0, 1), (0, 4), (1, 2), (2, 3), (3, 4)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+1 without T p 4 1 2 * | told [(1, 2), (2, 3), (3, 4)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+1 without T q 3 1 2 * | told [(1, 2), (2, 3), (3, 4)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+2 without T q 2 0 1 * | told [(0, 1), (1, 2), (2, 3)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+4 without T q 2 0 1 * | told [(0, 1), (0, 4), (1, 2)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+22 without T p 1 2 3 * | told [(2, 3), (3, 4), (4, 5)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+29 without T p 1 3 4 * | told [(0, 1), (0, 5), (1, 2), (3, 4)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+29 without T q 0 3 4 * | told [(0, 1), (0, 5), (1, 2), (3, 4)] {'told kept': False, 'told of object dropped': True, 'no told': True}
+30 without T p 1 2 3 * | told [(2, 3), (3, 4), (4, 5)] {'told kept': False, 'told of object dropped': True, 'no told': True}

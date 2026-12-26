@@ -1,0 +1,38 @@
+D0 items 3286 top 2476
+D1 items 256 top 192
+D2 items 74 top 60
+sign types 16384 allowed 1152
+round 1: added 278 live 128 (stored 278) least open -2.16982800  least total  5030/20000000 = 0.000251500  comb 27 t 0s
+round 2: added 489 live 343 (stored 617) least open -3.18146830  least total  5030/20000000 = 0.000251500  comb 1299 t 0s
+round 3: added 887 live 773 (stored 1230) least open -3.97711780  least total  5030/20000000 = 0.000251500  comb 5661 t 0s
+round 4: added 829 live 1210 (stored 1602) least open -3.97711780  least total  5030/20000000 = 0.000251500  comb 13283 t 0s
+round 5: added 889 live 1611 (stored 2099) least open -4.24944960  least total  5030/20000000 = 0.000251500  comb 15980 t 1s
+round 6: added 803 live 1863 (stored 2414) least open -4.28758860  least total  5030/20000000 = 0.000251500  comb 28027 t 1s
+round 7: added 964 live 2040 (stored 2827) least open -4.28758860  least total  5030/20000000 = 0.000251500  comb 24792 t 1s
+round 8: added 958 live 2294 (stored 2998) least open -4.28758860  least total  5030/20000000 = 0.000251500  comb 33273 t 1s
+round 9: added 912 live 2557 (stored 3206) least open -4.30918490  least total  5030/20000000 = 0.000251500  comb 46200 t 2s
+round 10: added 746 live 2681 (stored 3303) least open -4.30918490  least total  5030/20000000 = 0.000251500  comb 42337 t 2s
+round 11: added 1368 live 2812 (stored 4049) least open -4.32424610  least total  5030/20000000 = 0.000251500  comb 56028 t 2s
+round 12: added 1515 live 2790 (stored 4327) least open -4.36479550  least total  5030/20000000 = 0.000251500  comb 70138 t 3s
+round 13: added 1124 live 2837 (stored 3914) least open -4.36479550  least total  5030/20000000 = 0.000251500  comb 75825 t 3s
+round 14: added 790 live 2968 (stored 3627) least open -4.36678180  least total  5030/20000000 = 0.000251500  comb 66803 t 3s
+round 15: added 697 live 3101 (stored 3665) least open -4.38585120  least total  5030/20000000 = 0.000251500  comb 69386 t 4s
+round 16: added 799 live 3190 (stored 3900) least open -4.38585120  least total  5030/20000000 = 0.000251500  comb 68717 t 4s
+round 17: added 729 live 3154 (stored 3919) least open -4.41213870  least total  5030/20000000 = 0.000251500  comb 59283 t 5s
+round 18: added 769 live 3155 (stored 3923) least open -4.41213870  least total  5030/20000000 = 0.000251500  comb 74023 t 5s
+round 19: added 633 live 3147 (stored 3788) least open -4.41997630  least total  5030/20000000 = 0.000251500  comb 64792 t 5s
+round 20: added 444 live 3099 (stored 3591) least open -4.41997630  least total  5030/20000000 = 0.000251500  comb 60769 t 6s
+round 21: added 520 live 3157 (stored 3619) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 53859 t 6s
+round 22: added 453 live 3178 (stored 3610) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 46949 t 6s
+round 23: added 397 live 3169 (stored 3575) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 46526 t 7s
+round 24: added 252 live 3175 (stored 3421) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 41998 t 7s
+round 25: added 197 live 3177 (stored 3372) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 22830 t 7s
+round 26: added 136 live 3173 (stored 3313) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 28480 t 8s
+round 27: added 31 live 3172 (stored 3204) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 11181 t 8s
+round 28: added 3 live 3172 (stored 3175) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 5813 t 9s
+round 29: added 4 live 3172 (stored 3176) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 1469 t 9s
+round 30: added 2 live 3172 (stored 3174) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 2368 t 9s
+round 31: added 0 live 3172 (stored 3172) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 1376 t 10s
+FIXED POINT; now one complete pass with every state counted as new
+round 32: added 0 live 3172 (stored 3172) least open -4.42196260  least total  5030/20000000 = 0.000251500  comb 211508 t 10s
+COMPLETE PASS ADDS NOTHING

@@ -1,0 +1,9 @@
+budgets: ALL HOLD ; largest OM allowed 14475197/5000000 ; eps/840 = 4621/300000000 ~ 1.54e-05
+scale 10000000 patterns 149 open-end value D = 50000000
+productions 38784, items 3472, pattern forms 596
+useful items per triangle key 245.9
+new free states 975
+productions 38784 pops 13117 pushed 48027094 live open states 4096 smallest open value -17626572
+PROVED, FIXED POINT: minimal closed total found 9116 = 0.000912 units
+star of that total: ( 0 R+R+Q-R+ ++ 5 1a g0:0 ( 0 P-R+R+R+ -- up0:0 5H 5 1c ) 5H )
+k=4: minimum over all labels (types ignored) 19915605 = 1.991561 units: OK

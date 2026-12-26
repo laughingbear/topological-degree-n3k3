@@ -1,0 +1,67 @@
+OK AutoP
+'Shapes.P707.Priced.face_exP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.face_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK LabP
+'Shapes.P707.Priced.rel_existsP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.rel_exists_entryP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.node_valP' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK LabP2
+'Shapes.P707.Priced.dat_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.evs_ev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.forb_occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.childP' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PieceP
+OK MainP
+'Shapes.P707.Priced.chk_use' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.freeE_use' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.freeR_use' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK CovP
+'Shapes.P707.Priced.V1_ok' depends on axioms: [propext, Classical.choice]
+OK C1Table
+'Shapes.P707.Priced.D1_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK C1Pieces
+'Shapes.P707.Priced.freeE1_ok' depends on axioms: [propext, Classical.choice]
+'Shapes.P707.Priced.freeR1_ok' does not depend on any axioms
+OK C1Free
+OK C1P0
+OK C1P4
+OK C1P1
+OK C1P5
+OK C1P2
+OK C1P6
+OK C1P3
+OK C1P7
+OK C1R0
+OK C1R1
+'Shapes.P707.Priced.cvR' depends on axioms: [propext, Classical.choice]
+'Shapes.P707.Priced.TRs_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK C1CoverR
+'Shapes.P707.Priced.cvP' depends on axioms: [propext, Classical.choice]
+'Shapes.P707.Priced.TPs_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK C1CoverP
+'Shapes.P707.Priced.hfin_cert1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shapes.P707.Priced.priced_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FinalP
+AutoP exit 0
+LabP exit 0
+LabP2 exit 0
+PieceP exit 0
+MainP exit 0
+CovP exit 0
+C1Table exit 0
+C1Pieces exit 0
+C1Free exit 0
+C1P0 exit 0
+C1P1 exit 0
+C1P2 exit 0
+C1P3 exit 0
+C1P4 exit 0
+C1P5 exit 0
+C1P6 exit 0
+C1P7 exit 0
+C1R0 exit 0
+C1R1 exit 0
+C1CoverR exit 0
+C1CoverP exit 0
+FinalP exit 0
+END

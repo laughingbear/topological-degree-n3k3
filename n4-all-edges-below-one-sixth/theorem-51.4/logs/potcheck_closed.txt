@@ -1,0 +1,1 @@
+states 1710 productions 5158 root forms 192 inequalities checked 43783 least total 1

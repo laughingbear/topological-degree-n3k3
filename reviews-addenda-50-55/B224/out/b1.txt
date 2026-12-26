@@ -1,0 +1,11 @@
+1 5 sides at listed triangles: SAT | all sides: SAT | all sides, no P2: SAT 0.0
+3 5 sides at listed triangles: SAT | all sides: SAT | all sides, no P2: SAT 0.0
+5 5 sides at listed triangles: SAT | all sides: SAT | all sides, no P2: SAT 0.0
+Traceback (most recent call last):
+  File "/home/claude/B224/src/sign3.py", line 12, in <module>
+    a=decide(withS(p,s1))[0]
+      ~~~~~~^^^^^^^^^^^^^
+  File "/home/claude/B224/src/sign2.py", line 50, in decide
+    geo=Glucose4(bootstrap_with=G.cl); assert geo.solve(),'geometry contradictory'
+                                              ~~~~~~~~~^^
+AssertionError: geometry contradictory

@@ -1,0 +1,29 @@
+# B402: cold reading of P881 (149 patterns, eps = 32347/2500000)
+**Result: no error found. The chain is CORRECT with small text repairs. (P-price) for all 149 patterns and (H) for ALL degrees were confirmed with programs written here from the text only.** Not independent of the page: list and weights were taken as given.
+
+| item | verdict | reason |
+|---|---|---|
+| 1 words; 2 Lemma 1 | CORRECT | Both quoted identities proved here (repair R1), and tested exactly |
+| 3 counts | CORRECT | Derived; tested exactly |
+| 4 stars, budgets | CORRECT | Symbols and all six clean budgets derived; every (sign, a, j, n) case checked in exact fractions: all slacks >= 0 (least about 6e-7), al+be = c0/2-eps exactly; eps/840 = 1.5403e-5; the coefficient of V is 597.3 >= 45 |
+| 5 Lemmas 2, 3 | CORRECT | Prices, K_(3,3) argument and bookkeeping of 175 = 24 + 151 derived |
+| Ball W (P707 s5) | CORRECT | Proof found (R2); 680,810 real stars: k-3 tetrahedra, tree, border = both fans, ac / bd in different fans, kinds alternate at glued triangles; 0 failures |
+| 6 Lemma 4 | CORRECT | Derived; O meets both ends of the path, so any tetrahedron of the path may be n(C) |
+| 7 logic real star -> (P-price), (H) | CORRECT WITH REPAIR (text) | Attacks below; R3 |
+| (P-price), 149 patterns | CORRECT | Own SAT program: 149/149 impossible below rho (130 rho 1, 8 rho 2, 11 rho 3); final clause sets confirmed by a second solver (MiniSat). No DRAT files made |
+| type table | CORRECT | Own table: relations (V) + both F2 parities, 1,152 of 16,384 sign vectors allowed; everything else needs a broken F2, so damage >= 3. Not compared with the authors' table |
+| (H) | CORRECT | Own tree automaton, all degrees k >= 5: fixed after 12 rounds, 11,192 states, least total 0.000912 (floating point; margin far above rounding). k = 4: 5.9595. Separate branch and bound for k = 4..14: 5.9595, .000912, 2.2270, .001511, .5717, .0609, .2120, .3924, .2126, .0621, .2425 |
+| real shapes | no counterexample | 7 to 11 corners, about 55 million star evaluations (mostly from climbs, so strongly correlated): least G 0.5414 (k=5), 5.9595 (k=4) |
+
+**Attacks tried in section 7, none succeeds.** Unlisted border triangles: such a triangle lies in exactly one tetrahedron, and that one is in O, so it is clean. Every charge used lies on O (Lemma 4), and different facts have different charges. Negative ring sides: my model carries the true sign along the chain instead of relabelling, with the same conclusion. Damage above 3: rho <= 3 and damages are whole numbers, so cutting at 3 is safe. k = 4 and 6: included. Small V: "nobody else beyond" is only easier with no unnamed corners. Ring using all corners: nothing assumes a corner off the ring. Very high degree: covered by the automaton.
+
+**Exact repair texts**
+- **R1 (section 2, replaces the two quotations).** "Let A_j = signed number of surface tetrahedra with exactly j negative coefficients at a general direction, D = A_1 + q/2, d = A_0. *Step:* A_1 and sigma = sum of signs are additive over the V-4 simplices S = v+T filling the hole at v, and the number of tetrahedra grows by V-2; for one simplex 1/2 + 2A_1 - sigma/2 = [even] (check a = 0..5 positive signs). Hence 2D(P) - 2D(P-v) = 1 + even_v. *Sum:* def = z/2 + (3/4)s - 3t, with s = sum of the four signs at v and t = 1, -1, 0 for a = 4, 0, else. Summing, sum def = (V(V-5)+4q)/2 + 3(V(V-3)/2 - 2q) - 3 sum_v d_v, d_v = degree of the link map at v, and sum_v d_v = 4A_0 + A_1. This is the first identity."
+- **R2 (section 6, ball W).** "A side ac cannot be inner in both fans: in P-q the two tetrahedra p+acx, p+acy at ac are seen by q, so q would lie in the link of ac in P and qac would be a face of P; but ac inner in the fan at p means that it is not. So the two fans form a 2-sphere on the ring corners. W has no inner corner and no inner edge (it would vanish when p is added, but P-q has all corners and edges). Euler's formula gives k-3 tetrahedra and k-4 glued triangles, hence a tree."
+- **R3 (section 7, type table).** "A type of a tetrahedron abcd is excluded if no choice of the sign of abcd makes both (abcd,p) and (abcd,q) odd and satisfies the relations (V) for p,q,a,b,c,d. Since (V) always holds, an excluded type has a broken F2, charge 3, at abcd itself." The words "one common sign fixed by d > 0" can be dropped: Lemma 1 and section 7 hold for either sign.
+
+**Derived again:** sections 2 to 7, P707 section 5, the use of P707 section 6. **Only read:** P707 sections 9 and 10 (section 10 is not needed in my version of (H)). P707's constant was not checked.
+**Evidence that my programs can fail:** without patterns the least total is -0.918 (k=5), without pattern 1 it is -0.347; of 46 small patterns, 38 become possible at rho+1 and 41 without (V); in 483 real parts all 6,950 facts called "forced" were true. In 15.7 million real stars 262,627 clean tetrahedra had an excluded type, all with damage >= 3; 217,495 occurrences of listed patterns, none underpaid. **Limit:** these occurrences are of only 8 patterns, seven with 5 ring corners and one with 6; larger patterns rest on the sign program alone.
+**Lemma 1, the step identity, section 3 and Lemma 3's inequality** were tested on 24,638 real shapes, 0 failures.
+
+**Usage for a longer list** (run in the folder; it reads `patterns.pat`, `weights.json`): `python3 w/pp.py patterns.pat 0 N` (N = number of patterns; every line must say UNSAT; 5 min for 149). `g++ -O3 -w -o w/aut2 w/aut.cpp; ./w/aut2 4` (needs `w/hlib.h`; must end with FIXED and closed >= 0; 25 s; second argument = a pattern to leave out). `./w/h 14` = degrees up to 14, includes k = 4, which aut2 does not. `python3 w/bud.py` = budgets. `./w/comb seed seconds mode Vmin Vmax` = real shapes. Limits: 12 tetrahedra per pattern, 32,767 part classes (now 1,828), corners below 24 in h and aut2.

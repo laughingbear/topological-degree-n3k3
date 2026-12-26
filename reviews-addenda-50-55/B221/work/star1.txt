@@ -1,0 +1,15 @@
+right assignments k=5 4
+shapes 83
+stars k=4 1843
+stars k=5 489
+stars k=6 230
+stars k=7 285
+stars k=8 270
+stars k=9 115
+stars with a right assignment k=4 0
+stars with a right assignment k=5 4
+stars with a right assignment k=6 0
+stars with a right assignment k=7 0
+stars with a right assignment k=8 0
+stars with a right assignment k=9 0
+least F by degree {5: '33/10'} 75s

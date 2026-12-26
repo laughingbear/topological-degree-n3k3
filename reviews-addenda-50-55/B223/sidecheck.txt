@@ -1,0 +1,1 @@
+triangles of ball tetrahedra on fan q, all contain the pair split off with p: 2554

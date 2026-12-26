@@ -1,0 +1,1 @@
+87 nodes 5 corners 8 nopar P2 ok IMPOSSIBLE (12, 5919, 43.10885834693909)

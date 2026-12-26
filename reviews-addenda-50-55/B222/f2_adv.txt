@@ -1,0 +1,6 @@
+adv_1 node table on {(False, 1, '1'): 757, (True, 1, '0'): 532, (True, False, '0'): 51, (False, False, '0'): 30}
+adv_1 node table off {(False, 1, '1'): 787, (True, 1, '0'): 583}
+adv2_1 node table on {(True, 1, '0'): 442, (False, 1, '1'): 211, (True, False, '0'): 327, (False, False, '0'): 123}
+adv2_1 node table off {(True, 1, '0'): 769, (False, 1, '1'): 334}
+adv2_2 node table on {(True, 1, '0'): 561, (False, 1, '1'): 331, (True, False, '0'): 621, (False, False, '0'): 184}
+adv2_2 node table off {(True, 1, '0'): 1182, (False, 1, '1'): 515}

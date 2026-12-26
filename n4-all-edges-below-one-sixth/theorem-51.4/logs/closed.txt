@@ -1,0 +1,26 @@
+patterns 134 elements 417 tops 1111 roots 4124 productions 5158 root forms 192
+round 0 arms alive 0 made 0 views 1213 entries 0 best -1 least arm 0  0s
+round 1 arms alive 24 made 24 views 1213 entries 444 best 2 least arm 0  0s
+round 2 arms alive 223 made 244 views 1213 entries 1336 best 1 least arm 0  0s
+round 3 arms alive 555 made 680 views 1213 entries 2302 best 1 least arm 0  0s
+round 4 arms alive 749 made 938 views 1213 entries 2638 best 1 least arm 0  0s
+round 5 arms alive 817 made 1105 views 1213 entries 3002 best 1 least arm 0  0s
+round 6 arms alive 1013 made 1414 views 1213 entries 3259 best 1 least arm 0  0s
+round 7 arms alive 1229 made 1802 views 1213 entries 3508 best 1 least arm 0  0s
+round 8 arms alive 1357 made 2029 views 1213 entries 3670 best 1 least arm 0  1s
+round 9 arms alive 1445 made 2290 views 1213 entries 3782 best 1 least arm 0  1s
+round 10 arms alive 1471 made 2546 views 1213 entries 3873 best 1 least arm 0  1s
+round 11 arms alive 1583 made 2859 views 1213 entries 3985 best 1 least arm 0  1s
+round 12 arms alive 1604 made 3168 views 1213 entries 3993 best 1 least arm 0  1s
+round 13 arms alive 1635 made 3362 views 1213 entries 4042 best 1 least arm 0  1s
+round 14 arms alive 1659 made 3454 views 1213 entries 4075 best 1 least arm 0  1s
+round 15 arms alive 1679 made 3505 views 1213 entries 4116 best 1 least arm 0  1s
+round 16 arms alive 1703 made 3644 views 1213 entries 4165 best 1 least arm 0  1s
+round 17 arms alive 1698 made 3717 views 1213 entries 4165 best 1 least arm 0  1s
+round 18 arms alive 1703 made 3750 views 1213 entries 4172 best 1 least arm 0  1s
+round 19 arms alive 1704 made 3765 views 1213 entries 4175 best 1 least arm 0  1s
+round 20 arms alive 1709 made 3778 views 1213 entries 4179 best 1 least arm 0  1s
+round 21 arms alive 1710 made 3780 views 1213 entries 4180 best 1 least arm 0  1s
+round 22 arms alive 1710 made 3782 views 1213 entries 4180 best 1 least arm 0  1s
+round 23 arms alive 1710 made 3782 views 1213 entries 4180 best 1 least arm 0  1s
+FIXED round 23 least total 1 arms 1710 least arm 0

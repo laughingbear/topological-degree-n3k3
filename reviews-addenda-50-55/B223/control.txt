@@ -1,0 +1,26 @@
+global sign convention 1
+ball tetrahedra 75
+clauses about any other corner true 275090
+fan 262
+geometry clauses true 1465240
+nobody beyond: forced=False real=False 1288
+nobody beyond: forced=False real=True 40
+nobody beyond: forced=True real=True 1710
+parity for g broken=False 982
+parity for g broken=True 1026
+rule level 0 broken=False 835
+rule level 0 broken=True 813
+rule level 1 broken=False 458
+rule level 1 broken=True 1526
+rule level 2 broken=False 491
+rule level 2 broken=True 985
+rule level 3 broken=False 329
+rule level 3 broken=True 1239
+stars, all ring corners named=False, k=4 15
+stars, all ring corners named=False, k=5 1
+stars, all ring corners named=False, k=6 3
+stars, all ring corners named=True, k=4 26
+stars, all ring corners named=True, k=5 6
+stars, all ring corners named=True, k=6 1
+stars, all ring corners named=True, k=7 4
+surface 361

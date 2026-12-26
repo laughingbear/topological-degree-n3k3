@@ -1,0 +1,11 @@
+types 12928 alignments 4200 local ok 1064128
+round 0 states 3154 lowest state value 19 best total so far 101 (x0.1, without -10)
+round 1 states 4662 lowest state value 19 best total so far 101 (x0.1, without -10)
+round 2 states 5373 lowest state value 19 best total so far 101 (x0.1, without -10)
+round 3 states 5954 lowest state value 19 best total so far 101 (x0.1, without -10)
+round 4 states 6124 lowest state value 19 best total so far 101 (x0.1, without -10)
+round 5 states 6183 lowest state value 19 best total so far 101 (x0.1, without -10)
+round 6 states 6204 lowest state value 19 best total so far 101 (x0.1, without -10)
+round 7 states 6204 lowest state value 19 best total so far 101 (x0.1, without -10)
+round 8 states 6204 lowest state value 19 best total so far 101 (x0.1, without -10)
+FIXED

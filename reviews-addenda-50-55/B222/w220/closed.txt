@@ -1,0 +1,3 @@
+star k 5 open 0 F 12 : 2 2 0 0 2 0 0 0 0 0
+star k 7 open 0 F 14 : 4 0 1 1 4 0 0 0 0 0
+FIXED round 17 least total 12 arms 1746 least arm 0

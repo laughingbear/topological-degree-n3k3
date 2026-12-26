@@ -1,0 +1,4 @@
+model 1782 449208 272598 4s
+core 1 ["('K', 1, (1, 3, 5), 'X')"] 295s
+core 3 ["('H', 0, (0, 1, 2))", "('H', 0, (0, 7, 8))", "('H', 1, (0, 1, 8))"] 1176s
+RESULT k 9 parity False stars with F<3/25: 1332 own contradictions 2 surviving 0 learned facts 5487 1176s

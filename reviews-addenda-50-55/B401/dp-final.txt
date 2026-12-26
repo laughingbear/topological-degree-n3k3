@@ -1,0 +1,3 @@
+budgets: ALL HOLD ; largest OM allowed 14475197/5000000 ; eps/840 = 4621/300000000 ~ 1.54e-05
+scale 10000000 patterns 149 open-end value D = 17776060
+child value -14068307 below minchild -4444015: rerun with a lower --minchild

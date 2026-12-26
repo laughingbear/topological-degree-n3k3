@@ -1,0 +1,2 @@
+open round 23 best 1152921504606846976 states 5756 part costs 19..200 memo 2919496 FIXED
+OK: states 5756, combinations 41943456 (with a complete pattern 4711472), least weight of a part 19, least weight of a complete tree 101
