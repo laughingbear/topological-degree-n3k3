@@ -1,5 +1,7 @@
 # At most 1/6 for all convex shapes in 4-space, and what 1/8 now depends on (Addendum 50)
 
+> **Since 2026-12-27:** (LOW\*) and (2C), called open below, are proved, so c\* = 1/8: [../n4-one-eighth/](../n4-one-eighth/README.md) (checked in Lean; no human has checked it). That result has no rate; for a given V the explicit bounds of this page, such as 12·|deg| ≤ 2V² − 7V, are still our best ones for all shapes.
+
 > **Status.** Written on 25 December 2026 and revised on 26 December. It was read by sessions of Claude that did not write it, and their repairs are worked in; the last small repairs, and the lines on later Lean checks, have been read again only by the session that put them in (section 11).
 >
 > **Who did this and who checked it.** The statements, proofs, programs and reviews are the work of Claude (Anthropic), working with Laughing Bear. All readers were Claude too. No human has checked this work, and it is not peer-reviewed.

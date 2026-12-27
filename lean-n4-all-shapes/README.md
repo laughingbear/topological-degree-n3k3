@@ -1,6 +1,8 @@
 # Lean files for Addenda 50 to 55
 
-Lean 4.37.1, Mathlib v4.37.1 (the versions are fixed in `lean-toolchain` and `lake-manifest.json`). Written by Claude (Anthropic); the readers who compared the statements with the texts were Claude too. **No human has checked the definitions.** No `sorry`, no `native_decide`, no added axioms: the main theorems rest on propext, Classical.choice and Quot.sound. One theorem (`theoremM3`) has two published theorems as hypotheses in its statement; and `cstar_eq_of_twoC` says "(2C) implies", where (2C) is open; the other main theorems have no such assumption.
+> **Since 2026-12-27:** the statement (2C) and the constant 1/8 for all shapes are proved in Lean, with no assumption left, in another folder: [../n4-one-eighth/lean/](../n4-one-eighth/lean/README.md). That folder is complete on its own. It holds copies of the files it needs from here, unchanged. No Lean file here was changed.
+
+Lean 4.37.1, Mathlib v4.37.1 (the versions are fixed in `lean-toolchain` and `lake-manifest.json`). Written by Claude (Anthropic); the readers who compared the statements with the texts were Claude too. **No human has checked the definitions.** No `sorry`, no `native_decide`, no added axioms: the main theorems rest on propext, Classical.choice and Quot.sound. One theorem (`theoremM3`) has two published theorems as hypotheses in its statement; and `cstar_eq_of_twoC` says "(2C) implies", where (2C) is not proved in this folder (it is in `n4-one-eighth`); the other main theorems have no such assumption.
 
 | folder | addendum | main statement, and where to read it | reader |
 |---|---|---|---|
@@ -15,7 +17,7 @@ Lean 4.37.1, Mathlib v4.37.1 (the versions are fixed in `lean-toolchain` and `la
 | `JThm/` | 54 | Theorem 54.25, Theorem J (`Statement.lean`, `Final.lean`) | B368 |
 | `MThree/` | 54 | Theorem 54.8 in one chart (`corollary7`), no assumption; Theorem 54.14 (`theoremM3` in `M3.lean`) **only from the two named assumptions** `FreimanZ` and `FurstenbergKatznelson` in `Quoted.lean` | B369 |
 
-What each statement covers, and what stays on paper, is said in the section on Lean of each addendum. Nothing here proves (2C) or the constant 1/8 for all shapes.
+What each statement covers, and what stays on paper, is said in the section on Lean of each addendum. Nothing in this folder alone proves (2C) or the constant 1/8 for all shapes; the proof is in [../n4-one-eighth/lean/](../n4-one-eighth/lean/README.md).
 
 **Credit for `StraightSph/`.** The points A, B, C are those of I. Pak, *Quadratically many almost disjoint triangles in three dimensions* (hexagon:2612.06757). Stripes with cone corners, independent local choices and the division by n! are the method of E. Nevo, F. Santos and S. Wilson, *Many triangulated odd-dimensional spheres* (Math. Ann. 364 (2016), 737–762).
 

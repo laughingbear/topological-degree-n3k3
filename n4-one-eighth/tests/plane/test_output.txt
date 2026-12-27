@@ -1,0 +1,8 @@
+{'conf': 604, 'times': 103320, 'F1bad': 0, 'F2pairs': 13376, 'F2bad': 0, 'rawdiff': 0, 'members': 4652, 'Atests': 228754, 'Abad': 0, 'Bbad': 0, 'Ctests': 1266790, 'Cbad': 0, 'Hsign': 21660, 'Hbad': 0, 'ins22': 1988, 'ins31': 2664, 'hidden': 101744, 'twochg': 0, 'flatchart': 0} transversal counts {1: 516600} B share 0.75
+control without separation of X: number of transversal lower faces {1: 2585, 3: 214, 0: 567, 2: 824, 4: 9, 5: 1}
+{'conf': 581, 'times': 101998, 'F1bad': 0, 'F2pairs': 13046, 'F2bad': 0, 'rawdiff': 0, 'members': 4532, 'Atests': 225310, 'Abad': 0, 'Bbad': 0, 'Ctests': 1270784, 'Cbad': 0, 'Hsign': 21502, 'Hbad': 0, 'ins22': 2043, 'ins31': 2489, 'hidden': 100084, 'twochg': 0, 'flatchart': 0} transversal counts {1: 509990} B share 0.75
+control without separation of X: number of transversal lower faces {2: 970, 0: 703, 4: 7, 1: 2385, 3: 135}
+{'conf': 625, 'times': 104116, 'F1bad': 0, 'F2pairs': 13865, 'F2bad': 0, 'rawdiff': 0, 'members': 4793, 'Atests': 228784, 'Abad': 0, 'Bbad': 0, 'Ctests': 1279552, 'Cbad': 0, 'Hsign': 22266, 'Hbad': 0, 'ins22': 2087, 'ins31': 2706, 'hidden': 102138, 'twochg': 0, 'flatchart': 0} transversal counts {1: 520580} B share 0.75
+control without separation of X: number of transversal lower faces {0: 633, 2: 811, 1: 2521, 3: 209, 4: 25, 6: 1}
+{'conf': 659, 'times': 105796, 'F1bad': 0, 'F2pairs': 14322, 'F2bad': 0, 'rawdiff': 0, 'members': 5008, 'Atests': 231143, 'Abad': 0, 'Bbad': 0, 'Ctests': 1298710, 'Cbad': 0, 'Hsign': 22926, 'Hbad': 0, 'ins22': 2210, 'ins31': 2798, 'hidden': 103595, 'twochg': 0, 'flatchart': 0} transversal counts {1: 528980} B share 0.75
+control without separation of X: number of transversal lower faces {1: 2403, 3: 187, 0: 676, 2: 927, 4: 7}

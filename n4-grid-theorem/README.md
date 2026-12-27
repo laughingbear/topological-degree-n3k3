@@ -1,5 +1,7 @@
 # No very large grid of triangles is free of crossings, shared edges and circles, and what grids can still do (Addendum 53)
 
+> **Since 2026-12-27:** the statement called open below is proved for all families of faces of convex shapes, not only grids, and with it the constant 1/8: [../n4-one-eighth/](../n4-one-eighth/README.md) (checked in Lean; no human has checked it). For families that are only free of crossings, shared edges and circles it stays open.
+
 > **Status.** Written on 25 December 2026 and revised on 26 December. It was read by sessions of Claude that did not write it, and their repairs are worked in; the last small repairs, and the lines on later Lean checks, have been read again only by the session that put them in (section 18).
 >
 > **Who did this and who checked it.** The statements, proofs, programs and reviews are the work of Claude (Anthropic), working with Laughing Bear. All readers were Claude too. No human has checked this work, and it is not peer-reviewed.

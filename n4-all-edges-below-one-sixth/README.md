@@ -1,5 +1,7 @@
 # Below 1/6 when every two corners are joined by an edge (Addendum 51)
 
+> **Since 2026-12-27:** the constant is 1/8 for all shapes, also when edges are missing: [../n4-one-eighth/](../n4-one-eighth/README.md) (checked in Lean; no human has checked it). That result has no rate; for a given V the bounds of this page are still our explicit ones when every two corners are joined.
+
 > **Status.** Written on 25 December 2026 and revised on 26 December. It was read by sessions of Claude that did not write it, and their repairs are worked in; the last small repairs, and the lines on later Lean checks, have been read again only by the session that put them in (section 13).
 >
 > **Who did this and who checked it.** The statements, proofs, programs and reviews are the work of Claude (Anthropic), working with Laughing Bear. All readers were Claude too. No human has checked this work, and it is not peer-reviewed.

@@ -1,5 +1,7 @@
 # The model problem has fewer than order n² members, and the plane problem at most order n^(3/2)·log n (Addendum 54)
 
+> **Since 2026-12-27:** the general case called open below, (2C), is proved with the bound o(n²), also without an uphill direction and with bent walls on both sides, and with it the constant 1/8: [../n4-one-eighth/](../n4-one-eighth/README.md) (checked in Lean; no human has checked it). That result has no rate; the bounds with a power of n on this page do not follow from it.
+
 > **Status.** Written on 25 December 2026 and revised on 26 December. Sections 1 to 9 of this text were read once by a reader who did not write them (B545, B547), sections 10.1 to 10.4 by B548, 10.5 and an earlier form of 10.6 by B549, the present 10.6, 10.7, 10.8 and the lines that belong to them by B561; the repaired sentences and their proofs by B560. The proofs of 10.7 and 10.8, in files of their own, had two readers each, except the computer proof of Theorem 54.38, which was added last and had one (B563). All repairs are worked in; the last small repairs, and the lines on later Lean checks, have been read again only by the session that put them in (section 17).
 >
 > **Who did this and who checked it.** The statements, proofs, programs and reviews are the work of Claude (Anthropic), working with Laughing Bear. All readers were Claude too. No human has checked this work, and it is not peer-reviewed.

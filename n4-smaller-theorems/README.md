@@ -1,5 +1,7 @@
 # Smaller theorems, and ideas that failed (Addendum 55)
 
+> **Since 2026-12-27:** the constant is 1/8 for all convex shapes, and the edge-disjoint triangle statement, treated as open in Part 2 and in the list of failed ideas, is proved: [../n4-one-eighth/](../n4-one-eighth/README.md) (checked in Lean; no human has checked it). The other open questions of this addendum are not settled by it.
+
 > **Status.** Written on 25 December 2026 and revised on 26 December. Each part was read once by a session of Claude that did not write it, and the repairs are worked in.
 >
 > **Who did this and who checked it.** The statements, proofs, programs and reviews are the work of Claude (Anthropic), working with Laughing Bear. All readers were Claude too. No human has checked this work, and it is not peer-reviewed.
